@@ -112,7 +112,7 @@ if os.path.exists(_live):
 <title>Namma Live · beta</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="Big concerts, DJ nights and music festivals in Bengaluru, with seat prices, a hype meter, resale watch and other cities.">
-<meta name="theme-color" content="#0d0b10">
+<meta name="theme-color" content="#e8ff3a">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 {lhead}</style>
