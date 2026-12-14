@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>(function(){if(/(\.github\.io|\.localhost)$/.test(location.hostname)){var m=location.pathname.match(/^\/[^/]+\//);if(m){var b=document.createElement("base");b.href=m[0];document.head.appendChild(b);}}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Namma Live · beta</title>
 <meta name="robots" content="noindex">
@@ -330,11 +331,19 @@ function render(){
   $("grid").innerHTML=L.length?L.map(card).join(""):`<p class="empty">No shows match these filters.</p>`;
 }
 const STC={"available":"available","few left":"few","sold out":"sold","not on sale":"not","unknown":"not"};
-/* ---------- routes: #/show/<name-date> for a show's sheet, #/about for the explainer. Each is a history entry,
+/* ---------- routes: live/show/<name-date> for a show's sheet, live/about for the explainer. Clean paths on GitHub Pages
+   (404.html hands them here as ?p=), #/show/… in the app and local previews. Each is a history entry,
    so back (browser or Android) closes it instead of leaving the page. ---------- */
+const PATH_MODE=/(\.github\.io|\.localhost)$/.test(location.hostname), BASE_PATH=PATH_MODE?(location.pathname.match(/^\/[^/]+\//)||["/"])[0]:"";
+const rURL=sub=>PATH_MODE?BASE_PATH+"live"+(sub?"/"+sub:""):location.pathname+location.search+(sub?"#/"+sub:"");
 const sid=e=>String(e.title||"").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"").slice(0,48)+"-"+e.date;
-const route=()=>{ const [a,b]=location.hash.replace(/^#\/?/,"").split("/"); return {a:a||"",b:b?decodeURIComponent(b):""}; };
-const clean=()=>location.pathname+location.search;
+const route=()=>{ let r="";
+  if(/^#\/?[a-z]/i.test(location.hash)) r=location.hash.replace(/^#\/?/,"");
+  else if(PATH_MODE){ const q=new URLSearchParams(location.search).get("p"); r=(q!=null?q:location.pathname.slice(BASE_PATH.length)).replace(/^live(\.html)?\/?/,""); }
+  const [a,b]=r.replace(/\/+$/,"").split("/"); let d=b||""; try{ d=decodeURIComponent(d); }catch{} return {a:a||"",b:d}; };
+const clean=()=>rURL("");
+// GitHub Pages: show the clean address (…/live, …/live/show/…) whichever way the page was reached
+if(PATH_MODE){ const r=route(); history.replaceState(history.state,"",rURL(r.a?r.a+(r.b?"/"+encodeURIComponent(r.b):""):"")); }
 function applyRoute(){
   const r=route();
   if(r.a==="show"){ const i=VIEW.findIndex(e=>sid(e)===r.b), e=i>=0?VIEW[i]:live().find(e=>sid(e)===r.b);
@@ -344,7 +353,7 @@ function applyRoute(){
   else for(const d of ["dlg","about"]) if($(d).open) $(d).close();
 }
 addEventListener("popstate",applyRoute);
-function openAbout(){ $("about").showModal(); if(route().a!=="about") history.pushState({lv:1},"","#/about"); }
+function openAbout(){ $("about").showModal(); if(route().a!=="about") history.pushState({lv:1},"",rURL("about")); }
 function open(e,c0,fromRoute=false){
   const d=pd(e.date), c=c0||ink(e), h=e.hype||{score:0,label:"Warm",why:[]};
   const tiers=e.tiers||[], el=e.elsewhere||[], rs=e.resale||{level:"none",where:[]}, url=safeUrl(e.url);
@@ -371,7 +380,7 @@ function open(e,c0,fromRoute=false){
     <div class="actions">${url?`<a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Get tickets on ${esc(e.platform||"the official site")} ↗</a>`:""}<button class="btn ghost" data-close>Close</button>
       <span class="small" style="margin-left:auto;align-self:center">Checked ${esc(e.checked||UPDATED)}${e.confidence==="high"?" · verified on the ticket page":""}</span></div>`;
   if(!$("dlg").open) $("dlg").showModal(); $("sheet").scrollTop=0;
-  if(!fromRoute&&route().b!==sid(e)) history.pushState({lv:1},"","#/show/"+encodeURIComponent(sid(e)));
+  if(!fromRoute&&route().b!==sid(e)) history.pushState({lv:1},"",rURL("show/"+encodeURIComponent(sid(e))));
 }
 document.addEventListener("click",ev=>{
   if(OPEN&&!ev.target.closest("#fwrap")){ OPEN=null; renderFilters(); }
@@ -404,6 +413,7 @@ if(CAPP) CAPP.addListener("backButton",({canGoBack})=>{
   for(const d of ["dlg","about"]) if($(d).open){ $(d).close(); return; }
   if(canGoBack) history.back(); else location.href="./";
 }).catch?.(()=>{});
+if(PATH_MODE) for(const l of document.querySelectorAll("a[data-go-mode]")) l.href=BASE_PATH+l.dataset.goMode;
 stamp(); render();
 if(route().a) applyRoute();   // opened from a link to a show or the explainer
 fetch(FEED+"?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{
@@ -437,7 +447,8 @@ fetch(FEED+"?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then
     const a=ev.target.closest("a[data-go-mode]"); if(!a||ev.metaKey||ev.ctrlKey||ev.shiftKey) return;
     ev.preventDefault();
     const m=a.dataset.goMode; try{ localStorage.setItem("nte:mode",m); localStorage.setItem("nte:modeSwitched","1"); }catch{}
-    const el=fx(m,"in"); setTimeout(()=>{ location.href=a.href; }, el?240:0); setTimeout(()=>el?.remove(),2500);
+    const go=PATH_MODE?BASE_PATH+"?p="+m:a.href;   // straight to the app page, skipping the 404 hop
+    const el=fx(m,"in"); setTimeout(()=>{ location.href=go; }, el?240:0); setTimeout(()=>el?.remove(),2500);
   });
   addEventListener("pageshow",ev=>{ if(ev.persisted) document.querySelectorAll(".modefx").forEach(x=>x.remove()); });
 })();
