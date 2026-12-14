@@ -20,6 +20,11 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: npx cap sync android
+      - name: Sign with the fixed app key, so new APKs install over old ones
+        env: { KS: "${{ secrets.ANDROID_DEBUG_KEYSTORE }}" }
+        run: |
+          if [ -n "$KS" ]; then mkdir -p ~/.android && echo "$KS" | base64 -d > ~/.android/debug.keystore && echo "fixed key in use";
+          else echo "::warning::No ANDROID_DEBUG_KEYSTORE secret: this APK gets a fresh key and won't install over earlier ones"; fi
       - run: ./gradlew assembleDebug --no-daemon
         working-directory: android
       - uses: actions/upload-artifact@v5

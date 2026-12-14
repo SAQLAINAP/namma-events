@@ -842,7 +842,8 @@ If the page lists no qualifying events, return [].`}
 const MODE_ON = !window.claude?.use;   // the switch is in the app and on the website; the claude.ai artifact stays Tech
 const MODE_Q = new URLSearchParams(location.search).get("mode");   // ?mode=fitness or ?mode=tech opens that mode
 const LIVE_URL = "https://saqlainap.github.io/namma-tech-events/live.html";   // Live (beta): big concerts and DJ nights, a separate unlisted page
-if(MODE_ON&&(MODE_Q==="live"||location.hash==="#live")) location.replace(LIVE_URL);
+const LIVE_HREF = /^https?:$/.test(location.protocol) ? "live.html" : LIVE_URL;   // the website and the app both ship live.html next to this page
+if(MODE_ON&&(MODE_Q==="live"||location.hash==="#live")) location.replace(LIVE_HREF);
 if(MODE_ON&&MODES[MODE_Q]) store.set("nte:mode",MODE_Q);
 const MODE = MODES[MODE_ON&&store.get("nte:mode","tech")==="fitness"?"fitness":"tech"];
 const RAW = {get:store.get,set:store.set};   // unprefixed storage, for backups that cover both modes
@@ -1505,7 +1506,7 @@ const LIVE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 function goLive(){
   try{ localStorage.setItem("nlive:fx","1"); }catch{}
   const fx=modeFX("live","in");
-  setTimeout(()=>{ location.href=/^https?:$/.test(location.protocol)?"live.html":LIVE_URL; }, fx?260:0);   // same site on the web, so the reveal flag carries over
+  setTimeout(()=>{ location.href=LIVE_HREF; }, fx?260:0);   // same site, so the reveal flag carries over
   setTimeout(()=>fx?.remove(), 2500);   // failsafe if the page doesn't leave
 }
 addEventListener("pageshow",ev=>{ if(ev.persisted) document.querySelectorAll(".modefx").forEach(x=>x.remove()); });   // back from Live via the browser
