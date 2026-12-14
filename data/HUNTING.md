@@ -242,3 +242,12 @@ Lessons:
 3. **Monthly:** run `hunt.py dorks` with the current month through web search, and add any new company or programme name to the tables above.
 4. **When a new event series appears anywhere in APAC:** run `hunt.py siblings` on it and add it to `data/series.json`.
 5. **Every hit:** add the company's events page to `data/sources.json` so the regular refresh covers it.
+
+### Links go straight to the event (14 Dec 2026)
+
+Every event's `url` must be the organiser's event page or its registration page. Never use another event directory. Visitors who land on a listing just hit the same search again.
+
+- **Listing sites are for discovery only.** That means B2Bangalore, Techsnap, 10times, Bengaluru2Go, eventnews and similar sites. Allevents counts too, except for events it sells itself (`…-tickets/<id>` with its own checkout). `merge.py` and `merge_fitness.py` drop any entry still pointing at one and print `dropped listing link`.
+- **Finding the real page.** A scraped Allevents page's Tickets button goes through `allevents.in/go.php?…`, and that hop names the real target (Luma, BookMyShow, 10times…). Bengaluru2Go copies Allevents. Swap the link in with a `*_corrections.json` entry keyed by the old URL.
+- **No direct page means no listing.** B2Bangalore's members-only "flagship" cards hide the name, venue and link (`"locked": true` in its page JSON). Its listing JSON gives `registration_url` for public events, so use that instead of the B2Bangalore page.
+- **Read listing times loosely.** B2Bangalore's times can be off by up to half an hour (Splunk 8:30 shown as 8:00, NI 9:00 as 8:30). Take the time from the organiser's page.

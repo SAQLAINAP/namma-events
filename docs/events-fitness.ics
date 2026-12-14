@@ -186,19 +186,6 @@ DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
 URL:https://bengalururunners.in/clubs/runners-bengaluru
 END:VEVENT
 BEGIN:VEVENT
-UID:6c63e2a139809574-2026-12-19@nammatechevents
-DTSTAMP:20261214T000000Z
-DTSTART;VALUE=DATE:20261219
-DTEND;VALUE=DATE:20261221
-SUMMARY:The Impact Cup - Box Cricket Tournament
-LOCATION:Sky Arena\, Yelenahalli Main Road\, Begur Koppa Road\, Akshaya Nag
- ar\, Bengaluru\, Akshaya Nagar / Begur\, Bengaluru
-DESCRIPTION:24-team box cricket tournament (6 overs\, league + knockout) wi
- th ₹50\,000 for winners plus individual awards\; registration by phone.\
- nRegister: https://allevents.in/bangalore/the-impact-cup/200030816545845
-URL:https://allevents.in/bangalore/the-impact-cup/200030816545845
-END:VEVENT
-BEGIN:VEVENT
 UID:8b0856eaa5bebfb3-2026-12-20@nammatechevents
 DTSTAMP:20261214T000000Z
 DTSTART:20261220T004500Z
@@ -540,7 +527,7 @@ DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
 URL:https://bengalururunners.in/clubs/runners-bengaluru
 END:VEVENT
 BEGIN:VEVENT
-UID:531f77ddcc64ceb3-2026-12-27@nammatechevents
+UID:f6774f833a384d3c-2026-12-27@nammatechevents
 DTSTAMP:20261214T000000Z
 DTSTART:20261227T003000Z
 DTEND:20261227T023000Z
@@ -549,10 +536,9 @@ LOCATION:Decathlon Sports Anubhava\, Bellary Road\, Chikkajala\, Chikkajala
  \, Bengaluru
 DESCRIPTION:Timed 5K and 3K race organised by 4 Athletes Champs at Decathlo
  n Anubhava on Bellary Road. Tickets are sold through AllEvents\; no separa
- te organiser registration page was found.\nRegister: https://allevents.in/
- bangalore/bangalore-5k-challenge-2026/3900030978195259
-URL:https://allevents.in/bangalore/bangalore-5k-challenge-2026/390003097819
- 5259
+ te organiser registration page was found.\nRegister: https://in.bookmyshow
+ .com/sports/bangalore-5k-challenge-2026/ET00525588
+URL:https://in.bookmyshow.com/sports/bangalore-5k-challenge-2026/ET00525588
 END:VEVENT
 BEGIN:VEVENT
 UID:1861a504b5655cc7-2026-12-27@nammatechevents
@@ -995,17 +981,17 @@ DESCRIPTION:Non-timed 1.6K/3K/5K/10K lake walk-run (report 6–9 AM) at a c
 URL:https://beathlit.bibevents.com/beathlitlakerun-jan-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:23a91dda65299683-2027-01-10@nammatechevents
+UID:30c6604d24a16323-2027-01-10@nammatechevents
 DTSTAMP:20261214T000000Z
 DTSTART:20270109T233000Z
 DTEND:20270110T013000Z
 SUMMARY:Bengaluru Corporate Wellness Run 2027
 LOCATION:Sree Kanteerava Stadium\, Central Bengaluru\, Bengaluru
 DESCRIPTION:Corporate wellness run from Sree Kanteerava Stadium with 10K an
- d 5K timed runs and a 3K fun run.\nRegister: https://allevents.in/bangalor
- e/bengaluru-corporate-wellness-run-2027-tickets/80001337443417
-URL:https://allevents.in/bangalore/bengaluru-corporate-wellness-run-2027-ti
- ckets/80001337443417
+ d 5K timed runs and a 3K fun run.\nRegister: https://www.indiarunning.com/
+ events/bengaluru_corporate_wellness_run_2026_27940
+URL:https://www.indiarunning.com/events/bengaluru_corporate_wellness_run_20
+ 26_27940
 END:VEVENT
 BEGIN:VEVENT
 UID:1861a504b5655cc7-2027-01-10@nammatechevents

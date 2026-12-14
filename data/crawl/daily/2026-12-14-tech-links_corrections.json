@@ -1,0 +1,101 @@
+{
+ "https://allevents.in/bengaluru/gameplan-winter-edition-2026/4700031093977541": {
+  "url": "https://luma.com/zrw3znln",
+  "platform": "Luma",
+  "time": "09:45-17:00",
+  "organizer": "DeVC (DeVC DugOut)",
+  "_why": "Allevents copy; original lu.ma page moved to this Luma event (checked 2026-12-14); Luma shows registration closed"
+ },
+ "https://allevents.in/bengaluru/agentic-frontier-founders-and-vc/4700031097389403": {
+  "url": "https://luma.com/u6u51eyc",
+  "platform": "Luma",
+  "time": "18:00-22:00",
+  "area": "Koramangala",
+  "organizer": "HighTable VC",
+  "price": "Free (approval required)",
+  "_why": "Allevents Tickets button → Luma (checked 2026-12-14)"
+ },
+ "https://allevents.in/bengaluru/ai-x-gpu-pre-summit-ai-leaders-connect/4700031093961624": {
+  "cancelled": true,
+  "_why": "both Luma pages return 404, no other page (checked 2026-12-14)"
+ },
+ "https://allevents.in/bengaluru/vtu-bharath-conclave-2026-and-terminator-50-series-2/4700031226810508": {
+  "url": "https://luma.com/zuen55bm",
+  "platform": "Luma",
+  "endDate": "2026-12-19",
+  "time": "08:00-18:00",
+  "organizer": "IFEVA / VTU",
+  "price": "Free (approval required)",
+  "_why": "Allevents Tickets button → Luma (checked 2026-12-14)"
+ },
+ "https://allevents.in/bengaluru/a-very-merry-3d-christmas/4700031172691232": {
+  "url": "https://luma.com/aic-christmas",
+  "platform": "Luma",
+  "time": "14:00-17:00",
+  "area": "Indiranagar",
+  "organizer": "The AI Collective Bengaluru, Women in Product Marketing, Paper Crane Lab",
+  "price": "₹1,499 (per the Luma description; RSVP needs approval)",
+  "_why": "Allevents Tickets button → Luma (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/5-year-bet-long-horizon-roadmapping-when-you-cant-push-an-update-tickets/80003432101476": {
+  "url": "https://programs.productleadership.com/industry-connect-5-year-bet-long-horizon-roadmapping",
+  "platform": "Official site",
+  "time": "16:00-17:00",
+  "venue": "CMRIT Campus, Marathahalli (also on Zoom)",
+  "organizer": "Institute of Product Leadership",
+  "price": "Free",
+  "_why": "organiser's own registration page (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/global-startups-club-startup-networking-bengaluru-26-december-2026-tickets/80001543630269": {
+  "url": "https://bengaluru.globalstartups.club/cities/bengaluru/book/december-2026-12-26-bengaluru-startup-networking",
+  "platform": "Official site",
+  "time": "10:30-13:30",
+  "price": "₹499",
+  "_why": "club's own booking page (checked 2026-12-14)"
+ },
+ "https://bengaluru2go.in/event/international-conference-on-vlsi-design-20270101-fdc272": {
+  "url": "https://vlsid.org/registration/",
+  "platform": "Official site",
+  "date": "2027-01-02",
+  "endDate": "2027-01-06",
+  "venue": "Sheraton Grand Bengaluru Whitefield",
+  "area": "Whitefield",
+  "organizer": "VLSI Society of India",
+  "confidence": "high",
+  "_why": "official site: 2–6 Jan 2027 (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/ai-student-conference-bangalore/200030898102011": {
+  "url": "https://aiolympiad.asia/student-conference.php",
+  "platform": "Official site",
+  "time": "09:00-14:00",
+  "venue": "National Centre for Excellence School, CV Raman Nagar",
+  "_why": "AI Olympiad's own page with Register Now (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/international-conference-on-intelligent-and-innovative-technologies-in-computing-electrical-and-elec/3700031098121502": {
+  "url": "https://iitcee2027.bnmit.in/",
+  "platform": "Official site",
+  "endDate": "2027-01-22",
+  "venue": "BNM Institute of Technology",
+  "_why": "BNMIT's conference site (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/we-local-bengaluru-conference/3700031054503847": {
+  "url": "https://swe.org/calendar/we-local-bengaluru-india/",
+  "platform": "Official site",
+  "endDate": "2027-04-02",
+  "venue": "Sheraton Grand Bengaluru Whitefield",
+  "area": "Whitefield",
+  "organizer": "Society of Women Engineers (SWE)",
+  "confidence": "medium",
+  "_why": "SWE's own page; it blocks our user agent, so date and venue come from its search snippets (checked 2026-12-14)"
+ },
+ "https://www.meetup.com/ksug-in/events/316324557/": {
+  "date": "2027-01-16",
+  "time": "09:00-14:00",
+  "area": "Whitefield",
+  "perks": [
+   "Lunch",
+   "Networking"
+  ],
+  "_why": "Meetup page now says Sat 16 Jan 2027, 9 AM–2 PM (checked 2026-12-14)"
+ }
+}

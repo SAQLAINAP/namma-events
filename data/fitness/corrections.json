@@ -105,5 +105,18 @@
     "venue": "JP Nagar (meeting point on jprc.in)",
     "time": null,
     "why": "SoleMiles says Clarence Public School 6:00 AM; the club's site mentions Puttenahalli Lake and 7:15 AM (checked 2026-12-09)"
+  },
+  "https://allevents.in/bangalore/bangalore-5k-challenge-2026/3900030978195259": {
+    "url": "https://in.bookmyshow.com/sports/bangalore-5k-challenge-2026/ET00525588",
+    "organizer": "4 Athletes Champs",
+    "time": "06:00-08:30",
+    "confidence": "medium",
+    "why": "Allevents Tickets button → BookMyShow, which blocks our user agent, so the page is unchecked (checked 2026-12-14)"
+  },
+  "https://allevents.in/bangalore/bengaluru-corporate-wellness-run-2027-tickets/80001337443417": {
+    "url": "https://www.indiarunning.com/events/bengaluru_corporate_wellness_run_2026_27940",
+    "organizer": "Global Events & Entertainment",
+    "price": "from ₹900 (3K), ₹990 (5K)",
+    "why": "registration is on India Running, not only Allevents (checked 2026-12-14)"
   }
 }
