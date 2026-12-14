@@ -1,0 +1,87 @@
+{
+ "cadenceDays": {
+  "weekly": 7
+ },
+ "sources": [
+  {
+   "name": "AllEvents concerts, Bangalore",
+   "url": "https://allevents.in/bangalore/concerts",
+   "cadence": "weekly",
+   "group": "discovery",
+   "lastFetched": "2026-12-14",
+   "note": "Main lead list; ld+json Events with venue. Also /music, /edm, /festivals, /parties (NYE)."
+  },
+  {
+   "name": "AllEvents EDM, Bangalore",
+   "url": "https://allevents.in/bangalore/edm",
+   "cadence": "weekly",
+   "group": "discovery",
+   "lastFetched": "2026-12-14",
+   "note": "DJ nights; mostly pubs and clubs, keep only big venues."
+  },
+  {
+   "name": "AllEvents parties, Bangalore",
+   "url": "https://allevents.in/bangalore/parties",
+   "cadence": "weekly",
+   "group": "discovery",
+   "lastFetched": "2026-12-14",
+   "note": "New Year's Eve leads in December."
+  },
+  {
+   "name": "District events, Bengaluru",
+   "url": "https://www.district.in/events/",
+   "cadence": "weekly",
+   "group": "tickets",
+   "lastFetched": "2026-12-14",
+   "note": "Official tickets (ex-Paytm Insider). Event pages embed ticket tiers; category pages /music-in-bengaluru 404."
+  },
+  {
+   "name": "BookMyShow music shows, Bengaluru",
+   "url": "https://in.bookmyshow.com/explore/music-shows-bengaluru",
+   "cadence": "weekly",
+   "group": "tickets",
+   "lastFetched": "2026-12-14",
+   "note": "Returns 403 to scripts; read prices from search-engine snippets only."
+  },
+  {
+   "name": "Sunburn",
+   "url": "https://www.sunburn.in/",
+   "cadence": "weekly",
+   "group": "promoter",
+   "lastFetched": "2026-12-14",
+   "note": "Sunburn Arena tours and festival."
+  },
+  {
+   "name": "Live Nation India",
+   "url": "https://www.livenation.in/",
+   "cadence": "weekly",
+   "group": "promoter",
+   "lastFetched": "2026-12-14",
+   "note": "International tours in India."
+  },
+  {
+   "name": "BookMyShow Live / Lollapalooza India",
+   "url": "https://www.lollapaloozaindia.com/",
+   "cadence": "weekly",
+   "group": "promoter",
+   "lastFetched": "2026-12-14",
+   "note": "Festivals and 'Road to Lolla' shows."
+  },
+  {
+   "name": "Reddit (via web search)",
+   "url": "https://www.reddit.com/r/bangalore/",
+   "cadence": "weekly",
+   "group": "hype",
+   "lastFetched": "2026-12-14",
+   "note": "Thread counts from search results only; reddit.com is not fetched."
+  },
+  {
+   "name": "Resale listings (via web search)",
+   "url": "https://www.viagogo.com/",
+   "cadence": "weekly",
+   "group": "resale",
+   "lastFetched": "2026-12-14",
+   "note": "Viagogo, Ticombo, StubHub and 'selling tickets' posts, from search results only; never opened or bought."
+  }
+ ]
+}

@@ -1,0 +1,664 @@
+[
+ {
+  "title": "Sunburn Arena ft. DJ Snake",
+  "artists": [
+   "DJ Snake"
+  ],
+  "date": "2026-12-18",
+  "endDate": null,
+  "time": "4:00 PM",
+  "venue": "NICE Grounds",
+  "area": "Madavara, Tumkur Road (near BIEC)",
+  "type": "DJ & EDM",
+  "genres": [
+   "EDM",
+   "Trap"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "Sunburn",
+  "url": "https://in.bookmyshow.com/events/sunburn-arena-ft-dj-snake/ET00514999",
+  "tiers": [],
+  "priceFrom": 1500,
+  "priceTo": null,
+  "priceNote": "Starting price of ₹1,500 reported by press (Time Out India); GA/VIP/Fan Pit amounts not verified because BookMyShow blocks scripts",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [
+   {
+    "city": "Mumbai",
+    "date": "2026-12-19",
+    "venue": "Mahalaxmi Race Course (Sunburn Festival 2026, Day 2)",
+    "url": "https://sunburn.in/event/sunburn-festival-2026/"
+   }
+  ],
+  "description": "DJ Snake returns to India after cancelling his February 2026 tour, opening his December run with a standalone Sunburn Arena show in Bengaluru.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/sunburn-arena-ft-dj-snake/200030680197137",
+   "https://sunburn.in/event/sunburn-arena-ft-dj-snake/",
+   "https://www.timeout.com/india/news/dj-snake-returns-to-india-to-headline-sunburn-festival-2026-this-december-090926"
+  ]
+ },
+ {
+  "title": "Circus Bengaluru 2026",
+  "artists": [
+   "Boris Brejcha",
+   "HUGEL",
+   "Mochakk",
+   "I Hate Models",
+   "Yousef",
+   "LI/LU"
+  ],
+  "date": "2026-12-18",
+  "endDate": "2026-12-19",
+  "time": "2:00 PM",
+  "venue": "District Arena @ Terraform",
+  "area": "Tharahunise, Yelahanka (near Embassy Riding School)",
+  "type": "Music festival",
+  "genres": [
+   "House & Techno"
+  ],
+  "languages": [
+   "Instrumental",
+   "English"
+  ],
+  "promoter": "Circus (tickets on thumpN)",
+  "url": "https://thumpn.com/",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "No ticket prices found; thumpN is the reported ticket seller but its pages are app-rendered and could not be read",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [
+   {
+    "city": "Hyderabad",
+    "date": "2026-12-12",
+    "venue": "Circus city takeover across venues incl. Quake Arena (weekends 12–27 Dec; HUGEL on 18 Dec)",
+    "url": "https://www.hollywoodreporterindia.com/features/insight/circus-festival-heads-to-bengaluru-and-hyderabad-for-december-2026-editions"
+   }
+  ],
+  "description": "Liverpool-born techno and house brand Circus brings a two-day outdoor edition to Bengaluru, billed as one of Boris Brejcha's final India shows before his retirement.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://www.hollywoodreporterindia.com/features/insight/circus-festival-heads-to-bengaluru-and-hyderabad-for-december-2026-editions",
+   "https://curlytales.com/hugel-announces-city-india-tour-this-december-circus-returns-to-bengaluru-hyderabad/",
+   "https://www.technoairlines.com/event/circus-2026-district-arena-at-terraform-2026-12-18"
+  ]
+ },
+ {
+  "title": "Sunburn Arena ft. The Chainsmokers",
+  "artists": [
+   "The Chainsmokers"
+  ],
+  "date": "2026-12-20",
+  "endDate": null,
+  "time": "4:00 PM",
+  "venue": "TBA (listed as NICE Grounds on AllEvents)",
+  "area": null,
+  "type": "DJ & EDM",
+  "genres": [
+   "EDM",
+   "Pop"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "Sunburn",
+  "url": "https://in.bookmyshow.com/events/sunburn-arena-ft-the-chainsmokers/ET00498933",
+  "tiers": [
+   {
+    "name": "Early Bird GA",
+    "price": 1500,
+    "status": null
+   },
+   {
+    "name": "GA Phase 1",
+    "price": 2000,
+    "status": null
+   },
+   {
+    "name": "Early Bird VIP",
+    "price": 2500,
+    "status": null
+   },
+   {
+    "name": "VIP Phase 1",
+    "price": 3000,
+    "status": null
+   },
+   {
+    "name": "VIP Phase 2",
+    "price": 3500,
+    "status": null
+   },
+   {
+    "name": "VIP Phase 3",
+    "price": 4000,
+    "status": null
+   },
+   {
+    "name": "Early Bird Fan Pit",
+    "price": 4000,
+    "status": null
+   },
+   {
+    "name": "Fan Pit Phase 1",
+    "price": 6000,
+    "status": null
+   }
+  ],
+  "priceFrom": 1500,
+  "priceTo": 6000,
+  "priceNote": "Tiers from the AllEvents copy of the BookMyShow listing; current phase and availability unknown. Some press says tickets start at ₹3,500",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "some",
+   "where": [
+    {
+     "site": "Viagogo",
+     "priceSeen": "from €37",
+     "note": "Bengaluru 20 Dec listing on an aggregator page"
+    },
+    {
+     "site": "StubHub",
+     "priceSeen": "from $68",
+     "note": "Bengaluru 20 Dec event page; resale price quoted via EventWorld"
+    }
+   ]
+  },
+  "elsewhere": [
+   {
+    "city": "Mumbai",
+    "date": "2026-12-18",
+    "venue": "Mahalaxmi Race Course (Sunburn Festival 2026)",
+    "url": "https://sunburn.in/event/sunburn-festival-2026/"
+   },
+   {
+    "city": "Delhi NCR",
+    "date": "2026-12-19",
+    "venue": null,
+    "url": "https://in.bookmyshow.com/specials/the-chainsmokers-live-in-delhi-ncr/ET00498931"
+   }
+  ],
+  "description": "The Grammy-winning EDM-pop duo closes its three-city India tour with a standalone Sunburn Arena show in Bengaluru.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/sunburn-arena-ft-the-chainsmokers/3900030261460359",
+   "https://allevents.in/bangalore/sunburn-arena-ft-the-chainsmokers/3900030667413155",
+   "https://sunburn.in/event/sunburn-arena-ft-the-chainsmokers/",
+   "https://www.outlookindia.com/national/the-chainsmokers-set-for-india-comeback-with-three-city-tour"
+  ]
+ },
+ {
+  "title": "Gorillaz The Mountain Tour 2027",
+  "artists": [
+   "Gorillaz"
+  ],
+  "date": "2027-01-23",
+  "endDate": null,
+  "time": "6:00 PM",
+  "venue": "District Arena @ Terraform",
+  "area": "Tharahunise, Yelahanka (near Embassy Riding School)",
+  "type": "Concert",
+  "genres": [
+   "Rock",
+   "Indie",
+   "Hip-hop & Rap"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "District (Zomato Live)",
+  "url": "https://www.district.in/events/gorillaz-the-mountain-tour-bengaluru-2027-buy-tickets",
+  "tiers": [
+   {
+    "name": "Early Bird | General Access",
+    "price": 4000,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 1 | General Access",
+    "price": 4500,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 2 | General Access",
+    "price": 5000,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird | Airtel Postpaid Advantage",
+    "price": 8500,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 1 | Airtel Postpaid Advantage",
+    "price": 9500,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird | Lounge",
+    "price": 26500,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 5000,
+  "priceTo": 26500,
+  "priceNote": "Available tiers verified on District; sold-out phases from the AllEvents copy of the listing. Gates open 4 PM",
+  "signals": {
+   "headliner": "international",
+   "capacity": 17000,
+   "soldOutTiers": 3,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "some",
+   "where": [
+    {
+     "site": "StubHub",
+     "priceSeen": "from £107.82",
+     "note": "Bengaluru 23 Jan listings"
+    },
+    {
+     "site": "Viagogo",
+     "priceSeen": "from £111.76",
+     "note": "Bengaluru 23 Jan listings"
+    }
+   ]
+  },
+  "elsewhere": [
+   {
+    "city": "Mumbai",
+    "date": "2027-01-27",
+    "venue": "Jio World Garden, BKC",
+    "url": "https://www.district.in/events/gorillaz-the-mountain-tour-mumbai-2027-buy-tickets"
+   },
+   {
+    "city": "Guwahati",
+    "date": "2027-01-31",
+    "venue": "Sarusajai Sports Complex",
+    "url": "https://www.timeout.com/india/news/gorillaz-2027-india-tour-a-new-guwahati-date-just-dropped-what-to-know-091026"
+   }
+  ],
+  "description": "Damon Albarn's virtual band plays its first-ever India show, with Indian collaborators from the album The Mountain joining the live band.",
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/gorillaz-the-mountain-tour-2027/4100029945653844",
+   "https://www.district.in/events/gorillaz-the-mountain-tour-bengaluru-2027-buy-tickets",
+   "https://www.timeout.com/india/news/its-official-gorillaz-india-tour-2027-heres-how-to-get-tickets-040926"
+  ]
+ },
+ {
+  "title": "Foo Fighters India Tour 2027 – Bengaluru (Bandland on Tour)",
+  "artists": [
+   "Foo Fighters",
+   "The Pretty Reckless",
+   "Alain Johannes",
+   "Pinkshift",
+   "Die Spitz"
+  ],
+  "date": "2027-01-29",
+  "endDate": null,
+  "time": "3:00 PM",
+  "venue": "Bengaluru LIVE",
+  "area": "Hunasamaranahalli (off Airport Road)",
+  "type": "Concert",
+  "genres": [
+   "Rock"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "BookMyShow Live",
+  "url": "https://in.bookmyshow.com/events/foo-fighters-india-tour-2027-bengaluru/ET00502948",
+  "tiers": [
+   {
+    "name": "Silver – Phase 1",
+    "price": 4000,
+    "status": null
+   },
+   {
+    "name": "Silver – Phase 2",
+    "price": 4500,
+    "status": null
+   },
+   {
+    "name": "Gold – Phase 1",
+    "price": 7000,
+    "status": null
+   },
+   {
+    "name": "Gold – Phase 2",
+    "price": 8000,
+    "status": null
+   },
+   {
+    "name": "Fanpit – Phase 1",
+    "price": 10000,
+    "status": null
+   },
+   {
+    "name": "Fanpit – Phase 2",
+    "price": 12000,
+    "status": null
+   },
+   {
+    "name": "Platinum – Phase 1",
+    "price": 14000,
+    "status": null
+   }
+  ],
+  "priceFrom": 4000,
+  "priceTo": 14000,
+  "priceNote": "Tiers from the AllEvents copy of the BookMyShow listing; which phases are still on sale is unknown (BookMyShow blocks scripts)",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "some",
+   "where": [
+    {
+     "site": "StubHub",
+     "priceSeen": "from £121.02",
+     "note": "Bengaluru 29 Jan listings"
+    },
+    {
+     "site": "Viagogo",
+     "priceSeen": "from £125.44",
+     "note": "Bengaluru 29 Jan listings"
+    }
+   ]
+  },
+  "elsewhere": [
+   {
+    "city": "Mumbai",
+    "date": "2027-01-31",
+    "venue": "Mahalaxmi Racecourse",
+    "url": "https://rollingstoneindia.com/foo-fighters-india-tour-dates-tickets-cities/"
+   }
+  ],
+  "description": "Foo Fighters make their India debut at an all-day, festival-style Bandland on Tour show with international and Indian openers.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/foo-fighters-india-tour-2027-bengaluru/3900030261468316",
+   "https://allevents.in/bangalore/bengaluru-live-•-bengaluru-india/200030586547303",
+   "https://rollingstoneindia.com/foo-fighters-india-tour-dates-tickets-cities/",
+   "https://foofightersdb.com/articles/the-rumours-were-true-foo-fighters-set-for-first-ever-shows-in-india-in-january-2027"
+  ]
+ },
+ {
+  "title": "Sunburn Arena ft. Martin Garrix – Bengaluru",
+  "artists": [
+   "Martin Garrix"
+  ],
+  "date": "2027-03-14",
+  "endDate": null,
+  "time": "4:00 PM",
+  "venue": "NICE Grounds",
+  "area": "Madavara, Tumkur Road (near BIEC)",
+  "type": "DJ & EDM",
+  "genres": [
+   "EDM"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "Sunburn",
+  "url": "https://in.bookmyshow.com/events/sunburn-arena-ft-martin-garrix-bengaluru/et384d3032",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Prices not found; on sale on BookMyShow since 18 Nov 2026",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [
+   {
+    "city": "Ahmedabad",
+    "date": "2027-03-10",
+    "venue": "Savanna Lawns",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Bhubaneswar",
+    "date": "2027-03-12",
+    "venue": "Wonderla",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Chennai",
+    "date": "2027-03-13",
+    "venue": "Four Points by Sheraton, OMR",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Shillong",
+    "date": "2027-03-16",
+    "venue": "Lariti",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Kolkata",
+    "date": "2027-03-17",
+    "venue": "Milan Mela",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Hyderabad",
+    "date": "2027-03-19",
+    "venue": "Boulder Hills",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Delhi NCR",
+    "date": "2027-03-20",
+    "venue": "Leisure Valley Grounds",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Mumbai",
+    "date": "2027-03-21",
+    "venue": "MMRDA Grounds, BKC",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Pune",
+    "date": "2027-03-22",
+    "venue": "Mahalaxmi Lawns",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   }
+  ],
+  "description": "Martin Garrix's 10-city Holi-season Sunburn Arena tour stops at NICE Grounds in Bengaluru.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/sunburn-arena-ft-martin-garrix-bengaluru/200031074211427",
+   "https://sunburn.in/event/martin-garrix-india-tour-2027/",
+   "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+  ]
+ },
+ {
+  "title": "Alan Walker – Legend of Atlantis",
+  "artists": [
+   "Alan Walker"
+  ],
+  "date": "2027-03-20",
+  "endDate": null,
+  "time": "5:00 PM",
+  "venue": "District Arena @ Terraform",
+  "area": "Tharahunise, Yelahanka (near Embassy Riding School)",
+  "type": "DJ & EDM",
+  "genres": [
+   "EDM",
+   "Pop"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "District (Zomato Live)",
+  "url": "https://www.district.in/events/alan-walker-legend-of-atlantis-bengaluru-2027-buy-tickets",
+  "tiers": [
+   {
+    "name": "Phase 1 | General Access",
+    "price": 1299,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 2 | General Access",
+    "price": 1799,
+    "status": "available"
+   },
+   {
+    "name": "Phase 1 | Mastercard First",
+    "price": 2999,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 2 | Mastercard First",
+    "price": 3499,
+    "status": "available"
+   },
+   {
+    "name": "Phase 1 | Family Zone",
+    "price": 2999,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 2 | Family Zone",
+    "price": 3499,
+    "status": "available"
+   },
+   {
+    "name": "Phase 1 | Fan Pit",
+    "price": 5499,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 2 | Fan Pit",
+    "price": 6799,
+    "status": "available"
+   },
+   {
+    "name": "Phase 1 | Lounge",
+    "price": 9999,
+    "status": "available"
+   },
+   {
+    "name": "Platinum",
+    "price": 500000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 1799,
+  "priceTo": 500000,
+  "priceNote": "₹5,00,000 Platinum is a table package; the top single-entry tier is Lounge at ₹9,999. Gates open 4 PM",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 4,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "some",
+   "where": [
+    {
+     "site": "EventWorld (third-party sellers)",
+     "priceSeen": "from $225",
+     "note": "Bengaluru 20 Mar listing"
+    }
+   ]
+  },
+  "elsewhere": [
+   {
+    "city": "Hyderabad",
+    "date": "2027-03-19",
+    "venue": "GMR Arena",
+    "url": "https://www.district.in/events/alan-walker-legend-of-atlantis-hyderabad-2027-buy-tickets"
+   },
+   {
+    "city": "Kolkata",
+    "date": "2027-03-21",
+    "venue": "Aquatica Ground",
+    "url": "https://www.district.in/events/alan-walker-legend-of-atlantis-kolkata-2027-buy-tickets"
+   },
+   {
+    "city": "Mumbai",
+    "date": "2027-03-26",
+    "venue": "Nesco Hall 6",
+    "url": "https://www.district.in/events/alan-walker-legend-of-atlantis-mumbai-2027-buy-tickets"
+   },
+   {
+    "city": "Pune",
+    "date": "2027-03-27",
+    "venue": "Mahalakshmi Lawns",
+    "url": "https://www.district.in/events/alan-walker-legend-of-atlantis-pune-2027-buy-tickets"
+   },
+   {
+    "city": "Delhi NCR",
+    "date": "2027-03-28",
+    "venue": "Leisure Valley Park",
+    "url": "https://www.district.in/events/alan-walker-legend-of-atlantis-delhi-2027-buy-tickets"
+   }
+  ],
+  "description": "Alan Walker's six-city 'World of Walker Season 2: Legend of Atlantis' India tour plays its second night in Bengaluru.",
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/alan-walker-legend-of-atlantis/4100031043340614",
+   "https://www.district.in/events/alan-walker-legend-of-atlantis-bengaluru-2027-buy-tickets"
+  ]
+ }
+]

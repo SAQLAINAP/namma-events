@@ -1,0 +1,552 @@
+[
+ {
+  "title": "NOVALAND 2027 - Web of Wonder (Bangalore's Biggest New Year Party)",
+  "artists": [],
+  "date": "2026-12-31",
+  "endDate": "2027-01-01",
+  "time": "6:00 PM",
+  "venue": "Manpho Convention Centre",
+  "area": "Nagavara (Manyata Tech Park)",
+  "type": "New Year's Eve",
+  "genres": [
+   "Bollywood",
+   "EDM",
+   "House & Techno"
+  ],
+  "languages": [
+   "English",
+   "Hindi",
+   "Kannada"
+  ],
+  "promoter": "SM Events",
+  "url": "https://www.district.in/events/novaland-2027-bangalores-biggest-new-year-party-dec31-2026-buy-tickets",
+  "tiers": [
+   {
+    "name": "Early Bird Kids (5-12 yrs)",
+    "price": 799,
+    "status": "available"
+   },
+   {
+    "name": "GA Early Bird - Single",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "GA Early Bird - Couple",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "Fanpit Early Bird - Single",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "Fanpit Early Bird - Couple",
+    "price": 2999,
+    "status": "available"
+   },
+   {
+    "name": "Group of 5 General Pass",
+    "price": 4499,
+    "status": "available"
+   },
+   {
+    "name": "Group of 10 General Pass",
+    "price": 8499,
+    "status": "available"
+   },
+   {
+    "name": "Gold VIP Table - 6 pax",
+    "price": 75000,
+    "status": "available"
+   },
+   {
+    "name": "Diamond VIP Table - 8 pax",
+    "price": 100000,
+    "status": "available"
+   },
+   {
+    "name": "Platinum VIP Table - 10 pax",
+    "price": 149000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 799,
+  "priceTo": 149000,
+  "priceNote": "District prices; plus ~5% convenience fee and GST on the fee. Also sold on HighApe from ₹799.",
+  "signals": {
+   "headliner": null,
+   "capacity": 10000,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Web-themed open-air New Year's Eve concert at Manpho Convention Centre with unnamed 'celebrity DJs', fire/flame shows and fanpit and VIP-table zones, expecting 10,000+ people.",
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/novaland-2027-bangalores-biggest-new-year-party/3900031183205246",
+   "https://www.district.in/events/novaland-2027-bangalores-biggest-new-year-party-dec31-2026-buy-tickets",
+   "https://highape.com/bangalore/events/novaland-2027-web-of-wonder-bangalore-s-biggest-new-year-2j45t3glcq"
+  ]
+ },
+ {
+  "title": "NYE After Zero 2027 - The Wonder Wheel Experience",
+  "artists": [],
+  "date": "2026-12-31",
+  "endDate": "2027-01-01",
+  "time": "4:00 PM",
+  "venue": "South Avenue Grounds",
+  "area": "Electronic City",
+  "type": "New Year's Eve",
+  "genres": [
+   "Bollywood",
+   "EDM"
+  ],
+  "languages": [
+   "English",
+   "Kannada",
+   "Hindi"
+  ],
+  "promoter": "Harry Homie Land (Harry Events)",
+  "url": "https://www.district.in/events/nye-after-zero-2027-dec31-2026-buy-tickets",
+  "tiers": [
+   {
+    "name": "Early Bird - Kids",
+    "price": 299,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird - Female",
+    "price": 599,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird Pink Stand",
+    "price": 699,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird - Male",
+    "price": 799,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird - Couple",
+    "price": 1199,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird - Group of 5",
+    "price": 3499,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird - Group of 10",
+    "price": 6899,
+    "status": "available"
+   },
+   {
+    "name": "VIP 6 pax Silver",
+    "price": 60000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 6 pax Gold",
+    "price": 70000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 8 pax Silver",
+    "price": 70000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 6 pax Diamond",
+    "price": 80000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 8 pax Gold",
+    "price": 80000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 12 pax Silver",
+    "price": 80000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 8 pax Diamond",
+    "price": 90000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 12 pax Gold",
+    "price": 90000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 12 pax Diamond",
+    "price": 100000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 299,
+  "priceTo": 100000,
+  "priceNote": "District prices; plus 5-8% convenience fee and GST on the fee. Organiser says tickets are also on BookMyShow, Swiggy Scene and HighApe (₹299-₹6,899 on HighApe).",
+  "signals": {
+   "headliner": null,
+   "capacity": 15000,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Open-air New Year's Eve concert at South Avenue Grounds built around a 120-ft Ferris-wheel stage backdrop, with unnamed celebrity DJs, a fashion show, belly dance, fireworks and VIP/VVIP lounges, for a stated 15,000+ capacity.",
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/nye-after-zero-bengaluru-biggest-open-air-concert/3900031239894705",
+   "https://allevents.in/bangalore/new-year-after-zero/200031243407814",
+   "https://www.district.in/events/nye-after-zero-2027-dec31-2026-buy-tickets",
+   "https://highape.com/bangalore/events/nye-after-zero-2027-the-wonder-wheel-experience-lo5s03orw9"
+  ]
+ },
+ {
+  "title": "Eclipse 2027 ft. Aga Boryn - Biggest Open Air New Year Party",
+  "artists": [
+   "Aga Boryn"
+  ],
+  "date": "2026-12-31",
+  "endDate": "2027-01-01",
+  "time": "7:00 PM",
+  "venue": "ITI Sports Grounds",
+  "area": "K.R. Puram",
+  "type": "New Year's Eve",
+  "genres": [
+   "House & Techno",
+   "EDM"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "Vinoth Dhanaraj (Eclipse)",
+  "url": "https://www.district.in/events/eclipse-2027-dec31-2026-buy-tickets",
+  "tiers": [
+   {
+    "name": "EB Female",
+    "price": 799,
+    "status": "available"
+   },
+   {
+    "name": "EB Male",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "EB Couple",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "EB VIP Female | Standing",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "EB VIP Male | Standing",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "EB VIP Couple | Standing",
+    "price": 2999,
+    "status": "available"
+   },
+   {
+    "name": "Ticket for 2 | VIP Standing Table",
+    "price": 7999,
+    "status": "available"
+   },
+   {
+    "name": "Entry | VVIP Seating",
+    "price": 10000,
+    "status": "available"
+   },
+   {
+    "name": "Ticket for 4 | VIP Standing Table",
+    "price": 14999,
+    "status": "available"
+   },
+   {
+    "name": "Couple | VVIP Seating",
+    "price": 20000,
+    "status": "available"
+   },
+   {
+    "name": "Ticket for 8 | VIP Standing Table",
+    "price": 27999,
+    "status": "available"
+   },
+   {
+    "name": "Ticket for 5 | VVIP Seating",
+    "price": 50000,
+    "status": "available"
+   },
+   {
+    "name": "Ticket for 10 | VVIP Seating",
+    "price": 80000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 799,
+  "priceTo": 80000,
+  "priceNote": "District prices; plus ~7% convenience fee and GST on the fee.",
+  "signals": {
+   "headliner": "international",
+   "capacity": 25000,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Open-air New Year's Eve techno party at ITI Sports Grounds headlined by Polish DJ Aga Boryn, plus a support DJ line-up, Russian fire acts, go-go dancers and fireworks, for an 'anticipated' 25,000+ crowd.",
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://www.district.in/events/eclipse-2027-dec31-2026-buy-tickets"
+  ]
+ },
+ {
+  "title": "New Year Unlimited 31 ft. Chandan Shetty",
+  "artists": [
+   "Chandan Shetty",
+   "Southside Nirvana"
+  ],
+  "date": "2026-12-31",
+  "endDate": "2027-01-01",
+  "time": "7:00 PM",
+  "venue": "Nandi Link Grounds",
+  "area": "Nayandahalli (Mysore Road)",
+  "type": "New Year's Eve",
+  "genres": [
+   "Hip-hop & Rap",
+   "Bollywood",
+   "Pop"
+  ],
+  "languages": [
+   "Kannada",
+   "Hindi",
+   "English"
+  ],
+  "promoter": null,
+  "url": "https://allevents.in/bangalore/new-year-unlimited-31/3900031131565722",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Ticket prices not found; packages include unlimited food & beverages, and the VIP zone adds a meet & greet with Chandan Shetty.",
+  "signals": {
+   "headliner": "regional",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "All-standing New Year's Eve show at Nandi Link Grounds with a live set by Kannada rapper Chandan Shetty, the live band Southside Nirvana, Bollywood DJ sets and unlimited food and drinks.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/new-year-unlimited-31/3900031131565722"
+  ]
+ },
+ {
+  "title": "Circus x Cavore & Xora World - Circus Bengaluru 2026",
+  "artists": [
+   "HUGEL",
+   "Boris Brejcha",
+   "Mochakk",
+   "I Hate Models",
+   "Yousef",
+   "LI|LU"
+  ],
+  "date": "2026-12-18",
+  "endDate": "2026-12-19",
+  "time": "2:00 PM",
+  "venue": "Airtel Arena (formerly District Arena @ Terraform)",
+  "area": "Tharahunise, Yelahanka",
+  "type": "Music festival",
+  "genres": [
+   "House & Techno",
+   "EDM"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "Circus India x Cavore x Xora World",
+  "url": "https://thumpn.com/event/WZ2U98/circus-bengaluru-2026",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "thumpN loads ticket tiers client-side, so prices weren't captured; 18+ event.",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "some",
+   "where": [
+    {
+     "site": "Reticket",
+     "priceSeen": null,
+     "note": "Resale listing for Circus Bengaluru 18-19 Dec appears in search results; price not confirmed."
+    }
+   ]
+  },
+  "elsewhere": [
+   {
+    "city": "Hyderabad",
+    "date": null,
+    "venue": "Circus City Takeover across several venues, 12-27 Dec (Boris Brejcha played Quake Arena on 12 Dec)",
+    "url": "https://www.district.in/events/circus-city-takeover-ft-boris-hyderabad-2026-buy-tickets"
+   }
+  ],
+  "description": "Two-day outdoor edition of Liverpool's Circus festival, with six international house and techno headliners (one of Boris Brejcha's last India shows before he retires) plus Indian acts such as Dynamite Disco Club, Kayvee and Malik.",
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://thumpn.com/event/WZ2U98/circus-bengaluru-2026",
+   "https://www.hollywoodreporterindia.com/features/insight/circus-festival-heads-to-bengaluru-and-hyderabad-for-december-2026-editions",
+   "https://discography.in/articles/concerts-in-bangalore-2026"
+  ]
+ },
+ {
+  "title": "Bloom In Green 2027 - Chapter Seven",
+  "artists": [],
+  "date": "2027-02-05",
+  "endDate": "2027-02-07",
+  "time": null,
+  "venue": "Terrea by Wonderla",
+  "area": "Mysore Road (Wonderla)",
+  "type": "Music festival",
+  "genres": [
+   "House & Techno",
+   "Folk & Fusion",
+   "Indie"
+  ],
+  "languages": [
+   "Multilingual"
+  ],
+  "promoter": "Bloom In Green",
+  "url": "https://bloomingreenfestival.com/tickets/",
+  "tiers": [
+   {
+    "name": "Weekend Pass (from)",
+    "price": 6499,
+    "status": "available"
+   },
+   {
+    "name": "Full Festival Pass (from)",
+    "price": 8499,
+    "status": "available"
+   },
+   {
+    "name": "Day Pass",
+    "price": null,
+    "status": "not on sale"
+   }
+  ],
+  "priceFrom": 6499,
+  "priceTo": 8499,
+  "priceNote": "Prices exclude GST and rise through five sale phases. Stays are booked separately: camping from ₹3,499, Terrea rooms from ₹16,000, The Isle from ₹40,000.",
+  "signals": {
+   "headliner": null,
+   "capacity": 8000,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Three-day residential music, arts and camping festival with 30+ acts on two stages (house and techno, live and world music), workshops and on-site stays; the line-up is not yet announced.",
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://bloomingreenfestival.com/",
+   "https://bloomingreenfestival.com/llms.txt",
+   "https://homegrown.co.in/homegrown-explore/bloom-in-green-returns-to-bengaluru-with-a-forest-ensconced-festival-experience"
+  ]
+ },
+ {
+  "title": "89th Sree Ramanavami Global Music Festival 2027",
+  "artists": [],
+  "date": "2027-04-07",
+  "endDate": "2027-05-03",
+  "time": null,
+  "venue": "Special Pandal, Old Fort High School Grounds",
+  "area": "Chamarajapet",
+  "type": "Music festival",
+  "genres": [
+   "Classical"
+  ],
+  "languages": [
+   "Multilingual"
+  ],
+  "promoter": "Sree Ramaseva Mandali",
+  "url": "https://www.ramanavami.org/",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Schedule and ticket details are due on 1 Jan 2027.",
+  "signals": {
+   "headliner": null,
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Bengaluru's month-long Fort Ramanavami classical music festival, billed as the largest Indian classical festival, now in its 89th edition with nightly concerts in a pandal on the Old Fort High School grounds.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://www.ramanavami.org/"
+  ]
+ }
+]

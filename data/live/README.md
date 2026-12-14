@@ -1,0 +1,72 @@
+# Live (beta): crawl brief and data schema
+
+Hidden page `live.html` (site: /live.html, or `?mode=live` / `#live` on the main site). Crawl weekly into
+`data/live/crawl/YYYY-MM-DD-*.json`, then `python3 -I data/merge_live.py && python3 -I data/build_site.py`.
+Fixes go in `data/live/corrections.json`, keyed by the event URL (`{"cancelled": true}` drops one).
+
+
+You are filling the data for a hidden "Live" section of a Bengaluru events website. It lists only LARGE-SCALE
+official music events: concerts, DJ/EDM shows, music festivals and big New Year's Eve shows. Its value to users:
+seat-tier prices at a glance, a hype meter, resale activity, and "if you miss it here, it also plays in Mumbai/Delhi…".
+
+## Keep only large-scale, official events
+Keep an event if at least one holds:
+- Venue is big: grounds, stadium, arena, convention centre, palace grounds or open-air venue (e.g. NICE Grounds,
+  Palace Grounds, KTPO, District Arena @ Terraform, Chinnaswamy, Kanteerava, Manpho Convention Centre, Jayamahal Palace,
+  Embassy International Riding School, Bhartiya City, Phoenix Marketcity arena, South Avenue Grounds, Nandi Link Grounds),
+  or a large auditorium (Prestige Centre for Performing Arts, Chowdiah) WITH a well-known headliner.
+- An established promoter runs it (Sunburn, Live Nation, BookMyShow Live, District / Zomato Live, Percept, Gaana, Wizcraft, Fever/Candlelight is NOT large).
+- A touring international or nationally famous artist headlines.
+Drop: pub/brewery/bar/rooftop/club nights, brunches, open mics, jamming nights, small cafes, malls' free shows,
+theatre/plays, comedy, exhibitions, religious events, and NYE parties at a single pub/club.
+
+## Rules
+- Fetch with curl using the honest user agent `namma-tech-events-hunter/1.1` and
+  `export SSL_CERT_FILE=/Users/saqlainahmedp/.config/namma-tech-events/ca.pem`. Never fake a browser user agent, never log in,
+  never use paid or keyed APIs, never fetch instagram.com. Respect a 403 and move on.
+- Reddit: do NOT fetch reddit.com pages. Use the WebSearch tool (e.g. `reddit <artist> bangalore tickets`) and count
+  relevant threads from the result list; you may record up to 3 thread URLs.
+- Resale: use WebSearch only (e.g. `<artist> bangalore tickets viagogo`, `... resale`, `... ticombo`, `... stubhub`,
+  `... "selling" tickets reddit`). Never open a purchase flow. Record the site and any price shown in the search result.
+- BookMyShow returns 403 to scripts; use WebSearch snippets for its prices. District event pages
+  (district.in/events/...) usually work and often embed ticket tiers in the page's JSON (look for price/tier/ticket
+  names in `__NEXT_DATA__` or ld+json `offers`). AllEvents pages link to the official ticket page.
+- Verify date, venue and prices on the official ticket page or the promoter/artist page whenever possible.
+- Python: always `python3 -I`. Keep downloaded pages in your own scratch dir.
+
+## Output
+Write a JSON array to the path you are given. One object per event:
+```json
+{
+ "title": "Sunburn Arena ft. DJ Snake",
+ "artists": ["DJ Snake"],
+ "date": "2026-12-18", "endDate": null, "time": "4:00 PM" ,
+ "venue": "NICE Grounds", "area": "Off Mysore Road",
+ "type": "DJ & EDM",                 // one of: Concert, DJ & EDM, Music festival, New Year's Eve
+ "genres": ["EDM", "Trap"],          // from: Bollywood, Film music, Pop, Rock, Metal, Hip-hop & Rap, EDM, House & Techno, Trap, Indie, Sufi & Ghazal, Classical, Folk & Fusion, Devotional, Jazz & Blues, K-pop, Punjabi pop
+ "languages": ["English"],           // sung language(s): English, Hindi, Kannada, Tamil, Telugu, Malayalam, Punjabi, Sinhala, Instrumental, Multilingual
+ "promoter": "Sunburn",
+ "url": "https://www.district.in/events/...",   // official ticket or event page; NEVER a resale link
+ "tiers": [{"name": "GA Phase 2", "price": 3499, "status": "available"},   // status: available | few left | sold out | not on sale
+           {"name": "VIP", "price": 7999, "status": "sold out"}],
+ "priceFrom": 3499, "priceTo": 14999,
+ "priceNote": "Prices exclude GST and booking fee",   // or null
+ "signals": {
+   "headliner": "international",     // international | national | regional
+   "capacity": 20000,                // rough, only if stated or well known; else null
+   "soldOutTiers": 1,                // count of tiers sold out
+   "fastFilling": true,              // page or promoter says fast filling / limited / few left
+   "redditThreads": 3,               // relevant threads found via WebSearch
+   "redditUrls": ["https://www.reddit.com/r/bangalore/comments/..."]
+ },
+ "resale": {"level": "some",         // none | some | high
+            "where": [{"site": "Viagogo", "priceSeen": "₹9,500+", "note": "GA listings"}]},
+ "elsewhere": [{"city": "Mumbai", "date": "2026-12-19", "venue": "Mahalaxmi Racecourse", "url": "https://..."}],  // same tour/show in other Indian cities (also abroad if it's the only alternative)
+ "description": "One sentence on what the show is.",
+ "confidence": "high",              // high if verified on the official page, else medium
+ "checked": "2026-12-14",
+ "sourceUrls": ["https://allevents.in/...", "https://www.district.in/..."]
+}
+```
+Use null / [] when you can't find something; never guess prices. Then reply with a short summary:
+kept events, dropped ones with a reason, and sites that blocked you.

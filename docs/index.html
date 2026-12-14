@@ -405,7 +405,11 @@ details summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-2)
 html .fl.prem,html[data-mode] .fl.prem{background:linear-gradient(100deg,#f8dc7a,#f3b04f);color:#3a2700}
 html .fl.loaded,html[data-mode] .fl.loaded{background:linear-gradient(100deg,#e4d4ff,#f8cfe8);color:#2b0f45}
 .getapp{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;margin-top:4px;font-size:13px;font-weight:650;color:var(--ink);text-decoration:none;padding:6px 12px;border-radius:999px;background:var(--sheet);box-shadow:inset 0 0 0 1px var(--line-2)}
-.getapp:hover{background:var(--sunk)}html[data-mode="fitness"] .getapp{border-radius:0;box-shadow:inset 0 0 0 1.5px var(--frame);text-transform:uppercase;font-size:11.5px;letter-spacing:.04em}
+.getapp:hover{background:var(--sunk)}
+.betalive{display:flex;align-items:center;gap:10px;margin:28px 0 8px;padding:12px 14px;border:1px dashed var(--line-2);border-radius:var(--r);color:var(--ink-2);text-decoration:none;font-size:13.5px}
+.betalive:hover{color:var(--ink);border-style:solid}.betalive b{color:var(--ink)}.betalive span:nth-child(2){flex:1}
+.bl-tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:2px 7px;border-radius:999px;background:linear-gradient(90deg,#ff3d8b,#ffb23d);color:#16060d;font-weight:700}
+html[data-mode="fitness"] .betalive{border-radius:0;border:2px dashed var(--frame)}html[data-mode="fitness"] .getapp{border-radius:0;box-shadow:inset 0 0 0 1.5px var(--frame);text-transform:uppercase;font-size:11.5px;letter-spacing:.04em}
 .card.prem{box-shadow:0 0 0 1.5px #e3b341,var(--shadow);border-color:transparent}
 @media (max-width:720px){
   /* toolbar: search on its own row, then Filters · sort · view on one row, whatever the font width */
@@ -837,6 +841,8 @@ If the page lists no qualifying events, return [].`}
 };
 const MODE_ON = !window.claude?.use;   // the switch is in the app and on the website; the claude.ai artifact stays Tech
 const MODE_Q = new URLSearchParams(location.search).get("mode");   // ?mode=fitness or ?mode=tech opens that mode
+const LIVE_URL = "https://saqlainap.github.io/namma-tech-events/live.html";   // Live (beta): big concerts and DJ nights, a separate unlisted page
+if(MODE_ON&&(MODE_Q==="live"||location.hash==="#live")) location.replace(LIVE_URL);
 if(MODE_ON&&MODES[MODE_Q]) store.set("nte:mode",MODE_Q);
 const MODE = MODES[MODE_ON&&store.get("nte:mode","tech")==="fitness"?"fitness":"tech"];
 const RAW = {get:store.get,set:store.set};   // unprefixed storage, for backups that cover both modes
@@ -2201,6 +2207,7 @@ function homeStage(){
   h+=shelf(MODE.spot[0],hands,`data-pick-flair="${MODE.spot[2]}"`);
   const doms=APP&&MINE.prefs.domains.length?[...DOMAINS].sort((a,b)=>MINE.prefs.domains.includes(b.k)-MINE.prefs.domains.includes(a.k)):DOMAINS;
   for(const d of doms) h+=shelf(d.k,list.filter(e=>e.domain===d.k),`data-pick-domain="${esc(d.k)}"`,d.c);
+  if(MODE_ON) h+=`<a class="betalive" href="${LIVE_URL}"><span class="bl-tag">Beta</span><span><b>Namma Live</b> · big concerts, DJ nights &amp; festivals, with seat prices and a hype meter</span><span aria-hidden="true">→</span></a>`;
   return h;
 }
 

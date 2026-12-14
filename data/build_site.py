@@ -95,6 +95,37 @@ if fit:
               open(os.path.join(OUT, "events-fitness.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     print(f"fitness feed: {len(fevents)} events")
 
+# Live (beta): a separate, unlisted page for big concerts and DJ nights, built by data/merge_live.py into live.html
+_live = os.path.join(ROOT, "live.html")
+if os.path.exists(_live):
+    lsrc = open(_live, encoding="utf-8").read()
+    lev = json.loads(re.search(r"/\*LEVENTS\*/(.*?)/\*LEND\*/", lsrc, re.S).group(1).replace("<\\/", "</"))
+    lsr = json.loads(re.search(r"/\*LSOURCES\*/(.*?)/\*LENDSOURCES\*/", lsrc, re.S).group(1).replace("<\\/", "</"))
+    lsrc = re.sub(r'<meta charset="utf-8">\s*', "", lsrc)
+    lsrc = re.sub(r"<title>.*?</title>\s*", "", lsrc)
+    lhead, lbody = lsrc.split("</style>", 1)
+    open(os.path.join(OUT, "live.html"), "w", encoding="utf-8").write(f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Namma Live · beta</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Big concerts, DJ nights and music festivals in Bengaluru, with seat prices, a hype meter, resale watch and other cities.">
+<meta name="theme-color" content="#0d0b10">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+{lhead}</style>
+</head>
+<body>
+{lbody.strip()}
+</body>
+</html>
+""")
+    json.dump({"updated": date.today().isoformat(), "events": lev, "sources": lsr},
+              open(os.path.join(OUT, "events-live.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print(f"live feed: {len(lev)} events")
+
 # subscribable calendar of every upcoming event (Asia/Kolkata times, all-day when no time is listed)
 from datetime import datetime, timedelta, timezone
 IST = timezone(timedelta(hours=5, minutes=30))
