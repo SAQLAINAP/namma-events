@@ -11,6 +11,12 @@ OUT = os.path.join(ROOT, "docs")
 ASSETS = os.path.join(ROOT, "site-assets")
 BASE = "https://saqlainap.github.io/namma-tech-events/"
 
+# clean paths (…/tech, …/live/show/…): on GitHub Pages relative links resolve from the site root whatever the address shows
+BASE_TAG = """<script>(function(){if(/(\\.github\\.io|\\.localhost)$/.test(location.hostname)){var m=location.pathname.match(/^\\/[^/]+\\//);if(m){var b=document.createElement("base");b.href=m[0];document.head.appendChild(b);}}})();</script>"""
+# …/tech, …/fitness/calendar, …/live/show/x: GitHub Pages has no rewrites, so 404.html and the tech|fitness|live folders
+# send these to the right page as ?p=<path>, which then puts the clean address back
+REDIRECT = """<script>(function(){var m=location.pathname.match(/^(\\/[^/]+\\/)(.*)$/);if(!m)return;var r=m[2].replace(/\\/+$/,""),s=r.split("/")[0];
+if(/^(tech|fitness|live)$/.test(s)){document.documentElement.style.visibility="hidden";location.replace(m[1]+(s==="live"?"live.html":"")+"?p="+encodeURIComponent(r)+location.hash);}})();</script>"""
 src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
 events = json.loads(re.search(r"/\*EVENTS\*/(.*?)/\*END\*/", src, re.S).group(1).replace("<\\/", "</"))
 n = len(events)
@@ -27,6 +33,7 @@ head = f"""<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{BASE_TAG}
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Namma Tech Events</title>
 <meta name="description" content="{desc}">
@@ -108,6 +115,7 @@ if os.path.exists(_live):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+{BASE_TAG}
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Namma Live · beta</title>
 <meta name="robots" content="noindex">
@@ -173,7 +181,7 @@ open(os.path.join(OUT, "sitemap.xml"), "w").write(
     f"  <url><loc>{BASE}</loc><lastmod>{date.today().isoformat()}</lastmod><changefreq>daily</changefreq></url>\n</urlset>\n")
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
 open(os.path.join(OUT, "404.html"), "w", encoding="utf-8").write(f"""<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="en"><head><meta charset="utf-8">{REDIRECT}<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Page not found · Namma Tech Events</title><link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
 <style>:root{{--bg:#f5f5f2;--ink:#171717;--ink-2:#5b5b58;--accent:#e04a2f}}
 @media (prefers-color-scheme:dark){{:root{{--bg:#111;--ink:#ececE8;--ink-2:#a9a9a4;--accent:#ff6b4f;color-scheme:dark}}}}
@@ -181,5 +189,19 @@ body{{margin:0;min-height:100vh;display:grid;place-items:center;background:var(-
 main{{max-width:420px;text-align:center}} h1{{font-size:28px;margin:16px 0 6px}} p{{color:var(--ink-2);margin:0 0 20px}}
 a{{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:6px}}</style></head>
 <body><main><img src="{BASE}favicon.svg" width="56" height="56" alt=""><h1>Page not found</h1><p>That link doesn't lead anywhere. The full event library is on the home page.</p><a href="{BASE}">Browse events</a></main></body></html>
+""")
+# small real pages for the three main paths: a 200 with a proper share preview, then on into the app
+for seg, title, sub in (("tech", "Namma Tech Events", desc),
+                        ("fitness", "Namma Miles · fitness events", "Runs, rides, treks and races in Bengaluru, with registration links."),
+                        ("live", "Namma Live · beta", "Big concerts, DJ nights and music festivals in Bengaluru, with seat prices and a hype meter.")):
+    os.makedirs(os.path.join(OUT, seg), exist_ok=True)
+    open(os.path.join(OUT, seg, "index.html"), "w", encoding="utf-8").write(f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">{REDIRECT}
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>{title}</title>
+<meta name="description" content="{sub}"><link rel="canonical" href="{BASE}{seg}">
+<meta property="og:type" content="website"><meta property="og:title" content="{title}"><meta property="og:description" content="{sub}">
+<meta property="og:url" content="{BASE}{seg}"><meta property="og:image" content="{BASE}og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml"></head>
+<body><noscript><a href="{BASE}{'live.html' if seg == 'live' else '?mode=' + seg}">Open {title}</a></noscript></body></html>
 """)
 print(f"built docs/ with {n} events")
