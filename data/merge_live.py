@@ -65,7 +65,7 @@ def price_info(e):
         tiers.append({"name": str(t["name"])[:40], "price": num(t.get("price")), "status": st})
     e["tiers"] = tiers
     # group packages (tables, "for 4", couple passes) are not a per-seat price; keep them in the table but out of the range
-    PKG = re.compile(r"\btable\b|\bpackage\b|\bgroup\b|\bfor \d|\bcouple\b|\bbooth\b|\bpod\b|\bpax\b", re.I)
+    PKG = re.compile(r"\btable\b|\bpackage\b|\bgroup\b|\bfor \d|\bcouple\b|\bbooth\b|\bpod\b|\bpax\b|\bsquad\b|\bgrp\b|\bcombo\b", re.I)
     for t in tiers: t["pkg"] = bool(PKG.search(t["name"]) or (t["price"] or 0) > 100000)
     ps = sorted(t["price"] for t in tiers if t["price"] and not t["pkg"])
     e["priceFrom"] = num(e.get("priceFrom")) or (ps[0] if ps else None)

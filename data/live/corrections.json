@@ -54,5 +54,987 @@
  "https://www.district.in/events/yohani-live-in-concert-jan16-2027-buy-tickets": {
   "cancelled": true,
   "why": "Mall show (Orion Mall); dropped to keep malls out consistently (checked 2026-12-14)"
+ },
+ "https://in.bookmyshow.com/events/vijay-antony-live-in-concert-bangalore/et73y88w6z": {
+  "tiers": [
+   {
+    "name": "VA Fanpit EB",
+    "price": 999,
+    "status": "sold out"
+   },
+   {
+    "name": "VA Fanpit Phase 1",
+    "price": 1499,
+    "status": "sold out"
+   },
+   {
+    "name": "VIP Fanpit Left EB",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "VA Fanpit Phase 2",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "VIP Fanpit Right EB",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "VIP Fanpit Left Phase 1",
+    "price": 2499,
+    "status": "not on sale"
+   },
+   {
+    "name": "VIP Fanpit Right Phase 1",
+    "price": 2499,
+    "status": "not on sale"
+   },
+   {
+    "name": "MIP Fanpit Right EB",
+    "price": 2999,
+    "status": "available"
+   },
+   {
+    "name": "MIP Fanpit Left EB",
+    "price": 2999,
+    "status": "available"
+   },
+   {
+    "name": "MIP Fanpit Right Phase 1",
+    "price": 3499,
+    "status": "not on sale"
+   },
+   {
+    "name": "MIP Fanpit Left Phase 1",
+    "price": 3499,
+    "status": "not on sale"
+   },
+   {
+    "name": "VA Fanpit Grp of 5",
+    "price": 7999,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Fanpit Right Grp of 5",
+    "price": 9999,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Fanpit Left Grp of 5",
+    "price": 9999,
+    "status": "unknown"
+   },
+   {
+    "name": "MIP Fanpit Right Grp of 5",
+    "price": 13999,
+    "status": "unknown"
+   },
+   {
+    "name": "VA Fanpit Grp of 10",
+    "price": 13999,
+    "status": "unknown"
+   },
+   {
+    "name": "MIP Fanpit Left Grp of 5",
+    "price": 13999,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Fanpit Left Grp of 10",
+    "price": 17499,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Fanpit Right Grp of10",
+    "price": 17499,
+    "status": "unknown"
+   },
+   {
+    "name": "MIP Fanpit Left Grp of 10",
+    "price": 24499,
+    "status": "unknown"
+   },
+   {
+    "name": "MIP Fanpit Right Grp of10",
+    "price": 24499,
+    "status": "unknown"
+   }
+  ],
+  "priceFrom": 1999,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹1,999 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "regional",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": true,
+   "redditThreads": 0,
+   "redditUrls": []
+  }
+ },
+ "https://in.bookmyshow.com/events/bollywood-night-live-with-arunita-kanjilal-nihal/ET00525619": {
+  "tiers": [
+   {
+    "name": "FANPIT",
+    "price": 999,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 999,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  }
+ },
+ "https://in.bookmyshow.com/events/deva-s-musical-tribute-gaana-habba/etin71nr27": {
+  "tiers": [
+   {
+    "name": "EB SILVER",
+    "price": 799,
+    "status": "sold out"
+   },
+   {
+    "name": "EB FAN PIT",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "EB GOLD",
+    "price": 1199,
+    "status": "available"
+   },
+   {
+    "name": "EB DIAMOND",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "EB VIP FAN PIT",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "EB VIP B",
+    "price": 2999,
+    "status": "available"
+   },
+   {
+    "name": "EB VIP A",
+    "price": 2999,
+    "status": "available"
+   },
+   {
+    "name": "P1 VIP B",
+    "price": 3499,
+    "status": "not on sale"
+   },
+   {
+    "name": "P1 VIP A",
+    "price": 3499,
+    "status": "not on sale"
+   },
+   {
+    "name": "EB SILVER GROUP OF 5",
+    "price": 3599,
+    "status": "unknown"
+   },
+   {
+    "name": "EB FAN PIT GROUP OF 5",
+    "price": 4499,
+    "status": "unknown"
+   },
+   {
+    "name": "EB GOLD GROUP OF 5",
+    "price": 5399,
+    "status": "unknown"
+   },
+   {
+    "name": "EB VVIP B",
+    "price": 6499,
+    "status": "available"
+   },
+   {
+    "name": "EB VVIP A",
+    "price": 6499,
+    "status": "available"
+   },
+   {
+    "name": "EB VIP FAN PIT GROUP OF 5",
+    "price": 6745,
+    "status": "unknown"
+   },
+   {
+    "name": "EB DIMOND GROUP OF 5",
+    "price": 6745,
+    "status": "unknown"
+   },
+   {
+    "name": "EB SILVER GROUP OF 10",
+    "price": 7199,
+    "status": "unknown"
+   },
+   {
+    "name": "EB FAN PIT GROUP OF 10",
+    "price": 8999,
+    "status": "unknown"
+   },
+   {
+    "name": "EB GOLD GROUP OF 10",
+    "price": 10799,
+    "status": "unknown"
+   },
+   {
+    "name": "EB VIP FAN PIT GROUP 10",
+    "price": 13499,
+    "status": "unknown"
+   }
+  ],
+  "priceFrom": 999,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "regional",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  }
+ },
+ "https://in.bookmyshow.com/events/sunburn-arena-ft-the-chainsmokers/ET00498933": {
+  "tiers": [
+   {
+    "name": "Early Bird GA",
+    "price": 1500,
+    "status": "sold out"
+   },
+   {
+    "name": "GA Phase 1",
+    "price": 2000,
+    "status": "sold out"
+   },
+   {
+    "name": "GA Phase 2",
+    "price": 2500,
+    "status": "sold out"
+   },
+   {
+    "name": "Early Bird VIP",
+    "price": 2500,
+    "status": "sold out"
+   },
+   {
+    "name": "GA Phase 3",
+    "price": 3000,
+    "status": "sold out"
+   },
+   {
+    "name": "VIP Phase 1",
+    "price": 3000,
+    "status": "sold out"
+   },
+   {
+    "name": "GA Phase 4",
+    "price": 3500,
+    "status": "sold out"
+   },
+   {
+    "name": "VIP Phase 2",
+    "price": 3500,
+    "status": "sold out"
+   },
+   {
+    "name": "GA Phase 5",
+    "price": 4000,
+    "status": "sold out"
+   },
+   {
+    "name": "VIP Phase 3",
+    "price": 4000,
+    "status": "sold out"
+   },
+   {
+    "name": "Early Bird Fanpit",
+    "price": 4000,
+    "status": "sold out"
+   },
+   {
+    "name": "VIP Phase 4",
+    "price": 4500,
+    "status": "sold out"
+   },
+   {
+    "name": "VIP Phase 5",
+    "price": 5000,
+    "status": "sold out"
+   },
+   {
+    "name": "VIP Phase 6",
+    "price": 6000,
+    "status": "sold out"
+   },
+   {
+    "name": "Fanpit Phase 1",
+    "price": 6000,
+    "status": "sold out"
+   },
+   {
+    "name": "GA Combo P1",
+    "price": 7000,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Phase 7",
+    "price": 7000,
+    "status": "available"
+   },
+   {
+    "name": "Fanpit Phase 2",
+    "price": 8000,
+    "status": "available"
+   },
+   {
+    "name": "VIP Combo P1",
+    "price": 9000,
+    "status": "unknown"
+   },
+   {
+    "name": "Fanpit Phase 3",
+    "price": 10000,
+    "status": "not on sale"
+   },
+   {
+    "name": "Fanpit Combo",
+    "price": 12000,
+    "status": "unknown"
+   },
+   {
+    "name": "Tuborg Lounge",
+    "price": 12999,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 7000,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹7,000 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": true,
+   "redditThreads": 0,
+   "redditUrls": []
+  }
+ },
+ "https://in.bookmyshow.com/events/sunburn-arena-ft-martin-garrix-bengaluru/et384d3032": {
+  "tiers": [
+   {
+    "name": "Family Zone Child P1",
+    "price": 1750,
+    "status": "available"
+   },
+   {
+    "name": "GA Phase 1",
+    "price": 1750,
+    "status": "available"
+   },
+   {
+    "name": "GA Phase 2",
+    "price": 2000,
+    "status": "not on sale"
+   },
+   {
+    "name": "Early Bird VIP",
+    "price": 3000,
+    "status": "available"
+   },
+   {
+    "name": "VIP Phase 1",
+    "price": 3500,
+    "status": "not on sale"
+   },
+   {
+    "name": "Family Zone Adult P1",
+    "price": 3500,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird fanpit",
+    "price": 5000,
+    "status": "available"
+   },
+   {
+    "name": "Fanpit Phase 1",
+    "price": 6500,
+    "status": "not on sale"
+   },
+   {
+    "name": "Fanpit Phase 2",
+    "price": 8000,
+    "status": "not on sale"
+   },
+   {
+    "name": "Lounge",
+    "price": 20000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 1750,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹1,750 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "international",
+   "fastFilling": true
+  }
+ },
+ "https://in.bookmyshow.com/events/sunburn-arena-ft-dj-snake/ET00514999": {
+  "tiers": [
+   {
+    "name": "Pre Sale - GA",
+    "price": 1500,
+    "status": "sold out"
+   },
+   {
+    "name": "GA Phase 2",
+    "price": 2250,
+    "status": "available"
+   },
+   {
+    "name": "VIP Phase 2",
+    "price": 3000,
+    "status": "available"
+   },
+   {
+    "name": "General Couple",
+    "price": 3500,
+    "status": "unknown"
+   },
+   {
+    "name": "Fanpit Phase 1",
+    "price": 4000,
+    "status": "available"
+   },
+   {
+    "name": "Fanpit Phase 2",
+    "price": 5000,
+    "status": "not on sale"
+   },
+   {
+    "name": "VIP Couple P1",
+    "price": 6000,
+    "status": "unknown"
+   },
+   {
+    "name": "General Squad P1",
+    "price": 7000,
+    "status": "unknown"
+   },
+   {
+    "name": "GA Combo P1",
+    "price": 7000,
+    "status": "unknown"
+   },
+   {
+    "name": "Fanpit Couple",
+    "price": 8000,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Squad",
+    "price": 9000,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Combo P1",
+    "price": 9000,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Squad P1",
+    "price": 10000,
+    "status": "unknown"
+   },
+   {
+    "name": "Fanpit Combo",
+    "price": 12000,
+    "status": "unknown"
+   },
+   {
+    "name": "Fanpit Squad",
+    "price": 15000,
+    "status": "unknown"
+   }
+  ],
+  "priceFrom": 2250,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹2,250 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "international"
+  }
+ },
+ "https://in.bookmyshow.com/events/agam-band-three-forces-one-stage/et3qly3iit": {
+  "tiers": [
+   {
+    "name": "Row X to ZC",
+    "price": 750,
+    "status": "sold out"
+   },
+   {
+    "name": "Row S to W",
+    "price": 1000,
+    "status": "sold out"
+   },
+   {
+    "name": "Row O to R",
+    "price": 1500,
+    "status": "sold out"
+   },
+   {
+    "name": "Row K to N",
+    "price": 2000,
+    "status": "sold out"
+   },
+   {
+    "name": "Row F to J",
+    "price": 3000,
+    "status": "sold out"
+   },
+   {
+    "name": "Row A to E",
+    "price": 5000,
+    "status": "sold out"
+   }
+  ],
+  "priceFrom": null,
+  "priceNote": "Sold out on BookMyShow as of 14 Dec.",
+  "signals": {
+   "headliner": "national"
+  }
+ },
+ "https://in.bookmyshow.com/events/foo-fighters-india-tour-2027-bengaluru/ET00502948": {
+  "tiers": [
+   {
+    "name": "Silver - Phase 1",
+    "price": 4000,
+    "status": "sold out"
+   },
+   {
+    "name": "Silver - Phase 2",
+    "price": 4500,
+    "status": "available"
+   },
+   {
+    "name": "Gold - Phase 1",
+    "price": 7000,
+    "status": "available"
+   },
+   {
+    "name": "Gold - Phase 2",
+    "price": 8000,
+    "status": "not on sale"
+   },
+   {
+    "name": "Fanpit - Phase 1",
+    "price": 10000,
+    "status": "available"
+   },
+   {
+    "name": "Fanpit - Phase 2",
+    "price": 12000,
+    "status": "not on sale"
+   },
+   {
+    "name": "Platinum - Phase 1",
+    "price": 14000,
+    "status": "available"
+   },
+   {
+    "name": "Platinum - Phase 2",
+    "price": 16000,
+    "status": "not on sale"
+   }
+  ],
+  "priceFrom": 4500,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹4,500 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": true,
+   "redditThreads": 0,
+   "redditUrls": []
+  }
+ },
+ "https://allevents.in/bangalore/kaushiki-chakraborty-music-raag-and-rhythm-blr/3900031046063129": {
+  "tiers": [
+   {
+    "name": "Bronze",
+    "price": 799,
+    "status": "available"
+   },
+   {
+    "name": "Silver",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "Gold",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "Emerald",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "Platinum",
+    "price": 2499,
+    "status": "available"
+   },
+   {
+    "name": "Diamond",
+    "price": 2799,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 799,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹799 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "time": "5:30 PM",
+  "venue": "Chowdiah Memorial Hall",
+  "signals": {
+   "headliner": "national"
+  },
+  "url": "https://in.bookmyshow.com/events/kaushiki-chakraborty-music-raag-rhythm-blr/et79n3v0ap",
+  "sourceUrls": [
+   "https://in.bookmyshow.com/events/kaushiki-chakraborty-music-raag-rhythm-blr/et79n3v0ap",
+   "https://allevents.in/bangalore/kaushiki-chakraborty-music-raag-and-rhythm-blr/3900031046063129",
+   "https://www.passly.in/events/kaushikichakraborty-bengaluru"
+  ]
+ },
+ "https://allevents.in/bangalore/dharohar-ustad-shujaat-husain-khan-live-in-concert/3900031180798744": {
+  "tiers": [
+   {
+    "name": "Bronze",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "Silver",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "Gold",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "Sapphire",
+    "price": 2499,
+    "status": "available"
+   },
+   {
+    "name": "Diamond",
+    "price": 2999,
+    "status": "available"
+   },
+   {
+    "name": "Platinum",
+    "price": 3499,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 999,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "time": "7:00 PM",
+  "venue": "Chowdiah Memorial Hall",
+  "signals": {
+   "headliner": "national"
+  },
+  "url": "https://in.bookmyshow.com/events/dharohar-ustad-shujaat-husain-khan-live-in-concert/eten53kn53",
+  "sourceUrls": [
+   "https://in.bookmyshow.com/events/dharohar-ustad-shujaat-husain-khan-live-in-concert/eten53kn53",
+   "https://allevents.in/bangalore/dharohar-ustad-shujaat-husain-khan-live-in-concert/3900031180798744"
+  ]
+ },
+ "https://allevents.in/bangalore/tcs-ruhaniyat-bengaluru/3900031106497432": {
+  "tiers": [
+   {
+    "name": "Row T to ZZ",
+    "price": 885,
+    "status": "available"
+   },
+   {
+    "name": "Row N to S",
+    "price": 1180,
+    "status": "available"
+   },
+   {
+    "name": "Row I to M",
+    "price": 1475,
+    "status": "available"
+   },
+   {
+    "name": "Row A to H",
+    "price": 2950,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 885,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹885 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "time": "6:00 PM",
+  "venue": "Chowdiah Memorial Hall",
+  "signals": {
+   "headliner": "regional",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "url": "https://in.bookmyshow.com/events/tcs-ruhaniyat-bengaluru/et6ny4hv4r",
+  "sourceUrls": [
+   "https://in.bookmyshow.com/events/tcs-ruhaniyat-bengaluru/et6ny4hv4r",
+   "https://allevents.in/bangalore/tcs-ruhaniyat-bengaluru/3900031106497432",
+   "https://bangalore.explocity.com/events-in-bangalore/tcs-ruhaniyat-bengaluru/",
+   "https://discography.in/articles/concerts-in-bangalore-2026"
+  ]
+ },
+ "https://allevents.in/bangalore/new-year-unlimited-31/3900031131565722": {
+  "tiers": [
+   {
+    "name": "Child 6-14 years",
+    "price": 699,
+    "status": "available"
+   },
+   {
+    "name": "Child 6-14 years VIP",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird Silver",
+    "price": 3249,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird VIP",
+    "price": 4499,
+    "status": "available"
+   },
+   {
+    "name": "EB Couple (Silver)",
+    "price": 4999,
+    "status": "unknown"
+   },
+   {
+    "name": "EB VIP Couple",
+    "price": 7499,
+    "status": "unknown"
+   },
+   {
+    "name": "EB Group of 5 Silver",
+    "price": 14999,
+    "status": "unknown"
+   },
+   {
+    "name": "Early Bird Group of 5 VIP",
+    "price": 20999,
+    "status": "unknown"
+   },
+   {
+    "name": "EB Group of 10 Silver",
+    "price": 29999,
+    "status": "unknown"
+   },
+   {
+    "name": "Early Bird Group of 10 VIP",
+    "price": 42499,
+    "status": "unknown"
+   },
+   {
+    "name": "Table for 5 VIP",
+    "price": 50000,
+    "status": "unknown"
+   }
+  ],
+  "priceFrom": 699,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹699 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price. Adult entry starts at ₹3,249.",
+  "time": "7:00 PM",
+  "venue": "Nandi Link Grounds",
+  "signals": {
+   "headliner": "regional",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "url": "https://in.bookmyshow.com/events/unlimited-31/et4q03apd7",
+  "sourceUrls": [
+   "https://in.bookmyshow.com/events/unlimited-31/et4q03apd7",
+   "https://allevents.in/bangalore/new-year-unlimited-31/3900031131565722"
+  ]
+ },
+ "https://allevents.in/bangalore/khan-saab-roohdari-india-tour/3900031263287842": {
+  "tiers": [
+   {
+    "name": "Early Bird Silver",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird Gold",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird Meet and Greet",
+    "price": 6499,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 999,
+  "priceNote": "From the official BookMyShow page on 14 Dec: ₹999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price. Venue not announced yet.",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "url": "https://in.bookmyshow.com/events/khan-saab-roohdari-india-tour/et5x4p5tze",
+  "sourceUrls": [
+   "https://in.bookmyshow.com/events/khan-saab-roohdari-india-tour/et5x4p5tze",
+   "https://allevents.in/bangalore/khan-saab-roohdari-india-tour/3900031263287842"
+  ]
+ },
+ "https://thumpn.com/event/5BQNKL/arijit-singh-india-tour-bengaluru": {
+  "tiers": [
+   {
+    "name": "Category 1",
+    "price": 14999,
+    "status": "available"
+   },
+   {
+    "name": "Category 2",
+    "price": 19999,
+    "status": "available"
+   },
+   {
+    "name": "Category 3",
+    "price": 34999,
+    "status": "available"
+   },
+   {
+    "name": "Category 4",
+    "price": 49999,
+    "status": "available"
+   },
+   {
+    "name": "Category 5",
+    "price": 236000,
+    "status": "unknown"
+   },
+   {
+    "name": "Category 6",
+    "price": 472000,
+    "status": "unknown"
+   },
+   {
+    "name": "Category 7",
+    "price": 708000,
+    "status": "unknown"
+   }
+  ],
+  "priceFrom": 14999,
+  "priceNote": "From the official thumpN page on 14 Dec: General Sale from ₹14,999. No cheaper seats were listed, so they may already be gone. The ₹2.36L–₹7.08L options are premium boxes or tables.",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  }
+ },
+ "https://thumpn.com/event/WZ2U98/circus-bengaluru-2026": {
+  "tiers": [
+   {
+    "name": "Festival Pass",
+    "price": 8000,
+    "status": "unknown"
+   },
+   {
+    "name": "Festival Pass",
+    "price": 8500,
+    "status": "unknown"
+   },
+   {
+    "name": "Premium option",
+    "price": 60000,
+    "status": "unknown"
+   }
+  ],
+  "priceFrom": 8000,
+  "priceNote": "From the official thumpN page on 14 Dec: two-day festival passes (18–19 Dec) from ₹8,000; the top option is ₹60,000.",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  }
+ },
+ "https://thumpn.com/event/9TZ6VB/peter-cat-recording-co-bengaluru": {
+  "tiers": [
+   {
+    "name": "General Access | Phase 2",
+    "price": 1999,
+    "status": "sold out"
+   },
+   {
+    "name": "General Access | Phase 3",
+    "price": 2499,
+    "status": "available"
+   },
+   {
+    "name": "Bundle (incl. PCRC T-shirt) | Phase 3",
+    "price": 3999,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 2499,
+  "priceNote": "From the official thumpN page on 14 Dec: Phase 2 sold out; Phase 3 general access ₹2,499, or ₹3,999 with an official T-shirt.",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  }
+ },
+ "https://www.skillboxes.com/events/business/jeremy-zucker-live-debut-india-tour-2026": {
+  "priceFrom": 2499,
+  "priceNote": "From the official SkillBox page on 14 Dec: Bengaluru tickets from ₹2,499 (tiers only show inside the booking flow).",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  }
+ },
+ "https://in.bookmyshow.com/events/sunburn-arena-ft-francis-mercier/etqbe7m9w3": {
+  "cancelled": true,
+  "why": "BookMyShow's Francis Mercier India Tour page lists only Mumbai 24 Dec, Delhi-NCR 25 Dec, Hyderabad 26 Dec and Goa 27 Dec; no Bengaluru date (checked 2026-12-14)"
  }
 }
