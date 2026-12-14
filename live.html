@@ -49,7 +49,7 @@ select{background:var(--sheet);border:1px solid var(--line-2);border-radius:10px
 .card{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;background:var(--sheet);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:transform .12s,border-color .12s}
 .card:hover,.card:focus-visible{transform:translateY(-2px);border-color:var(--line-2)}
 .card:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
-.poster{position:relative;padding:14px 16px 12px;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 34%,var(--sheet)),color-mix(in srgb,var(--c) 8%,var(--sheet)));display:flex;justify-content:space-between;align-items:flex-start;gap:10px;min-height:92px}
+.poster{position:relative;padding:14px 16px 12px;align-items:flex-end;background:linear-gradient(135deg,color-mix(in srgb,var(--c) 34%,var(--sheet)),color-mix(in srgb,var(--c) 8%,var(--sheet)));display:flex;justify-content:space-between;align-items:flex-start;gap:10px;min-height:110px}
 .dt b{display:block;font-size:38px;line-height:.9;font-weight:850;letter-spacing:-.04em}
 .dt span{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
 .ptags{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
@@ -67,8 +67,9 @@ select{background:var(--sheet);border:1px solid var(--line-2);border-radius:10px
 .bar{height:7px;border-radius:999px;background:var(--line);overflow:hidden;position:relative}
 .bar i{position:absolute;inset:0 auto 0 0;border-radius:999px;background:linear-gradient(90deg,#5b8cff,var(--acc) 60%,var(--acc-2))}
 .hl{font-family:var(--f-mono);font-size:11px;font-weight:700;color:var(--ink)}
-.foot{display:flex;justify-content:space-between;align-items:flex-end;gap:8px;margin-top:auto;padding-top:8px;border-top:1px solid var(--line)}
-.price{display:flex;flex-direction:column}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:auto;padding-top:12px}
+.price{display:flex;align-items:baseline;gap:8px}
+.hy{font-family:var(--f-mono);font-size:12px;font-weight:700;color:var(--ink);white-space:nowrap}.hy span{color:var(--ink-2);font-weight:500}
 .rs{font-weight:800;letter-spacing:-.04em;font-size:15px}
 .rs i{font-style:normal;color:var(--line-2)}
 .pfrom{font-size:12.5px;color:var(--ink-2)}
@@ -188,19 +189,15 @@ const AVC={"On sale":"on","Selling fast":"fast","Sold out":"out","Not on sale ye
 function meter(e,big){ const h=e.hype||{score:0,label:"Warm"}; return big
   ?`<div class="big"><b>${h.score}</b><div class="bar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${h.score}" aria-label="Hype ${h.score} of 100"><i style="width:${h.score}%"></i></div><span class="hl">${esc(h.label)}</span></div>`
   :`<div class="meter"><span class="lbl">Hype</span><div class="bar" role="meter" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${h.score}" aria-label="Hype ${h.score} of 100"><i style="width:${h.score}%"></i></div><span class="hl">${h.score} · ${esc(h.label)}</span></div>`; }
+function short(t){ for(const x of [" – Bengaluru"," - Bengaluru"," | Bengaluru"," - Bangalore"]) t=t.replace(x,""); return t.replace("Sunburn Arena ft. ","Sunburn × "); }
 function card(e,i){
-  const d=pd(e.date), c=(TC[e.type]||{c:"#888"}).c, el=e.elsewhere||[], rl=e.resale?.level;
-  const multi=e.endDate&&e.endDate!==e.date?`→ ${pd(e.endDate).getDate()} ${MON[pd(e.endDate).getMonth()]}`:"";
+  const d=pd(e.date), c=(TC[e.type]||{c:"#888"}).c, h=e.hype||{score:0,label:"Warm"};
+  const st=e.availability==="Sold out"||e.availability==="Selling fast"?`<span class="av ${AVC[e.availability]}">${esc(e.availability)}</span>`:"";
   return `<button class="card" data-i="${i}" style="--c:${c}">
-    <div class="poster"><div class="dt"><b>${d.getDate()}</b><span>${MON[d.getMonth()]} · ${DOW[d.getDay()]}${multi?" "+multi:""}</span></div>
-      <div class="ptags"><span class="type">${(TC[e.type]||{}).e||""} ${esc(e.type)}</span>${e.availability!=="Check site"?`<span class="av ${AVC[e.availability]||"check"}">${esc(e.availability)}</span>`:""}</div></div>
-    <div class="body"><h3>${esc(e.title)}</h3>
-      <div class="who">${esc([e.venue,e.time].filter(Boolean).join(" · "))}</div>
-      <div class="tags">${(e.languages||[]).map(l=>`<span class="tag lang">${esc(l)}</span>`).join("")}${(e.genres||[]).slice(0,3).map(g=>`<span class="tag">${esc(g)}</span>`).join("")}</div>
-      ${meter(e)}
-      <div class="foot"><div class="price">${rsMark(e.tier)}<span class="pfrom">${e.priceFrom?`from ${inr(e.priceFrom)}${e.typical&&e.typical!==e.priceFrom?` · typical ${inr(e.typical)}`:""}`:"Price not out yet"}</span></div>
-        <div class="flairs">${rl==="some"||rl==="high"?`<span class="fl resale" title="Resale listings spotted">🔁 Resale ${rl==="high"?"busy":"seen"}</span>`:""}${el.length?`<span class="fl else" title="Same show in other cities">🗺 Also in ${esc(el.slice(0,2).map(x=>x.city).join(", "))}${el.length>2?` +${el.length-2}`:""}</span>`:""}</div></div>
-    </div></button>`;
+    <div class="poster"><div class="dt"><b>${d.getDate()}</b><span>${MON[d.getMonth()]} · ${DOW[d.getDay()]}</span></div>${st}</div>
+    <div class="body"><h3>${esc(short(e.title))}</h3><div class="who">${esc((e.venue||"Venue TBA").split(",")[0].split(" (")[0])}</div>
+      <div class="foot"><span class="price">${rsMark(e.tier)}<span class="pfrom">${e.priceFrom?`from ${inr(e.priceFrom)}`:"price soon"}</span></span>
+        <span class="hy" title="Hype ${h.score} of 100">🔥 ${h.score} <span>${esc(h.label)}</span></span></div></div></button>`;
 }
 let VIEW=[];
 function render(){
