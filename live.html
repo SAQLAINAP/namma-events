@@ -361,3 +361,35 @@ fetch(FEED+"?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then
   if(j&&Array.isArray(j.events)&&j.events.length&&(j.updated||"")>UPDATED){ EVENTS=j.events; UPDATED=j.updated||UPDATED; stamp(); render(); }
 }).catch(()=>{});
 </script>
+<script>
+/* switch animation, matching the Tech / Miles switch on the main page: a wipe reveals Live on arrival,
+   and the back arrow wipes over in the colours of the mode you return to (the main page then plays its reveal) */
+(()=>{
+  const RM=matchMedia("(prefers-reduced-motion: reduce)").matches, st=document.createElement("style");
+  st.textContent=`.modefx{position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden}
+.modefx.in{animation:fxIn .28s cubic-bezier(.7,0,.3,1) both}.modefx.out{animation:fxOut .3s cubic-bezier(.7,0,.3,1) .04s both}
+@keyframes fxIn{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes fxOut{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(0 0 0 100%)}}
+.modefx.live{background:#e8ff3a}.modefx.tech{background:#101010}.modefx.fitness{background:#d4ff3a}
+.modefx .eq{position:absolute;left:6vw;right:6vw;top:16vh;height:40vh;display:flex;align-items:flex-end;gap:1.6vw}
+.modefx .eq b{flex:1;background:#1c1a17;transform-origin:bottom;animation:eq .22s ease-in-out infinite alternate}
+@keyframes eq{from{transform:scaleY(.18)}to{transform:scaleY(1)}}
+.modefx .word{position:absolute;left:6vw;bottom:9vh;font:900 clamp(44px,15vw,120px)/.85 var(--f-disp);text-transform:uppercase;color:#1c1a17;letter-spacing:-.02em}
+.modefx.live .word{text-shadow:5px 5px 0 #ff3d7f}
+.modefx.tech .word{color:#f1f0e8;font-family:ui-monospace,Menlo,monospace;font-size:clamp(26px,8vw,64px);text-transform:none}
+@media (prefers-reduced-motion:reduce){.modefx{display:none}}`;
+  document.head.append(st);
+  const fx=(id,phase)=>{ if(RM) return null; const el=document.createElement("div"); el.className=`modefx ${id} ${phase}`; el.setAttribute("aria-hidden","true");
+    el.innerHTML=id==="live"?`<div class="eq">${[.9,.5,1,.7,.35,.8,.6,1,.45,.75,.95,.55].map((h,i)=>`<b style="animation-delay:-${(i*53)%220}ms;height:${h*100}%"></b>`).join("")}</div><div class="word">Live ♪</div>`
+      :`<div class="word">${id==="fitness"?"Let's run":"&lt;tech/&gt;"}</div>`;
+    document.body.append(el); return el; };
+  let came=null; try{ came=localStorage.getItem("nlive:fx"); localStorage.removeItem("nlive:fx"); }catch{}
+  if(came){ const el=fx("live","out"); if(el) setTimeout(()=>el.remove(),420); }
+  document.addEventListener("click",ev=>{
+    const a=ev.target.closest("a.back"); if(!a||ev.metaKey||ev.ctrlKey||ev.shiftKey) return;
+    ev.preventDefault();
+    let m="tech"; try{ m=localStorage.getItem("nte:mode")==="fitness"?"fitness":"tech"; localStorage.setItem("nte:modeSwitched","1"); }catch{}
+    const el=fx(m,"in"); setTimeout(()=>{ location.href=a.href; }, el?240:0); setTimeout(()=>el?.remove(),2500);
+  });
+  addEventListener("pageshow",ev=>{ if(ev.persisted) document.querySelectorAll(".modefx").forEach(x=>x.remove()); });
+})();
+</script>

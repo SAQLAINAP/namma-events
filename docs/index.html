@@ -1461,6 +1461,11 @@ const FX_CSS = `.modefx{position:fixed;inset:0;z-index:9999;pointer-events:none;
 .modefx .ic{position:absolute;width:min(15vw,76px);height:min(15vw,76px);opacity:0;animation:blink .26s ease-out both}
 .modefx .ic svg{width:100%;height:100%}
 @keyframes blink{0%{opacity:0;transform:scale(.7)}25%{opacity:1;transform:scale(1.06)}60%{opacity:1}100%{opacity:0;transform:scale(1)}}
+.modefx.live{background:#e8ff3a}
+.modefx .eq{position:absolute;left:6vw;right:6vw;top:16vh;height:40vh;display:flex;align-items:flex-end;gap:1.6vw}
+.modefx .eq b{flex:1;background:#1c1a17;transform-origin:bottom;animation:eq .22s ease-in-out infinite alternate}
+@keyframes eq{from{transform:scaleY(.18)}to{transform:scaleY(1)}}
+.modefx.live .word{color:#1c1a17;text-shadow:5px 5px 0 #ff3d7f;font-stretch:100%;letter-spacing:-.02em}
 @media (prefers-reduced-motion:reduce){.modefx{display:none}}`;
 const FX_TECH_ICONS = [MODE_ICONS.tech,
   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 10 3 2-3 2M12 15h4"/></svg>',
@@ -1475,7 +1480,8 @@ function modeFX(id,phase){
   if(matchMedia("(prefers-reduced-motion: reduce)").matches) return null;
   if(!$("#fxCss")){ const st=document.createElement("style"); st.id="fxCss"; st.textContent=FX_CSS; document.head.append(st); }
   const el=document.createElement("div"); el.className=`modefx ${id} ${phase}`; el.setAttribute("aria-hidden","true");
-  if(id==="fitness") el.innerHTML=`<div class="runner">${[[18,60],[42,78],[66,45]].map(([t,w])=>`<i style="top:${t}%;width:${w}vw"></i>`).join("")}${FX_RUNNER}</div><div class="word">Let's run</div>`;
+  if(id==="live") el.innerHTML=`<div class="eq">${[.9,.5,1,.7,.35,.8,.6,1,.45,.75,.95,.55].map((h,i)=>`<b style="animation-delay:-${(i*53)%220}ms;height:${h*100}%"></b>`).join("")}</div><div class="word">Live ♪</div>`;
+  else if(id==="fitness") el.innerHTML=`<div class="runner">${[[18,60],[42,78],[66,45]].map(([t,w])=>`<i style="top:${t}%;width:${w}vw"></i>`).join("")}${FX_RUNNER}</div><div class="word">Let's run</div>`;
   else { const pos=[[8,12],[70,8],[38,22],[82,34],[12,44],[56,40],[28,62],[74,60],[46,78],[6,80],[86,82],[60,18]], tone=["#ff6b4f","#f1f0e8","#ff6b4f","#4d7cff"];
     el.innerHTML=pos.map(([x,y],i)=>`<span class="ic" style="left:${x}%;top:${y}%;color:${tone[i%4]};animation-delay:${(i*37)%280}ms">${FX_TECH_ICONS[i%FX_TECH_ICONS.length]}</span>`).join("")+`<div class="word">&lt;tech/&gt;</div>`; }
   document.body.append(el); return el;
@@ -1494,12 +1500,23 @@ function setMode(m){
   // failsafe: never leave the overlay up if the reload is slow or blocked
   setTimeout(()=>{ fx?.remove(); location.replace(location.href); }, 2000);
 }
+/* Live is a separate page: wipe in Live's colours, tell live.html to play the reveal, then go */
+const LIVE_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 10v4M8 6v12M12 9v6M16 4v16M20 10v4"/></svg>';
+function goLive(){
+  try{ localStorage.setItem("nlive:fx","1"); }catch{}
+  const fx=modeFX("live","in");
+  setTimeout(()=>{ location.href=/^https?:$/.test(location.protocol)?"live.html":LIVE_URL; }, fx?260:0);   // same site on the web, so the reveal flag carries over
+  setTimeout(()=>fx?.remove(), 2500);   // failsafe if the page doesn't leave
+}
+addEventListener("pageshow",ev=>{ if(ev.persisted) document.querySelectorAll(".modefx").forEach(x=>x.remove()); });   // back from Live via the browser
 if(MODE_ON){
   const css=document.createElement("style"); css.id="modeCss";
   css.textContent=`.modesw{display:flex;border:1px solid var(--line);border-radius:999px;padding:2px;background:var(--sheet);flex:none}
 .modesw button{all:unset;cursor:pointer;height:26px;padding:0 9px 0 7px;display:flex;align-items:center;gap:4px;border-radius:999px;color:var(--ink-3);font-size:12px;font-weight:600}
 .modesw button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
 .modesw svg{width:15px;height:15px;flex:none}
+.modesw .golive{color:var(--ink-2)}.modesw .golive svg{color:#ff3d7f}
+.modesw .golive:hover{color:var(--ink)}
 @media (max-width:440px){.modesw button{padding:0 7px}.modesw button span{display:none}.top-in{gap:12px}}
 @media (max-width:380px){.top-in{gap:8px;padding-left:14px;padding-right:14px}.modesw button{padding:0 5px}.theme button{width:24px}.brand{gap:8px}.brand b{font-size:15px}}
 @media (max-width:360px){.top .theme{display:none}}
@@ -1511,13 +1528,14 @@ if(MODE_ON){
 .modes .mode[aria-pressed="true"] svg{color:var(--accent)}`;
   document.head.append(css);
   $("#theme").insertAdjacentHTML("beforebegin",`<div class="modesw" id="modeSw" role="group" aria-label="Events mode">${Object.values(MODES).map(m=>
-    `<button data-mode-set="${m.id}" aria-pressed="${m.id===MODE.id}" aria-label="${esc(m.short)} events" title="${esc(m.short)} events · ${esc(m.name)}">${MODE_ICONS[m.id]}<span>${esc(m.short)}</span></button>`).join("")}</div>`);
+    `<button data-mode-set="${m.id}" aria-pressed="${m.id===MODE.id}" aria-label="${esc(m.short)} events" title="${esc(m.short)} events · ${esc(m.name)}">${MODE_ICONS[m.id]}<span>${esc(m.short)}</span></button>`).join("")}<button class="golive" data-live-go aria-label="Namma Live: concerts, DJ nights and festivals (beta)" title="Namma Live · concerts, DJ nights & festivals (beta)">${LIVE_ICON}<span>Live</span></button></div>`);
   const _viewSettings=viewSettings;
   viewSettings=()=>_viewSettings().replace('<section class="mine-sec">',`<section class="mine-sec">${secHead("Mode")}
       <div class="modes">${Object.values(MODES).map(m=>`<button class="mode" data-mode-set="${m.id}" aria-pressed="${m.id===MODE.id}">${MODE_ICONS[m.id]}<b>${esc(m.short)} events</b><span>${esc(m.name)} · ${esc(m.blurb)}</span></button>`).join("")}</div>
       <p class="sub" style="font-size:12.5px">Each mode keeps its own events, sources, saved events, reminders and badges. Your profile, AI keys, home and look are shared.</p></section>
     <section class="mine-sec">`);
-  document.addEventListener("click",ev=>{ const b=ev.target.closest("[data-mode-set]"); if(b) setMode(b.dataset.modeSet); });
+  document.addEventListener("click",ev=>{ const b=ev.target.closest("[data-mode-set]"); if(b) setMode(b.dataset.modeSet);
+    const l=ev.target.closest("[data-live-go],a.betalive"); if(l&&!ev.metaKey&&!ev.ctrlKey&&!ev.shiftKey){ ev.preventDefault(); goLive(); } });
   if(store.get("nte:modeSwitched",null)){ store.set("nte:modeSwitched",""); const fx=modeFX(MODE.id,"out"); if(fx) setTimeout(()=>fx.remove(),420); }
 }
 if(MODE.id==="fitness"){
