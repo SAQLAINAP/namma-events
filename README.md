@@ -2,9 +2,9 @@
 
 Every upcoming tech event in Bengaluru in one place, organised by domain and labelled by the platform you register on.
 
-**Live site:** https://saqlainap.github.io/namma-tech-events/
+**Live site:** https://saqlainap.github.io/namma-events/
 
-**Android app:** [download the latest APK](https://github.com/SAQLAINAP/namma-tech-events/releases/latest). Open it on your phone and allow *Install unknown apps*. Every version is listed under [Releases](https://github.com/SAQLAINAP/namma-tech-events/releases).
+**Android app:** [download the latest APK](https://github.com/SAQLAINAP/namma-events/releases/latest). Open it on your phone and allow *Install unknown apps*. Every version is listed under [Releases](https://github.com/SAQLAINAP/namma-events/releases).
 
 ![Namma Tech Events](docs/og.png)
 
@@ -128,7 +128,7 @@ The app has a second mode, **Namma Miles** (a working title; rename it with `FIT
 - **Fitness categories:** Marathon & Half (42K), 5K/10K & Fun runs (10K), Trail & Ultra (TRL), Run clubs & Group runs (RUN), HYROX & Functional (HYX), Obstacle races (OCR), Tri & Duathlon (TRI), Cycling (CYC), Walks & Walkathons (WLK), Swim & Open water (SWM), Strength & CrossFit (STR), Racquet & Team tournaments (CUP).
 - **Fitness flairs:** Medal, Timing chip, T-shirt, Goodie bag, Charity, Beginner-friendly, Pacers, Hydration, Free.
 - **Every feature works in both modes:** filters, calendar, Find (library match, and the AI Find, Fetch and Deep fetch with your own key, which use the mode's sources and a fitness extraction prompt), My events, reminders, the weekly digest and alerts.
-- **On the website too:** the same switch is in the website's header, and https://saqlainap.github.io/namma-tech-events/?mode=fitness opens Fitness mode directly (`?mode=tech` for Tech). The claude.ai artifact stays in Tech mode (`MODE_ON`).
+- **On the website too:** the same switch is in the website's header, and https://saqlainap.github.io/namma-events/?mode=fitness opens Fitness mode directly (`?mode=tech` for Tech). The claude.ai artifact stays in Tech mode (`MODE_ON`).
 
 All fitness code is in two blocks of `index.html` marked `modes:`. They hold the `MODES = {tech, fitness}` config, the per-mode storage, the header and Settings switch, and the fitness overrides. The tech code reads a few labels from `MODE`; everything else is unchanged.
 

@@ -9,7 +9,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs")
 ASSETS = os.path.join(ROOT, "site-assets")
-BASE = "https://saqlainap.github.io/namma-tech-events/"
+BASE = "https://saqlainap.github.io/namma-events/"
 
 # clean paths (…/tech, …/live/show/…): on GitHub Pages relative links resolve from the site root whatever the address shows
 BASE_TAG = """<script>(function(){if(/(\\.github\\.io|\\.localhost)$/.test(location.hostname)){var m=location.pathname.match(/^\\/[^/]+\\//);if(m){var b=document.createElement("base");b.href=m[0];document.head.appendChild(b);}}})();</script>"""
