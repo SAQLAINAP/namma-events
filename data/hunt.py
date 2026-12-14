@@ -25,7 +25,7 @@ from urllib.parse import urlsplit
 # An honest, self-identifying agent: never pose as a browser or another tool to get past a block.
 # events.sap.com answers 403 to scripts (only real browsers/curl get through): use SAP's India finder feed
 # (sap.com/bin/sapdx/solrsearch) or the browser for it instead.
-UA = {"User-Agent": "namma-tech-events-hunter/1.1 (+https://saqlainap.github.io/namma-tech-events/)"}
+UA = {"User-Agent": "namma-tech-events-hunter/1.1 (+https://saqlainap.github.io/namma-events/)"}
 TODAY = date.today()
 
 # --- 1. URL fingerprints ---------------------------------------------------

@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Namma Tech Events</title>
 <meta name="description" content="228 upcoming tech events in Bengaluru: browse by domain, registration platform, date and perks, with registration links for every event.">
-<link rel="canonical" href="https://saqlainap.github.io/namma-tech-events/">
+<link rel="canonical" href="https://saqlainap.github.io/namma-events/">
 <meta name="theme-color" content="#f5f5f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -17,14 +17,14 @@
 <meta property="og:site_name" content="Namma Tech Events">
 <meta property="og:title" content="Namma Tech Events">
 <meta property="og:description" content="228 upcoming tech events in Bengaluru: browse by domain, registration platform, date and perks, with registration links for every event.">
-<meta property="og:url" content="https://saqlainap.github.io/namma-tech-events/">
-<meta property="og:image" content="https://saqlainap.github.io/namma-tech-events/og.png">
+<meta property="og:url" content="https://saqlainap.github.io/namma-events/">
+<meta property="og:image" content="https://saqlainap.github.io/namma-events/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Namma Tech Events">
 <meta name="twitter:description" content="228 upcoming tech events in Bengaluru: browse by domain, registration platform, date and perks, with registration links for every event.">
-<meta name="twitter:image" content="https://saqlainap.github.io/namma-tech-events/og.png">
+<meta name="twitter:image" content="https://saqlainap.github.io/namma-events/og.png">
 <style>
 :root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 body{margin:0;font:14px/1.4 system-ui,-apple-system,sans-serif}
@@ -769,16 +769,16 @@ const FIT_SOURCES = /*FSOURCES*/[{"name": "RunnersDuniya", "url": "https://runne
 const MODES = {
   tech:{id:"tech",name:"Namma Tech Events",short:"Tech",noun:"tech event",hero:"What's on in tech",dom:"Domain",doms:"domains",
     groups:[["AI & data",["AI & ML","Data"]],["Build & run",["Dev & Web","Cloud & DevOps","Security","Hardware & IoT","Web3"]],["Business",["Startups","Product & Design","Enterprise"]]],
-    feed:"https://saqlainap.github.io/namma-tech-events/events.json",accent:"#e04a2f",fallback:"Dev & Web",
+    feed:"https://saqlainap.github.io/namma-events/events.json",accent:"#e04a2f",fallback:"Dev & Web",
     spot:["Hands-on & hackathons",["Hands-on","Hackathon"],"Hands-on"],findSites:"Luma, Meetup, Konfhub and the Bengaluru listing sites",
     links:["Bengaluru listing sites","Communities &amp; meetup groups","Company &amp; industry event pages"],
-    blurb:"Meetups, conferences and hackathons",widget:"Bengaluru tech",ics:"https://saqlainap.github.io/namma-tech-events/events.ics"},
+    blurb:"Meetups, conferences and hackathons",widget:"Bengaluru tech",ics:"https://saqlainap.github.io/namma-events/events.ics"},
   fitness:{id:"fitness",name:FIT_NAME,short:"Fitness",noun:"fitness event",hero:"Runs & races 🏃",dom:"Category",doms:"categories",
     groups:[["Running",["Marathon & Half","5K/10K & Fun runs","Trail & Ultra","Run clubs & Group runs"]],["Race & train",["HYROX & Functional","Obstacle races","Tri & Duathlon","Cycling","Strength & CrossFit"]],["Walk, swim & play",["Walks & Walkathons","Swim & Open water","Racquet & Team tournaments"]]],
-    feed:"https://saqlainap.github.io/namma-tech-events/events-fitness.json",accent:"#2b4bff",fallback:"5K/10K & Fun runs",
+    feed:"https://saqlainap.github.io/namma-events/events-fitness.json",accent:"#2b4bff",fallback:"5K/10K & Fun runs",
     spot:["Beginner-friendly",["Beginner-friendly"],"Beginner-friendly"],findSites:"BookMyShow, District, the race calendars and run clubs",
     links:["Race calendars &amp; listings","Run clubs","Race organisers &amp; series"],
-    blurb:"Marathons, 10Ks, trail, HYROX, obstacle races, rides, swims, strength comps, tournaments and run clubs",widget:"Bengaluru runs",ics:"https://saqlainap.github.io/namma-tech-events/events-fitness.ics",
+    blurb:"Marathons, 10Ks, trail, HYROX, obstacle races, rides, swims, strength comps, tournaments and run clubs",widget:"Bengaluru runs",ics:"https://saqlainap.github.io/namma-events/events-fitness.ics",
     quick:[["price","free","Free"],["flair","Beginner-friendly","Beginner-friendly"],["flair","Medal","Medal"],["flair","Timing chip","Timing chip"]],
     badges:()=>{ const dom=k=>wentList().filter(e=>e.domain===k).length; return [
       ["first","First start line","Mark your first run, ride or race as done",()=>[wentList().length,1]],
@@ -842,7 +842,7 @@ If the page lists no qualifying events, return [].`}
 };
 const MODE_ON = !window.claude?.use;   // the switch is in the app and on the website; the claude.ai artifact stays Tech
 const MODE_Q = new URLSearchParams(location.search).get("mode");   // ?mode=fitness or ?mode=tech opens that mode
-const LIVE_URL = "https://saqlainap.github.io/namma-tech-events/live.html";   // Live (beta): big concerts and DJ nights, a separate unlisted page
+const LIVE_URL = "https://saqlainap.github.io/namma-events/live.html";   // Live (beta): big concerts and DJ nights, a separate unlisted page
 /* On GitHub Pages the address shows clean paths (…/tech, …/tech/calendar, …/live); docs/404.html and the small
    docs/tech|fitness|live pages hand any such path back here as ?p=. The app and local previews use #/ routes instead. */
 const PATH_MODE = /(\.github\.io|\.localhost)$/.test(location.hostname);
@@ -989,7 +989,7 @@ const I = {
 };
 /* inside a claude.ai viewer the page gets window.claude (Claude search + saved store); a plain web host does not */
 const HOSTED = !!window.claude?.use;
-const APP_RELEASES = "https://github.com/SAQLAINAP/namma-tech-events/releases/latest";   // newest APK and install steps
+const APP_RELEASES = "https://github.com/SAQLAINAP/namma-events/releases/latest";   // newest APK and install steps
 /* inside the Capacitor mobile app: native plugins, live data from the website, links in an in-app browser */
 const APP = !!window.Capacitor?.isNativePlatform?.();
 const PLUG = window.Capacitor?.Plugins || {};
@@ -1246,7 +1246,7 @@ async function askOne(s,system,user){
     const j=await r.json(); return (j.candidates?.[0]?.content?.parts||[]).map(p=>p.text||"").join("");
   }
   const base=(s.prov==="custom"?s.base:P.base||"").trim().replace(/\/+$/,""); if(!base) throw new AIError("No base URL set");
-  const r=await fetch(base+"/chat/completions",{method:"POST",headers:{"content-type":"application/json","authorization":"Bearer "+key,...(s.prov==="openrouter"?{"HTTP-Referer":"https://saqlainap.github.io/namma-tech-events/","X-Title":"Namma Tech Events"}:{})},
+  const r=await fetch(base+"/chat/completions",{method:"POST",headers:{"content-type":"application/json","authorization":"Bearer "+key,...(s.prov==="openrouter"?{"HTTP-Referer":"https://saqlainap.github.io/namma-events/","X-Title":"Namma Tech Events"}:{})},
     body:JSON.stringify({model,messages:[{role:"system",content:system},{role:"user",content:user}]})});
   if(!r.ok) throw await readErr(r);
   const j=await r.json(); return j.choices?.[0]?.message?.content||"";

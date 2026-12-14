@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://saqlainap.github.io/namma-tech-events/sitemap.xml
+Sitemap: https://saqlainap.github.io/namma-events/sitemap.xml
