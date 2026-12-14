@@ -661,6 +661,60 @@
    "slice": "clubs",
    "lastFetched": "2026-12-09",
    "note": "Volunteer group around Rajarajeshwari Nagar: free monthly 3K/5K runs plus paid events (Ultra 6.0, 25 Dec)."
+  },
+  {
+   "name": "Stride Run Club – events (strideclub.in)",
+   "url": "https://www.strideclub.in/events",
+   "cadence": "daily",
+   "group": "Run clubs",
+   "slice": "clubs",
+   "lastFetched": "2026-12-14",
+   "note": "Club's own events page (Webflow); lists every Stride and Slay Run Club event with its own page. Empty between announcements."
+  },
+  {
+   "name": "Stride Run Club (Endorfin)",
+   "url": "https://www.endorfin.run/clubs/striderunclub",
+   "cadence": "daily",
+   "group": "Run clubs",
+   "slice": "clubs",
+   "lastFetched": "2026-12-14",
+   "note": "~52K members; 'Next run' card plus partner events (e.g. ADRI). Instagram handle @stride_runclub_bengaluru (not crawled)."
+  },
+  {
+   "name": "Daud (दौड़) Run Club (Endorfin)",
+   "url": "https://www.endorfin.run/clubs/daudrunclub",
+   "cadence": "daily",
+   "group": "Run clubs",
+   "slice": "clubs",
+   "lastFetched": "2026-12-14",
+   "note": "~40K members; weekday night city runs, weekend sunrise runs, DJ coffee raves; some events ticketed. Weekly sessions at Cubbon Park."
+  },
+  {
+   "name": "The AVG Run Club (Endorfin)",
+   "url": "https://www.endorfin.run/clubs/theavgrunclub",
+   "cadence": "daily",
+   "group": "Run clubs",
+   "slice": "clubs",
+   "lastFetched": "2026-12-14",
+   "note": "~8.6K members; weekly road runs (e.g. Saturday long runs), brand takeovers (Play Blue, Koramangala)."
+  },
+  {
+   "name": "New Balance Run Club India (Endorfin)",
+   "url": "https://www.endorfin.run/clubs/newbalancerunclubindia",
+   "cadence": "daily",
+   "group": "Run clubs",
+   "slice": "clubs",
+   "lastFetched": "2026-12-14",
+   "note": "Multi-city (Bengaluru, Mumbai, Delhi); keep only runs whose venue is in Bengaluru. Free weekend runs and shakeouts."
+  },
+  {
+   "name": "Marathon Runners Club – MRC (Endorfin)",
+   "url": "https://www.endorfin.run/clubs/marathonrunnersclub",
+   "cadence": "daily",
+   "group": "Run clubs",
+   "slice": "clubs",
+   "lastFetched": "2026-12-14",
+   "note": "Since 2016, Bengaluru + Mumbai; mostly logs races members ran, occasionally posts its own training runs."
   }
  ]
 }
