@@ -1,0 +1,179 @@
+[
+ {
+  "title": "Japan Habba 2027 + Habba Live concerts",
+  "artists": [
+   "May'n",
+   "Kanako Takatsuki",
+   "Eriko Nakamura (DJ)",
+   "Mwk",
+   "Kanapon",
+   "Lotus Juice",
+   "Asaka",
+   "R!N (Gemie)",
+   "NM (Nanometer)",
+   "Hanakoloid",
+   "DRUM TAO"
+  ],
+  "date": "2027-01-09",
+  "endDate": "2027-01-10",
+  "time": "6:00 PM",
+  "venue": "Chamara Vajra",
+  "area": "Jayamahal Main Road, Jayamahal",
+  "type": "Campus & public fest",
+  "genres": [
+   "Pop",
+   "Hip-hop & Rap",
+   "EDM"
+  ],
+  "languages": [
+   "Multilingual"
+  ],
+  "promoter": "Japan Habba Society",
+  "url": "https://japanhabba.org/",
+  "tiers": [
+   {
+    "name": "Day 1 (Sat, Jan 9) - festival entry; Habba Live needs add-on",
+    "price": 749,
+    "status": "available"
+   },
+   {
+    "name": "Day 2 (Sun, Jan 10) - festival entry; Habba Live needs add-on",
+    "price": 749,
+    "status": "available"
+   },
+   {
+    "name": "Children 3-10, both days (no Habba Live)",
+    "price": 50,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 749,
+  "priceTo": null,
+  "priceNote": "Prices include GST; KonfHub adds a 4.5% + GST platform fee. Day tickets cover the festival (6 stages). The Habba Live concert (6-10 PM each night) needs a paid add-on chosen at checkout, and its price wasn't captured. Both-days pass costs 2x a single day. Meet & Greet lottery passes (Rs 1,000) for the hololive guests are sold out.",
+  "signals": {
+   "headliner": "international",
+   "capacity": 25000,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": null,
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "21st edition of India's biggest Japanese culture festival, run by the Japan Habba Society. Both nights end with a 6-10 PM 'Habba Live' anime-song/J-pop concert: Sat has May'n, Kanako Takatsuki (Aqours), Eriko Nakamura, Mwk and Kanapon; Sun has Lotus Juice (Persona 3), Asaka, R!N, NM and Hanakoloid. DRUM TAO taiko also performs during the day.",
+  "free": false,
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://japanhabba.org/",
+   "https://konfhub.com/japan-habba-2027"
+  ]
+ },
+ {
+  "title": "BLR Hubba 2027 - Kantha Hubba open-air music stage",
+  "artists": [
+   "Keshavara",
+   "Sahana Naresh"
+  ],
+  "date": "2027-01-15",
+  "endDate": "2027-01-24",
+  "time": null,
+  "venue": "Freedom Park",
+  "area": "Seshadri Road, Gandhi Nagar",
+  "type": "Campus & public fest",
+  "genres": [
+   "Folk & Fusion",
+   "Indie"
+  ],
+  "languages": [
+   "Multilingual"
+  ],
+  "promoter": "BLR Hubba (UnboxingBLR Foundation, with the Government of Karnataka; presented by JSW)",
+  "url": "https://blrhubba.in/",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "The festival FAQ says each event will have free passes and donor passes, booked online. Booking isn't open yet.",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "4th edition of Bengaluru's 10-day citywide arts festival (15-24 Jan 2027). Its Kantha Hubba open-air stage at Freedom Park, curated by Abhijit, presents music from across Asia, and a new Swara Hubba takes music into streets and transport. Only one music act is announced so far: Cologne psych-krautpop band Keshavara with Bengaluru singer Sahana Naresh, on Sun 24 Jan at 5:00 PM. The rest of the music line-up is still to come.",
+  "free": true,
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://blrhubba.in/",
+   "https://blrhubba.in/events/keshavara",
+   "https://blrhubba.in/2027/api/public/events?limit=500",
+   "https://blrhubba.in/2027/api/public/subfestivals",
+   "https://blrhubba.in/2027/api/public/faqs"
+  ]
+ },
+ {
+  "title": "89th Sree Ramanavami Global Music Festival 2027 (Fort Ramanavami)",
+  "artists": [],
+  "date": "2027-04-07",
+  "endDate": "2027-05-03",
+  "time": null,
+  "venue": "Special Pandal, Old Fort High School Grounds",
+  "area": "K.R. Road, Chamarajpet",
+  "type": "Campus & public fest",
+  "genres": [
+   "Classical"
+  ],
+  "languages": [
+   "Multilingual"
+  ],
+  "promoter": "Sree Ramaseva Mandali",
+  "url": "https://www.ramanavamitickets.com/",
+  "tiers": [
+   {
+    "name": "Patron Pass (season, reserved seat, all 27 days)",
+    "price": 5000,
+    "status": "available"
+   },
+   {
+    "name": "Donor Pass (season, reserved seat, all 27 days)",
+    "price": 2500,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 2500,
+  "priceTo": 5000,
+  "priceNote": "Season passes are on sale now; the portal says GST doesn't apply. Daily tickets are also sold, but 2027 daily prices aren't listed yet. The Mandali says the concert schedule will be announced on 1 Jan 2027.",
+  "signals": {
+   "headliner": null,
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": null,
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Bengaluru's month-long Carnatic and Hindustani concert season, held since 1939 in a pandal on the Fort High School grounds. The 2026 edition had 400+ musicians over 27 days. The 2027 edition marks the S V Narayanaswamy Rao birth centenary and 50 years of the name 'Karnataka'. Artists are due on 1 Jan 2027.",
+  "free": false,
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://www.ramanavamitickets.com/",
+   "https://www.ramanavami.org/celebration"
+  ]
+ }
+]

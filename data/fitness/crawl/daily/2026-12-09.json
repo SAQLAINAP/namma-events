@@ -1,0 +1,81 @@
+[
+ {
+  "title": "AWFK X Creator Chart – Walking the Talk (Agara Lake Walk)",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "07:30",
+  "venue": "HSR BDA Complex (meeting point), walk around Agara Lake",
+  "area": "HSR Layout",
+  "organizer": "Agara Walks & Filter Kaapi",
+  "platform": "Luma",
+  "url": "https://luma.com/ynlaqyjx",
+  "domain": "Walks & Walkathons",
+  "tags": [
+   "walk",
+   "community",
+   "networking",
+   "lake",
+   "free"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, professionals and investors",
+  "description": "Community networking walk from HSR BDA Complex around Agara Lake (7:30–9:00 AM) with Tanya Dubey of Creator Chart, followed by pay-your-own coffee and breakfast. Luma registration is mandatory.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma – Bengaluru city page"
+  ]
+ },
+ {
+  "title": "Banashankari Cycling Club – Morning Ride to Lalbagh",
+  "date": "2026-12-26",
+  "endDate": null,
+  "time": "06:15",
+  "venue": "KTM Showroom, Hosakerehalli",
+  "area": "Hosakerehalli",
+  "organizer": "Banashankari Cycling Club (BCC)",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/banashankari-cycling/events/317719601/",
+  "domain": "Cycling",
+  "tags": [
+   "cycling",
+   "group ride",
+   "weekend",
+   "recurring"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": null,
+  "description": "Morning group ride from Hosakerehalli to Lalbagh (6:15–8:30 AM), part of a Meetup series repeating every Saturday and Sunday until 26 Dec 2026. This date comes from the series listing; the linked page is the 12 Dec instance.",
+  "confidence": "medium",
+  "seenOn": [
+   "Meetup – Bangalore fitness"
+  ]
+ },
+ {
+  "title": "Cycling Club – Cubbon Park Group Ride",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "07:00",
+  "venue": "Cubbon Park",
+  "area": "Cubbon Park",
+  "organizer": null,
+  "platform": "Allevents",
+  "url": "https://allevents.in/bangalore/cycling-club/3900031177059649",
+  "domain": "Cycling",
+  "tags": [
+   "cycling",
+   "group ride",
+   "community",
+   "beginner-friendly"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Beginners and regular riders",
+  "description": "Community group ride (7:00–9:00 AM) for beginners and regular cyclists; the page says cycles can be hired for the ride. Tickets are booked on Allevents; the organiser is not named and the street address shown (Malleshwara) does not match the Cubbon Park venue name.",
+  "confidence": "medium",
+  "seenOn": [
+   "Allevents – Bangalore fitness"
+  ]
+ }
+]

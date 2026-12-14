@@ -1,0 +1,329 @@
+[
+ {
+  "title": "Sunburn Arena ft. Francis Mercier – India Tour 2026 (Bengaluru)",
+  "artists": [
+   "Francis Mercier"
+  ],
+  "date": "2026-12-23",
+  "endDate": null,
+  "time": null,
+  "venue": "Venue to be announced",
+  "area": null,
+  "type": "DJ & EDM",
+  "genres": [
+   "House & Techno"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "Sunburn",
+  "url": "https://in.bookmyshow.com/events/sunburn-arena-ft-francis-mercier/etqbe7m9w3",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Bengaluru prices not found (BookMyShow blocks scripts). For comparison, the Goa stop on District starts at ₹2,250 (Early Release Premium).",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": true,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": null,
+   "where": []
+  },
+  "elsewhere": [
+   {
+    "city": "Mumbai",
+    "date": "2026-12-24",
+    "venue": null,
+    "url": "https://www.newkerala.com/news/a/dj-francis-mercier-announces-five-city-india-tour-december-873.htm"
+   },
+   {
+    "city": "Delhi NCR",
+    "date": "2026-12-25",
+    "venue": null,
+    "url": "https://www.newkerala.com/news/a/dj-francis-mercier-announces-five-city-india-tour-december-873.htm"
+   },
+   {
+    "city": "Hyderabad",
+    "date": "2026-12-26",
+    "venue": null,
+    "url": "https://www.newkerala.com/news/a/dj-francis-mercier-announces-five-city-india-tour-december-873.htm"
+   },
+   {
+    "city": "Goa",
+    "date": "2026-12-27",
+    "venue": "Gate No 3, Vagator",
+    "url": "https://www.district.in/events/francis-mercier-goa-dec27-2026-buy-tickets"
+   }
+  ],
+  "description": "The Haitian-American Afro-house DJ opens his five-city Sunburn-produced India tour in Bengaluru; the Mumbai and Delhi shows are his Solèy showcases, Bengaluru's is a regular Sunburn Arena night.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://sunburn.in/event/francis-mercier-india-tour/",
+   "https://www.newkerala.com/news/a/dj-francis-mercier-announces-five-city-india-tour-december-873.htm",
+   "https://www.hollywoodreporterindia.com/features/insight/diljit-dosanjh-anyma-fred-again-the-best-concerts-to-catch-in-india-before-2026-ends",
+   "https://djpalash.com/bengaluru-gigs-december-2026/"
+  ]
+ },
+ {
+  "title": "Jeremy Zucker Live | Debut India Tour 2026 – Bengaluru",
+  "artists": [
+   "Jeremy Zucker"
+  ],
+  "date": "2026-12-20",
+  "endDate": null,
+  "time": "7:00 PM",
+  "venue": "Indiranagar Club",
+  "area": "Indiranagar (HAL 2nd Stage)",
+  "type": "Concert",
+  "genres": [
+   "Pop",
+   "Indie"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "SkillBox",
+  "url": "https://www.skillboxes.com/events/business/jeremy-zucker-live-debut-india-tour-2026",
+  "tiers": [],
+  "priceFrom": 2499,
+  "priceTo": null,
+  "priceNote": "Lowest price ₹2,499 from a gig guide's listing data (SkillBox page returns 403 to scripts). Tier names not verified. Listings disagree on start time (6 PM vs 7 PM) and age limit (12+ vs 21+).",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "some",
+   "where": [
+    {
+     "site": "Reticket",
+     "priceSeen": "~₹2,550",
+     "note": "Single passes for the 20 Dec Bengaluru show (search-result snippet)"
+    }
+   ]
+  },
+  "elsewhere": [
+   {
+    "city": "Delhi NCR",
+    "date": "2026-12-18",
+    "venue": null,
+    "url": "https://www.alldaymusic.club/events/bengaluru/jeremy-zucker-bengaluru-2026-12-20"
+   }
+  ],
+  "description": "American singer-songwriter Jeremy Zucker ('comethru') plays his India debut tour in a smaller club-lawn venue; it qualifies on the touring-international-headliner rule, not on size.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://www.alldaymusic.club/events/bengaluru/jeremy-zucker-bengaluru-2026-12-20",
+   "https://www.esquireindia.co.in/amp/story/culture/books-and-music/events-to-look-out-for-in-december-2026-rolling-loud-fred-again-india-tour-india-biennale26-and-more",
+   "https://www.alldaymusic.club/events/bengaluru"
+  ]
+ },
+ {
+  "title": "Sunburn Arena ft. DJ Snake",
+  "artists": [
+   "DJ Snake",
+   "Nucleya"
+  ],
+  "date": "2026-12-18",
+  "endDate": null,
+  "time": "4:00 PM",
+  "venue": "NICE Grounds",
+  "area": "Madavara, Tumkur Road (near BIEC)",
+  "type": "DJ & EDM",
+  "genres": [
+   "EDM",
+   "Trap"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "Sunburn",
+  "url": "https://in.bookmyshow.com/events/sunburn-arena-ft-dj-snake/ET00514999",
+  "tiers": [],
+  "priceFrom": 1500,
+  "priceTo": null,
+  "priceNote": "₹1,500 was the reported launch price (Time Out India); a gig guide listed it from ₹2,000 as of 14 Dec, so the cheapest phase may be gone. Tiers not verified (BookMyShow blocks scripts).",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": null,
+   "where": []
+  },
+  "elsewhere": [
+   {
+    "city": "Mumbai",
+    "date": "2026-12-19",
+    "venue": "Mahalaxmi Race Course (Sunburn Festival 2026, Day 2)",
+    "url": "https://sunburn.in/event/sunburn-festival-2026/"
+   }
+  ],
+  "description": "UPDATE to known entry: Sunburn added Nucleya to the DJ Snake bill at NICE Grounds on 5 Dec (announced on Sunburn's Instagram, reported by a local DJ blog).",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://djpalash.com/dj-snake-bangalore-2026/",
+   "https://djpalash.com/bengaluru-gigs-december-2026/",
+   "https://www.alldaymusic.club/events/bengaluru",
+   "https://sunburn.in/event/sunburn-arena-ft-dj-snake/"
+  ]
+ },
+ {
+  "title": "Sunburn Arena ft. Martin Garrix – Bengaluru",
+  "artists": [
+   "Martin Garrix"
+  ],
+  "date": "2027-03-14",
+  "endDate": null,
+  "time": "4:00 PM",
+  "venue": "NICE Grounds",
+  "area": "Madavara, Tumkur Road (near BIEC)",
+  "type": "DJ & EDM",
+  "genres": [
+   "EDM"
+  ],
+  "languages": [
+   "English"
+  ],
+  "promoter": "Sunburn",
+  "url": "https://in.bookmyshow.com/events/sunburn-arena-ft-martin-garrix-bengaluru/et384d3032",
+  "tiers": [
+   {
+    "name": "General Access Phase 1",
+    "price": 1750,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Family Zone Child P1",
+    "price": 2000,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Family Zone Adult P1",
+    "price": 4000,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Phase 1",
+    "price": 4000,
+    "status": "unknown"
+   },
+   {
+    "name": "Fanpit Phase 1",
+    "price": 6500,
+    "status": "unknown"
+   },
+   {
+    "name": "Lounge Pass (1 adult)",
+    "price": 20000,
+    "status": "unknown"
+   }
+  ],
+  "priceFrom": 1750,
+  "priceTo": 20000,
+  "priceNote": "Phase 1 prices from Time Out India (5 Nov 2026), listed under the Bengaluru heading but described tour-wide; a third-party listing showed GA Phase 2 at ₹2,000 and VIP Phase 1 at ₹3,500, so phases have moved. Start time not officially announced (4 PM is Sunburn's generic listing time).",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "some",
+   "where": [
+    {
+     "site": "Passly",
+     "priceSeen": "₹6,500",
+     "note": "Fanpit resale ask per ticket"
+    },
+    {
+     "site": "StubHub",
+     "priceSeen": null,
+     "note": "Bengaluru 14 Mar 2027 listing priced in USD, venue shown as TBA"
+    }
+   ]
+  },
+  "elsewhere": [
+   {
+    "city": "Ahmedabad",
+    "date": "2027-03-10",
+    "venue": "Savanna Lawns",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Bhubaneswar",
+    "date": "2027-03-12",
+    "venue": "Wonderla",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Chennai",
+    "date": "2027-03-13",
+    "venue": "Four Points by Sheraton, OMR",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Shillong",
+    "date": "2027-03-16",
+    "venue": "Lariti",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Kolkata",
+    "date": "2027-03-17",
+    "venue": "Milan Mela",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Hyderabad",
+    "date": "2027-03-19",
+    "venue": "Boulder Hills",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Delhi NCR",
+    "date": "2027-03-20",
+    "venue": "Leisure Valley Grounds",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Mumbai",
+    "date": "2027-03-21",
+    "venue": "MMRDA Grounds, BKC",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   },
+   {
+    "city": "Pune",
+    "date": "2027-03-22",
+    "venue": "Mahalaxmi Lawns",
+    "url": "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526"
+   }
+  ],
+  "description": "UPDATE to known entry: adds Phase 1 seat-tier prices, resale signals and the Pune closing date to Martin Garrix's 10-city Holi-season Sunburn Arena tour stop at NICE Grounds.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://www.timeout.com/india/news/how-to-cop-tickets-for-the-martin-garrix-india-tour-2027-110526",
+   "https://djpalash.com/martin-garrix-bangalore-2027/",
+   "https://sunburn.in/event/martin-garrix-india-tour-2027/"
+  ]
+ }
+]

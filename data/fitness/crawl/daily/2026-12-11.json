@@ -1,0 +1,54 @@
+[
+  {
+    "title": "theavgrunclub – Saturday Long Run 20K",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "06:00",
+    "venue": "Third Wave Coffee, Lavelle Road",
+    "area": "Lavelle Road",
+    "organizer": "theavgrunclub",
+    "platform": "Endorfin",
+    "url": "https://www.endorfin.run/clubs/theavgrunclub/events/16e6af13-e3d8-4e3b-86c2-72c96e04efd4",
+    "domain": "Run clubs & Group runs",
+    "tags": [
+      "run club",
+      "long run",
+      "20K",
+      "group run"
+    ],
+    "price": null,
+    "perks": [],
+    "audience": null,
+    "description": "An easy 20K Saturday long run with theavgrunclub, starting from Third Wave Coffee on Lavelle Road at 6:00 AM.",
+    "confidence": "high",
+    "seenOn": [
+      "Endorfin – Bengaluru run clubs"
+    ]
+  },
+  {
+    "title": "Whitefield Run Club – 3 KM Run",
+    "date": "2026-12-13",
+    "endDate": null,
+    "time": "07:00",
+    "venue": "Sheelavantha Kere lake, Whitefield",
+    "area": "Whitefield",
+    "organizer": "Whitefield Run Club",
+    "platform": "Endorfin",
+    "url": "https://www.endorfin.run/clubs/whitefieldrunclub/events/b705f3d4-2cfd-4161-a453-32d7ccb0fb43",
+    "domain": "Run clubs & Group runs",
+    "tags": [
+      "run club",
+      "3K",
+      "group run",
+      "lake"
+    ],
+    "price": null,
+    "perks": [],
+    "audience": null,
+    "description": "Whitefield Run Club's 3 km Sunday morning run around Sheelavantha Kere lake in Whitefield, starting 7:00 AM.",
+    "confidence": "high",
+    "seenOn": [
+      "Endorfin – Bengaluru run clubs"
+    ]
+  }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "title": "Production-ready AI agents (ETCIO, sponsored by Redis)",
+  "date": "2026-12-10",
+  "endDate": null,
+  "time": "18:00",
+  "venue": "Ritz Carlton, Bangalore",
+  "area": null,
+  "organizer": "ETCIO (The Economic Times), sponsored by Redis",
+  "platform": "Official site",
+  "url": "https://cio.economictimes.indiatimes.com/production-ready-ai-agents",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-agents",
+   "agentic-ai",
+   "enterprise-ai",
+   "redis",
+   "cxo",
+   "roundtable"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "CTOs, engineering leaders and CIOs",
+  "description": "Evening session with a technical demo on taking AI agents from pilots to production: orchestration, persistent context, memory and retrieval, latency, cost and observability.",
+  "confidence": "high",
+  "seenOn": [
+   "https://cio.economictimes.indiatimes.com/events"
+  ]
+ },
+ {
+  "title": "14th Edition India DevOps Show 2027 - Bengaluru",
+  "date": "2027-02-10",
+  "endDate": null,
+  "time": null,
+  "venue": "Radisson Blu, Bengaluru",
+  "area": null,
+  "organizer": "Quantic India (Quantic Business Media)",
+  "platform": "Official site",
+  "url": "https://indiadevopsshow.com/14th-edition-india-devops-show-2027-bengaluru/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "devops",
+   "devsecops",
+   "platform-engineering",
+   "observability",
+   "finops",
+   "appsec",
+   "awards"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Heads of DevOps, DevSecOps, AppSec, engineering, CIOs/CTOs and SRE leaders; passes subject to profile approval",
+  "description": "One-day conference and DevOps Awards on AI-native engineering, software supply-chain security, agent governance, observability, GCC engineering models and AI-driven FinOps.",
+  "confidence": "high",
+  "seenOn": [
+   "https://quanticindia.com/upcoming-events/"
+  ]
+ },
+ {
+  "title": "Urban AI Summit 2027",
+  "date": "2027-02-10",
+  "endDate": null,
+  "time": null,
+  "venue": "Bengaluru Marriott Hotel Whitefield",
+  "area": "Whitefield",
+  "organizer": "Elets Technomedia (eGov Magazine) with Bengaluru East City Corporation, Government of Karnataka",
+  "platform": "Official site",
+  "url": "https://events.eletsonline.com/urban-ai-summit/",
+  "domain": "AI & ML",
+  "tags": [
+   "ai",
+   "govtech",
+   "smart-cities",
+   "digital-twins",
+   "iot",
+   "urban-data"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "City authorities, government officials, AI companies and startups",
+  "description": "Government-industry summit on using data and AI for city services such as roads, mobility, water, waste and property records, with an innovation showcase and use-case lab. Attendance is via an express-interest form.",
+  "confidence": "high",
+  "seenOn": [
+   "https://events.eletsonline.com/"
+  ]
+ },
+ {
+  "title": "India GCC Summit 2027 (2nd edition, with GCC Awards)",
+  "date": "2027-02-11",
+  "endDate": null,
+  "time": null,
+  "venue": "Bengaluru Marriott Hotel Whitefield, EPIP Area",
+  "area": "Whitefield",
+  "organizer": "Elets Technomedia",
+  "platform": "Official site",
+  "url": "https://indiagccsummit.com/",
+  "domain": "Enterprise",
+  "tags": [
+   "gcc",
+   "global-capability-centres",
+   "ai",
+   "engineering",
+   "enterprise",
+   "awards"
+  ],
+  "price": "₹15,000 delegate fee (proposed, plus taxes)",
+  "perks": [],
+  "audience": "GCC leaders, enterprise and technology executives, HR leaders, policymakers, consultants and tech providers",
+  "description": "Conference and awards on how Global Capability Centres move from delivery to innovation, covering AI, engineering, talent and technology strategy.",
+  "confidence": "high",
+  "seenOn": [
+   "https://events.eletsonline.com/"
+  ]
+ },
+ {
+  "title": "India Digital Summit 2027 (21st IDS)",
+  "date": "2027-02-11",
+  "endDate": "2027-02-12",
+  "time": "10:00-19:00",
+  "venue": "The Leela Bhartiya City, Bengaluru",
+  "area": "Thanisandra",
+  "organizer": "IAMAI (Internet and Mobile Association of India)",
+  "platform": "Official site",
+  "url": "https://www.iamai.in/events/india-digital-summit",
+  "domain": "Enterprise",
+  "tags": [
+   "digital-economy",
+   "ai",
+   "policy",
+   "cybersecurity",
+   "startups",
+   "conference",
+   "exhibition"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Digital industry, startups, policymakers and government",
+  "description": "IAMAI's flagship two-day conference and exhibition on India's digital economy, with this edition focused on AI adoption, cyber preparedness and digital exports. Sign-up is an express-interest form for now.",
+  "confidence": "high",
+  "seenOn": [
+   "IAMAI events"
+  ]
+ },
+ {
+  "title": "CISO India Connect 2027 - Bengaluru",
+  "date": "2027-02-18",
+  "endDate": null,
+  "time": null,
+  "venue": "Bengaluru (venue not stated)",
+  "area": null,
+  "organizer": "EXE Global (Executive Excellence Events)",
+  "platform": "Official site",
+  "url": "https://exeglobe.com/ciso-india-connect-2027-bengaluru/",
+  "domain": "Security",
+  "tags": [
+   "ciso",
+   "cybersecurity",
+   "summit",
+   "awards"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "CISOs and security leaders; delegate registration subject to validation",
+  "description": "Bengaluru edition of a CISO summit series that also runs in Mumbai, Delhi and Hyderabad, with a delegate/sponsor/speaker registration form.",
+  "confidence": "medium",
+  "seenOn": [
+   "https://infosec-conferences.com/event/20270218-ciso-india-connect-2027/"
+  ]
+ },
+ {
+  "title": "2nd Edition India Voice AI Show 2027 - Bengaluru",
+  "date": "2027-03-17",
+  "endDate": null,
+  "time": null,
+  "venue": "Bengaluru (venue not stated)",
+  "area": null,
+  "organizer": "Quantic India (Quantic Business Media)",
+  "platform": "Official site",
+  "url": "https://indiavoiceaishow.com/2nd-edition-india-voice-ai-show-2027-bengaluru/",
+  "domain": "AI & ML",
+  "tags": [
+   "voice-ai",
+   "conversational-ai",
+   "bfsi",
+   "customer-experience",
+   "awards"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "BFSI, customer experience and technology leaders",
+  "description": "Conference and awards on how voice AI is changing customer touchpoints in banking and financial services, themed 'The Sound of CX'.",
+  "confidence": "medium",
+  "seenOn": [
+   "https://quanticindia.com/upcoming-events/"
+  ]
+ }
+]

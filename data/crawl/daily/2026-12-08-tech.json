@@ -1,0 +1,376 @@
+[
+ {
+  "title": "Biomimicry with ChatGPT",
+  "date": "2026-12-10",
+  "endDate": null,
+  "time": "16:00-17:00",
+  "venue": "Reel Room, RVCE Library, RV College of Engineering, Bengaluru",
+  "area": null,
+  "organizer": "OpenAI Student Collective at RVCE",
+  "platform": "Luma",
+  "url": "https://luma.com/nz8ew8vb",
+  "domain": "AI & ML",
+  "tags": [
+   "ai",
+   "chatgpt",
+   "workshop",
+   "students",
+   "biomimicry"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Students; no prior biology or coding experience needed",
+  "description": "Hands-on workshop by the OpenAI Student Collective at RVCE and RVU: explore natural structures with a Foldscope paper microscope and use ChatGPT to turn observations into nature-inspired solution ideas.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "The Robotic Colloquium 01: OpenVLA",
+  "date": "2026-12-10",
+  "endDate": null,
+  "time": "18:30-20:00",
+  "venue": "HSR Layout, Bengaluru (exact venue shared after registration approval)",
+  "area": "HSR Layout",
+  "organizer": "Armature AI Labs",
+  "platform": "Luma",
+  "url": "https://luma.com/yzjov3lh",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "robotics",
+   "physical-ai",
+   "vla",
+   "paper-reading",
+   "research"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Researchers, faculty, students, founders, robotics enthusiasts and industry professionals",
+  "description": "Weekly hybrid paper-reading session on robotics, physical AI and embodied intelligence; this session walks through the OpenVLA paper followed by open Q&A. Organised by Armature AI Labs, XP Robotics, XP Skills and IEEE RAS.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "First Person Robotics 01",
+  "date": "2026-12-11",
+  "endDate": null,
+  "time": "20:30-00:00",
+  "venue": "HSR Layout, Bengaluru (venue revealed to confirmed guests)",
+  "area": "HSR Layout",
+  "organizer": "Saturn Labs",
+  "platform": "Luma",
+  "url": "https://luma.com/xh4r6mll",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "robotics",
+   "vla",
+   "egocentric-data",
+   "physical-ai",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Food and drinks"
+  ],
+  "audience": "People training VLAs / world foundation models or working with egocentric data (25 seats)",
+  "description": "Small invite-style evening hosted by Saturn Labs for people building robot brains in India: candid conversation on VLAs, egocentric data, compute, evals and sim-to-real, with no panels or pitch decks.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Jamao",
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "AI Buildathon for Economic Growth | Growth Teams x SAFL",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "10:00-13:00",
+  "venue": "KHB Games Village, Koramangala, Bengaluru (exact address shared on approval)",
+  "area": "Koramangala",
+  "organizer": "Secure AI Futures Lab (SAFL) and Growth Teams",
+  "platform": "Luma",
+  "url": "https://luma.com/uj0v0pm4",
+  "domain": "AI & ML",
+  "tags": [
+   "ai",
+   "hackathon",
+   "buildathon",
+   "economic-development",
+   "policy"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Lunch"
+  ],
+  "audience": "Engineers curious about economic development, development practitioners who want to build with AI, motivated generalists; teams of 1-4",
+  "description": "Builder hackathon with two tracks: tools for economic development work (e.g. a sector prioritisation tool for an Indian state) and knowledge products (e.g. an interactive explainer of India's labour market). Framing talk by Growth Teams, then building and lunch; apply by 11 Dec.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Lossfunk Research Mixers, Vol. 6: Deep Dive into GPUs for Software Engineers",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "14:00-16:00",
+  "venue": "Binnamangala, Bengaluru (exact venue shared on approval)",
+  "area": "Indiranagar",
+  "organizer": "Lossfunk",
+  "platform": "Luma",
+  "url": "https://luma.com/f9501huw",
+  "domain": "AI & ML",
+  "tags": [
+   "gpu",
+   "ai-infrastructure",
+   "research",
+   "roundtable",
+   "hardware"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Researchers, students, engineers, founders and people on unconventional paths",
+  "description": "Topic-first research roundtable presented by Abhik Sarkar on how GPUs execute work from first principles, NVIDIA generations from Volta to Blackwell, and how GPUs compare with TPUs and LPUs.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "Bengaluru Startup Meetup",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Founder Startup House Bangalore, Startup Lane 384, 1st A Main Rd, 7th Block, Koramangala, Bengaluru 560095",
+  "area": "Koramangala",
+  "organizer": "eChai Ventures",
+  "platform": "Luma",
+  "url": "https://luma.com/cllc3mcn",
+  "domain": "Startups",
+  "tags": [
+   "startups",
+   "founders",
+   "panel",
+   "networking"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, operators and startup folks",
+  "description": "eChai Ventures meetup with a candid panel of founders and operators on early wins, go-to-market, team building and fundraising, followed by networking.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Jamao"
+  ]
+ },
+ {
+  "title": "eChai's Startup Open House in Bengaluru",
+  "date": "2026-12-13",
+  "endDate": null,
+  "time": "11:00-13:00",
+  "venue": "Founder Startup House Bangalore, Startup Lane 384, 1st A Main Rd, 7th Block, Koramangala, Bengaluru 560095",
+  "area": "Koramangala",
+  "organizer": "eChai Ventures",
+  "platform": "Luma",
+  "url": "https://luma.com/mzveqsed",
+  "domain": "Startups",
+  "tags": [
+   "startups",
+   "founders",
+   "networking",
+   "open-house"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders and startup folks; anyone curious about the ecosystem",
+  "description": "Informal walk-in gathering of founders and startup folks from across the city to meet people building interesting things.",
+  "confidence": "high",
+  "seenOn": [
+   "Jamao"
+  ]
+ },
+ {
+  "title": "Explanet Social · Bangalore Tech · Indiranagar Side (#12)",
+  "date": "2026-12-13",
+  "endDate": null,
+  "time": "16:30-18:00",
+  "venue": "Explanet House, 134, 3rd A Cross Rd, East of NGEF Layout, Bennigana Halli, Bengaluru 560043",
+  "area": "East of NGEF Layout",
+  "organizer": "Explanet",
+  "platform": "Luma",
+  "url": "https://luma.com/ktg0m4ai",
+  "domain": "Startups",
+  "tags": [
+   "startups",
+   "founders",
+   "networking",
+   "social"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Pizza and soft drinks (limited)"
+  ],
+  "audience": "Founders, co-founders, early operators and makers across product, AI, SaaS, healthcare and consumer; senior MNC folks and researchers",
+  "description": "Casual monthly house meetup near Indiranagar for people building interesting things - no stage, panel or name tags; the 12th and final edition of the year.",
+  "confidence": "high",
+  "seenOn": [
+   "Jamao"
+  ]
+ },
+ {
+  "title": "Future Of Open Source Security In An AI-dominated World",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "10:30-14:30",
+  "venue": "Bengaluru (hosted at Bruno; exact venue shared on approval)",
+  "area": null,
+  "organizer": "OpenSSF and CleanStart",
+  "platform": "Luma",
+  "url": "https://luma.com/vby9eesg",
+  "domain": "Security",
+  "tags": [
+   "open-source",
+   "security",
+   "supply-chain",
+   "openssf",
+   "ai"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "CISOs, security-conscious CTOs, open-source maintainers and developers",
+  "description": "Meetup with technical talks and panel discussions on software supply-chain attacks, recent vulnerability disclosures and secure development practices, organised by OpenSSF and member organisation CleanStart.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray"
+  ]
+ },
+ {
+  "title": "Gemini 4 Build Day",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "11:00-15:00",
+  "venue": "Quad AI School of Technology and Business, 27th Main Rd, beside RBIH, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "OSCode x Google for Developers",
+  "platform": "Luma",
+  "url": "https://luma.com/78lctti2",
+  "domain": "AI & ML",
+  "tags": [
+   "gemini",
+   "ai-agents",
+   "adk",
+   "google-cloud",
+   "buildathon",
+   "mcp"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Lunch",
+   "$5 Google Cloud credits",
+   "Certificates, goodies and swag"
+  ],
+  "audience": "Developers, AI/ML enthusiasts and builders; basic programming knowledge recommended",
+  "description": "Hands-on buildathon led by Google Developer Experts: an intro to Gemini 4 and the Agent Development Kit, a live build-along, then two hours building and deploying your own AI agent on Google Cloud, plus a Prompt Golf challenge and project showcases.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray"
+  ]
+ },
+ {
+  "title": "All Agents Festive: Christmas party for AI People",
+  "date": "2026-12-21",
+  "endDate": null,
+  "time": "17:00-21:00",
+  "venue": "HSR Layout, Bengaluru (exact address shared on approval)",
+  "area": "HSR Layout",
+  "organizer": "Failproof AI",
+  "platform": "Luma",
+  "url": "https://luma.com/k7kwpwbb",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-agents",
+   "networking",
+   "party",
+   "engineering"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Cake"
+  ],
+  "audience": "Engineers building with coding agents, founders and teams running agents in production, PMs and leadership building AI systems",
+  "description": "Failproof AI's Christmas party for people who build with AI agents: cake and small-table engineering conversations about what agents broke this year, with no talks or slides.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "TGA AI Builder Summit - Bengaluru",
+  "date": "2027-01-08",
+  "endDate": null,
+  "time": "08:00-19:00",
+  "venue": "BIEC, 10th Mile, Tumkur Rd, Bengaluru 562162",
+  "area": "Tumkur Road",
+  "organizer": "The Gen Academy",
+  "platform": "Luma",
+  "url": "https://luma.com/r0fvd5xq",
+  "domain": "AI & ML",
+  "tags": [
+   "ai",
+   "summit",
+   "workshops",
+   "builders",
+   "keynotes"
+  ],
+  "price": "Paid",
+  "perks": [
+   "High tea and sundowner networking",
+   "The Gen Academy workshop certification (All Access Pass)"
+  ],
+  "audience": "AI builders and developers",
+  "description": "One-day hands-on AI summit with main-stage keynotes and fireside chats, 12+ workshops and a makerspace, ending with a sundowner. Main Stage and All Access passes available.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray"
+  ]
+ },
+ {
+  "title": "Bengaluru - AI Build & Connect with Elastic: Search, Observability, and Security",
+  "date": "2027-01-23",
+  "endDate": null,
+  "time": "10:00-14:00",
+  "venue": "Bengaluru (venue not shown on the registration page)",
+  "area": null,
+  "organizer": "Elastic Bengaluru User Group",
+  "platform": "Luma",
+  "url": "https://luma.com/kvrtd0ha",
+  "domain": "Data",
+  "tags": [
+   "elastic",
+   "search",
+   "observability",
+   "security",
+   "ai",
+   "meetup"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Developers building AI applications or using Elastic",
+  "description": "Elastic developer meetup on how search gives AI apps relevant context, using logs, metrics and traces to investigate production issues, and how security teams investigate unusual activity. Speakers to be announced.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray"
+  ]
+ }
+]

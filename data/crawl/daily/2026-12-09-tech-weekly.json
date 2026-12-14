@@ -1,0 +1,109 @@
+[
+ {
+  "title": "Bengaluru Systems 25th Meetup: Fireside chat with Spencer Kimball (Cockroach Labs)",
+  "date": "2026-12-09",
+  "endDate": null,
+  "time": "17:00-19:00",
+  "venue": "The Banyan Grand Ballroom, Slohh by Roach Bengaluru, Curio Collection by Hilton, Varthur Main Road, Whitefield, Bengaluru 560066",
+  "area": "Whitefield",
+  "organizer": "Bengaluru Systems Meetup",
+  "platform": "HasGeek",
+  "url": "https://hasgeek.com/bengalurusystemsmeetup/bengaluru-systems-25th-meetup/",
+  "domain": "Data",
+  "tags": [
+   "databases",
+   "ai-agents",
+   "distributed-systems",
+   "fireside-chat",
+   "meetup"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Systems and database engineers",
+  "description": "Special 25th edition of the Bengaluru Systems meetup with Cockroach Labs co-founder and CEO Spencer Kimball in a fireside chat on how AI agents are changing what databases need to do.",
+  "confidence": "high",
+  "seenOn": [
+   "HasGeek"
+  ]
+ },
+ {
+  "title": "IBM Bob Community Meetup",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": null,
+  "venue": "IBM EGL, Bengaluru",
+  "area": "Domlur",
+  "organizer": "IBM (registration via YourStory)",
+  "platform": "Other",
+  "url": "https://forms.yourstory.com/r/db0Wyz",
+  "domain": "AI & ML",
+  "tags": [
+   "ibm-bob",
+   "ai-coding",
+   "developer-tools",
+   "community",
+   "meetup"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": null,
+  "description": "Community meetup at IBM's EGL office around IBM Bob, IBM's AI coding assistant. Registration is through a YourStory sign-up form; the organiser confirms final timings and venue by email.",
+  "confidence": "medium",
+  "seenOn": [
+   "B2Bangalore"
+  ]
+ },
+ {
+  "title": "PGConf India 2027",
+  "date": "2027-03-02",
+  "endDate": "2027-03-05",
+  "time": null,
+  "venue": "Sheraton Grand Hotel at Brigade Gateway, Bengaluru",
+  "area": null,
+  "organizer": "PGConf India",
+  "platform": "Official site",
+  "url": "https://pgconf.in/",
+  "domain": "Data",
+  "tags": [
+   "postgresql",
+   "databases",
+   "open-source",
+   "conference"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "PostgreSQL developers, DBAs and data engineers",
+  "description": "Annual PostgreSQL conference for India, covering internals, performance, HA, cloud, security and extensions, with 600+ delegates expected. Ticket sales had not opened as of the organisers' announcement.",
+  "confidence": "medium",
+  "seenOn": [
+   "dev.events"
+  ]
+ },
+ {
+  "title": "QonfX Bangalore 2027: Invite-only Conference for QA & Tech Leaders",
+  "date": "2027-04-01",
+  "endDate": null,
+  "time": "08:30-17:00",
+  "venue": "Bengaluru (address shown after registration is approved)",
+  "area": null,
+  "organizer": "The Test Tribe",
+  "platform": "Luma",
+  "url": "https://luma.com/qonfx-blr",
+  "domain": "Dev & Web",
+  "tags": [
+   "software-testing",
+   "qa",
+   "ai",
+   "engineering-leadership",
+   "conference"
+  ],
+  "price": "Free (invite-only, approval required)",
+  "perks": [],
+  "audience": "Senior QA, engineering and technology leaders",
+  "description": "Third Bengaluru edition of The Test Tribe's invite-only leadership conference on how AI is changing software building, testing and delivery, with panels, fireside chats and peer networking.",
+  "confidence": "medium",
+  "seenOn": [
+   "dev.events"
+  ]
+ }
+]

@@ -12,6 +12,8 @@ Usage:
   python3 -I data/hunt.py hub https://www.rubrik.com/community/h4r-events   # sites without a sitemap
   python3 -I data/hunt.py page <url> [<url>...]               # score pages
   python3 -I data/hunt.py siblings <url>                      # swap the city in an event URL, probe each twin
+  python3 -I data/hunt.py series                              # run `siblings` on every seed in data/series.json
+  python3 -I data/hunt.py listing <url> [<url>...]            # calendars that list title/date/city as text (agencies, communities)
   python3 -I data/hunt.py dorks [Company ...]                 # print web-search queries
 See data/HUNTING.md for the reasoning behind each pattern.
 """
@@ -20,7 +22,10 @@ from datetime import date
 from urllib.request import Request, urlopen
 from urllib.parse import urlsplit
 
-UA = {"User-Agent": "Mozilla/5.0 (Macintosh) namma-tech-events hunter"}
+# An honest, self-identifying agent: never pose as a browser or another tool to get past a block.
+# events.sap.com answers 403 to scripts (only real browsers/curl get through): use SAP's India finder feed
+# (sap.com/bin/sapdx/solrsearch) or the browser for it instead.
+UA = {"User-Agent": "namma-tech-events-hunter/1.1 (+https://saqlainap.github.io/namma-tech-events/)"}
 TODAY = date.today()
 
 # --- 1. URL fingerprints ---------------------------------------------------
@@ -30,7 +35,7 @@ REGION = r"(apj|apac|asean|india|in-?en|south-?asia)"
 # path segments companies use for event pages
 EVENT_PATH = (r"/(events?|event-detail|webinars?|community|user-?groups?|meetups?|roadshows?|summits?|"
               r"world-?tour|tour|huddles?|h4r-events|workshops?|bootcamps?|forums?|connect|live|days?|"
-              r"roundtables?|dinners?|hackathons?|labs?|immersion-?days?|on-?tour|road-?to)[/-]")
+              r"roundtables?|dinners?|hackathons?|labs?|immersion-?days?|on-?tour|road-?to|unpacked|[a-z]*fest)[/_-]")
 # 202611, 2026-11, 2026/11, nov-2026, dec26, 26nov ...
 MONTHS = "jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec"
 SLUG_DATE = rf"(20\d\d[-_/]?(0[1-9]|1[0-2])|({MONTHS})[-_]?(20)?\d\d|\d\d?[-_]?({MONTHS}))"
@@ -130,9 +135,15 @@ def _title(raw):
 
 
 def fetch(u, limit=3_000_000):
+    return fetch_full(u, limit)[0]
+
+
+def fetch_full(u, limit=3_000_000):
+    """(text, final URL after redirects)."""
     try:
         with urlopen(Request(u, headers=UA), timeout=20) as r:
             b = r.read(limit)
+            final = r.geturl()
     except Exception as e:
         # a corporate proxy (e.g. Zscaler) re-signs HTTPS; Python then fails every fetch, which looks like a block
         if "CERTIFICATE_VERIFY_FAILED" in str(e):
@@ -141,7 +152,21 @@ def fetch(u, limit=3_000_000):
         raise
     if u.endswith(".gz") or b[:2] == b"\x1f\x8b":
         b = gzip.decompress(b)
-    return b.decode("utf-8", "replace")
+    return b.decode("utf-8", "replace"), final
+
+
+# A missing page often answers 200: it redirects to a "page no longer found" page or the site's home page
+# (discover.splunk.com does this). Judge by where we landed and what the title says, never by the status alone.
+RX_NOTFOUND = re.compile(r"not found|no longer (found|available)|page (doesn.t|does not) exist|\b404\b|page unavailable|oops", re.I)
+
+
+def soft_404(raw, asked, final):
+    a, f = urlsplit(asked), urlsplit(final)
+    if f.path.rstrip("/").lower() != a.path.rstrip("/").lower() and (f.path in ("", "/") or RX_NOTFOUND.search(f.path)):
+        return True
+    # cloud.google.com answers 200 and puts "404. Page Not Found" in a later <title>: check every title and the h1
+    heads = re.findall(r"(?is)<title[^>]*>(.*?)</title>", raw) + re.findall(r"(?is)<h1[^>]*>(.*?)</h1>", raw)[:1]
+    return any(RX_NOTFOUND.search(html.unescape(re.sub(r"<[^>]+>", " ", h))) for h in heads)
 
 
 # --- 2. Sitemaps -------------------------------------------------------------
@@ -241,8 +266,9 @@ def cmd_siblings(urls):
             print(f"no city token in {u}"); continue
         orig = re.search(OTHER_CITIES, u, re.I).group(0)
         cities = ["bengaluru", "bangalore", "blr"]
-        # match the original's capitalisation once, instead of trying every case on case-blind servers
-        cities = [c.title() if orig[:1].isupper() else c for c in cities]
+        # match the original's capitalisation (London_ -> Bangalore_). Bengaluru and Bangalore are both always
+        # tried: Splunk's page is Bangalore_conf_unpacked.html while its title says Bengaluru.
+        cities = [c.title() if orig[:1].isupper() else c.upper() if orig.isupper() else c for c in cities]
         variants = [re.sub(OTHER_CITIES, c, u, count=1, flags=re.I) for c in cities]
         # tours often give each city its own month (mumbai-december, bengaluru-february): try every month too
         mon = re.search("|".join(MONTH_NAMES), u, re.I)
@@ -252,10 +278,66 @@ def cmd_siblings(urls):
         for v in dict.fromkeys(variants):
             if v == u: continue
             try:
-                s, h, dt, t = page_score(fetch(v), v)
-                print(f"  HIT score={s} date={dt} {v}")
+                raw, final = fetch_full(v)
+                if soft_404(raw, v, final):
+                    print(f"  --  soft404 ({_title(raw)!s:.40})  {v}"); continue
+                if len(re.sub(r"<[^>]+>", "", raw).strip()) < 300 and re.search(r"coming[ -_]?soon", raw, re.I):
+                    print(f"  SOON  placeholder page: a Bengaluru stop is planned but not announced  {v}"); continue
+                s, h, dt, t = page_score(raw, v)
+                print(f"  HIT score={s} date={dt} {t!s:.60}  {v}")
             except Exception as e:
                 print(f"  --  {getattr(e, 'code', e.__class__.__name__)}  {v}")
+
+
+def cmd_series():
+    """Probe the Bengaluru twin of every known city-series page (data/series.json)."""
+    import os
+    seeds = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "series.json")))
+    for sd in seeds["seeds"]:
+        print(f"\n## {sd['name']}  ({sd['url']})")
+        cmd_siblings([sd["url"]])
+
+
+# --- 4b. Text listings -------------------------------------------------------
+# Event agencies (StrategINK runs MongoDB/Google Cloud/IBM roundtables) and communities (GrowthX hosts
+# Lenskart's hiring hackathon) list events as plain text blocks: title, date, city. The vendor's own site
+# often has no page. Find every block that names Bengaluru next to a date, and print it with its link.
+def cmd_listing(urls):
+    for u in urls:
+        try:
+            raw = fetch(u)
+        except Exception as e:
+            print(f"\n## {u}: blocked ({getattr(e, 'code', e.__class__.__name__)})"); continue
+        body = re.sub(r"(?is)<(script|style|nav|header|footer)[^>]*>.*?</\1>", " ", raw)
+        # keep each block's first link so the hit can be opened
+        parts = re.split(r'(?i)(<a\s[^>]*href="[^"]+"[^>]*>)', body)
+        lines, link = [], None
+        for p in parts:
+            m = re.match(r'(?i)<a\s[^>]*href="([^"]+)"', p)
+            if m: link = html.unescape(m.group(1)); continue
+            for ln in html.unescape(re.sub(r"<[^>]+>", "\n", p)).splitlines():
+                if ln.strip(): lines.append((ln.strip(), link))
+        host = urlsplit(u).scheme + "://" + urlsplit(u).netloc
+        seen, n = set(), 0
+        print(f"\n## {u}")
+        for i, (ln, lk) in enumerate(lines):
+            # the city can be a line of its own ("Bengaluru"), or sit inside the title or venue line
+            # ("14th India DevOps Show 2027 - Bengaluru", "Radisson Blu, Bangalore") as on Quantic and ETCIO
+            if len(ln) > 200 or not RX_CITY.search(ln): continue
+            alone = bool(re.fullmatch(rf"(?i)[\w .&-]{{0,30}}?,? ?{CITY}(,? (karnataka|india))*", ln.strip(" ,.|·>")))
+            # walk out from the city line: the nearest date (same line, above, then just below) belongs to this block
+            near = [lines[i]] + lines[max(0, i - 4): i][::-1] + lines[i + 1: i + 4]
+            d = next((page_date(w) for w, _ in near if RX_DATE.search(w) and page_date(w)), None)
+            if not d or d < TODAY: continue
+            above = lines[max(0, i - 4): i][::-1]
+            cands = ([] if alone else [(ln, lk)]) + above
+            title, lk = next(((w, l) for w, l in cands if not RX_DATE.search(w) and len(w.strip("> ")) > 12), ("?", lk))
+            title = title.strip("> ")
+            if lk and lk.startswith("/"): lk = host + lk
+            if (title, d) in seen: continue
+            seen.add((title, d)); n += 1
+            print(f"  {d}  {title[:70]:70}  {lk or ''}")
+        if not n: print("  no upcoming Bengaluru blocks (if the page is drawn by JavaScript, use the browser)")
 
 
 # --- 5. Search dorks ---------------------------------------------------------
@@ -279,6 +361,13 @@ def dorks(companies):
         f'"APJ" OR "APAC" roadshow {y} (Bengaluru OR Bangalore OR Mumbai OR Singapore) register',
         f'"India" "{y}" "world tour" OR "roadshow" OR "on tour" Bengaluru',
         f'"Bengaluru" "{nxt}" (summit OR "user conference") register',
+        # agencies run vendors' roundtables; communities run companies' hackathons (see HUNTING.md, Dec 2026 misses)
+        f'"in association with" (roundtable OR "executive dinner" OR summit) (Bengaluru OR Bangalore) "{mon} {y}"',
+        f'"brought to you by" OR "powered by" (roundtable OR summit) Bengaluru "{y}" register -site:luma.com',
+        f'("hiring hackathon" OR "hiring challenge" OR "build sprint") (Bengaluru OR Bangalore) "{y}" -site:unstop.com',
+        f'"presented by" "powered by" hackathon (Bengaluru OR Bangalore) {y}',
+        f'(".conf" OR "Unpacked" OR "Fest" OR "Live") (Bengaluru OR Bangalore) "{mon} {y}" register',
+        f'site:linkedin.com/posts (Bengaluru OR Bangalore) ("roundtable" OR "hackathon") "{mon}" {y}',
     ]
     per = []
     for c in companies:
@@ -297,5 +386,7 @@ if __name__ == "__main__":
     elif cmd == "page": cmd_page(args)
     elif cmd == "hub": cmd_hub(args)
     elif cmd == "siblings": cmd_siblings(args)
+    elif cmd == "series": cmd_series()
+    elif cmd == "listing": cmd_listing(args)
     elif cmd == "dorks": print("\n".join(dorks(args)))
     else: sys.exit(__doc__)

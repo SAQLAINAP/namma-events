@@ -1,0 +1,40 @@
+[
+  {
+    "title": "The AI-Ready GCC: From Business Ambition to Technology Readiness - Bengaluru",
+    "date": "2026-12-09",
+    "endDate": null,
+    "time": "6:30 PM - 9:00 PM",
+    "venue": "The Leela Palace, 23 HAL Old Airport Rd, Kodihalli, Bengaluru 560008",
+    "area": "HAL Old Airport Road",
+    "organizer": "ISMG (Information Security Media Group) with Microsoft, Ingram Micro and Intel",
+    "platform": "Official site",
+    "url": "https://ismg.events/custom-events/gcc-business-ambition-bengaluru/",
+    "domain": "Enterprise",
+    "tags": ["GCC", "AI adoption", "AI PCs", "Microsoft Copilot", "Windows 11", "Intel", "CXO", "invite-only"],
+    "price": null,
+    "perks": ["Networking cocktail reception"],
+    "audience": "GCC business and technology leaders (request to attend, invitation-based)",
+    "description": "Invitation-based evening for GCC leaders on moving from AI ambition to everyday adoption, with expert sessions, a live demo and a panel on secure AI-ready devices (Windows 11 Pro, Copilot, Intel Core Ultra AI PCs).",
+    "confidence": "high",
+    "seenOn": ["https://ismg.events/"]
+  },
+  {
+    "title": "Cyber Resilience in the AI Era: Board Confidence vs. Operational Reality",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "6:30 PM - 9:30 PM",
+    "venue": "Conrad Bengaluru, 25/3 Kensington Rd, Halasuru, Bengaluru 560008",
+    "area": "Halasuru",
+    "organizer": "ISMG (Information Security Media Group), underwritten by Cohesity",
+    "platform": "Official site",
+    "url": "https://ismg.events/custom-events/cyber-resilience-in-the-ai-era/",
+    "domain": "Security",
+    "tags": ["cyber resilience", "board", "incident response", "data security", "Cohesity", "CISO", "CXO"],
+    "price": null,
+    "perks": [],
+    "audience": "CEOs, CFOs, CISOs and CIOs",
+    "description": "ISMG executive discussion with Cohesity speakers (incl. Sanjay Poonen) on the gap between board-level assurances and operational security reality as AI expands attack surfaces, covering resilience metrics and AI-era incident recovery.",
+    "confidence": "high",
+    "seenOn": ["https://ismg.events/"]
+  }
+]

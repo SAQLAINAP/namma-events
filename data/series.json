@@ -1,0 +1,41 @@
+{
+ "about": "Other-city pages of event series that tour India/APAC. `hunt.py series` swaps in Bengaluru/Bangalore and probes each twin. Add a seed whenever a new city series shows up.",
+ "seeds": [
+  {
+   "name": "Splunk .conf Unpacked",
+   "url": "https://discover.splunk.com/Mumbai_conf_unpacked.html"
+  },
+  {
+   "name": "Splunk .conf Unpacked (EMEA naming)",
+   "url": "https://discover.splunk.com/London_conf_unpacked.html"
+  },
+  {
+   "name": "PegaFest",
+   "url": "https://www.pega.com/events/pegafest/mumbai"
+  },
+  {
+   "name": "StrategINK Agenticon",
+   "url": "https://www.strategink.com/agenticon/2nd-edition/delhi/"
+  },
+  {
+   "name": "StrategINK Hybrid AI Empowerment",
+   "url": "https://www.strategink.com/events/2026/conference/hybrid-ai-empowerment-mumbai"
+  },
+  {
+   "name": "StrategINK AI Next",
+   "url": "https://www.strategink.com/events/2026/conference/ai-next-2026-mumbai"
+  },
+  {
+   "name": "Altera Innovators Day",
+   "url": "https://go.altera.com/innovators-day-munich-registration"
+  },
+  {
+   "name": "ManageEngine Full-Stack Observability Day",
+   "url": "https://events.manageengine.com/fso-day-mumbai"
+  },
+  {
+   "name": "Zscaler Zenith Live Encore",
+   "url": "https://info.zscaler.com/zenith-live-encore-gurugram"
+  }
+ ]
+}

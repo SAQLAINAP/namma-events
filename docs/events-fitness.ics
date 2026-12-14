@@ -8,389 +8,8 @@ X-WR-TIMEZONE:Asia/Kolkata
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:aa1867cc26dfcccc-2026-12-05@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261205T013000Z
-DTEND:20261205T033000Z
-SUMMARY:Chennam Sports Adult Open Cash Prize Badminton Tournament - 4
-LOCATION:Chennam Sports\, Seegehalli\, Aavalahalli\, Bengaluru\, Seegehalli
-  / Avalahalli\, Bengaluru
-DESCRIPTION:Adult badminton tournament (round robin + knockout) with cash p
- rizes\, trophies and medals\; registration closes 4 Dec 2026.\nRegister: h
- ttps://www.playmatches.com/bengaluru/tournaments/chennam-sports-adult-open
- -cash-prize-badminton-tournament-4/5ef343bd-d5f6-4e35-bb3e-02b1f5df53a9
-URL:https://www.playmatches.com/bengaluru/tournaments/chennam-sports-adult-
- open-cash-prize-badminton-tournament-4/5ef343bd-d5f6-4e35-bb3e-02b1f5df53a
- 9
-END:VEVENT
-BEGIN:VEVENT
-UID:08c8663989809925-2026-12-05@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261205T043000Z
-DTEND:20261205T063000Z
-SUMMARY:Densparq Smashdown
-LOCATION:Densparq\, Kannuru\, North Bengaluru 560077\, Kannuru\, Bengaluru
-DESCRIPTION:Two-day league + knockout badminton tournament with cash prizes
-  and trophies\, limited to 16 entries per category.\nRegister: https://pla
- yo.co/experience-details/densparq-smashdown-bengaluru-5th-6th-december-202
- 6
-URL:https://playo.co/experience-details/densparq-smashdown-bengaluru-5th-6t
- h-december-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:2d01de5d01527b9f-2026-12-05@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261205T013000Z
-DTEND:20261205T033000Z
-SUMMARY:Founders Running Club :: Bangalore – Saturday Easy Run
-LOCATION:Location TBA (Meetup listing says 'Needs a location')\, Bengaluru\
- , Bengaluru
-DESCRIPTION:Weekly Saturday easy run (choose your pace or follow a pacer) f
- ollowed by coffee and networking\; the Meetup event page does not yet give
-  a venue.\nRegister: https://www.meetup.com/founders-running-club-bangalor
- e/events/316521619/
-URL:https://www.meetup.com/founders-running-club-bangalore/events/316521619
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:993a17b33f936c00-2026-12-05@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261205T010000Z
-DTEND:20261205T030000Z
-SUMMARY:HSR Run & Sports Club – Saturday Run
-LOCATION:HSR Layout (meeting point not stated)\, HSR Layout\, Bengaluru
-DESCRIPTION:Club's Endorfin page states 'We run on Saturday 6:30AM'\; meeti
- ng point not listed (12 Dec skipped as the club is listed at the Lions Vis
- ion Run that day).\nRegister: https://www.endorfin.run/clubs/hsrrunsportsc
- lub
-URL:https://www.endorfin.run/clubs/hsrrunsportsclub
-END:VEVENT
-BEGIN:VEVENT
-UID:0c16dfa3b5baafe9-2026-12-05@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261205T000000Z
-DTEND:20261205T020000Z
-SUMMARY:Road To Trail Club – Saturday Coached Run
-LOCATION:Cubbon Park\, Cubbon Park\, Bengaluru
-DESCRIPTION:Coached group sessions run at Cubbon Park at 5:30 AM on Tuesday
- s\, Thursdays and Saturdays per the club page (Saturdays listed here).\nRe
- gister: https://mytribe.in/roadtotrailclub
-URL:https://mytribe.in/roadtotrailclub
-END:VEVENT
-BEGIN:VEVENT
-UID:9c8e3c22eccea0bd-2026-12-05@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261205T033000Z
-DTEND:20261205T053000Z
-SUMMARY:ShuttleAxis Badminton Showdown Season 1
-LOCATION:Bluewings Arena\, Haralur Main Rd\, Haralur\, Bengaluru 560102\, H
- aralur\, Bengaluru
-DESCRIPTION:One-day badminton tournament with men's singles\, women's\, mix
- ed and men's doubles categories and a ₹50\,000+ prize pool of cash and v
- ouchers.\nRegister: https://www.playmatches.com/bengaluru/tournaments/shut
- tleaxis-badminton-showdown-season-1/703e0d7c-4467-4616-b539-1a9a79f7beff
-URL:https://www.playmatches.com/bengaluru/tournaments/shuttleaxis-badminton
- -showdown-season-1/703e0d7c-4467-4616-b539-1a9a79f7beff
-END:VEVENT
-BEGIN:VEVENT
-UID:f4fe25f47f7db10e-2026-12-05@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261205T130000Z
-DTEND:20261205T150000Z
-SUMMARY:Sumadhura Bharat Midnight Marathon @ Bengaluru 2026 (19th edition)
-LOCATION:KTPO\, Whitefield\, Whitefield\, Bengaluru
-DESCRIPTION:Night race with marathon\, 31.6K\, half\, 10K and 5K starting f
- rom KTPO Whitefield on the evening of 5 Dec\; the official page says only 
- the 5K Fun Run is still open for registration (closes 1 Dec).\nRegister: h
- ttps://bharatmidnightmarathon.run/bengaluru/
-URL:https://bharatmidnightmarathon.run/bengaluru/
-END:VEVENT
-BEGIN:VEVENT
-UID:89d7a7239dfd9922-2026-12-05@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261205T040000Z
-DTEND:20261205T060000Z
-SUMMARY:United Badminton League (UBL) 2026
-LOCATION:The Sports School\, 92\, Kanakapura Main Rd\, Vadarahalli\, Bengal
- uru 562112\, Kanakapura Road\, Bengaluru
-DESCRIPTION:Knockout badminton event with men's\, women's and mixed doubles
-  for 35+/40+/50+ age groups and ₹5\,000/₹3\,000 cash awards for adult 
- winners/runners-up.\nRegister: https://www.playmatches.com/bengaluru/tourn
- aments/united-badminton-league-ubl/10446f31-e346-4977-869c-04b7fa103eaa
-URL:https://www.playmatches.com/bengaluru/tournaments/united-badminton-leag
- ue-ubl/10446f31-e346-4977-869c-04b7fa103eaa
-END:VEVENT
-BEGIN:VEVENT
-UID:11621b197482476b-2026-12-06@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261206T000000Z
-DTEND:20261206T020000Z
-SUMMARY:APR Run Bangalore 2026
-LOCATION:Phase 3 Villa Gate\, Adarsh Palm Retreat\, Devarabisanahalli\, Bel
- landur / Outer Ring Road\, Bengaluru
-DESCRIPTION:Annual fundraiser run for APR Charitable Trust with 10K and 5K 
- timed runs plus 3K fun\, saree\, pet and senior-citizen categories.\nRegis
- ter: https://www.aprcharitabletrust.org/apr-run-2026/
-URL:https://www.aprcharitabletrust.org/apr-run-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:6bd6f6f4a5093742-2026-12-06@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261206T003000Z
-DTEND:20261206T023000Z
-SUMMARY:BeAthlit Lake Run – December Edition 2026
-LOCATION:Choice of Jakkur Lake\, Sarakki Lake\, Sankey Tank or Agara Lake\,
-  Multiple lakes (Jakkur\, JP Nagar\, Malleshwaram\, HSR/Agara)\, Bengaluru
-DESCRIPTION:Non-timed 1.6K/3K/5K/10K walk-run at one of four Bengaluru lake
- s (6–9:30 AM)\, with medals given on showing a Strava activity\; no bibs
-  or on-route hydration\; registration closes 5 Dec.\nRegister: https://bea
- thlit.bibevents.com/beathlitlakerun-dec2026
-URL:https://beathlit.bibevents.com/beathlitlakerun-dec2026
-END:VEVENT
-BEGIN:VEVENT
-UID:286c62f2f6f3e136-2026-12-06@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261206T040000Z
-DTEND:20261206T060000Z
-SUMMARY:Birdie Bashers Badminton Tournament
-LOCATION:Ashoka Sports Arena\, Papareddipalya\, Nagarbhavi\, Bengaluru\, Na
- garbhavi\, Bengaluru
-DESCRIPTION:Badminton tournament with intermediate singles and several doub
- les categories\, offering cash prizes up to ₹6\,000 plus trophies.\nRegi
- ster: https://www.playmatches.com/bengaluru/tournaments/birdie-bashers-bad
- minton-tournament/82800e4c-5ee2-4c7c-9b09-d0161f808995
-URL:https://www.playmatches.com/bengaluru/tournaments/birdie-bashers-badmin
- ton-tournament/82800e4c-5ee2-4c7c-9b09-d0161f808995
-END:VEVENT
-BEGIN:VEVENT
-UID:ca59a73d9a394f32-2026-12-06@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261206T023000Z
-DTEND:20261206T043000Z
-SUMMARY:Cubbon Run – Free Sunday 5K
-LOCATION:Cubbon Park (exact start point not stated)\, Cubbon Park\, Bengalu
- ru
-DESCRIPTION:Free volunteer-run 5K held every Sunday at 8:00 AM in Cubbon Pa
- rk\, per the schedule on cubbon.run.\nRegister: https://cubbon.run/
-URL:https://cubbon.run/
-END:VEVENT
-BEGIN:VEVENT
-UID:72eeaed999807d4a-2026-12-06@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:DHASH Bengaluru Half Marathon 2026
-LOCATION:Manekshaw Parade Ground\, MG Road / Central Bengaluru\, Bengaluru
-DESCRIPTION:Second edition of the DHASH half marathon with timed 21.1K and 
- 10K plus a 5K run\, under a 'One Runner\, One Tree' theme.\nRegister: http
- s://raceiq.in/dbhm2026
-URL:https://raceiq.in/dbhm2026
-END:VEVENT
-BEGIN:VEVENT
-UID:a077ed07dcffca3f-2026-12-06@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261206T023000Z
-DTEND:20261206T043000Z
-SUMMARY:Densparq Sixer Sunday
-LOCATION:Densparq\, Kannuru\, North Bengaluru 560077\, Kannuru\, Bengaluru
-DESCRIPTION:Box cricket tournament with 6-over matches in a league + knocko
- ut format and a ₹30\,000 total cash prize.\nRegister: https://playo.co/e
- xperience-details/densparq-sixer-sunday-bengaluru-2026-12-06
-URL:https://playo.co/experience-details/densparq-sixer-sunday-bengaluru-202
- 6-12-06
-END:VEVENT
-BEGIN:VEVENT
-UID:0eceed69f9f932f5-2026-12-06@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261206T033000Z
-DTEND:20261206T053000Z
-SUMMARY:Krida Station Open Intermediate Doubles Tournament
-LOCATION:RAMS Sports Arena\, 2nd Cross Marathahalli\, Munnekolala\, Bengalu
- ru 560037\, Marathahalli / Munnekolala\, Bengaluru
-DESCRIPTION:Men's and women's intermediate doubles badminton tournament in 
- round-robin + knockout format with trophies for winners and runners-up.\nR
- egister: https://www.playmatches.com/bengaluru/tournaments/krida-station-p
- resents-open-intermediate-doubles-tournament/a110ffcd-4edc-4f41-82a7-1b6df
- 8f65444
-URL:https://www.playmatches.com/bengaluru/tournaments/krida-station-present
- s-open-intermediate-doubles-tournament/a110ffcd-4edc-4f41-82a7-1b6df8f6544
- 4
-END:VEVENT
-BEGIN:VEVENT
-UID:011af76ee327d7e2-2026-12-06@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261206T043000Z
-DTEND:20261206T063000Z
-SUMMARY:LOOP Doubles Open
-LOCATION:Ananth Kumar Badminton Academy\, 95th Cross Rd\, 1st Stage\, Kumar
- aswamy Layout\, Bengaluru\, Kumaraswamy Layout\, Bengaluru
-DESCRIPTION:Badminton doubles tournament (men's\, gender-neutral and mixed)
-  with a ₹40\,000 prize pool and food/refreshments for players.\nRegister
- : https://www.playmatches.com/bengaluru/tournaments/loop-doubles-open/1145
- 28fe-6d07-4dcd-b185-f3b6377b557d
-URL:https://www.playmatches.com/bengaluru/tournaments/loop-doubles-open/114
- 528fe-6d07-4dcd-b185-f3b6377b557d
-END:VEVENT
-BEGIN:VEVENT
-UID:f44205733fd7962e-2026-12-06@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261206T013000Z
-DTEND:20261206T033000Z
-SUMMARY:Run For Change (Dazflo)
-LOCATION:Sree Kanteerava Outdoor Stadium\, next to main gate (Konark Kantee
- rava)\, Kasturba Rd\, Cubbon Park / Kasturba Road\, Bengaluru
-DESCRIPTION:Relaxed\, non-competitive ~5 km group run through Cubbon Park f
- or all levels\; the listed meeting point is beside the Kanteerava stadium 
- main gate.\nRegister: https://www.meetup.com/dazflo/events/317371528/
-URL:https://www.meetup.com/dazflo/events/317371528/
-END:VEVENT
-BEGIN:VEVENT
-UID:8f6b85f59cb39fda-2026-12-12@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261212T043000Z
-DTEND:20261212T063000Z
-SUMMARY:Aurora Shuttle Fest 4.0
-LOCATION:Golden Fins Sports Club\, Bengaluru\, Bengaluru\, Bengaluru
-DESCRIPTION:Skill-based badminton doubles tournament (amateur\, intermediat
- e\, advanced\, jumbled 70+) with cash prizes and trophies.\nRegister: http
- s://playo.co/experience-details/aurora-shuttle-fest-40-bengaluru-2026-12-1
- 2
-URL:https://playo.co/experience-details/aurora-shuttle-fest-40-bengaluru-20
- 26-12-12
-END:VEVENT
-BEGIN:VEVENT
-UID:7f2b247d5c6d35f7-2026-12-12@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261211T233000Z
-DTEND:20261212T013000Z
-SUMMARY:Bengaluru Greenathon 2026 – Run Green\, Breathe Clean
-LOCATION:Lourdes High School\, Cambridge Road\, Ulsoor\, Ulsoor\, Bengaluru
-DESCRIPTION:Environment-themed run around Ulsoor Lake with a 10K timed run 
- plus 7K and 3K runs.\nRegister: https://in.bookmyshow.com/sports/bengaluru
- -greenathon/
-URL:https://in.bookmyshow.com/sports/bengaluru-greenathon/
-END:VEVENT
-BEGIN:VEVENT
-UID:964648397d535f06-2026-12-12@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T033000Z
-SUMMARY:BigFoot Backyard Ultra Series – Bengaluru Chapter (The Green Dead
- line)
-LOCATION:AgniTeja Farm Stay\, 232 Kanakapura Rd\, Managanahalli\, Bengaluru
-  562112\, Kanakapura Road\, Bengaluru
-DESCRIPTION:Backyard-format ultra with a 6.706 km loop every hour from 7:00
-  AM (reporting 5:30 AM)\, offering Backyard 4\, Backyard 8 and uncapped ca
- tegories\; the page said registration was closing on 30 Nov 2026.\nRegiste
- r: https://bigfootadventuresindia.com/chapters/bengaluru/
-URL:https://bigfootadventuresindia.com/chapters/bengaluru/
-END:VEVENT
-BEGIN:VEVENT
-UID:e862c94512b12741-2026-12-12@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261212T013000Z
-DTEND:20261212T033000Z
-SUMMARY:Founders Running Club :: Bangalore – Saturday Easy Run
-LOCATION:Location TBA (Meetup listing says 'Needs a location')\, Bengaluru\
- , Bengaluru
-DESCRIPTION:Weekly Saturday easy run (choose your pace or follow a pacer) f
- ollowed by coffee and networking\; the Meetup event page does not yet give
-  a venue.\nRegister: https://www.meetup.com/founders-running-club-bangalor
- e/events/316521620/
-URL:https://www.meetup.com/founders-running-club-bangalore/events/316521620
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:15e3d4cabf704690-2026-12-12@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261212T023000Z
-DTEND:20261212T043000Z
-SUMMARY:Golden Masters Badminton Tournament 2026
-LOCATION:Spark7 Sports Arena\, Bagalur Main Road\, Kattigenahalli\, Bengalu
- ru\, Kattigenahalli / Yelahanka\, Bengaluru
-DESCRIPTION:Masters badminton tournament with singles\, doubles and mixed d
- oubles in age groups from 35+ upward.\nRegister: https://www.playmatches.c
- om/bengaluru/tournaments/golden-masters-badminton-tournament/97d31f0b-b9db
- -4f65-83a7-436ed79a7217
-URL:https://www.playmatches.com/bengaluru/tournaments/golden-masters-badmin
- ton-tournament/97d31f0b-b9db-4f65-83a7-436ed79a7217
-END:VEVENT
-BEGIN:VEVENT
-UID:5683422d34d41114-2026-12-12@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261212T023000Z
-DTEND:20261212T043000Z
-SUMMARY:Kempapura Indoor Stadium Badminton Championship 2026
-LOCATION:Kempapura Indoor Stadium\, Coffee Board Layout\, Hebbal Kempapura\
- , Bengaluru\, Hebbal / Kempapura\, Bengaluru
-DESCRIPTION:Knockout badminton championship with open men's/women's and jun
- ior categories\; cash prizes apply only if an event has more than 16 playe
- rs\; registration closes 10 Dec 2026.\nRegister: https://www.playmatches.c
- om/bengaluru/tournaments/kempapura-indoor-stadium-badminton-championship-2
- 026/b647bb2f-ecb8-4ffa-990d-7fc722913647
-URL:https://www.playmatches.com/bengaluru/tournaments/kempapura-indoor-stad
- ium-badminton-championship-2026/b647bb2f-ecb8-4ffa-990d-7fc722913647
-END:VEVENT
-BEGIN:VEVENT
-UID:e07a07fa51771c4f-2026-12-12@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261212T040000Z
-DTEND:20261212T060000Z
-SUMMARY:Krida Station Mixed Corporate Table Tennis Tournament 2026
-LOCATION:PaanchaJanya Table Tennis Academy (PYTTA)\, Ranka Colony Rd\, BTM 
- Layout 2nd Stage\, Bengaluru 560076\, BTM Layout\, Bengaluru
-DESCRIPTION:Two-day corporate table tennis event with team events on 12 Dec
-  and singles/doubles on 13 Dec\, with prize money up to ₹10\,000.\nRegis
- ter: https://www.playmatches.com/bengaluru/tournaments/krida-station-in-as
- sociation-with-paanchajanya-table-tennis-academy-pytta-presents-mixed-corp
- orate-table-tennis-tournament/a1b49a5e-214b-4260-8dd0-80cdf43dbc0a
-URL:https://www.playmatches.com/bengaluru/tournaments/krida-station-in-asso
- ciation-with-paanchajanya-table-tennis-academy-pytta-presents-mixed-corpor
- ate-table-tennis-tournament/a1b49a5e-214b-4260-8dd0-80cdf43dbc0a
-END:VEVENT
-BEGIN:VEVENT
-UID:f559a82e090a8095-2026-12-12@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261212T000000Z
-DTEND:20261212T020000Z
-SUMMARY:Lions International Vision Run 2026
-LOCATION:Atal Bihari Vajpayee Stadium\, HSR Layout\, HSR Layout\, Bengaluru
-DESCRIPTION:Saturday-morning run under Lions' Sight First initiative with 1
- 0K and 5K timed runs\, a 3K fun run and a free eye-screening camp.\nRegist
- er: https://in.bookmyshow.com/sports/lions-international-vision-run-2026/E
- T00524878
-URL:https://in.bookmyshow.com/sports/lions-international-vision-run-2026/ET
- 00524878
-END:VEVENT
-BEGIN:VEVENT
-UID:2ca342840814fd29-2026-12-12@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261212T003000Z
-DTEND:20261212T023000Z
-SUMMARY:Maruti Suzuki Swift Devils Circuit – Bengaluru
-LOCATION:Bengaluru (exact venue not published on official site\; Allevents 
- pins Devanahalli\, RunnersDuniya lists Century Whitefield)\, Bengaluru\, B
- engaluru
-DESCRIPTION:Two-day Bengaluru edition of Devils Circuit (5 km course with 1
- 5 military-style obstacles)\, listed as Sold Out on the official 2026-27 r
- ace calendar.\nRegister: https://devilscircuit.com/city/Bengaluru/
-URL:https://devilscircuit.com/city/Bengaluru/
-END:VEVENT
-BEGIN:VEVENT
-UID:0c16dfa3b5baafe9-2026-12-12@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261212T000000Z
-DTEND:20261212T020000Z
-SUMMARY:Road To Trail Club – Saturday Coached Run
-LOCATION:Cubbon Park\, Cubbon Park\, Bengaluru
-DESCRIPTION:Coached group sessions run at Cubbon Park at 5:30 AM on Tuesday
- s\, Thursdays and Saturdays per the club page (Saturdays listed here).\nRe
- gister: https://mytribe.in/roadtotrailclub
-URL:https://mytribe.in/roadtotrailclub
-END:VEVENT
-BEGIN:VEVENT
 UID:724412bcf76480b2-2026-12-12@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261212T043000Z
 DTEND:20261212T063000Z
 SUMMARY:The Fifty Championship - Bengaluru's Ultimate Turf Battle
@@ -405,87 +24,34 @@ URL:https://playo.co/experience-details/the-fifty-championship-bengalurus-u
  ltimate-turf-battle-bengaluru-12th-december-2026-6th-february-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:ebcfd7315e0a23e3-2026-12-13@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261213T033000Z
-DTEND:20261213T053000Z
-SUMMARY:Aspirepro Foundation Open Doubles Badminton Tournament 2026
-LOCATION:AspirePro Badminton Center\, Begur-Hulimavu Road\, Hulimavu\, Beng
- aluru\, Hulimavu\, Bengaluru
-DESCRIPTION:Open doubles badminton tournament with cash prizes (full prize 
- needs 8+ entries per event)\; entries close 12 Dec 2026\, 5 PM.\nRegister:
-  https://www.playmatches.com/bengaluru/tournaments/aspirepro-foundation-op
- en-doubles-badminton-tournament-2026/5525ddf6-7af3-4348-93d7-cc4b1f99de3e
-URL:https://www.playmatches.com/bengaluru/tournaments/aspirepro-foundation-
- open-doubles-badminton-tournament-2026/5525ddf6-7af3-4348-93d7-cc4b1f99de3
- e
+UID:8b0856eaa5bebfb3-2026-12-19@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T004500Z
+DTEND:20261219T024500Z
+SUMMARY:Banashankari Cycling Club – Morning Ride to Lalbagh
+LOCATION:KTM Showroom\, Hosakerehalli\, Hosakerehalli\, Bengaluru
+DESCRIPTION:Morning group ride from Hosakerehalli to Lalbagh (6:15–8:30 A
+ M)\, part of a Meetup series repeating every Saturday and Sunday until 26 
+ Dec 2026. This date comes from the series listing\; the linked page is the
+  12 Dec instance.\nRegister: https://www.meetup.com/banashankari-cycling/e
+ vents/317805892/
+URL:https://www.meetup.com/banashankari-cycling/events/317805892/
 END:VEVENT
 BEGIN:VEVENT
-UID:ca59a73d9a394f32-2026-12-13@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261213T023000Z
-DTEND:20261213T043000Z
-SUMMARY:Cubbon Run – Free Sunday 5K
-LOCATION:Cubbon Park (exact start point not stated)\, Cubbon Park\, Bengalu
- ru
-DESCRIPTION:Free volunteer-run 5K held every Sunday at 8:00 AM in Cubbon Pa
- rk\, per the schedule on cubbon.run.\nRegister: https://cubbon.run/
-URL:https://cubbon.run/
-END:VEVENT
-BEGIN:VEVENT
-UID:4842e216a72186ab-2026-12-13@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:Oduva Bengaluru Run Fest 2026
-LOCATION:Decathlon Whitefield\, Whitefield\, Bengaluru
-DESCRIPTION:Community run festival with a 3K Community Run\, 5K City Challe
- nge and 10K Bengaluru Run starting from Decathlon Whitefield.\nRegister: h
- ttps://letsrun.co.in/
-URL:https://letsrun.co.in/
-END:VEVENT
-BEGIN:VEVENT
-UID:e7d947aeb598f872-2026-12-13@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261213T003000Z
-DTEND:20261213T023000Z
-SUMMARY:One Earth One Heart 5K Bengaluru 2026
-LOCATION:Kempegowda Playground\, RR Nagar\, Rajarajeshwari Nagar\, Bengalur
- u
-DESCRIPTION:Single-distance 5K community run in RR Nagar with a discounted 
- student category.\nRegister: https://www.indiarunning.com/events/one_earth
- _one_heart_5k_bengaluru_8890
-URL:https://www.indiarunning.com/events/one_earth_one_heart_5k_bengaluru_88
- 90
-END:VEVENT
-BEGIN:VEVENT
-UID:f44205733fd7962e-2026-12-13@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART:20261213T013000Z
-DTEND:20261213T033000Z
-SUMMARY:Run For Change (Dazflo)
-LOCATION:Sree Kanteerava Outdoor Stadium\, next to main gate (Konark Kantee
- rava)\, Kasturba Rd\, Cubbon Park / Kasturba Road\, Bengaluru
-DESCRIPTION:Weekly Sunday instance of the Run For Change series\, which the
-  Meetup page says repeats weekly until 30 December 2026.\nRegister: https:
- //www.meetup.com/dazflo/events/317371528/
-URL:https://www.meetup.com/dazflo/events/317371528/
-END:VEVENT
-BEGIN:VEVENT
-UID:c6fcf03b2ce766d9-2026-12-13@nammatechevents
-DTSTAMP:20261202T000000Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:The Sarjapura Run 2026
-LOCATION:Sarjapura\, Bengaluru 562125\, Sarjapura\, Bengaluru
-DESCRIPTION:Community road race in Sarjapura with 10K and 5K timed runs\, a
-  3K kids' timed run and a 3K Majja fun run.\nRegister: https://www.novarac
- e.in/events/the-sarjapura-run-2026/
-URL:https://www.novarace.in/events/the-sarjapura-run-2026/
+UID:f1e0e987d494cf21-2026-12-19@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T010000Z
+DTEND:20261219T030000Z
+SUMMARY:Cult Bellandur & Sarjapur Run Club – Saturday Run
+LOCATION:Saul Kere East Entrance\, Bellandur\, Bellandur\, Bengaluru
+DESCRIPTION:Cult Bellandur & Sarjapur Run Club's free Saturday group run fr
+ om the Saul Kere east entrance in Bellandur.\nRegister: https://bengalurur
+ unners.in/clubs/cult-bellandur-sarjapur-run-club
+URL:https://bengalururunners.in/clubs/cult-bellandur-sarjapur-run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:3bdea729fc1a541a-2026-12-19@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261219T013000Z
 DTEND:20261219T033000Z
 SUMMARY:Founders Running Club :: Bangalore – Saturday Easy Run
@@ -500,7 +66,7 @@ URL:https://www.meetup.com/founders-running-club-bangalore/events/317353084
 END:VEVENT
 BEGIN:VEVENT
 UID:993a17b33f936c00-2026-12-19@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261219T010000Z
 DTEND:20261219T030000Z
 SUMMARY:HSR Run & Sports Club – Saturday Run
@@ -512,8 +78,45 @@ DESCRIPTION:Club's Endorfin page states 'We run on Saturday 6:30AM'\; meeti
 URL:https://www.endorfin.run/clubs/hsrrunsportsclub
 END:VEVENT
 BEGIN:VEVENT
+UID:1b2905b90795cf4a-2026-12-19@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T103000Z
+DTEND:20261219T123000Z
+SUMMARY:Hyrox Simulation at The Fit Ground
+LOCATION:The Fit Ground\, 4th floor\, 147/I\, 8th Main Rd\, 3rd Block\, Kor
+ amangala\, Bengaluru 560034\, Koramangala\, Bengaluru
+DESCRIPTION:HYROX technique masterclass (SkiErg\, sleds\, burpee broad jump
+ s\, rowing\, carries\, lunges\, wall balls) followed by a 60-minute race s
+ imulation and cool-down.\nRegister: https://www.district.in/events/hyrox-s
+ imulation-aug9-2025-buy-tickets
+URL:https://www.district.in/events/hyrox-simulation-aug9-2025-buy-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:f792d762fcfe7a5f-2026-12-19@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T033000Z
+SUMMARY:Jakkur Lake Runners – Saturday Run
+LOCATION:Jakkur Lake\, Jakkur\, Bengaluru
+DESCRIPTION:Jakkur Lake Runners' free weekend group run at Jakkur Lake for 
+ beginners and experienced runners alike.\nRegister: https://bengalururunne
+ rs.in/clubs/jakkur-lake-runners
+URL:https://bengalururunners.in/clubs/jakkur-lake-runners
+END:VEVENT
+BEGIN:VEVENT
+UID:692b80c3ab9b5d1e-2026-12-19@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T003000Z
+DTEND:20261219T023000Z
+SUMMARY:Jayamahal Runners Club – Saturday Run
+LOCATION:Jayamahal Park\, Jayamahal\, Bengaluru
+DESCRIPTION:Jayamahal Runners Club's free weekend group run from Jayamahal 
+ Park.\nRegister: https://bengalururunners.in/clubs/jayamahal-runners-club
+URL:https://bengalururunners.in/clubs/jayamahal-runners-club
+END:VEVENT
+BEGIN:VEVENT
 UID:f391de41ab68beb5-2026-12-19@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Kannadotsava Marathon 2026
@@ -525,8 +128,42 @@ DESCRIPTION:Kannada-culture themed 5K run and 3K walkathon at Bangalore Uni
 URL:https://www.novarace.in/events/kannadotsava-marathon-2026/
 END:VEVENT
 BEGIN:VEVENT
+UID:043ee92e24fe4f23-2026-12-19@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T033000Z
+DTEND:20261219T053000Z
+SUMMARY:Krida Station – Open Intermediate Doubles Tournament
+LOCATION:RAMS Sports Arena\, VS Residency\, Muneshwara Layout\, Munnekolala
+ \, Marathahalli / Munnekolala\, Bengaluru
+DESCRIPTION:Four-hour men's and women's intermediate doubles badminton tour
+ nament (round robin then knockout\, single 21-point games) with trophies f
+ or winners and runners-up.\nRegister: https://www.playmatches.com/bengalur
+ u/tournaments/krida-station-presents-open-intermediate-doubles-tournament/
+ a110ffcd-4edc-4f41-82a7-1b6df8f65444
+URL:https://www.playmatches.com/bengaluru/tournaments/krida-station-present
+ s-open-intermediate-doubles-tournament/a110ffcd-4edc-4f41-82a7-1b6df8f6544
+ 4
+END:VEVENT
+BEGIN:VEVENT
+UID:08d3213346a01715-2026-12-19@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T023000Z
+DTEND:20261219T043000Z
+SUMMARY:Racket Rush T. Dasarahalli Badminton Premier League – Season 4
+LOCATION:Zeal Badminton & Sports Elite (ZEAL BASE)\, Navy Layout\, Chikkaba
+ navara\, Bengaluru\, Chikkabanavara / T. Dasarahalli\, Bengaluru
+DESCRIPTION:Two-day badminton premier league (Season 4) run by Racket Rush 
+ Badminton Academy\, with open and age-group player categories for men and 
+ women.\nRegister: https://www.playmatches.com/bengaluru/tournaments/racket
+ -rush-badminton-academy-presents-t-dasarahalli-badminton-premier-league-se
+ ason-4-2026/00a070de-32d7-4615-9199-bc4b618ce469
+URL:https://www.playmatches.com/bengaluru/tournaments/racket-rush-badminton
+ -academy-presents-t-dasarahalli-badminton-premier-league-season-4-2026/00a
+ 070de-32d7-4615-9199-bc4b618ce469
+END:VEVENT
+BEGIN:VEVENT
 UID:0c16dfa3b5baafe9-2026-12-19@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261219T000000Z
 DTEND:20261219T020000Z
 SUMMARY:Road To Trail Club – Saturday Coached Run
@@ -537,8 +174,20 @@ DESCRIPTION:Coached group sessions run at Cubbon Park at 5:30 AM on Tuesday
 URL:https://mytribe.in/roadtotrailclub
 END:VEVENT
 BEGIN:VEVENT
+UID:210cfbf38983bd10-2026-12-19@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261219T000000Z
+DTEND:20261219T020000Z
+SUMMARY:Runners Bengaluru – Saturday Run
+LOCATION:R.M.V Club\, Dollars Colony\, Dollars Colony / RMV\, Bengaluru
+DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
+ lub in Dollars Colony.\nRegister: https://bengalururunners.in/clubs/runner
+ s-bengaluru
+URL:https://bengalururunners.in/clubs/runners-bengaluru
+END:VEVENT
+BEGIN:VEVENT
 UID:6c63e2a139809574-2026-12-19@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261221
 SUMMARY:The Impact Cup - Box Cricket Tournament
@@ -550,8 +199,22 @@ DESCRIPTION:24-team box cricket tournament (6 overs\, league + knockout) wi
 URL:https://allevents.in/bangalore/the-impact-cup/200030816545845
 END:VEVENT
 BEGIN:VEVENT
+UID:8b0856eaa5bebfb3-2026-12-20@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261220T004500Z
+DTEND:20261220T024500Z
+SUMMARY:Banashankari Cycling Club – Morning Ride to Lalbagh
+LOCATION:KTM Showroom\, Hosakerehalli\, Hosakerehalli\, Bengaluru
+DESCRIPTION:Morning group ride from Hosakerehalli to Lalbagh (6:15–8:30 A
+ M)\, part of a Meetup series repeating every Saturday and Sunday until 26 
+ Dec 2026. This date comes from the series listing\; the linked page is the
+  12 Dec instance.\nRegister: https://www.meetup.com/banashankari-cycling/e
+ vents/317805892/
+URL:https://www.meetup.com/banashankari-cycling/events/317805892/
+END:VEVENT
+BEGIN:VEVENT
 UID:6919862b50a5c881-2026-12-20@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261220T033000Z
 DTEND:20261220T053000Z
 SUMMARY:Battle Of Shuttles - Badminton Tournament
@@ -565,8 +228,48 @@ URL:https://www.playmatches.com/bengaluru/tournaments/battle-of-shuttles-ba
  dminton-tournament/ea81649f-f728-4b2a-a634-c0611fa71a06
 END:VEVENT
 BEGIN:VEVENT
+UID:1861a504b5655cc7-2026-12-20@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261220T020000Z
+DTEND:20261220T040000Z
+SUMMARY:Bengaluru Frontrunners – Sunday Run
+LOCATION:Cubbon Park\, Cubbon Park\, Bengaluru
+DESCRIPTION:Bengaluru Frontrunners' weekly Sunday group run in Cubbon Park\
+ , according to Event Flo's run-club listing.\nRegister: https://www.instag
+ ram.com/bengalurufrontrunners/
+URL:https://www.instagram.com/bengalurufrontrunners/
+END:VEVENT
+BEGIN:VEVENT
+UID:44db91395bc643f3-2026-12-20@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261220T083000Z
+DTEND:20261220T103000Z
+SUMMARY:Core X Santa Run for Kids
+LOCATION:Decathlon Bannerghatta\, Bannerghatta Road\, Bengaluru
+DESCRIPTION:Festive kids' 6-station mini obstacle circuit (ladder jump\, po
+ wer push\, target throw\, hurdle hops\, sack run\, balloon burst with pare
+ nts) at Decathlon Bannerghatta.\nRegister: https://playo.co/experience-det
+ ails/core-x-presents-santa-run-for-kids-bengaluru-2026-12-20
+URL:https://playo.co/experience-details/core-x-presents-santa-run-for-kids-
+ bengaluru-2026-12-20
+END:VEVENT
+BEGIN:VEVENT
+UID:592efc629dce5e79-2026-12-20@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T033000Z
+SUMMARY:Cubbon Park Run with PaceX
+LOCATION:Cubbon Park (Ambedkar Veedhi)\, finishing at PIXI\, Cubbon Park\, 
+ Bengaluru
+DESCRIPTION:Sunday community run through Cubbon Park with 2.5K\, 5K and 7.5
+ K options\, then a meet-and-mingle rave at PIXI with the PaceX community.\
+ nRegister: https://www.indiarunning.com/events/cubbonparkrunwithpacex-3384
+ 7
+URL:https://www.indiarunning.com/events/cubbonparkrunwithpacex-33847
+END:VEVENT
+BEGIN:VEVENT
 UID:ca59a73d9a394f32-2026-12-20@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261220T023000Z
 DTEND:20261220T043000Z
 SUMMARY:Cubbon Run – Free Sunday 5K
@@ -577,8 +280,43 @@ DESCRIPTION:Free volunteer-run 5K held every Sunday at 8:00 AM in Cubbon Pa
 URL:https://cubbon.run/
 END:VEVENT
 BEGIN:VEVENT
+UID:8f182f0bfdbbf86f-2026-12-20@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:JP Nagar Run Club – Sunday Run
+LOCATION:JP Nagar (meeting point on jprc.in)\, JP Nagar\, Bengaluru
+DESCRIPTION:JP Nagar Run Club's free weekly Sunday 5K community run\, gathe
+ ring at Clarence Public School in JP Nagar.\nRegister: https://www.jprc.in
+ /
+URL:https://www.jprc.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd2e19923437ab3-2026-12-20@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T033000Z
+SUMMARY:Jakkur Lake Runners – Sunday Run
+LOCATION:Jakkur Lake\, Jakkur\, Bengaluru
+DESCRIPTION:Jakkur Lake Runners' free weekend group run at Jakkur Lake for 
+ beginners and experienced runners alike.\nRegister: https://bengalururunne
+ rs.in/clubs/jakkur-lake-runners
+URL:https://bengalururunners.in/clubs/jakkur-lake-runners
+END:VEVENT
+BEGIN:VEVENT
+UID:d4ac76a69d1afff2-2026-12-20@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261220T003000Z
+DTEND:20261220T023000Z
+SUMMARY:Jayamahal Runners Club – Sunday Run
+LOCATION:Jayamahal Park\, Jayamahal\, Bengaluru
+DESCRIPTION:Jayamahal Runners Club's free weekend group run from Jayamahal 
+ Park.\nRegister: https://bengalururunners.in/clubs/jayamahal-runners-club
+URL:https://bengalururunners.in/clubs/jayamahal-runners-club
+END:VEVENT
+BEGIN:VEVENT
 UID:470bf4b24dc0d2ea-2026-12-20@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261220T020000Z
 DTEND:20261220T040000Z
 SUMMARY:Maverick's Badminton Tournament
@@ -592,8 +330,21 @@ URL:https://www.playmatches.com/bengaluru/tournaments/maverick-s-badminton-
  tournament/a84fbfe1-4424-44c8-8b2b-69c1e1d4d341
 END:VEVENT
 BEGIN:VEVENT
-UID:f44205733fd7962e-2026-12-20@nammatechevents
-DTSTAMP:20261202T000000Z
+UID:48f8bc9eb2a61530-2026-12-20@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:Namma Bengaluru Runners Club – Sunday Run
+LOCATION:Atal Bihari Vajpayee Basketball & Stadium\, Arekere\, BTM 4th Stag
+ e (off Bannerghatta Road)\, Arekere / Bannerghatta Road\, Bengaluru
+DESCRIPTION:Namma Bengaluru Runners Club's free Sunday group run from the A
+ tal Bihari Vajpayee Stadium in Arekere.\nRegister: https://bengalururunner
+ s.in/clubs/namma-bengaluru-runners-club
+URL:https://bengalururunners.in/clubs/namma-bengaluru-runners-club
+END:VEVENT
+BEGIN:VEVENT
+UID:c4f8a440d455c7f7-2026-12-20@nammatechevents
+DTSTAMP:20261214T000000Z
 DTSTART:20261220T013000Z
 DTEND:20261220T033000Z
 SUMMARY:Run For Change (Dazflo)
@@ -601,12 +352,38 @@ LOCATION:Sree Kanteerava Outdoor Stadium\, next to main gate (Konark Kantee
  rava)\, Kasturba Rd\, Cubbon Park / Kasturba Road\, Bengaluru
 DESCRIPTION:Weekly Sunday instance of the Run For Change series\, which the
   Meetup page says repeats weekly until 30 December 2026.\nRegister: https:
- //www.meetup.com/dazflo/events/317371528/
-URL:https://www.meetup.com/dazflo/events/317371528/
+ //www.meetup.com/dazflo/events/317731156/
+URL:https://www.meetup.com/dazflo/events/317731156/
+END:VEVENT
+BEGIN:VEVENT
+UID:474904f65dabb3e3-2026-12-20@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261220T000000Z
+DTEND:20261220T020000Z
+SUMMARY:Runners Bengaluru – Sunday Run
+LOCATION:R.M.V Club\, Dollars Colony\, Dollars Colony / RMV\, Bengaluru
+DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
+ lub in Dollars Colony.\nRegister: https://bengalururunners.in/clubs/runner
+ s-bengaluru
+URL:https://bengalururunners.in/clubs/runners-bengaluru
+END:VEVENT
+BEGIN:VEVENT
+UID:a6ad05a98a71e681-2026-12-20@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261220T033000Z
+DTEND:20261220T053000Z
+SUMMARY:South Bangalore Football Tournament
+LOCATION:All Star Sports Fusion\, South Bengaluru\, Bengaluru
+DESCRIPTION:League-cum-knockout 5-a-side football tournament (9 AM–6 PM) 
+ with ₹15\,000 and ₹10\,000 cash prizes\, individual awards and a half-
+ time juggling and crossbar challenge.\nRegister: https://playo.co/experien
+ ce-details/south-bangalore-football-tournament-bengaluru-2026-12-20
+URL:https://playo.co/experience-details/south-bangalore-football-tournament
+ -bengaluru-2026-12-20
 END:VEVENT
 BEGIN:VEVENT
 UID:a42521b94a07070f-2026-12-20@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261220T000000Z
 DTEND:20261220T020000Z
 SUMMARY:Thump Celebration Bengaluru 2026 – Half Marathon & 10K
@@ -621,7 +398,7 @@ URL:https://www.district.in/events/thump-celebration-bengaluru-12-marathon-
 END:VEVENT
 BEGIN:VEVENT
 UID:f56b61baca051a30-2026-12-20@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261219T223000Z
 DTEND:20261220T003000Z
 SUMMARY:Times Internet Half Marathon | Bengaluru 2026
@@ -634,8 +411,48 @@ URL:https://www.district.in/events/times-internet-half-marathon--bangalore-
  buy-tickets
 END:VEVENT
 BEGIN:VEVENT
+UID:64a15a138f31a67a-2026-12-25@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261224T233000Z
+DTEND:20261225T013000Z
+SUMMARY:Runaddicts Ultra 6.0 – ABHYUDAYA
+LOCATION:Rajarajeshwari Temple\, Rajarajeshwari Nagar\, Bengaluru\, Rajaraj
+ eshwari Nagar\, Bengaluru
+DESCRIPTION:RunAddicts' sixth ultra offers 33-mile and 50-mile races on 25 
+ Dec and a two-day 100-mile race on 25–26 Dec\, starting from Rajarajeshw
+ ari Temple in RR Nagar.\nRegister: https://www.runaddicts.in/events/ultra-
+ 6
+URL:https://www.runaddicts.in/events/ultra-6
+END:VEVENT
+BEGIN:VEVENT
+UID:8b0856eaa5bebfb3-2026-12-26@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261226T004500Z
+DTEND:20261226T024500Z
+SUMMARY:Banashankari Cycling Club – Morning Ride to Lalbagh
+LOCATION:KTM Showroom\, Hosakerehalli\, Hosakerehalli\, Bengaluru
+DESCRIPTION:Morning group ride from Hosakerehalli to Lalbagh (6:15–8:30 A
+ M)\, part of a Meetup series repeating every Saturday and Sunday until 26 
+ Dec 2026. This date comes from the series listing\; the linked page is the
+  12 Dec instance.\nRegister: https://www.meetup.com/banashankari-cycling/e
+ vents/317805892/
+URL:https://www.meetup.com/banashankari-cycling/events/317805892/
+END:VEVENT
+BEGIN:VEVENT
+UID:f1e0e987d494cf21-2026-12-26@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261226T010000Z
+DTEND:20261226T030000Z
+SUMMARY:Cult Bellandur & Sarjapur Run Club – Saturday Run
+LOCATION:Saul Kere East Entrance\, Bellandur\, Bellandur\, Bengaluru
+DESCRIPTION:Cult Bellandur & Sarjapur Run Club's free Saturday group run fr
+ om the Saul Kere east entrance in Bellandur.\nRegister: https://bengalurur
+ unners.in/clubs/cult-bellandur-sarjapur-run-club
+URL:https://bengalururunners.in/clubs/cult-bellandur-sarjapur-run-club
+END:VEVENT
+BEGIN:VEVENT
 UID:80ebc34eace067a5-2026-12-26@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261226T013000Z
 DTEND:20261226T033000Z
 SUMMARY:Founders Running Club :: Bangalore – Saturday Easy Run
@@ -650,7 +467,7 @@ URL:https://www.meetup.com/founders-running-club-bangalore/events/317353083
 END:VEVENT
 BEGIN:VEVENT
 UID:993a17b33f936c00-2026-12-26@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261226T010000Z
 DTEND:20261226T030000Z
 SUMMARY:HSR Run & Sports Club – Saturday Run
@@ -662,8 +479,45 @@ DESCRIPTION:Club's Endorfin page states 'We run on Saturday 6:30AM'\; meeti
 URL:https://www.endorfin.run/clubs/hsrrunsportsclub
 END:VEVENT
 BEGIN:VEVENT
+UID:1b2905b90795cf4a-2026-12-26@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261226T103000Z
+DTEND:20261226T123000Z
+SUMMARY:Hyrox Simulation at The Fit Ground
+LOCATION:The Fit Ground\, 4th floor\, 147/I\, 8th Main Rd\, 3rd Block\, Kor
+ amangala\, Bengaluru 560034\, Koramangala\, Bengaluru
+DESCRIPTION:HYROX technique masterclass (SkiErg\, sleds\, burpee broad jump
+ s\, rowing\, carries\, lunges\, wall balls) followed by a 60-minute race s
+ imulation and cool-down.\nRegister: https://www.district.in/events/hyrox-s
+ imulation-aug9-2025-buy-tickets
+URL:https://www.district.in/events/hyrox-simulation-aug9-2025-buy-tickets
+END:VEVENT
+BEGIN:VEVENT
+UID:f792d762fcfe7a5f-2026-12-26@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261226T013000Z
+DTEND:20261226T033000Z
+SUMMARY:Jakkur Lake Runners – Saturday Run
+LOCATION:Jakkur Lake\, Jakkur\, Bengaluru
+DESCRIPTION:Jakkur Lake Runners' free weekend group run at Jakkur Lake for 
+ beginners and experienced runners alike.\nRegister: https://bengalururunne
+ rs.in/clubs/jakkur-lake-runners
+URL:https://bengalururunners.in/clubs/jakkur-lake-runners
+END:VEVENT
+BEGIN:VEVENT
+UID:692b80c3ab9b5d1e-2026-12-26@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261226T003000Z
+DTEND:20261226T023000Z
+SUMMARY:Jayamahal Runners Club – Saturday Run
+LOCATION:Jayamahal Park\, Jayamahal\, Bengaluru
+DESCRIPTION:Jayamahal Runners Club's free weekend group run from Jayamahal 
+ Park.\nRegister: https://bengalururunners.in/clubs/jayamahal-runners-club
+URL:https://bengalururunners.in/clubs/jayamahal-runners-club
+END:VEVENT
+BEGIN:VEVENT
 UID:0c16dfa3b5baafe9-2026-12-26@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261226T000000Z
 DTEND:20261226T020000Z
 SUMMARY:Road To Trail Club – Saturday Coached Run
@@ -674,8 +528,59 @@ DESCRIPTION:Coached group sessions run at Cubbon Park at 5:30 AM on Tuesday
 URL:https://mytribe.in/roadtotrailclub
 END:VEVENT
 BEGIN:VEVENT
+UID:210cfbf38983bd10-2026-12-26@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261226T000000Z
+DTEND:20261226T020000Z
+SUMMARY:Runners Bengaluru – Saturday Run
+LOCATION:R.M.V Club\, Dollars Colony\, Dollars Colony / RMV\, Bengaluru
+DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
+ lub in Dollars Colony.\nRegister: https://bengalururunners.in/clubs/runner
+ s-bengaluru
+URL:https://bengalururunners.in/clubs/runners-bengaluru
+END:VEVENT
+BEGIN:VEVENT
+UID:531f77ddcc64ceb3-2026-12-27@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261227T003000Z
+DTEND:20261227T023000Z
+SUMMARY:Bangalore 5K Challenge 2026
+LOCATION:Decathlon Sports Anubhava\, Bellary Road\, Chikkajala\, Chikkajala
+ \, Bengaluru
+DESCRIPTION:Timed 5K and 3K race organised by 4 Athletes Champs at Decathlo
+ n Anubhava on Bellary Road. Tickets are sold through AllEvents\; no separa
+ te organiser registration page was found.\nRegister: https://allevents.in/
+ bangalore/bangalore-5k-challenge-2026/3900030978195259
+URL:https://allevents.in/bangalore/bangalore-5k-challenge-2026/390003097819
+ 5259
+END:VEVENT
+BEGIN:VEVENT
+UID:1861a504b5655cc7-2026-12-27@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261227T020000Z
+DTEND:20261227T040000Z
+SUMMARY:Bengaluru Frontrunners – Sunday Run
+LOCATION:Cubbon Park\, Cubbon Park\, Bengaluru
+DESCRIPTION:Bengaluru Frontrunners' weekly Sunday group run in Cubbon Park\
+ , according to Event Flo's run-club listing.\nRegister: https://www.instag
+ ram.com/bengalurufrontrunners/
+URL:https://www.instagram.com/bengalurufrontrunners/
+END:VEVENT
+BEGIN:VEVENT
+UID:496a4e18015f340e-2026-12-27@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:Bengaluru Runners Community Run (Year-end)
+LOCATION:Bengaluru (venue not announced)\, Bengaluru\, Bengaluru
+DESCRIPTION:Bengaluru Runners' free year-end community run with 5K and 10K 
+ options\; the venue and start time are not yet published.\nRegister: https
+ ://bengalururunners.com/events
+URL:https://bengalururunners.com/events
+END:VEVENT
+BEGIN:VEVENT
 UID:ca59a73d9a394f32-2026-12-27@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20261227T023000Z
 DTEND:20261227T043000Z
 SUMMARY:Cubbon Run – Free Sunday 5K
@@ -686,8 +591,56 @@ DESCRIPTION:Free volunteer-run 5K held every Sunday at 8:00 AM in Cubbon Pa
 URL:https://cubbon.run/
 END:VEVENT
 BEGIN:VEVENT
-UID:f44205733fd7962e-2026-12-27@nammatechevents
-DTSTAMP:20261202T000000Z
+UID:8f182f0bfdbbf86f-2026-12-27@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:JP Nagar Run Club – Sunday Run
+LOCATION:JP Nagar (meeting point on jprc.in)\, JP Nagar\, Bengaluru
+DESCRIPTION:JP Nagar Run Club's free weekly Sunday 5K community run\, gathe
+ ring at Clarence Public School in JP Nagar.\nRegister: https://www.jprc.in
+ /
+URL:https://www.jprc.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd2e19923437ab3-2026-12-27@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261227T013000Z
+DTEND:20261227T033000Z
+SUMMARY:Jakkur Lake Runners – Sunday Run
+LOCATION:Jakkur Lake\, Jakkur\, Bengaluru
+DESCRIPTION:Jakkur Lake Runners' free weekend group run at Jakkur Lake for 
+ beginners and experienced runners alike.\nRegister: https://bengalururunne
+ rs.in/clubs/jakkur-lake-runners
+URL:https://bengalururunners.in/clubs/jakkur-lake-runners
+END:VEVENT
+BEGIN:VEVENT
+UID:d4ac76a69d1afff2-2026-12-27@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261227T003000Z
+DTEND:20261227T023000Z
+SUMMARY:Jayamahal Runners Club – Sunday Run
+LOCATION:Jayamahal Park\, Jayamahal\, Bengaluru
+DESCRIPTION:Jayamahal Runners Club's free weekend group run from Jayamahal 
+ Park.\nRegister: https://bengalururunners.in/clubs/jayamahal-runners-club
+URL:https://bengalururunners.in/clubs/jayamahal-runners-club
+END:VEVENT
+BEGIN:VEVENT
+UID:48f8bc9eb2a61530-2026-12-27@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Namma Bengaluru Runners Club – Sunday Run
+LOCATION:Atal Bihari Vajpayee Basketball & Stadium\, Arekere\, BTM 4th Stag
+ e (off Bannerghatta Road)\, Arekere / Bannerghatta Road\, Bengaluru
+DESCRIPTION:Namma Bengaluru Runners Club's free Sunday group run from the A
+ tal Bihari Vajpayee Stadium in Arekere.\nRegister: https://bengalururunner
+ s.in/clubs/namma-bengaluru-runners-club
+URL:https://bengalururunners.in/clubs/namma-bengaluru-runners-club
+END:VEVENT
+BEGIN:VEVENT
+UID:c4f8a440d455c7f7-2026-12-27@nammatechevents
+DTSTAMP:20261214T000000Z
 DTSTART:20261227T013000Z
 DTEND:20261227T033000Z
 SUMMARY:Run For Change (Dazflo)
@@ -695,26 +648,50 @@ LOCATION:Sree Kanteerava Outdoor Stadium\, next to main gate (Konark Kantee
  rava)\, Kasturba Rd\, Cubbon Park / Kasturba Road\, Bengaluru
 DESCRIPTION:Weekly Sunday instance of the Run For Change series\, which the
   Meetup page says repeats weekly until 30 December 2026.\nRegister: https:
- //www.meetup.com/dazflo/events/317371528/
-URL:https://www.meetup.com/dazflo/events/317371528/
+ //www.meetup.com/dazflo/events/317731156/
+URL:https://www.meetup.com/dazflo/events/317731156/
 END:VEVENT
 BEGIN:VEVENT
-UID:2d01de5d01527b9f-2027-01-02@nammatechevents
-DTSTAMP:20261202T000000Z
+UID:474904f65dabb3e3-2026-12-27@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261227T000000Z
+DTEND:20261227T020000Z
+SUMMARY:Runners Bengaluru – Sunday Run
+LOCATION:R.M.V Club\, Dollars Colony\, Dollars Colony / RMV\, Bengaluru
+DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
+ lub in Dollars Colony.\nRegister: https://bengalururunners.in/clubs/runner
+ s-bengaluru
+URL:https://bengalururunners.in/clubs/runners-bengaluru
+END:VEVENT
+BEGIN:VEVENT
+UID:f1e0e987d494cf21-2027-01-02@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270102T010000Z
+DTEND:20270102T030000Z
+SUMMARY:Cult Bellandur & Sarjapur Run Club – Saturday Run
+LOCATION:Saul Kere East Entrance\, Bellandur\, Bellandur\, Bengaluru
+DESCRIPTION:Cult Bellandur & Sarjapur Run Club's free Saturday group run fr
+ om the Saul Kere east entrance in Bellandur.\nRegister: https://bengalurur
+ unners.in/clubs/cult-bellandur-sarjapur-run-club
+URL:https://bengalururunners.in/clubs/cult-bellandur-sarjapur-run-club
+END:VEVENT
+BEGIN:VEVENT
+UID:683ecf96ed6e3bc9-2027-01-02@nammatechevents
+DTSTAMP:20261214T000000Z
 DTSTART:20270102T013000Z
 DTEND:20270102T033000Z
 SUMMARY:Founders Running Club :: Bangalore – Saturday Easy Run
 LOCATION:Location TBA\, Bengaluru\, Bengaluru
 DESCRIPTION:Final instance of the weekly Saturday series\, which the Meetup
   event page says repeats until 2 January 2027\; venue not yet listed.\nReg
- ister: https://www.meetup.com/founders-running-club-bangalore/events/31652
- 1619/
-URL:https://www.meetup.com/founders-running-club-bangalore/events/316521619
+ ister: https://www.meetup.com/founders-running-club-bangalore/events/31735
+ 3085/
+URL:https://www.meetup.com/founders-running-club-bangalore/events/317353085
  /
 END:VEVENT
 BEGIN:VEVENT
 UID:993a17b33f936c00-2027-01-02@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270102T010000Z
 DTEND:20270102T030000Z
 SUMMARY:HSR Run & Sports Club – Saturday Run
@@ -726,8 +703,31 @@ DESCRIPTION:Club's Endorfin page states 'We run on Saturday 6:30AM'\; meeti
 URL:https://www.endorfin.run/clubs/hsrrunsportsclub
 END:VEVENT
 BEGIN:VEVENT
+UID:f792d762fcfe7a5f-2027-01-02@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270102T013000Z
+DTEND:20270102T033000Z
+SUMMARY:Jakkur Lake Runners – Saturday Run
+LOCATION:Jakkur Lake\, Jakkur\, Bengaluru
+DESCRIPTION:Jakkur Lake Runners' free weekend group run at Jakkur Lake for 
+ beginners and experienced runners alike.\nRegister: https://bengalururunne
+ rs.in/clubs/jakkur-lake-runners
+URL:https://bengalururunners.in/clubs/jakkur-lake-runners
+END:VEVENT
+BEGIN:VEVENT
+UID:692b80c3ab9b5d1e-2027-01-02@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270102T003000Z
+DTEND:20270102T023000Z
+SUMMARY:Jayamahal Runners Club – Saturday Run
+LOCATION:Jayamahal Park\, Jayamahal\, Bengaluru
+DESCRIPTION:Jayamahal Runners Club's free weekend group run from Jayamahal 
+ Park.\nRegister: https://bengalururunners.in/clubs/jayamahal-runners-club
+URL:https://bengalururunners.in/clubs/jayamahal-runners-club
+END:VEVENT
+BEGIN:VEVENT
 UID:0c16dfa3b5baafe9-2027-01-02@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270102T000000Z
 DTEND:20270102T020000Z
 SUMMARY:Road To Trail Club – Saturday Coached Run
@@ -738,8 +738,44 @@ DESCRIPTION:Coached group sessions run at Cubbon Park at 5:30 AM on Tuesday
 URL:https://mytribe.in/roadtotrailclub
 END:VEVENT
 BEGIN:VEVENT
+UID:210cfbf38983bd10-2027-01-02@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270102T000000Z
+DTEND:20270102T020000Z
+SUMMARY:Runners Bengaluru – Saturday Run
+LOCATION:R.M.V Club\, Dollars Colony\, Dollars Colony / RMV\, Bengaluru
+DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
+ lub in Dollars Colony.\nRegister: https://bengalururunners.in/clubs/runner
+ s-bengaluru
+URL:https://bengalururunners.in/clubs/runners-bengaluru
+END:VEVENT
+BEGIN:VEVENT
+UID:1861a504b5655cc7-2027-01-03@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270103T020000Z
+DTEND:20270103T040000Z
+SUMMARY:Bengaluru Frontrunners – Sunday Run
+LOCATION:Cubbon Park\, Cubbon Park\, Bengaluru
+DESCRIPTION:Bengaluru Frontrunners' weekly Sunday group run in Cubbon Park\
+ , according to Event Flo's run-club listing.\nRegister: https://www.instag
+ ram.com/bengalurufrontrunners/
+URL:https://www.instagram.com/bengalurufrontrunners/
+END:VEVENT
+BEGIN:VEVENT
+UID:b8bcb00a6c863447-2027-01-03@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Bengaluru Runners Long Run with Pacers
+LOCATION:Bengaluru (venue not announced)\, Bengaluru\, Bengaluru
+DESCRIPTION:A free 21K/30K structured long run with pacers from 5:30 to 7:3
+ 0 min/km\, pitched as Mumbai Marathon prep\; the venue and start time are 
+ not yet published.\nRegister: https://bengalururunners.com/events
+URL:https://bengalururunners.com/events
+END:VEVENT
+BEGIN:VEVENT
 UID:ca59a73d9a394f32-2027-01-03@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270103T023000Z
 DTEND:20270103T043000Z
 SUMMARY:Cubbon Run – Free Sunday 5K
@@ -750,8 +786,56 @@ DESCRIPTION:Free volunteer-run 5K held every Sunday at 8:00 AM in Cubbon Pa
 URL:https://cubbon.run/
 END:VEVENT
 BEGIN:VEVENT
+UID:8f182f0bfdbbf86f-2027-01-03@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:JP Nagar Run Club – Sunday Run
+LOCATION:JP Nagar (meeting point on jprc.in)\, JP Nagar\, Bengaluru
+DESCRIPTION:JP Nagar Run Club's free weekly Sunday 5K community run\, gathe
+ ring at Clarence Public School in JP Nagar.\nRegister: https://www.jprc.in
+ /
+URL:https://www.jprc.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd2e19923437ab3-2027-01-03@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270103T013000Z
+DTEND:20270103T033000Z
+SUMMARY:Jakkur Lake Runners – Sunday Run
+LOCATION:Jakkur Lake\, Jakkur\, Bengaluru
+DESCRIPTION:Jakkur Lake Runners' free weekend group run at Jakkur Lake for 
+ beginners and experienced runners alike.\nRegister: https://bengalururunne
+ rs.in/clubs/jakkur-lake-runners
+URL:https://bengalururunners.in/clubs/jakkur-lake-runners
+END:VEVENT
+BEGIN:VEVENT
+UID:d4ac76a69d1afff2-2027-01-03@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270103T003000Z
+DTEND:20270103T023000Z
+SUMMARY:Jayamahal Runners Club – Sunday Run
+LOCATION:Jayamahal Park\, Jayamahal\, Bengaluru
+DESCRIPTION:Jayamahal Runners Club's free weekend group run from Jayamahal 
+ Park.\nRegister: https://bengalururunners.in/clubs/jayamahal-runners-club
+URL:https://bengalururunners.in/clubs/jayamahal-runners-club
+END:VEVENT
+BEGIN:VEVENT
+UID:48f8bc9eb2a61530-2027-01-03@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+SUMMARY:Namma Bengaluru Runners Club – Sunday Run
+LOCATION:Atal Bihari Vajpayee Basketball & Stadium\, Arekere\, BTM 4th Stag
+ e (off Bannerghatta Road)\, Arekere / Bannerghatta Road\, Bengaluru
+DESCRIPTION:Namma Bengaluru Runners Club's free Sunday group run from the A
+ tal Bihari Vajpayee Stadium in Arekere.\nRegister: https://bengalururunner
+ s.in/clubs/namma-bengaluru-runners-club
+URL:https://bengalururunners.in/clubs/namma-bengaluru-runners-club
+END:VEVENT
+BEGIN:VEVENT
 UID:9649ca64688d634f-2027-01-03@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270103T003000Z
 DTEND:20270103T023000Z
 SUMMARY:Namma Sankey Ota
@@ -764,8 +848,34 @@ DESCRIPTION:New Year Sunday-morning community run around Sankey Lake with m
 URL:https://happeningnext.com/event/namma-sankey-ota-eid3a0e7qhlx5
 END:VEVENT
 BEGIN:VEVENT
+UID:474904f65dabb3e3-2027-01-03@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270103T000000Z
+DTEND:20270103T020000Z
+SUMMARY:Runners Bengaluru – Sunday Run
+LOCATION:R.M.V Club\, Dollars Colony\, Dollars Colony / RMV\, Bengaluru
+DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
+ lub in Dollars Colony.\nRegister: https://bengalururunners.in/clubs/runner
+ s-bengaluru
+URL:https://bengalururunners.in/clubs/runners-bengaluru
+END:VEVENT
+BEGIN:VEVENT
+UID:884ef0c56aa1c2b7-2027-01-09@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:ADRI Hybrid Fitness Challenge
+LOCATION:Lakshyan Sports Academy\, Bengaluru
+DESCRIPTION:A hybrid fitness challenge testing strength and endurance acros
+ s multiple categories\, listed by Stride Run Club.\nRegister: https://www.
+ endorfin.run/clubs/striderunclub/events/783a6847-2859-4cba-ba49-b9819e63d2
+ e6
+URL:https://www.endorfin.run/clubs/striderunclub/events/783a6847-2859-4cba-
+ ba49-b9819e63d2e6
+END:VEVENT
+BEGIN:VEVENT
 UID:c4cccd933efd80ad-2027-01-09@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Bangalore Randonneurs 200 BRM (9 Jan 2027)
@@ -776,8 +886,103 @@ DESCRIPTION:ACP-sanctioned 200 km brevet (BRM) run by Bangalore Randonneurs
 URL:https://www.audaxindia.in/event-e-10782
 END:VEVENT
 BEGIN:VEVENT
+UID:f1e0e987d494cf21-2027-01-09@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270109T010000Z
+DTEND:20270109T030000Z
+SUMMARY:Cult Bellandur & Sarjapur Run Club – Saturday Run
+LOCATION:Saul Kere East Entrance\, Bellandur\, Bellandur\, Bengaluru
+DESCRIPTION:Cult Bellandur & Sarjapur Run Club's free Saturday group run fr
+ om the Saul Kere east entrance in Bellandur.\nRegister: https://bengalurur
+ unners.in/clubs/cult-bellandur-sarjapur-run-club
+URL:https://bengalururunners.in/clubs/cult-bellandur-sarjapur-run-club
+END:VEVENT
+BEGIN:VEVENT
+UID:98331a0b790ee0fd-2027-01-09@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:Green Heartfulness Run Bengaluru – 4th Edition
+LOCATION:Cubbon Park\, Cubbon Park\, Bengaluru
+DESCRIPTION:Saturday 3K and 5K run\, jog or walk at Cubbon Park where each 
+ registration funds a native sapling planted by Forests by Heartfulness. Fl
+ ag-off times are still to be announced.\nRegister: https://www.indiarunnin
+ g.com/events/green_heartfulness_run_bengaluru__4th_editio_36558
+URL:https://www.indiarunning.com/events/green_heartfulness_run_bengaluru__4
+ th_editio_36558
+END:VEVENT
+BEGIN:VEVENT
+UID:f792d762fcfe7a5f-2027-01-09@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270109T013000Z
+DTEND:20270109T033000Z
+SUMMARY:Jakkur Lake Runners – Saturday Run
+LOCATION:Jakkur Lake\, Jakkur\, Bengaluru
+DESCRIPTION:Jakkur Lake Runners' free weekend group run at Jakkur Lake for 
+ beginners and experienced runners alike.\nRegister: https://bengalururunne
+ rs.in/clubs/jakkur-lake-runners
+URL:https://bengalururunners.in/clubs/jakkur-lake-runners
+END:VEVENT
+BEGIN:VEVENT
+UID:692b80c3ab9b5d1e-2027-01-09@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270109T003000Z
+DTEND:20270109T023000Z
+SUMMARY:Jayamahal Runners Club – Saturday Run
+LOCATION:Jayamahal Park\, Jayamahal\, Bengaluru
+DESCRIPTION:Jayamahal Runners Club's free weekend group run from Jayamahal 
+ Park.\nRegister: https://bengalururunners.in/clubs/jayamahal-runners-club
+URL:https://bengalururunners.in/clubs/jayamahal-runners-club
+END:VEVENT
+BEGIN:VEVENT
+UID:5e72cc9d8aa44971-2027-01-09@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:Masters Wknd Badminton – Not-for-Profit Masters Tournament
+LOCATION:Sportfit ECC\, Ecumenical Christian Centre\, ECC Road\, Pattandur 
+ Agrahara\, Whitefield\, Bengaluru
+DESCRIPTION:Two-day not-for-profit masters badminton tournament with age-gr
+ oup singles\, mixed and jumbled doubles\, plus scholarship prizes for the 
+ open singles winners. Players may enter up to three categories.\nRegister:
+  https://www.playmatches.com/bengaluru/tournaments/masters-wknd-badminton-
+ in-association-with-playmatches-krida-station-presentations-not-for-profit
+ -master-tournament/5dd7c8d3-024f-45c6-9a8f-1b8350d05432
+URL:https://www.playmatches.com/bengaluru/tournaments/masters-wknd-badminto
+ n-in-association-with-playmatches-krida-station-presentations-not-for-prof
+ it-master-tournament/5dd7c8d3-024f-45c6-9a8f-1b8350d05432
+END:VEVENT
+BEGIN:VEVENT
+UID:210cfbf38983bd10-2027-01-09@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270109T000000Z
+DTEND:20270109T020000Z
+SUMMARY:Runners Bengaluru – Saturday Run
+LOCATION:R.M.V Club\, Dollars Colony\, Dollars Colony / RMV\, Bengaluru
+DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
+ lub in Dollars Colony.\nRegister: https://bengalururunners.in/clubs/runner
+ s-bengaluru
+URL:https://bengalururunners.in/clubs/runners-bengaluru
+END:VEVENT
+BEGIN:VEVENT
+UID:b80d07aaee5af2b8-2027-01-10@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:BK Championship Trophy 2027
+LOCATION:Sky Sports Arena\, HV Halli (next to Prestige Bagmane)\, Rajarajes
+ hwari Nagar\, Bengaluru
+DESCRIPTION:Round-robin badminton tournament with intermediate men's single
+ s\, intermediate+ men's doubles\, beginner-to-intermediate doubles and 70+
+  jumbled doubles\, with cash prizes and trophies for semi-finalists.\nRegi
+ ster: https://www.playmatches.com/bengaluru/tournaments/bk-championship-tr
+ ophy/e351860d-51c9-4b53-a2a0-13fd191d54f9
+URL:https://www.playmatches.com/bengaluru/tournaments/bk-championship-troph
+ y/e351860d-51c9-4b53-a2a0-13fd191d54f9
+END:VEVENT
+BEGIN:VEVENT
 UID:49191a1a795419ec-2027-01-10@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
 SUMMARY:BeAthlit Lake Run – January Edition 2027
@@ -791,7 +996,7 @@ URL:https://beathlit.bibevents.com/beathlitlakerun-jan-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:23a91dda65299683-2027-01-10@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270109T233000Z
 DTEND:20270110T013000Z
 SUMMARY:Bengaluru Corporate Wellness Run 2027
@@ -803,8 +1008,20 @@ URL:https://allevents.in/bangalore/bengaluru-corporate-wellness-run-2027-ti
  ckets/80001337443417
 END:VEVENT
 BEGIN:VEVENT
+UID:1861a504b5655cc7-2027-01-10@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270110T020000Z
+DTEND:20270110T040000Z
+SUMMARY:Bengaluru Frontrunners – Sunday Run
+LOCATION:Cubbon Park\, Cubbon Park\, Bengaluru
+DESCRIPTION:Bengaluru Frontrunners' weekly Sunday group run in Cubbon Park\
+ , according to Event Flo's run-club listing.\nRegister: https://www.instag
+ ram.com/bengalurufrontrunners/
+URL:https://www.instagram.com/bengalurufrontrunners/
+END:VEVENT
+BEGIN:VEVENT
 UID:68e383637382a6ef-2027-01-10@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270110T000000Z
 DTEND:20270110T020000Z
 SUMMARY:Bengaluru Run for Empowerment by KAR IES 2027
@@ -817,7 +1034,7 @@ URL:https://www.indiarunning.com/events/bengaluru_run_by_kar_ies_34754
 END:VEVENT
 BEGIN:VEVENT
 UID:4bde42966ab8b773-2027-01-10@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
 SUMMARY:Burn X Fit Marathon 2027
@@ -829,8 +1046,110 @@ DESCRIPTION:Morning run at Cubbon Park (6–11 AM) listing medal\, T-shirt\
 URL:https://happeningnext.com/event/burn-x-fit-marathon-2027-eid1u7v9hhoxjf
 END:VEVENT
 BEGIN:VEVENT
+UID:cba5360788a21034-2027-01-10@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:E-City Run 2027
+LOCATION:Infosys Grounds\, adjacent to ELCIA Complex\, Electronics City\, B
+ engaluru
+DESCRIPTION:Community and corporate run in Electronics City with 10K and 5K
+  timed runs and a 3K fun run. Proceeds support the ELCIA Trust Mid-Day Mea
+ l initiative for 5\,500+ government-school children.\nRegister: https://ww
+ w.novarace.in/events/e-city-run-2027/
+URL:https://www.novarace.in/events/e-city-run-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:8f182f0bfdbbf86f-2027-01-10@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:JP Nagar Run Club – Sunday Run
+LOCATION:JP Nagar (meeting point on jprc.in)\, JP Nagar\, Bengaluru
+DESCRIPTION:JP Nagar Run Club's free weekly Sunday 5K community run\, gathe
+ ring at Clarence Public School in JP Nagar.\nRegister: https://www.jprc.in
+ /
+URL:https://www.jprc.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd2e19923437ab3-2027-01-10@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270110T013000Z
+DTEND:20270110T033000Z
+SUMMARY:Jakkur Lake Runners – Sunday Run
+LOCATION:Jakkur Lake\, Jakkur\, Bengaluru
+DESCRIPTION:Jakkur Lake Runners' free weekend group run at Jakkur Lake for 
+ beginners and experienced runners alike.\nRegister: https://bengalururunne
+ rs.in/clubs/jakkur-lake-runners
+URL:https://bengalururunners.in/clubs/jakkur-lake-runners
+END:VEVENT
+BEGIN:VEVENT
+UID:d4ac76a69d1afff2-2027-01-10@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270110T003000Z
+DTEND:20270110T023000Z
+SUMMARY:Jayamahal Runners Club – Sunday Run
+LOCATION:Jayamahal Park\, Jayamahal\, Bengaluru
+DESCRIPTION:Jayamahal Runners Club's free weekend group run from Jayamahal 
+ Park.\nRegister: https://bengalururunners.in/clubs/jayamahal-runners-club
+URL:https://bengalururunners.in/clubs/jayamahal-runners-club
+END:VEVENT
+BEGIN:VEVENT
+UID:48f8bc9eb2a61530-2027-01-10@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:Namma Bengaluru Runners Club – Sunday Run
+LOCATION:Atal Bihari Vajpayee Basketball & Stadium\, Arekere\, BTM 4th Stag
+ e (off Bannerghatta Road)\, Arekere / Bannerghatta Road\, Bengaluru
+DESCRIPTION:Namma Bengaluru Runners Club's free Sunday group run from the A
+ tal Bihari Vajpayee Stadium in Arekere.\nRegister: https://bengalururunner
+ s.in/clubs/namma-bengaluru-runners-club
+URL:https://bengalururunners.in/clubs/namma-bengaluru-runners-club
+END:VEVENT
+BEGIN:VEVENT
+UID:474904f65dabb3e3-2027-01-10@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270110T000000Z
+DTEND:20270110T020000Z
+SUMMARY:Runners Bengaluru – Sunday Run
+LOCATION:R.M.V Club\, Dollars Colony\, Dollars Colony / RMV\, Bengaluru
+DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
+ lub in Dollars Colony.\nRegister: https://bengalururunners.in/clubs/runner
+ s-bengaluru
+URL:https://bengalururunners.in/clubs/runners-bengaluru
+END:VEVENT
+BEGIN:VEVENT
+UID:77b7d25441aaa0b7-2027-01-10@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270110T003000Z
+DTEND:20270110T023000Z
+SUMMARY:Yuva Sankalpa – One Walk One Nation One Future (5K Walkathon)
+LOCATION:Honda Stadium\, Malur\, Malur\, Bengaluru
+DESCRIPTION:5K walkathon in Malur marking National Youth Day (Swami Vivekan
+ anda's birth anniversary)\, with an event T-shirt\, finisher medal and ref
+ reshments.\nRegister: https://playo.co/experience-details/yuva-sankalpa-on
+ e-walk-one-nation-one-future-bengaluru-2027-01-10
+URL:https://playo.co/experience-details/yuva-sankalpa-one-walk-one-nation-o
+ ne-future-bengaluru-2027-01-10
+END:VEVENT
+BEGIN:VEVENT
+UID:3bda27154ccaf822-2027-01-16@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270116T113000Z
+DTEND:20270116T133000Z
+SUMMARY:Rackets & Shuttles – 1st Edition: Smash After Dark
+LOCATION:DNA Badminton Arena\, Bengaluru
+DESCRIPTION:Evening badminton doubles tournament from 5 PM with a ₹10\,00
+ 0 prize pool\, trophies\, coupons and refreshments\; slots are limited.\nR
+ egister: https://playo.co/experience-details/rackets-shuttles-1st-edition:
+ -smash-after-dark-bengaluru-2027-01-16
+URL:https://playo.co/experience-details/rackets-shuttles-1st-edition:-smash
+ -after-dark-bengaluru-2027-01-16
+END:VEVENT
+BEGIN:VEVENT
 UID:411a3036daad0786-2027-01-17@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270116T230000Z
 DTEND:20270117T010000Z
 SUMMARY:Empire Heritage Walk | Run 2027
@@ -845,7 +1164,7 @@ URL:https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan1
 END:VEVENT
 BEGIN:VEVENT
 UID:a0bb619063cbed70-2027-01-17@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270117T003000Z
 DTEND:20270117T023000Z
 SUMMARY:Josephite Run 2027 – 4th Edition
@@ -858,7 +1177,7 @@ URL:https://josephiterun.in/
 END:VEVENT
 BEGIN:VEVENT
 UID:c8fab030ed488547-2027-01-22@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270122T003000Z
 DTEND:20270122T023000Z
 SUMMARY:BGB 1200 – Bangalore Randonneurs 1200 BRM
@@ -869,8 +1188,24 @@ DESCRIPTION:ACP-sanctioned 1200 km brevet (BGB 1200) starting 06:00 from FK
 URL:https://www.audaxindia.in/event-e-10783
 END:VEVENT
 BEGIN:VEVENT
+UID:7988c2325f598c21-2027-01-24@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270124T030000Z
+DTEND:20270124T050000Z
+SUMMARY:Aptha Badminton Academy Senior's Badminton Tournament
+LOCATION:Aptha Badminton Academy\, 4th Main Road\, Ankappa Layout\, Uttarah
+ alli\, Uttarahalli / Subramanyapura\, Bengaluru
+DESCRIPTION:Seniors' badminton tournament with combined-age jumbled men's a
+ nd mixed doubles in a league-cum-knockout format\; lunch provided and cash
+  prizes if categories fill.\nRegister: https://www.playmatches.com/bengalu
+ ru/tournaments/aptha-badminton-academy-senior-s-badminton-tournament/03e62
+ 4a9-0383-4b65-ac95-6b5a4cd0444a
+URL:https://www.playmatches.com/bengaluru/tournaments/aptha-badminton-acade
+ my-senior-s-badminton-tournament/03e624a9-0383-4b65-ac95-6b5a4cd0444a
+END:VEVENT
+BEGIN:VEVENT
 UID:8e932767f8220a90-2027-01-24@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:MAHETHON 2027
@@ -882,8 +1217,36 @@ DESCRIPTION:Second edition of MAHE Bengaluru's run with a half marathon\, 1
 URL:https://mahethon.in/
 END:VEVENT
 BEGIN:VEVENT
+UID:0d44fd3ec54897f4-2027-01-24@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270124T023000Z
+DTEND:20270124T043000Z
+SUMMARY:Republic Day Corporate Football Tournament 2027 – Season 2
+LOCATION:Decathlon Whitefield\, Whitefield\, Bengaluru
+DESCRIPTION:One-day corporate 6-a-side football tournament (8 AM–10 PM) w
+ ith league and knockout stages and cash prizes for winners and runners-up.
+ \nRegister: https://playo.co/experience-details/republic-day-corporate-foo
+ tball-tournament-2027-season-2-bengaluru-2027-01-24
+URL:https://playo.co/experience-details/republic-day-corporate-football-tou
+ rnament-2027-season-2-bengaluru-2027-01-24
+END:VEVENT
+BEGIN:VEVENT
+UID:bc2d8ec3511a7a46-2027-01-24@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:Zydus Pinkathon Bengaluru 2027 – 9th Edition
+LOCATION:Sree Kanteerava Stadium\, Kasturba Road\, Kasturba Road\, Bengalur
+ u
+DESCRIPTION:Women's run with 3K\, 5K and 10K at ₹800 each (optional timin
+ g chip +₹200) plus qualifier-only 50K/75K/100K ultras (₹2\,500–₹4\
+ ,500) and a ₹4\,000 100K team relay\; registration closes 15 Jan 2027.\n
+ Register: https://pinkathon.eventsignuphub.com/bengaluru-2027
+URL:https://pinkathon.eventsignuphub.com/bengaluru-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:a54969eb57649e0d-2027-01-26@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270125T233000Z
 DTEND:20270126T013000Z
 SUMMARY:BTM Layout Marathon 2027 – Run For a Brighter Tomorrow
@@ -895,8 +1258,21 @@ DESCRIPTION:Republic Day 5K and 10K run starting and finishing at BTM Layou
 URL:https://btmlayoutmarathon.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:c851ffea92c09f8c-2027-01-26@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270125T233000Z
+DTEND:20270126T013000Z
+SUMMARY:Pride Run 2027 – Republic Day Community Run
+LOCATION:Decathlon Sports\, Indiranagar (80 Feet Road\, HAL 3rd Stage)\, In
+ diranagar\, Bengaluru
+DESCRIPTION:A non-competitive Republic Day community run from Decathlon Ind
+ iranagar with non-timed 3K and 5K categories on open roads (no road closur
+ es).\nRegister: https://in.bookmyshow.com/sports/pride-run-2027/etno8xh8d5
+URL:https://in.bookmyshow.com/sports/pride-run-2027/etno8xh8d5
+END:VEVENT
+BEGIN:VEVENT
 UID:6450fc40efdb9571-2027-01-31@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270131T003000Z
 DTEND:20270131T023000Z
 SUMMARY:AGI 10K Run 2027 – 3rd Edition
@@ -907,7 +1283,7 @@ URL:https://www.indiarunning.com/events/asdnasd_40311
 END:VEVENT
 BEGIN:VEVENT
 UID:7a69c908a3c0634c-2027-01-31@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:Bengaluru Mountain Festival 2027 (Trail Run)
@@ -920,7 +1296,7 @@ URL:https://www.racesindia.com/races/bengaluru-mountain-festival
 END:VEVENT
 BEGIN:VEVENT
 UID:9b7b77908eae36eb-2027-01-31@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270131T003000Z
 DTEND:20270131T023000Z
 SUMMARY:Revolution Run 2027 – Run for a Greener Bengaluru
@@ -933,7 +1309,7 @@ URL:https://revolutionruns.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:4980c47a24e1cfd4-2027-01-31@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270130T233000Z
 DTEND:20270131T013000Z
 SUMMARY:SBI Green Marathon S7 – Bengaluru
@@ -945,7 +1321,7 @@ URL:https://greenmarathon.in/cities/bengaluru.html
 END:VEVENT
 BEGIN:VEVENT
 UID:c1fe348f6d386e92-2027-01-31@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270131T000000Z
 DTEND:20270131T020000Z
 SUMMARY:Skinathon 2027 – 2nd Edition
@@ -957,7 +1333,7 @@ URL:https://raceiq.in/skinathon
 END:VEVENT
 BEGIN:VEVENT
 UID:ea614ef94ace6fa5-2027-01-31@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270130T233000Z
 DTEND:20270131T013000Z
 SUMMARY:The Unity Ultra Run 2027
@@ -969,7 +1345,7 @@ URL:https://www.novarace.in/events/the-unity-ultra-run
 END:VEVENT
 BEGIN:VEVENT
 UID:87f921fd01ce7e0a-2027-02-06@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Bangalore Randonneurs 300 BRM (6 Feb 2027)
@@ -981,7 +1357,7 @@ URL:https://www.audaxindia.in/event-e-10784
 END:VEVENT
 BEGIN:VEVENT
 UID:99be406259c95276-2027-02-07@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:HCL Cyclothon – Bengaluru Edition 2027
@@ -995,7 +1371,7 @@ URL:https://hclcyclothon.com/bengaluru-race-info/
 END:VEVENT
 BEGIN:VEVENT
 UID:29c582a58465d05d-2027-02-07@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270207T003000Z
 DTEND:20270207T023000Z
 SUMMARY:Tuffman Bengaluru Half Marathon 2027
@@ -1008,7 +1384,7 @@ URL:https://tuffmanindia.com/races/bengaluru-half-marathon.html
 END:VEVENT
 BEGIN:VEVENT
 UID:f6a4e97f2ddab395-2027-02-13@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Bangalore Randonneurs Flèche (13 Feb 2027)
@@ -1020,7 +1396,7 @@ URL:https://www.audaxindia.in/event-e-10835
 END:VEVENT
 BEGIN:VEVENT
 UID:1cec9ebc0fa44143-2027-02-14@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270214T010000Z
 DTEND:20270214T030000Z
 SUMMARY:Bagmane Run 2.0 (2027)
@@ -1031,8 +1407,37 @@ DESCRIPTION:Tech-park run at Bagmane WTC with 10K\, 5K and 3K categories.\n
 URL:https://www.indiarunning.com/events/bagmane_run_20_22923
 END:VEVENT
 BEGIN:VEVENT
+UID:4670b615b7ab17bd-2027-02-14@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:MyPragati Founders Run 2027
+LOCATION:St. Joseph's School Ground\, Bengaluru
+DESCRIPTION:Charity run with 3K\, 5K and 10K categories at St. Joseph's Sch
+ ool Ground\, raising support for the education of children in Lower Alooba
+ ri Busty\, Darjeeling.\nRegister: https://www.novarace.in/events/mypragati
+ -founders-run-2027/
+URL:https://www.novarace.in/events/mypragati-founders-run-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:de44fef52f326c93-2027-02-21@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270220T230000Z
+DTEND:20270221T010000Z
+SUMMARY:Namma Hejje Bengaluru Half Marathon 2027 – First Edition
+LOCATION:Turahalli Forest\, Banashankari 6th Stage\, Banashankari\, Bengalu
+ ru
+DESCRIPTION:First-edition road race with 5K fun run\, 10K timed and 21.1K h
+ alf marathon categories at Turahalli Forest\, Banashankari 6th Stage\; gat
+ es open 4 AM. Bib expo on 20 Feb 2027 at Vasavi Mahal\, RR Nagar (tentativ
+ e).\nRegister: https://www.district.in/events/namma-hejje-bengaluru-half-m
+ arathon-2027-first-edition-feb20-2027-buy-tickets
+URL:https://www.district.in/events/namma-hejje-bengaluru-half-marathon-2027
+ -first-edition-feb20-2027-buy-tickets
+END:VEVENT
+BEGIN:VEVENT
 UID:61e6c59848563295-2027-02-26@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Bangalore Randonneurs 600 BRM (26 Feb 2027)
@@ -1044,7 +1449,7 @@ URL:https://www.audaxindia.in/event-e-10785
 END:VEVENT
 BEGIN:VEVENT
 UID:921b9c14f7da111b-2027-02-27@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Indian Corporate Olympics 2027 - Men's Football
@@ -1058,7 +1463,7 @@ URL:https://indiancorporateolympics.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:a6dccbbaf61a7a4d-2027-02-28@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Indian Corporate Olympics 2027 – Swimming
@@ -1071,8 +1476,36 @@ DESCRIPTION:Swimming competition on 28 Feb 2027 within the 14-sport Indian
 URL:https://indiancorporateolympics.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:3a96dae1720a915c-2027-03-06@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270306T003000Z
+DTEND:20270306T023000Z
+SUMMARY:She Stride – Season 1 Women's Day Run 2027
+LOCATION:Decathlon\, Sarjapur Road (Carmelaram)\, Sarjapur Road\, Bengaluru
+DESCRIPTION:A Women's Day run by Karunavayu Foundation starting from Decath
+ lon on Sarjapur Road\, with a 3K fun run and timed 3K\, 5K and 10K categor
+ ies to promote women's health and fitness.\nRegister: https://allevents.in
+ /bangalore/she-stride-season-1-womens-day-run-tickets/80003450419672
+URL:https://allevents.in/bangalore/she-stride-season-1-womens-day-run-ticke
+ ts/80003450419672
+END:VEVENT
+BEGIN:VEVENT
+UID:0ff741672aec978d-2027-03-07@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270307T003000Z
+DTEND:20270307T023000Z
+SUMMARY:Women's Day Run 2027
+LOCATION:Sarjapura\, Bengaluru (exact venue not stated)\, Sarjapura\, Benga
+ luru
+DESCRIPTION:Women's Day fun run in Sarjapura organised by Karunavayu Founda
+ tion to encourage women to prioritise health and fitness. The listing give
+ s only the locality\, not a venue or distances.\nRegister: https://www.ind
+ iarunning.com/events/womens_day_run_57318
+URL:https://www.indiarunning.com/events/womens_day_run_57318
+END:VEVENT
+BEGIN:VEVENT
 UID:80986932dd5975ef-2027-03-13@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Bangalore Randonneurs 400 BRM (13 Mar 2027)
@@ -1083,8 +1516,22 @@ DESCRIPTION:ACP-sanctioned 400 km brevet (BRM) run by Bangalore Randonneurs
 URL:https://www.audaxindia.in/event-e-10786
 END:VEVENT
 BEGIN:VEVENT
+UID:64cfa99d94df1214-2027-03-14@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20270314T000000Z
+DTEND:20270314T020000Z
+SUMMARY:Chalo Bharat Walkathon – Bengaluru Edition 2027
+LOCATION:Venue to be announced\, Bengaluru\, Bengaluru
+DESCRIPTION:Walkathon with an untimed 3K and timed 5K and 10K walks (stagge
+ red starts from 5:30 AM)\, with music on course\; bib collection is on 12
+ –13 March and the venue is yet to be announced.\nRegister: https://www.i
+ ndiarunning.com/events/chalo_bharat_walkathon_bengaluru_edition_2026_43370
+URL:https://www.indiarunning.com/events/chalo_bharat_walkathon_bengaluru_ed
+ ition_2026_43370
+END:VEVENT
+BEGIN:VEVENT
 UID:a2724336641f81e6-2027-03-14@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Namma Power Run 2027 – 5th Edition
@@ -1096,7 +1543,7 @@ URL:https://nammapowerrun.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:94b592758610aee3-2027-03-14@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270314T013000Z
 DTEND:20270314T033000Z
 SUMMARY:Rugged Rush Bengaluru
@@ -1108,8 +1555,21 @@ DESCRIPTION:Obstacle course race in Bengaluru listed for Sunday 14 March (y
 URL:https://www.district.in/events/rugged-rush-bengaluru-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
+UID:a69f595d5187f16d-2027-03-20@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:Salvation Run 2027
+LOCATION:CSI St Mark's Cathedral\, No. 1 MG Road\, MG Road\, Bengaluru
+DESCRIPTION:Saturday 5K run and 3K walk starting from St Mark's Cathedral o
+ n MG Road\, organised as a faith-based movement bringing together Christia
+ ns of all denominations.\nRegister: https://www.novarace.in/events/salvati
+ on-run-2027/
+URL:https://www.novarace.in/events/salvation-run-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:36db0078d5ea8f48-2027-03-21@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270321T004500Z
 DTEND:20270321T024500Z
 SUMMARY:Cubbon Classic 10K 2027 – Edition 2
@@ -1121,7 +1581,7 @@ URL:https://cubbonclassic10k.com
 END:VEVENT
 BEGIN:VEVENT
 UID:2b2d817967e02f2d-2027-03-21@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART:20270321T003000Z
 DTEND:20270321T023000Z
 SUMMARY:The Feed India Run 2027
@@ -1134,7 +1594,7 @@ URL:https://www.district.in/events/syed-nadeem-mar6-2027-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:868e15dddb397d54-2027-04-03@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Bangalore Randonneurs 1000 BRM (3 Apr 2027)
@@ -1146,7 +1606,7 @@ URL:https://www.audaxindia.in/event-e-10787
 END:VEVENT
 BEGIN:VEVENT
 UID:7550b260376bdb07-2027-04-25@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:TCS World 10K Bengaluru 2027
@@ -1159,7 +1619,7 @@ URL:https://tcsworld10k.procam.in/
 END:VEVENT
 BEGIN:VEVENT
 UID:386f461ee3ba8d2f-2027-05-08@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Bangalore Randonneurs 200 BRM (8 May 2027)
@@ -1171,7 +1631,7 @@ URL:https://www.audaxindia.in/event-e-10788
 END:VEVENT
 BEGIN:VEVENT
 UID:ad7df84e5f1a21cd-2027-05-19@nammatechevents
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261214T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270524
 SUMMARY:HYROX Bengaluru 2027

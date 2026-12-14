@@ -1,0 +1,1103 @@
+[
+ {
+  "title": "Talks @ AU by Dr. Craig Zilles, University of Illinois, Urbana-Champaign",
+  "date": "2026-12-11",
+  "endDate": null,
+  "time": "16:00-17:00",
+  "venue": "Voyager Seminar Hall, 2nd Floor, Atria University, 1st Main Rd, near Baptist Hospital, Anandnagar, Hebbal, Bengaluru 560032",
+  "area": "Hebbal",
+  "organizer": "Atria University",
+  "platform": "Luma",
+  "url": "https://luma.com/l4jfb1q5",
+  "domain": "AI & ML",
+  "tags": [
+   "generative-ai",
+   "education",
+   "assessment",
+   "talk"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": null,
+  "description": "Talk on designing summative assessment at scale: frequent testing, question generators and how generative AI is changing what and how computing courses assess.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go",
+   "HeapHeapHurray",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Unlocking the Web: From URL to API",
+  "date": "2026-12-11",
+  "endDate": null,
+  "time": "14:00-16:30",
+  "venue": "JSS Academy of Technical Education, JSS Campus Road, Bengaluru 560060",
+  "area": "Kengeri",
+  "organizer": "GDG on Campus JSS Academy of Technical Education",
+  "platform": "GDG Community",
+  "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-jss-academy-of-technical-education-bengaluru-india-presents-unlocking-the-web-from-url-to-api/",
+  "domain": "Dev & Web",
+  "tags": [
+   "web",
+   "http",
+   "apis",
+   "javascript",
+   "workshop",
+   "students"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": null,
+  "description": "Hands-on workshop on what happens after you enter a URL: DNS, client-server interaction, HTTP/HTTPS and APIs, ending with building a GitHub Profile Explorer in JavaScript.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "AIshala Bengaluru Meetup",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "11:00-14:00",
+  "venue": "Bengaluru (venue shared with confirmed guests)",
+  "area": null,
+  "organizer": "AIshala",
+  "platform": "Official site",
+  "url": "https://www.aishala.org/en/events/aishala-bengaluru-meetup",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-tools",
+   "small-business",
+   "automation",
+   "hands-on",
+   "meetup"
+  ],
+  "price": "Free (invite only; request an invite)",
+  "perks": [],
+  "audience": "Founders, small-business owners, freelancers, consultants and people in sales, marketing or operations; students welcome; no coding needed",
+  "description": "Hands-on session on using AI for the everyday work of running a business (sales, marketing and operations), with member demos and Q&A. Bring a laptop.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Ship Your First GTM Agent - Bengaluru Edition",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "11:00-15:00",
+  "venue": "HSR Layout, Bengaluru (exact venue shared after registration approval)",
+  "area": "HSR Layout",
+  "organizer": "Airtribe",
+  "platform": "Luma",
+  "url": "https://luma.com/1cvr4pox",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-agents",
+   "gtm",
+   "build-sprint",
+   "growth"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Builders who want to apply AI agents to go-to-market problems",
+  "description": "In-person build sprint where participants pick a go-to-market challenge and build and test their own AI-powered GTM agent by the end of the session.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Founders Connect · Join With Founders",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Join With Founders Community space, 1st floor, 873, 28th Main Rd, Corporation Colony, Jayanagara 9th Block, Jayanagar, Bengaluru 560041",
+  "area": "Jayanagar",
+  "organizer": "Join With Founders",
+  "platform": "Luma",
+  "url": "https://luma.com/nanrjyru",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking",
+   "startups"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, co-founders and business owners",
+  "description": "Founder-to-founder evening: introduce what you are building, share this week's challenge and leave with connections and referrals.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "100x Ambition Hackathon",
+  "date": "2026-12-13",
+  "endDate": null,
+  "time": "11:00-21:00",
+  "venue": "LocalHost Bangalore office, Koramangala 4th Block, Bengaluru (exact address shared after registration approval)",
+  "area": "Koramangala",
+  "organizer": "LocalHost",
+  "platform": "Luma",
+  "url": "https://luma.com/m5rbtyjn",
+  "domain": "AI & ML",
+  "tags": [
+   "hackathon",
+   "ai-agents",
+   "research",
+   "builders"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": null,
+  "description": "One-day hackathon at the LocalHost Bangalore office for very ambitious or fun agent-built projects, judged in two categories including research.",
+  "confidence": "medium",
+  "seenOn": [
+   "Jamao",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "AWS Student Builder Group (AWS SBG) SJBIT - Launch Event",
+  "date": "2026-12-14",
+  "endDate": null,
+  "time": "10:30-12:45",
+  "venue": "SJB Institute of Technology, BGS Health & Education City, Kodipalya, Kengeri, Bengaluru 560060",
+  "area": "Kengeri",
+  "organizer": "AWS SBG at SJB Institute of Technology",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/aws-sbg-at-sjb-institute-of-technology/events/317768002/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "aws",
+   "cloud",
+   "students",
+   "community-launch"
+  ],
+  "price": null,
+  "perks": [
+   "Prizes and certificates for top quiz performers"
+  ],
+  "audience": "Students interested in cloud computing, AI and AWS; beginners welcome",
+  "description": "Launch of the AWS Student Builder Group at SJBIT with talks from industry and AWS community speakers, an intro to cloud and AWS learning paths, and an AWS quiz.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup Bangalore tech"
+  ]
+ },
+ {
+  "title": "Podcast with Riten: Founder of Fueler",
+  "date": "2026-12-14",
+  "endDate": null,
+  "time": "17:00-18:00",
+  "venue": "Sector 6, HSR Layout, Bengaluru (exact venue shared after registration approval)",
+  "area": "HSR Layout",
+  "organizer": "Roohi Kazi, Pranav Pawar",
+  "platform": "Luma",
+  "url": "https://luma.com/g3cvlkgs",
+  "domain": "Startups",
+  "tags": [
+   "founder-talk",
+   "podcast",
+   "startups"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": null,
+  "description": "In-person live podcast with Riten Debnath, founder of the portfolio and hiring platform Fueler, on what it took to build the company over five years.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go",
+   "Techsnap",
+   "HeapHeapHurray",
+   "Jamao",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "AWS Cloud Explorer",
+  "date": "2026-12-16",
+  "endDate": null,
+  "time": "13:30-15:30",
+  "venue": "Gopalan College of Engineering and Management, Whitefield, Bengaluru",
+  "area": "Whitefield",
+  "organizer": "AWS SBG at Gopalan College of Engineering and Management",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/aws-sbg-at-gopalan-college-of-engineering-and-management/events/317761057/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "aws",
+   "cloud",
+   "students",
+   "workshop"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": null,
+  "description": "Interactive intro to AWS and cloud computing: a quiz, fundamentals and key services such as Amazon S3, a startup case example, and a team research activity with presentations.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup Bangalore tech"
+  ]
+ },
+ {
+  "title": "ROAR: The Rise of Agentic Retail - Bengaluru",
+  "date": "2026-12-16",
+  "endDate": null,
+  "time": "18:00-21:00",
+  "venue": "Bengaluru (exact venue shared once your seat is confirmed)",
+  "area": null,
+  "organizer": "Team RLOE / Bik.ai",
+  "platform": "Luma",
+  "url": "https://luma.com/9vs6hvvk",
+  "domain": "Enterprise",
+  "tags": [
+   "agentic-ai",
+   "retail",
+   "d2c",
+   "executive"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Leadership teams from enterprise and high-growth D2C brands",
+  "description": "Private executive gathering (Chapter 03) on AI agents in retail, led by Sonakshi Nathani of Bik.ai and Manifest AI and Sitanshu Maheshwari of lululemon's India Technology Hub.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "AI, SaaS & Deeptech Founders Meetup",
+  "date": "2026-12-16",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Radial Classroom, Ground floor, Polaris School of Technology, DivyaSree Technopark, A3, EPIP Zone, Brookefield, Bengaluru 560066",
+  "area": "Brookefield",
+  "organizer": "openhour",
+  "platform": "Luma",
+  "url": "https://luma.com/bcu6sjea",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "ai",
+   "saas",
+   "deeptech",
+   "networking"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "AI, SaaS and deeptech founders, entrepreneurs and technology builders",
+  "description": "Evening of conversations among founders on building technology businesses: product-market fit, customer acquisition, technology choices, fundraising and scaling teams.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Leadgenerator.io GTM Club: Cold Email Deliverability",
+  "date": "2026-12-18",
+  "endDate": null,
+  "time": "16:00-18:00",
+  "venue": "Banashankari, Bengaluru (exact venue shared after registration approval)",
+  "area": "Banashankari",
+  "organizer": "Leadgenerator.io",
+  "platform": "Luma",
+  "url": "https://luma.com/4vmp6ds3",
+  "domain": "Startups",
+  "tags": [
+   "gtm",
+   "outbound",
+   "cold-email",
+   "sales"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": null,
+  "description": "First in-person Leadgenerator.io GTM Club meetup: a session on cold email deliverability, then three speakers on ICP and list building, writing emails that earn replies, and converting to meetings.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Lossfunk Residency Batch 9 Graduation",
+  "date": "2026-12-18",
+  "endDate": null,
+  "time": "14:00-20:00",
+  "venue": "Indiranagar, Bengaluru (exact location shared once your invite is accepted)",
+  "area": "Indiranagar",
+  "organizer": "Lossfunk",
+  "platform": "Luma",
+  "url": "https://luma.com/dt3ssic5",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-research",
+   "demos",
+   "residency",
+   "talks"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Limited-edition Lossfunk merch for the first 5 quiz winners"
+  ],
+  "audience": null,
+  "description": "Graduation day for Lossfunk's residency batch 9 with talks and demos, including distributed inference, agent orgs, analog chip design and vision-language-action models.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Voice AI Mixer",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "10:00-16:00",
+  "venue": "Bolna AI office, 2nd Floor, Tower B, Mantri Commercio, Marathahalli - Sarjapur Outer Ring Rd, Bellandur, Bengaluru 560103",
+  "area": "Bellandur",
+  "organizer": "WeMakeDevs / Bolna AI",
+  "platform": "Luma",
+  "url": "https://luma.com/voice-mixer",
+  "domain": "AI & ML",
+  "tags": [
+   "voice-ai",
+   "ai-agents",
+   "hands-on",
+   "meetup"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Food",
+   "Swag"
+  ],
+  "audience": "AI builders; first-time voice AI builders welcome",
+  "description": "Hands-on meetup where teams build a voice agent on Bolna for an everyday task, swap agents to test unrehearsed caller scenarios, and close with short demos. Bring a laptop and headphones.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Hidden Events",
+   "Bengaluru2Go",
+   "Techsnap",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "BrowserStack QA Meetup Bengaluru: Beyond Shift-Left - AI-Driven Quality and Security",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "10:30-14:00",
+  "venue": "Urban Vault 1515, 19th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "BrowserStack",
+  "platform": "Luma",
+  "url": "https://luma.com/browse-alx5",
+  "domain": "Dev & Web",
+  "tags": [
+   "testing",
+   "qa",
+   "ai",
+   "security",
+   "ci-cd"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": null,
+  "description": "Practical session on building an AI-driven engineering ecosystem: AI across the testing lifecycle, security guardrails in AI-assisted development, and CI/CD pipelines with enforceable quality gates.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "AR Digital Fashion × Snapchat - Christmas Edition",
+  "date": "2026-12-20",
+  "endDate": null,
+  "time": "16:00-19:00",
+  "venue": "Frenzy Works, 5th Floor, 1575, 20th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "ACCIO CLUB (with Snapchat)",
+  "platform": "Luma",
+  "url": "https://luma.com/24mtsc4u",
+  "domain": "Product & Design",
+  "tags": [
+   "ar",
+   "lens-studio",
+   "digital-fashion",
+   "workshop"
+  ],
+  "price": "₹799 (approval required)",
+  "perks": [],
+  "audience": "Fashion designers, students, artists and anyone curious about digital fashion; no coding needed",
+  "description": "Hands-on session on making AR filters in Snapchat's Lens Studio and designing festive wearable digital fashion; leave with a lens you can share. Bring a laptop with Lens Studio installed.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "5-year bet: Long horizon roadmapping when you can't push an update",
+  "date": "2026-12-20",
+  "endDate": null,
+  "time": "16:00-17:00",
+  "venue": "CMR Institute of Technology, ITPL Main Road, Kundalahalli Colony, Brookefield, Bengaluru 560037",
+  "area": "Brookefield",
+  "organizer": "Institute of Product Leadership",
+  "platform": "AllEvents",
+  "url": "https://allevents.in/bangalore/5-year-bet-long-horizon-roadmapping-when-you-cant-push-an-update-tickets/80003432101476",
+  "domain": "Product & Design",
+  "tags": [
+   "product-management",
+   "hardware",
+   "roadmapping",
+   "talk"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": null,
+  "description": "Industry Connect session with Harsha Jagadish of Microchip Technology on making long-term roadmap decisions for hardware products with multi-year development cycles.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "The Next Consumer Breakout",
+  "date": "2026-12-22",
+  "endDate": null,
+  "time": "19:00-23:00",
+  "venue": "HAL 2nd Stage, Indiranagar, Bengaluru (exact venue shared after registration approval)",
+  "area": "Indiranagar",
+  "organizer": "Anushka Chib and Vaishak P (Nexus Venture Partners)",
+  "platform": "Luma",
+  "url": "https://luma.com/1zocvrjd",
+  "domain": "Startups",
+  "tags": [
+   "consumer",
+   "founders",
+   "investors",
+   "ai"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": null,
+  "description": "Evening hosted by two Nexus Venture Partners investors on where consumer products are opening up as AI changes what small teams can ship and user habits shift.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "GAVS 2026 – Demo Day",
+  "date": "2026-12-25",
+  "endDate": null,
+  "time": "15:00-17:00",
+  "venue": "Bangalore Palace, Palace Cross Rd, Vasanth Nagar, Bengaluru 560006",
+  "area": "Vasanth Nagar",
+  "organizer": "GAVS (Global Accelerator Vision Summit)",
+  "platform": "Luma",
+  "url": "https://luma.com/h9mbh0x9",
+  "domain": "Startups",
+  "tags": [
+   "demo-day",
+   "pitch",
+   "investors",
+   "startups"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Startups, founders, investors, CXOs and industry leaders",
+  "description": "Demo Day of the Global Accelerator Vision Summit 2026 with 75+ startup showcases and the top 15 startups pitching live to an investor panel.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Global Accelerator Vision Summit (GAVS 2026) - CXO Meet",
+  "date": "2026-12-26",
+  "endDate": null,
+  "time": "16:00-21:00",
+  "venue": "Bangalore Palace, Palace Cross Rd, Vasanth Nagar, Bengaluru 560006",
+  "area": "Vasanth Nagar",
+  "organizer": "GAVS (Global Accelerator Vision Summit)",
+  "platform": "Luma",
+  "url": "https://luma.com/m6ql20yb",
+  "domain": "Enterprise",
+  "tags": [
+   "cxo",
+   "leadership",
+   "networking",
+   "summit"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "CXO-only: senior executive leaders",
+  "description": "CXO-only gathering of the Global Accelerator Vision Summit with conversations on emerging technologies, business transformation and partnerships.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "GAVS Hackathon",
+  "date": "2026-12-27",
+  "endDate": null,
+  "time": "09:00-18:00",
+  "venue": "Bengaluru (exact venue not listed)",
+  "area": null,
+  "organizer": null,
+  "platform": "Other",
+  "url": "https://hackculture.io/hackathons/tech4bharat-gavs-hackathon",
+  "domain": "AI & ML",
+  "tags": [
+   "hackathon",
+   "genai",
+   "llm",
+   "ai-agents"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": null,
+  "description": "In-person hackathon on agents, LLMs and GenAI listed on HackCulture. Details taken from the aggregator listing because the HackCulture page needs JavaScript.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray"
+  ]
+ },
+ {
+  "title": "Hack With Bangalore 5.0",
+  "date": "2027-01-05",
+  "endDate": null,
+  "time": null,
+  "venue": "Bengaluru (exact venue not listed)",
+  "area": null,
+  "organizer": null,
+  "platform": "Other",
+  "url": "https://devnovate.co/event/hack-with-bangalore-50",
+  "domain": "AI & ML",
+  "tags": [
+   "hackathon",
+   "ai-ml"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": null,
+  "description": "In-person hackathon listed on Devnovate. Details taken from the aggregator listing because the Devnovate page needs JavaScript.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray"
+  ]
+ },
+ {
+  "title": "Tech Talks & Drinks with Monty & Anna Widenius | Bengaluru",
+  "date": "2027-01-07",
+  "endDate": null,
+  "time": "19:30-22:00",
+  "venue": "Bengaluru (venue to be announced; registered guests get the address first)",
+  "area": null,
+  "organizer": "MariaDB Foundation",
+  "platform": "Luma",
+  "url": "https://luma.com/gi3bqj24",
+  "domain": "Data",
+  "tags": [
+   "mariadb",
+   "mysql",
+   "databases",
+   "meetup"
+  ],
+  "price": "Free",
+  "perks": [
+   "Drinks and bites"
+  ],
+  "audience": "Developers, DBAs, SREs, architects and tech leads who work with MySQL or MariaDB",
+  "description": "Evening with MySQL and MariaDB creator Monty Widenius and MariaDB Foundation CEO Anna Widenius: short production talks, where MariaDB is heading, and an Ask Monty Anything session.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go",
+   "Techsnap",
+   "HeapHeapHurray",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "IDTA Space Tech Frontiers India 2027",
+  "date": "2027-01-08",
+  "endDate": null,
+  "time": "09:30-19:00",
+  "venue": "Koramangala 1A Block, Bengaluru (exact venue shared after registration approval)",
+  "area": "Koramangala",
+  "organizer": "India Deep Tech Alliance (IDTA)",
+  "platform": "Luma",
+  "url": "https://luma.com/sii8xnij",
+  "domain": "Startups",
+  "tags": [
+   "space-tech",
+   "deeptech",
+   "investors",
+   "policy"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Space-tech founders, investors, policymakers and industry leaders",
+  "description": "Day-long gathering of founders building India's space technologies with investors, policymakers and institutions shaping the sector.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "WTH is Quantum Computing!!! - Circles - Quantum Edition",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "09:30-11:00",
+  "venue": "Koramangala 1st Block, Bengaluru (exact venue shared after registration)",
+  "area": "Koramangala",
+  "organizer": "Tech Coach Circle",
+  "platform": "Luma",
+  "url": "https://luma.com/fwxra365",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "quantum-computing",
+   "intro",
+   "leaders"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Tech leaders and the curious; no technical background needed",
+  "description": "Jargon-free introduction to quantum computing with an interactive demo of how quantum circuits are designed. A repeat of an earlier session.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go",
+   "Techsnap",
+   "HeapHeapHurray"
+  ]
+ },
+ {
+  "title": "The Builders Roundtable - S1 E1",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "10:00-12:00",
+  "venue": "Cafe Coffee Day - The Square, 23/2 Coffee Day Square, Vittal Mallya Rd, Ashok Nagar, Bengaluru 560001",
+  "area": "Vittal Mallya Road",
+  "organizer": "Studio NAVAKA",
+  "platform": "Luma",
+  "url": "https://luma.com/ryzlr7c5",
+  "domain": "Product & Design",
+  "tags": [
+   "product",
+   "strategy",
+   "ai",
+   "roundtable"
+  ],
+  "price": "₹99",
+  "perks": [],
+  "audience": "Product builders (one table of 15)",
+  "description": "Focused roundtable on product, strategy and AI: one table, 15 builders and one hard problem discussed as equals, with no talks.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Build-A-Claw: Bangalore",
+  "date": "2027-01-13",
+  "endDate": null,
+  "time": "08:30-17:00",
+  "venue": "Bengaluru (exact venue shared after registration approval)",
+  "area": null,
+  "organizer": "NVIDIA",
+  "platform": "Luma",
+  "url": "https://luma.com/mysa6bo6",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-agents",
+   "nvidia",
+   "physical-ai",
+   "hands-on"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": null,
+  "description": "Hands-on NVIDIA session on autonomous agents, from long-running software agents to physical AI, building with the NVIDIA stack and live demos.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "AI in action: Whats real, whats next",
+  "date": "2027-01-16",
+  "endDate": null,
+  "time": "15:00-18:00",
+  "venue": "Bengaluru (exact venue shared after registration approval)",
+  "area": null,
+  "organizer": "Sabah Qazi, Hemant Pandey",
+  "platform": "Luma",
+  "url": "https://luma.com/vxsezs26",
+  "domain": "AI & ML",
+  "tags": [
+   "ai",
+   "panel",
+   "hands-on",
+   "workshop"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": null,
+  "description": "Three-hour evening with a panel of tech and AI leaders followed by a hands-on workshop taking an idea to a working app without heavy coding.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Nasscom Mobility Confluence 2027",
+  "date": "2027-01-19",
+  "endDate": null,
+  "time": "09:00-15:30",
+  "venue": "Bengaluru (exact venue shared after registration approval)",
+  "area": null,
+  "organizer": "Nasscom Deeptech",
+  "platform": "Luma",
+  "url": "https://luma.com/nasscom-zbop",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "mobility",
+   "automotive",
+   "software-defined-vehicles",
+   "deeptech",
+   "semiconductors"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "OEMs, Tier-1s, ER&D and GCC leaders and deeptech innovators",
+  "description": "Nasscom event on how AI, software-defined vehicles and automotive-grade deeptech are reshaping mobility, with CXO dialogues, reverse pitches of live engineering challenges and deeptech demos.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Pricing Lab",
+  "date": "2027-01-20",
+  "endDate": null,
+  "time": "15:00-17:00",
+  "venue": "SRF Capital Studio, 1st Floor, 1018-993, 20th Cross Rd, 7th Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Diksha Shah, Sriram Chidambaram (with Social Alpha)",
+  "platform": "Luma",
+  "url": "https://luma.com/8zvkfude",
+  "domain": "Startups",
+  "tags": [
+   "pricing",
+   "early-stage",
+   "working-session"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Early-stage companies (up to 15 per session)",
+  "description": "Working session, run with Social Alpha, on how early-stage companies should set and defend a price.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Bengaluru Fintech Happy Hour",
+  "date": "2027-02-15",
+  "endDate": null,
+  "time": "18:00-22:00",
+  "venue": "Ashok Nagar, Bengaluru (exact venue shared after registration approval)",
+  "area": "Ashok Nagar",
+  "organizer": "Accion Ventures",
+  "platform": "Luma",
+  "url": "https://luma.com/tke0jatz",
+  "domain": "Startups",
+  "tags": [
+   "fintech",
+   "founders",
+   "investors",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Fintech founders, regulators and investors",
+  "description": "Evening happy hour gathering founders, regulators and investors from India's fintech ecosystem, joined by a visiting group of global investors.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Design Prototyping (PG Level Certification One Week Module, Cohort 5)",
+  "date": "2027-02-15",
+  "endDate": "2027-02-19",
+  "time": "09:00-18:00",
+  "venue": "Indian Institute of Science (IISc), CV Raman Road, Bengaluru",
+  "area": "Malleswaram",
+  "organizer": "Centre of Excellence in Design (D-CoE), IISc / Foundation for Science Innovation and Development",
+  "platform": "Konfhub",
+  "url": "https://konfhub.com/pg-level-certification-one-week-module-design-prototyping-cohort-5",
+  "domain": "Product & Design",
+  "tags": [
+   "design",
+   "prototyping",
+   "certification",
+   "training"
+  ],
+  "price": "₹2,500 - ₹37,500 (in-person)",
+  "perks": [],
+  "audience": "Students, individuals, MSMEs, startups, faculty and sponsored industry professionals",
+  "description": "One-week PG-level certification module on design prototyping run by IISc's Centre of Excellence in Design; an online option is also sold.",
+  "confidence": "high",
+  "seenOn": [
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "InnovAshtra 2027 – Bengaluru Edition",
+  "date": "2027-02-20",
+  "endDate": "2027-02-21",
+  "time": "10:00-17:30",
+  "venue": "Bengaluru (exact venue not listed)",
+  "area": null,
+  "organizer": "InnovAshtra",
+  "platform": "Luma",
+  "url": "https://luma.com/q23smtb2",
+  "domain": "Dev & Web",
+  "tags": [
+   "hackathon",
+   "multi-domain",
+   "students",
+   "professionals"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Students, working professionals, developers, designers, researchers and entrepreneurs",
+  "description": "National-level, multi-domain two-day hackathon for solving real-world challenges and building working solutions.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "AIBoomi ONE '27 · Startup Weekend",
+  "date": "2027-02-27",
+  "endDate": "2027-02-28",
+  "time": "09:00-18:00",
+  "venue": "Bengaluru (exact venue not listed)",
+  "area": null,
+  "organizer": "AIBoomi",
+  "platform": "Luma",
+  "url": "https://luma.com/one27-startup-weekend",
+  "domain": "Startups",
+  "tags": [
+   "startup-weekend",
+   "prototyping",
+   "aspiring-founders",
+   "aiboomi"
+  ],
+  "price": "₹2,500 - ₹4,000 (approval required)",
+  "perks": [],
+  "audience": "Aspiring founders, students, indie builders and young professionals",
+  "description": "48-hour building weekend within AIBoomi ONE '27: find problems worth solving, form teams and create working prototypes.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "AIBoomi ONE '27 · Investors",
+  "date": "2027-02-27",
+  "endDate": "2027-03-05",
+  "time": "09:00-22:00",
+  "venue": "Bengaluru (exact venue not listed)",
+  "area": null,
+  "organizer": "AIBoomi",
+  "platform": "Luma",
+  "url": "https://luma.com/one27-investors",
+  "domain": "Startups",
+  "tags": [
+   "investors",
+   "founders",
+   "aiboomi",
+   "conference"
+  ],
+  "price": "₹65,000 - ₹3,00,000 (approval required)",
+  "perks": [],
+  "audience": "Investors",
+  "description": "Investor track of AIBoomi ONE '27 with programme dinners and founder conversations across the week.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "AIBoomi ONE '27 · Growth Bootcamp",
+  "date": "2027-03-04",
+  "endDate": "2027-03-05",
+  "time": "09:00-18:00",
+  "venue": "Bengaluru (exact venue not listed)",
+  "area": null,
+  "organizer": "AIBoomi",
+  "platform": "Luma",
+  "url": "https://luma.com/one27-growth-bootcamp",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "scaling",
+   "bootcamp",
+   "aiboomi"
+  ],
+  "price": "₹40,000 - ₹50,000 (approval required)",
+  "perks": [],
+  "audience": "Growth-stage and scaled founders (founder-only)",
+  "description": "Two-day founder-only residential bootcamp within AIBoomi ONE '27 on operations, leadership and scaling.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Business Development and Entrepreneurship (IISc D-CoE, Cohort 5)",
+  "date": "2027-03-15",
+  "endDate": "2027-03-19",
+  "time": "09:00-18:00",
+  "venue": "Indian Institute of Science (IISc), CV Raman Road, Bengaluru",
+  "area": "Malleswaram",
+  "organizer": "Centre of Excellence in Design (D-CoE), IISc / Foundation for Science Innovation and Development",
+  "platform": "Konfhub",
+  "url": "https://konfhub.com/business-development-and-entrepreneurship-cohort-5",
+  "domain": "Startups",
+  "tags": [
+   "entrepreneurship",
+   "business-development",
+   "certification",
+   "training"
+  ],
+  "price": "₹2,500 - ₹37,500 (in-person)",
+  "perks": [],
+  "audience": "Students, individuals, MSMEs, startups, faculty and sponsored industry professionals",
+  "description": "One-week module on business development and entrepreneurship run by IISc's Centre of Excellence in Design; an online option is also sold.",
+  "confidence": "high",
+  "seenOn": [
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "WE Local Bengaluru Conference",
+  "date": "2027-04-01",
+  "endDate": "2027-04-02",
+  "time": null,
+  "venue": "Bengaluru (venue not listed)",
+  "area": null,
+  "organizer": null,
+  "platform": "AllEvents",
+  "url": "https://allevents.in/bangalore/we-local-bengaluru-conference/3700031054503847",
+  "domain": "Enterprise",
+  "tags": [
+   "women-in-engineering",
+   "conference",
+   "careers"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": null,
+  "description": "WE Local conference listed for 1-2 April 2027 in Bengaluru. Details taken from the AllEvents listing because the official page blocked automated access.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "India Automation & Robotics Expo 2027",
+  "date": "2027-04-09",
+  "endDate": "2027-04-11",
+  "time": null,
+  "venue": "Bangalore International Exhibition Centre (BIEC), Bengaluru",
+  "area": "Tumakuru Road",
+  "organizer": null,
+  "platform": "Other",
+  "url": "https://www.tradeindia.com/tradeshows/155852/india-automation-robotics-expo.html",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "automation",
+   "robotics",
+   "expo",
+   "manufacturing"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Industry professionals, machinery and equipment makers and technology providers",
+  "description": "Three-day trade expo for the automation and robotics sector at BIEC.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Drone India 2027",
+  "date": "2027-04-16",
+  "endDate": "2027-04-17",
+  "time": null,
+  "venue": "Bangalore International Exhibition Centre (BIEC), Bengaluru",
+  "area": "Tumakuru Road",
+  "organizer": null,
+  "platform": "Other",
+  "url": "https://www.tradeindia.com/tradeshows/157630/drone-india.html",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "drones",
+   "uav",
+   "expo",
+   "conference"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Military, government agencies and commercial sectors",
+  "description": "Drone exhibition and conference showcasing drone technology, products and services from domestic and international companies.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "India Electronics Week 2027 (IEW, 12th edition)",
+  "date": "2027-05-05",
+  "endDate": "2027-05-07",
+  "time": null,
+  "venue": "KTPO Convention Centre, Whitefield, Bengaluru",
+  "area": "Whitefield",
+  "organizer": "India Electronics Week",
+  "platform": "Official site",
+  "url": "https://www.indiaelectronicsweek.com/",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "electronics",
+   "embedded",
+   "r-and-d",
+   "expo",
+   "conference"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Electronics R&D and new product development teams",
+  "description": "Conference and expo on R&D in electronics, from chips and PCBs to complete embedded systems.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go",
+   "AllEvents Bangalore"
+  ]
+ }
+]

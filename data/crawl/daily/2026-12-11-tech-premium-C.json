@@ -1,0 +1,91 @@
+[
+ {
+  "title": "Securing AI at Scale: Is Enterprise Security Keeping Pace (Executive Roundtable)",
+  "date": "2026-12-17",
+  "endDate": null,
+  "time": "6:30 PM - 9:00 PM IST",
+  "venue": "The Ritz-Carlton, Bengaluru, 99 Residency Rd, Shanthala Nagar, Ashok Nagar",
+  "area": "Residency Road",
+  "organizer": "ISMG (Information Security Media Group), underwritten by Palo Alto Networks and Google Cloud",
+  "platform": "Official site",
+  "url": "https://ismg.events/roundtable-event/securing-ai-at-scale-is-enterprise-security-keeping-pace-2/",
+  "domain": "Security",
+  "tags": [
+   "AI Security",
+   "Cloud Security",
+   "CISO",
+   "Roundtable",
+   "Executive Dinner",
+   "Invite-only",
+   "Palo Alto Networks",
+   "Google Cloud"
+  ],
+  "price": "Invite only",
+  "perks": [],
+  "audience": "Senior cybersecurity leaders; invitation-only closed-door roundtable (Chatham House Rule) with a request-to-attend form reviewed by event staff",
+  "description": "A closed-door ISMG executive roundtable at The Ritz-Carlton Bengaluru on combining cloud-native security with AI-specific protections so enterprises can adopt AI safely.",
+  "confidence": "high",
+  "seenOn": [
+   "ISMG Roundtables (ismg.events/roundtables)"
+  ]
+ },
+ {
+  "title": "DiCyFor & AI Security Summit - Bangalore 2027",
+  "date": "2027-02-03",
+  "endDate": null,
+  "time": null,
+  "venue": "Hilton Garden Inn Bengaluru Embassy Manyata Business Park, Block A, Hotel Building-2, Outer Ring Road, Nagawara",
+  "area": "Manyata Tech Park / Nagawara",
+  "organizer": "Nimat Media (DiCyFor)",
+  "platform": "Official site",
+  "url": "https://www.dicyfor.com/bangalore-2027",
+  "domain": "Security",
+  "tags": [
+   "AI Security",
+   "Cybersecurity",
+   "Digital Forensics",
+   "Threat Detection",
+   "Summit",
+   "CISO"
+  ],
+  "price": null,
+  "perks": [
+   "Networking"
+  ],
+  "audience": "Security practitioners, risk leaders, senior cybersecurity decision-makers, government representatives and vendors; delegate inquiry form at dicyfor.com/registrations",
+  "description": "A one-day summit on AI and cybersecurity strategy, threat detection and securing AI systems, sponsored by Abnormal Security, BigID, ManageEngine, Netscout, Netskope, OffSec and Rapid7.",
+  "confidence": "high",
+  "seenOn": [
+   "DiCyFor official site",
+   "WebSearch"
+  ]
+ },
+ {
+  "title": "HFS India Summit 2027",
+  "date": "2027-03-03",
+  "endDate": "2027-03-04",
+  "time": null,
+  "venue": "ITC Gardenia, a Luxury Collection Hotel, Residency Road",
+  "area": "Residency Road",
+  "organizer": "HFS Research",
+  "platform": "Official site",
+  "url": "https://www.hfsevents.com/india-summit-2027/",
+  "domain": "Enterprise",
+  "tags": [
+   "GCC",
+   "Enterprise AI",
+   "IT Services",
+   "Summit",
+   "Analyst Event",
+   "CXO"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Not stated on the listing; registration details via the HFS event page",
+  "description": "HFS Research's two-day India Summit, listed for March 3-4, 2027 at ITC Gardenia, Bengaluru.",
+  "confidence": "medium",
+  "seenOn": [
+   "HFS Research Summits page (hfsresearch.com/summits)"
+  ]
+ }
+]

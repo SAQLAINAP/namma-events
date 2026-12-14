@@ -1,0 +1,765 @@
+[
+ {
+  "title": "Build Your Own Quizverse with Codex",
+  "date": "2026-12-10",
+  "endDate": null,
+  "time": "15:30-18:00",
+  "venue": "LC2, LT 511, Alliance University Central Campus, Chandapura-Anekal Rd, Bengaluru",
+  "area": "Anekal",
+  "organizer": "OpenAI Student Collective at Alliance University, Quizlegum",
+  "platform": "Luma",
+  "url": "https://luma.com/9ixq6wr7",
+  "domain": "AI & ML",
+  "tags": [
+   "codex",
+   "ai",
+   "workshop",
+   "students"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Alliance University students; bring a laptop",
+  "description": "Hands-on workshop where teams design a themed quiz and use AI (Codex) to turn it into a playable game with their own rules and scoring, then swap and play each other's quizzes.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru"
+  ]
+ },
+ {
+  "title": "Sarvam Guild: Model Research",
+  "date": "2026-12-10",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Bengaluru (venue shared on approval)",
+  "area": null,
+  "organizer": "Sarvam Guild (Sarvam AI)",
+  "platform": "Luma",
+  "url": "https://luma.com/j42olify",
+  "domain": "AI & ML",
+  "tags": [
+   "llm",
+   "speech-ai",
+   "indic-ai",
+   "leadership"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, CPOs, CTOs and engineering leaders; approval required",
+  "description": "Small in-person evening on Sarvam's model research: the latest checkpoint of its 105B model, Saaras speech recognition, Bulbul text-to-speech and the Sarvam Prism decision model, with the people who trained them.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru"
+  ]
+ },
+ {
+  "title": "Building a Global Healthcare Company: A Roundtable with RapidClaims, SPRY & Confido",
+  "date": "2026-12-11",
+  "endDate": null,
+  "time": "17:00-19:30",
+  "venue": "Bengaluru (venue shared on approval)",
+  "area": null,
+  "organizer": "Together Fund",
+  "platform": "Luma",
+  "url": "https://luma.com/wx9a0xts",
+  "domain": "Startups",
+  "tags": [
+   "healthtech",
+   "ai",
+   "founders",
+   "roundtable"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders building for US healthcare; approval required",
+  "description": "Together Fund roundtable with founders of RapidClaims, SPRY and Confido on building AI-led healthcare admin companies from India that sell to US providers.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru"
+  ]
+ },
+ {
+  "title": "Design Showcase 2026 | PES University",
+  "date": "2026-12-10",
+  "endDate": "2026-12-12",
+  "time": "10:30-16:00",
+  "venue": "PES University, 100 Feet Ring Rd, Banashankari, Bengaluru",
+  "area": "Banashankari",
+  "organizer": "Institute of Design, PES University",
+  "platform": "Luma",
+  "url": "https://luma.com/vz0uzxw2",
+  "domain": "Product & Design",
+  "tags": [
+   "design",
+   "interaction-design",
+   "industrial-design",
+   "exhibition"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Students, professionals, friends and family",
+  "description": "Three-day degree show of the 2023-2027 graduating batch of PES University's Institute of Design, covering communication, interaction and industrial design projects.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru"
+  ]
+ },
+ {
+  "title": "Design School S11: Think in systems, not screens",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "11:30-13:00",
+  "venue": "Bengaluru (venue shared on approval)",
+  "area": null,
+  "organizer": "Paytm Community (hosts Harkirat Singh, Avirup Sarker)",
+  "platform": "Luma",
+  "url": "https://luma.com/h304pzhl",
+  "domain": "Product & Design",
+  "tags": [
+   "design-systems",
+   "ux",
+   "ai"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Designers; approval required, limited seats",
+  "description": "Session on design-system architecture beyond component libraries: scaling across products, teams and brands, and how AI enters the design workflow.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru"
+  ]
+ },
+ {
+  "title": "ಕಲಿಗೂಡು (Kaligoodu): Brand Design & Online Presence",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "16:00-20:00",
+  "venue": "BHIVE Workspace MG Road, Mahalakshmi Chambers, 29 MG Road, Bengaluru",
+  "area": "MG Road",
+  "organizer": "Mundhebanni",
+  "platform": "Luma",
+  "url": "https://luma.com/85wgbp4l",
+  "domain": "Product & Design",
+  "tags": [
+   "branding",
+   "design",
+   "founders"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders with a product; approval required",
+  "description": "December edition of Kaligoodu: a founder session with Anil Reddy (Lollypop Design Studio, Happy Pets Care) on using brand design to make a product recognisable online.",
+  "confidence": "high",
+  "seenOn": [
+   "Jamao"
+  ]
+ },
+ {
+  "title": "Start-up Conclave 2026",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "09:30-17:00",
+  "venue": "Indus Business Academy, Lakshmipura, Thataguni Post, Kanakapura Main Rd, Bengaluru",
+  "area": "Kanakapura Road",
+  "organizer": "eCafe Community Bangalore Chapter",
+  "platform": "Luma",
+  "url": "https://luma.com/jud5uevc",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "design-thinking",
+   "innovation",
+   "panels"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, innovators, product owners and entrepreneurs; approval required",
+  "description": "Full-day conclave on design thinking, critical thinking and innovation management, with founder keynotes, a roundtable, and start-up stalls and panels.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru"
+  ]
+ },
+ {
+  "title": "UAV Engineering: Hands-on Drone Workshop",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "10:00-16:00",
+  "venue": "Dayananda Sagar University Main Campus, Devarakaggalahalli, Harohalli, Kanakapura Road",
+  "area": "Harohalli",
+  "organizer": "Sreeni",
+  "platform": "Luma",
+  "url": "https://luma.com/e3rcmofr",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "drones",
+   "uav",
+   "hardware",
+   "workshop"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Students, engineers and technology enthusiasts",
+  "description": "In-person technical workshop on UAV fundamentals, drone hardware, flight controllers and sensors, ground control and telemetry, and drone cybersecurity, with hands-on demonstrations.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru"
+  ]
+ },
+ {
+  "title": "The Systems Gathering: Over Coffee '26 Edition",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "11:00-14:00",
+  "venue": "A cafe in Bengaluru (shared on approval)",
+  "area": null,
+  "organizer": "Decode Design System",
+  "platform": "Luma",
+  "url": "https://luma.com/c51mzuqs",
+  "domain": "Product & Design",
+  "tags": [
+   "design-systems",
+   "community",
+   "meetup"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Anyone who builds or maintains design systems; approval required",
+  "description": "Decode Design Systems' year-end Saturday meetup with no talks: attendees write a 2026 'changelog' card, share lightning changelogs and add to a deprecation wall.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru"
+  ]
+ },
+ {
+  "title": "AI Builders Night · Join With Founders",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Join With Founders Community, 1st floor, 873, 28th Main Rd, Jayanagar 9th Block, Bengaluru",
+  "area": "Jayanagar",
+  "organizer": "Join With Founders",
+  "platform": "Luma",
+  "url": "https://luma.com/lae7gzfc",
+  "domain": "AI & ML",
+  "tags": [
+   "ai",
+   "founders",
+   "demos",
+   "networking"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "AI founders, developers and product builders",
+  "description": "Evening for founders using AI in their product to show what they built, swap tools and find co-builders, early users and partners; bring a 60-second intro.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru"
+  ]
+ },
+ {
+  "title": "US-India Corridor Brunch",
+  "date": "2026-12-20",
+  "endDate": null,
+  "time": "12:00-14:30",
+  "venue": "Bengaluru (venue shared on approval)",
+  "area": null,
+  "organizer": "Blackwing, The Founder Folks",
+  "platform": "Luma",
+  "url": "https://luma.com/xm7y1saa",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "cross-border",
+   "networking"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders and operators building across the US-India corridor; curated, about 20 guests",
+  "description": "Year-end Sunday brunch for founders and operators with teams or customers in both the US and India, co-hosted by Blackwing and The Founder Folks; no pitching.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru"
+  ]
+ },
+ {
+  "title": "Build & Deploy with GitHub",
+  "date": "2027-01-04",
+  "endDate": null,
+  "time": "16:00-17:00",
+  "venue": "GITAM Deemed to be University Bengaluru, NH 207, Nagadenehalli, Doddaballapura",
+  "area": "Doddaballapura",
+  "organizer": "GitHub Community Club, GITAM Bengaluru",
+  "platform": "Luma",
+  "url": "https://luma.com/d74xiz76",
+  "domain": "Dev & Web",
+  "tags": [
+   "github",
+   "github-pages",
+   "github-actions",
+   "students"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Students; bring a laptop",
+  "description": "Hands-on session on organising a project in a GitHub repository, publishing it with GitHub Pages and a first taste of GitHub Actions.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru"
+  ]
+ },
+ {
+  "title": "AIBoomi Demo Room | BLR (January)",
+  "date": "2027-01-20",
+  "endDate": null,
+  "time": "16:00-19:00",
+  "venue": "Bengaluru (venue shared on approval)",
+  "area": null,
+  "organizer": "AIBoomi",
+  "platform": "Luma",
+  "url": "https://luma.com/demoroomjan2027",
+  "domain": "Startups",
+  "tags": [
+   "ai-native",
+   "demos",
+   "founders",
+   "feedback"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "AI-native founders; approval required",
+  "description": "Curated room where AI-native founders demo their product live for peer feedback, with mentor Harshit Agarwal (Appknox) in the room; not a pitch competition.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Reality Check: Pitch Your Idea to 10 Real People",
+  "date": "2027-01-23",
+  "endDate": null,
+  "time": "10:00-12:30",
+  "venue": "Bengaluru (venue shared on approval)",
+  "area": null,
+  "organizer": "AI Garage",
+  "platform": "Luma",
+  "url": "https://luma.com/uvox43kz",
+  "domain": "Startups",
+  "tags": [
+   "validation",
+   "founders",
+   "user-testing"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders/builders and volunteer test users; approval required",
+  "description": "AI Garage validation lab where founders pitch an idea, prototype or MVP to real people and get feedback on what users understood and whether they would use it.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Startup Pitches by CEDAT",
+  "date": "2027-01-05",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "IKP EDEN, 16 Tavarekere Main Rd, S.G. Palya, Bengaluru",
+  "area": "S.G. Palya",
+  "organizer": "CEDAT - Nexus of Startups, Communities & Ecosystems",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317669621/",
+  "domain": "Startups",
+  "tags": [
+   "pitching",
+   "founders",
+   "feedback"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders and startup enthusiasts",
+  "description": "Founders pitch their startups in a supportive setting, followed by open discussion and feedback from fellow founders, mentors and industry folks.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup Bangalore"
+  ]
+ },
+ {
+  "title": "The Startup Stories by Bengaluru Founders",
+  "date": "2027-01-06",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Institute of Product Leadership, 3rd Floor, KDP Building, opp. Forum Mall, S.G. Palya, Bengaluru",
+  "area": "S.G. Palya",
+  "organizer": "CEDAT - Nexus of Startups, Communities & Ecosystems",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317669678/",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "storytelling",
+   "networking"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, aspiring entrepreneurs",
+  "description": "Evening of Bengaluru founders sharing real startup journeys, followed by interaction and networking.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup Bangalore"
+  ]
+ },
+ {
+  "title": "Startup Founders Meetup by CEDAT",
+  "date": "2027-01-07",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Adda space, 1031/1, 40th Cross Rd, Jayanagar 9th Block, Bengaluru",
+  "area": "Jayanagar",
+  "organizer": "CEDAT - Nexus of Startups, Communities & Ecosystems",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317746390/",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking",
+   "msme"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, co-founders, business owners and MSMEs",
+  "description": "Informal gathering for founders to share stories, get feedback on their business and meet potential collaborators.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup Bangalore"
+  ]
+ },
+ {
+  "title": "North Bengaluru Startups Meetup by CEDAT",
+  "date": "2027-01-08",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Cortis Medtech, 1st floor, 36, 14th Main Rd, Sahakar Nagar, Hebbal, Bengaluru",
+  "area": "Sahakar Nagar",
+  "organizer": "CEDAT - Nexus of Startups, Communities & Ecosystems",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317669732/",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking",
+   "north-bengaluru"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, business owners and MSMEs",
+  "description": "North Bengaluru edition of CEDAT's founder meetup: real talk, feedback and connections among early and growing startups.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup Bangalore"
+  ]
+ },
+ {
+  "title": "Founders & Investors Xplore by CEDAT (9 Jan)",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "15:00-18:00",
+  "venue": "Kaarya Shared Workspaces, 2nd Floor, 1st Phase, J P Nagar, Bengaluru",
+  "area": "JP Nagar",
+  "organizer": "CEDAT - Nexus of Startups, Communities & Ecosystems",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317669763/",
+  "domain": "Startups",
+  "tags": [
+   "investors",
+   "pitching",
+   "funding"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, investors and ecosystem enablers",
+  "description": "Talks by investors and founders on funding and startup lessons, plus a live pitching session where selected startups present to investors.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup Bangalore",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Build Your First Serverless Application on AWS – Hands-on Workshop",
+  "date": "2026-12-15",
+  "endDate": null,
+  "time": "11:00-13:00",
+  "venue": "Vijaya Vittala Institute of Technology, 35/1, Hennur Bagalur Main Rd, Doddagubbi, Bengaluru",
+  "area": "Hennur",
+  "organizer": "AWS Student Builder Group - VVIT",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/aws-sbg-at-visvesvaraya-tech-uni-vijaya-vittala-inst-of-tech/events/317712374/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "aws",
+   "serverless",
+   "students",
+   "workshop"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Students, beginners",
+  "description": "Beginner-friendly workshop building a serverless campus helpdesk backend on AWS step by step.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup Bangalore"
+  ]
+ },
+ {
+  "title": "AWS Builder Center Build Session and Cloud Showcase",
+  "date": "2026-12-18",
+  "endDate": null,
+  "time": "10:00-14:00",
+  "venue": "Kammavari Sangha Institute of Technology, Bengaluru (room not listed)",
+  "area": "Kanakapura Road",
+  "organizer": "AWS Student Builder Group at KSIT",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/aws-sbg-at-kammavari-sangha-institute-of-technology/events/317750767/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "aws",
+   "partyrock",
+   "genai",
+   "students"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Students",
+  "description": "Campus session with a live PartyRock gen-AI app build challenge, a walkthrough of AWS Builder Center perks, a student app showcase and cloud trivia.",
+  "confidence": "medium",
+  "seenOn": [
+   "Meetup Bangalore"
+  ]
+ },
+ {
+  "title": "Design Thinking and Methodology Module (Cohort 5)",
+  "date": "2027-01-18",
+  "endDate": "2027-01-22",
+  "time": "09:00-18:00",
+  "venue": "Indian Institute of Science, CV Raman Road, Bengaluru",
+  "area": "Malleshwaram",
+  "organizer": "Centre of Excellence in Design (D-CoE), IISc / Foundation for Science Innovation and Development",
+  "platform": "Konfhub",
+  "url": "https://konfhub.com/design-thinking-and-methodology-module-eb9486d1-cohort5",
+  "domain": "Product & Design",
+  "tags": [
+   "design-thinking",
+   "course",
+   "innovation"
+  ],
+  "price": "₹2,500 (students, in-person) / ₹5,000 (individuals/MSME/startup/faculty, in-person) / ₹37,500 (sponsored industry professionals, in-person)",
+  "perks": [],
+  "audience": "Students, startups, MSMEs, faculty and industry professionals (online option also offered)",
+  "description": "Five-day design thinking and methodology module run by IISc's Centre of Excellence in Design, with in-person and online fee tiers.",
+  "confidence": "medium",
+  "seenOn": [
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "A Very Merry 3D Christmas",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "14:00-17:00",
+  "venue": "Bengaluru (venue not listed)",
+  "area": null,
+  "organizer": "Paper Crane Lab, AI Collective Bengaluru, Women in Product Marketing",
+  "platform": "AllEvents",
+  "url": "https://allevents.in/bengaluru/a-very-merry-3d-christmas/4700031172691232",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "3d-printing",
+   "workshop",
+   "community"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Community members, makers",
+  "description": "Hands-on 3D printing workshop and Christmas get-together where participants design and print a festive piece.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "VTU-Bharath Mobility & Energy Conclave 2026 & IFEVA Terminator 5.0 Series II",
+  "date": "2026-12-18",
+  "endDate": "2026-12-19",
+  "time": "08:00-18:00",
+  "venue": "VTU Regional Centre, Bengaluru",
+  "area": "Bengaluru",
+  "organizer": "Visvesvaraya Technological University (VTU), IFEVA",
+  "platform": "AllEvents",
+  "url": "https://allevents.in/bengaluru/vtu-bharath-conclave-2026-and-terminator-50-series-2/4700031226810508",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "ev",
+   "mobility",
+   "energy",
+   "manufacturing"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Tech-based mobility and energy companies",
+  "description": "Two-day mobility and energy conclave by VTU and IFEVA, alongside the Terminator 5.0 Series II programme (open only to tech-based companies) on designing, manufacturing and scaling.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "The Founders X Investors Pitch | 2 January",
+  "date": "2027-01-02",
+  "endDate": null,
+  "time": "15:00-18:00",
+  "venue": "Fortius Origin, 7, 80 Feet Rd, Koramangala 1A Block, Bengaluru",
+  "area": "Koramangala",
+  "organizer": "The Founders",
+  "platform": "AllEvents",
+  "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-02-dec-banglore-tickets/80003582427731",
+  "domain": "Startups",
+  "tags": [
+   "pitching",
+   "investors",
+   "founders"
+  ],
+  "price": "₹699 – ₹14,999",
+  "perks": [],
+  "audience": "Founders and investors",
+  "description": "Flagship Founders X Investors pitch series edition bringing startups and investors together for pitches and networking.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "IMTEX, Tooltech & Digital Manufacturing 2027",
+  "date": "2027-01-21",
+  "endDate": "2027-01-27",
+  "time": "10:00-17:00",
+  "venue": "Bangalore International Exhibition Centre (BIEC), 10th Mile, Tumkur Road, Bengaluru",
+  "area": "Madavara",
+  "organizer": "Indian Machine Tool Manufacturers' Association (IMTMA)",
+  "platform": "Official site",
+  "url": "https://www.imtex.in/",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "manufacturing",
+   "machine-tools",
+   "industry-4.0",
+   "expo"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Manufacturing and industrial technology professionals",
+  "description": "IMTMA's international machine tool and manufacturing technology exhibition, with the co-located Tooltech and Digital Manufacturing shows.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Founders Meet-up | Bangalore | Networking for Founders & Professionals",
+  "date": "2026-12-16",
+  "endDate": null,
+  "time": "18:30-20:30",
+  "venue": "403 Forbidden Bar, 12th Main Road, Bengaluru 560008",
+  "area": "Indiranagar",
+  "organizer": "Tablon",
+  "platform": "Eventbrite",
+  "url": "https://www.eventbrite.com/e/founders-meet-up-bangalore-networking-for-founders-professionals-tickets-2005500879116",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking",
+   "dinner"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders and business professionals",
+  "description": "Founder and business-owner networking dinner run by Tablon.",
+  "confidence": "high",
+  "seenOn": [
+   "Eventbrite Bengaluru",
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Global Startups Club | Startup Networking Bengaluru | 26 December",
+  "date": "2026-12-26",
+  "endDate": null,
+  "time": "10:30-13:30",
+  "venue": "2gethr @ORR, Tower B, Mantri Commercio, Outer Ring Road, Bellandur, Bengaluru",
+  "area": "Bellandur",
+  "organizer": "MOJO Capital",
+  "platform": "AllEvents",
+  "url": "https://allevents.in/bangalore/global-startups-club-startup-networking-bengaluru-26-december-2026-tickets/80001543630269",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking"
+  ],
+  "price": "₹499",
+  "perks": [],
+  "audience": "Founders, entrepreneurs, business owners and professionals",
+  "description": "In-person startup networking meetup where attendees introduce their businesses and exchange ideas with founders and professionals.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "WFC Entrepreneurs Meet | Bengaluru | 26 December",
+  "date": "2026-12-26",
+  "endDate": null,
+  "time": "10:30-13:30",
+  "venue": "2gethr @ORR, Tower B, Mantri Commercio, Outer Ring Road, Bellandur, Bengaluru",
+  "area": "Bellandur",
+  "organizer": "MOJO Capital",
+  "platform": "AllEvents",
+  "url": "https://allevents.in/bangalore/wfc-entrepreneurs-meet-bengaluru-26-december-2026-tickets/80002886958688",
+  "domain": "Startups",
+  "tags": [
+   "entrepreneurs",
+   "networking"
+  ],
+  "price": "₹499",
+  "perks": [],
+  "audience": "Entrepreneurs, founders and business owners",
+  "description": "Entrepreneurs meet for introductions, idea exchange and business collaborations.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Start-Up Conclave 2027 (Inspire Events)",
+  "date": "2027-01-23",
+  "endDate": null,
+  "time": "16:00-22:00",
+  "venue": "The Capital, 3, Raj Bhavan Rd, Vasanth Nagar, Bengaluru",
+  "area": "Vasanth Nagar",
+  "organizer": "Inspire Events",
+  "platform": "AllEvents",
+  "url": "https://allevents.in/bangalore/start-up-conclave-2026-tickets/80001906268732",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "conclave",
+   "networking"
+  ],
+  "price": "₹3,000",
+  "perks": [],
+  "audience": "Start-up founders",
+  "description": "Evening start-up conclave for founders to connect, learn and grow, held at The Capital hotel.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ }
+]

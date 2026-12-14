@@ -1,0 +1,29 @@
+[
+ {
+  "title": "MuleSoft Bangalore Meetup: 10 Years of Meetups",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "10:30 AM – 2:00 PM IST",
+  "venue": "91Springboard, 21 ITPL Main Road, Mahadevapura, Bengaluru 560048",
+  "area": "Whitefield",
+  "organizer": "MuleSoft Meetups Bangalore",
+  "platform": "MuleSoft Meetups (Bevy)",
+  "url": "https://meetups.mulesoft.com/events/details/mulesoft-bangalore-presents-10-years-of-meetups-placeholderinteresting-topics-under-discussion/",
+  "domain": "Enterprise",
+  "tags": [
+   "MuleSoft",
+   "Integration",
+   "APIs",
+   "Salesforce",
+   "Meetup"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "MuleSoft developers, integration architects and Salesforce ecosystem professionals",
+  "description": "In-person MuleSoft Bangalore community meetup marking 10 years of the group, with two technical sessions, a quiz and networking over food; session topics are still 'to be updated'.",
+  "confidence": "high",
+  "seenOn": [
+   "meetups.mulesoft.com"
+  ]
+ }
+]

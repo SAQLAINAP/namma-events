@@ -1,0 +1,40 @@
+[
+  {
+    "title": "Stride Finale Run",
+    "date": "2026-12-13",
+    "endDate": null,
+    "time": "6:30 AM",
+    "venue": "Bal Bhavan entrance, Cubbon Park",
+    "area": "Cubbon Park",
+    "organizer": "Stride Run Club (with Flipkart and Brooks)",
+    "platform": "Official site",
+    "url": "https://www.strideclub.in/events/stride-finale-run",
+    "domain": "Run clubs & Group runs",
+    "tags": ["run club", "long run", "Cubbon Park", "free", "choose your distance"],
+    "price": "Free",
+    "perks": ["Medal", "Breakfast"],
+    "audience": "Intermediate runners; free Stride account required to register",
+    "description": "Year-end long run on a ~5.3 km Cubbon Park loop where runners pick any distance up to 26 km, with a series medal for 26 km finishers and a community breakfast after.",
+    "confidence": "high",
+    "seenOn": ["Stride events page"]
+  },
+  {
+    "title": "Lazy stroll @ Lalbagh (Family Catchup)",
+    "date": "2026-12-13",
+    "endDate": null,
+    "time": "8:00 AM - 11:00 AM",
+    "venue": "Lalbagh Gardens, Lalbagh Double Road",
+    "area": "Lalbagh",
+    "organizer": "Bangalore Parents (Meetup)",
+    "platform": "Meetup",
+    "url": "https://www.meetup.com/bangaloreparents/events/317731681/",
+    "domain": "Walks & Walkathons",
+    "tags": ["walk", "family", "Lalbagh", "social"],
+    "price": null,
+    "perks": [],
+    "audience": "Families; kids of all ages and grandparents welcome",
+    "description": "A relaxed family walk through Lalbagh Botanical Garden, with an optional self-paid breakfast afterwards.",
+    "confidence": "high",
+    "seenOn": ["Meetup"]
+  }
+]

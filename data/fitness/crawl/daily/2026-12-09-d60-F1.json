@@ -1,0 +1,21 @@
+[
+  {
+    "title": "E-City Run 2027",
+    "date": "2027-01-10",
+    "endDate": null,
+    "time": null,
+    "venue": "Infosys Grounds, adjacent to ELCIA Complex",
+    "area": "Electronics City",
+    "organizer": null,
+    "platform": "NovaRace",
+    "url": "https://www.novarace.in/events/e-city-run-2027/",
+    "domain": "5K/10K & Fun runs",
+    "tags": ["10K", "5K", "3K fun run", "timed run", "charity", "corporate"],
+    "price": "₹500 (3K Fun Run) / ₹750 (5K Timed) / ₹1,000 (10K Timed)",
+    "perks": ["Race T-shirt", "Finisher's Medal", "Bib with timing chip", "Goodie Bag", "Breakfast"],
+    "audience": "Companies, professionals, families and the Electronics City community",
+    "description": "Community and corporate run in Electronics City with 10K and 5K timed runs and a 3K fun run. Proceeds support the ELCIA Trust Mid-Day Meal initiative for 5,500+ government-school children.",
+    "confidence": "high",
+    "seenOn": ["https://www.novarace.in/events"]
+  }
+]

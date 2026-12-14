@@ -29,7 +29,8 @@ def norm_title(t):
 
 CORR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "corrections.json")))
 import glob  # per-crawl corrections (date/venue moves, cancellations, real registration links)
-for cf in sorted(glob.glob(os.path.join(D, "v*", "*_corrections.json"))+glob.glob(os.path.join(D, "daily", "*_corrections.json"))):
+# older v* fixes first, then daily ones in date order, so the newest correction wins
+for cf in sorted(glob.glob(os.path.join(D, "v*", "*_corrections.json")))+sorted(glob.glob(os.path.join(D, "daily", "*_corrections.json"))):
     try:
         for k, v in json.load(open(cf)).items():
             if k.startswith("http") and isinstance(v, dict): CORR.setdefault(clean_url(k) or k, {}).update(v)

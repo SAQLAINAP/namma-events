@@ -1,0 +1,751 @@
+[
+  {
+    "title": "Level Up with Cloud",
+    "date": "2026-12-02",
+    "endDate": null,
+    "time": "19:00-21:00",
+    "venue": null,
+    "area": null,
+    "organizer": "AWS SBG at Kammavari Sangha Institute of Technology",
+    "platform": "Meetup",
+    "url": "https://www.meetup.com/aws-sbg-at-kammavari-sangha-institute-of-technology/events/317649052/",
+    "domain": "Cloud & DevOps",
+    "tags": [
+      "aws",
+      "cloud",
+      "students"
+    ],
+    "price": null,
+    "perks": [],
+    "audience": "Students",
+    "description": "Intro to AWS Builder Center with live AWS Builder ID setup and student onboarding for free cloud learning resources.",
+    "confidence": "medium",
+    "seenOn": [
+      "Bengaluru2Go",
+      "TechMeetups",
+      "Jamao",
+      "Techsnap"
+    ]
+  },
+  {
+    "title": "Design School S8: Taking your design process deeper with AI",
+    "date": "2026-12-04",
+    "endDate": null,
+    "time": "19:15-20:45",
+    "venue": null,
+    "area": null,
+    "organizer": "Design School (Harkirat Singh, Avirup Sarker)",
+    "platform": "Luma",
+    "url": "https://luma.com/zz3axu90",
+    "domain": "Product & Design",
+    "tags": [
+      "design",
+      "ai",
+      "product-design"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Designers",
+    "description": "Sudarshan Srinivas (Senior Product Designer, Razorpay) walks through how he uses AI agents across the design process while keeping judgement in the loop. Registration currently sold out.",
+    "confidence": "medium",
+    "seenOn": [
+      "Bengaluru2Go",
+      "Jamao",
+      "HeapHeapHurray"
+    ]
+  },
+  {
+    "title": "Who Speaks Next? Inside the Decision Layer of Voice AI",
+    "date": "2026-12-04",
+    "endDate": null,
+    "time": "18:00-19:00",
+    "venue": "Vaani HQ, L-67, 3rd Main Rd, Sector 6, HSR Layout",
+    "area": "HSR Layout",
+    "organizer": "Vaani.Dev",
+    "platform": "Luma",
+    "url": "https://luma.com/dje7mi8d",
+    "domain": "AI & ML",
+    "tags": [
+      "voice-ai",
+      "paper-reading",
+      "research"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Voice AI engineers and researchers",
+    "description": "Closed-door paper reading for ~15 people on how real-time full-duplex voice systems decide when to speak, listen, interrupt or hold.",
+    "confidence": "high",
+    "seenOn": [
+      "Bengaluru2Go"
+    ]
+  },
+  {
+    "title": "Deep-Tech Fridays by Java Capital",
+    "date": "2026-12-04",
+    "endDate": null,
+    "time": "18:30-19:30",
+    "venue": "BHIVE Platinum, 100ft Road, Indiranagar",
+    "area": "Indiranagar",
+    "organizer": "Java Capital",
+    "platform": "Luma",
+    "url": "https://luma.com/kh7cgk4u",
+    "domain": "Startups",
+    "tags": [
+      "deeptech",
+      "founders",
+      "investors",
+      "networking"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Founders, researchers, investors",
+    "description": "Weekly informal Friday gathering hosted by the Java Capital team for deep-tech founders, builders, investors and researchers.",
+    "confidence": "high",
+    "seenOn": [
+      "Bengaluru2Go",
+      "Jamao"
+    ]
+  },
+  {
+    "title": "Bengaluru Meetup: AI in B2B Marketing & FIRE Goals for Founders",
+    "date": "2026-12-04",
+    "endDate": null,
+    "time": "17:30-19:30",
+    "venue": null,
+    "area": "J. P. Nagar",
+    "organizer": "FIRE with Founders & AUM Financial Services",
+    "platform": "Luma",
+    "url": "https://luma.com/hfhadvy1",
+    "domain": "Startups",
+    "tags": [
+      "b2b",
+      "marketing",
+      "ai",
+      "founders"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "B2B founders",
+    "description": "A 10-founder roundtable on using AI in B2B marketing alongside planning personal financial independence.",
+    "confidence": "medium",
+    "seenOn": [
+      "Jamao"
+    ]
+  },
+  {
+    "title": "Fintech India Innovation Summit 2026",
+    "date": "2026-12-04",
+    "endDate": null,
+    "time": null,
+    "venue": "Vivanta Bengaluru, Residency Road",
+    "area": "Residency Road",
+    "organizer": "Fintech India Expo",
+    "platform": "Official site",
+    "url": "https://www.fintechindiaexpo.com/innovation-summit",
+    "domain": "Enterprise",
+    "tags": [
+      "fintech",
+      "summit",
+      "expo"
+    ],
+    "price": null,
+    "perks": [],
+    "audience": "Fintech and BFSI professionals",
+    "description": "One-day fintech innovation summit with conference sessions and an exhibition in Bengaluru.",
+    "confidence": "high",
+    "seenOn": [
+      "Techsnap"
+    ]
+  },
+  {
+    "title": "Design School S9: From tabooto to trust | Building the Happy Periods App",
+    "date": "2026-12-05",
+    "endDate": null,
+    "time": "11:30-13:00",
+    "venue": null,
+    "area": null,
+    "organizer": "Design School (Harkirat Singh, Avirup Sarker)",
+    "platform": "Luma",
+    "url": "https://luma.com/e7zukwru",
+    "domain": "Product & Design",
+    "tags": [
+      "design",
+      "product",
+      "case-study"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Designers and product folks",
+    "description": "Mansi Dave (Group Product Designer, DP World) shares the 0-to-1 story of designing the Happy Periods app and workshops in a taboo space. Registration currently sold out.",
+    "confidence": "medium",
+    "seenOn": [
+      "Luma",
+      "Bengaluru2Go",
+      "Jamao",
+      "Techsnap",
+      "HeapHeapHurray"
+    ]
+  },
+  {
+    "title": "GTM Rewind 2.0",
+    "date": "2026-12-05",
+    "endDate": null,
+    "time": "14:00-16:30",
+    "venue": null,
+    "area": null,
+    "organizer": "The AI Collective Bengaluru x Women in Product Marketing",
+    "platform": "Luma",
+    "url": "https://luma.com/aic-gtm-rewind-2",
+    "domain": "Startups",
+    "tags": [
+      "gtm",
+      "marketing",
+      "ai",
+      "founders"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Marketers, founders, revenue leaders",
+    "description": "Experiential afternoon on the GTM bets for 2027: what built pipeline, what flopped and what's next, with team games and discussions.",
+    "confidence": "medium",
+    "seenOn": [
+      "Techsnap"
+    ]
+  },
+  {
+    "title": "Bangalore Hackathon: Beyond tool calling with MCP",
+    "date": "2026-12-10",
+    "endDate": null,
+    "time": "10:00-20:00",
+    "venue": "Quad AI School of Technology and Business, 27th Main Rd, Sector 1, HSR Layout",
+    "area": "HSR Layout",
+    "organizer": "Hackmamba with QUAD AI and KNOTiC",
+    "platform": "Luma",
+    "url": "https://luma.com/bangalore-hackathon",
+    "domain": "AI & ML",
+    "tags": [
+      "hackathon",
+      "mcp",
+      "ai-agents"
+    ],
+    "price": "Free",
+    "perks": [
+      "Lunch, dinner and drinks"
+    ],
+    "audience": "Web developers and AI agent builders",
+    "description": "Free one-day in-person hackathon to build MCP-powered AI agents that take actions; approval required and problem statements shared with shortlisted participants.",
+    "confidence": "high",
+    "seenOn": [
+      "Bengaluru2Go",
+      "HeapHeapHurray"
+    ]
+  },
+  {
+    "title": "AI Bias Hunt: Navigating Ethics, Decisions and AI Accountability",
+    "date": "2026-12-10",
+    "endDate": null,
+    "time": "17:30-21:00",
+    "venue": "Swissnex in India, 26 Rest House Crescent Road, Ashok Nagar",
+    "area": "Ashok Nagar",
+    "organizer": "Swissnex in India",
+    "platform": "Official site",
+    "url": "https://swissnex.org/event/bias-hunt/",
+    "domain": "AI & ML",
+    "tags": [
+      "ai-ethics",
+      "bias",
+      "simulation"
+    ],
+    "price": null,
+    "perks": [],
+    "audience": "AI practitioners and students",
+    "description": "Interactive simulation on AI ethics showing how bias gets entrenched in AI systems and how to detect and mitigate it.",
+    "confidence": "high",
+    "seenOn": [
+      "Techsnap"
+    ]
+  },
+  {
+    "title": "Hiring for the AI-first Startup - a Talent Mosaic HR Mixer",
+    "date": "2026-12-10",
+    "endDate": null,
+    "time": "18:30-21:00",
+    "venue": "80 Feet Rd, 4th Block, Koramangala",
+    "area": "Koramangala",
+    "organizer": "Talent Mosaic (Ranesh Sharma)",
+    "platform": "Luma",
+    "url": "https://luma.com/05p5s9kv",
+    "domain": "Startups",
+    "tags": [
+      "hiring",
+      "hr",
+      "ai-startups"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "HR and TA leaders from startups",
+    "description": "Off-the-record evening for 30-40 HR and talent leaders on what AI-native talent looks like and how to hire for it.",
+    "confidence": "high",
+    "seenOn": [
+      "Jamao"
+    ]
+  },
+  {
+    "title": "Demo Nights: AI, SaaS & Deeptech Only",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:00-20:00",
+    "venue": "Enzyme HSR 17, 19th Cross Rd, Sector 2, HSR Layout",
+    "area": "HSR Layout",
+    "organizer": "openhour (Avinash Pinto)",
+    "platform": "Luma",
+    "url": "https://luma.com/9nrhouhc",
+    "domain": "Startups",
+    "tags": [
+      "demo-night",
+      "ai",
+      "saas",
+      "deeptech"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Founders and builders",
+    "description": "Evening where AI, SaaS and deeptech founders and independent builders demo what they're building and how they built it.",
+    "confidence": "high",
+    "seenOn": [
+      "Bengaluru2Go"
+    ]
+  },
+  {
+    "title": "CyberSwaraj: They Warned Us",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "17:00-21:00",
+    "venue": null,
+    "area": null,
+    "organizer": "Bitshala Bitspace / CyberSwaraj",
+    "platform": "Luma",
+    "url": "https://luma.com/b0vusjr0",
+    "domain": "Security",
+    "tags": [
+      "privacy",
+      "surveillance",
+      "discussion"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "General tech community",
+    "description": "Watch party of a film about the internet and tracking, followed by an open discussion on privacy and surveillance.",
+    "confidence": "medium",
+    "seenOn": [
+      "Bengaluru2Go",
+      "Techsnap"
+    ]
+  },
+  {
+    "title": "Bio+AI Bengaluru Salon #1",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "15:00-17:30",
+    "venue": "Bitshala Bitspace, 365 Spaces, 17th B Cross, Sector 6, HSR Layout",
+    "area": "HSR Layout",
+    "organizer": "Bio + AI (Setu Saurabh) with Bitshala Bitspace",
+    "platform": "Luma",
+    "url": "https://luma.com/cp9wl9rr",
+    "domain": "AI & ML",
+    "tags": [
+      "bio-ai",
+      "computational-biology",
+      "local-ai"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Researchers, computational biologists, biohackers",
+    "description": "Inaugural salon on using AI agents and local compute for biology and personal health data, with live show-and-tell instead of talks.",
+    "confidence": "high",
+    "seenOn": [
+      "Bengaluru2Go"
+    ]
+  },
+  {
+    "title": "Practical AI for Non-Tech People",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "10:00-13:00",
+    "venue": null,
+    "area": "Koramangala",
+    "organizer": "Prof. Kumar M S",
+    "platform": "Luma",
+    "url": "https://luma.com/o44smdbe",
+    "domain": "AI & ML",
+    "tags": [
+      "ai",
+      "workshop",
+      "beginners"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Non-technical professionals and beginners",
+    "description": "Hands-on 3-hour no-code workshop on using AI tools for everyday work on your own laptop or phone.",
+    "confidence": "medium",
+    "seenOn": [
+      "Bengaluru2Go"
+    ]
+  },
+  {
+    "title": "WIP India Year-end Party",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "18:30-21:00",
+    "venue": null,
+    "area": "HSR Layout",
+    "organizer": "Women in Product India",
+    "platform": "Luma",
+    "url": "https://luma.com/2mw9athi",
+    "domain": "Product & Design",
+    "tags": [
+      "product",
+      "networking",
+      "women-in-tech"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Founders, operators, product leaders",
+    "description": "Invite-only year-end social for founders, operators and innovation leaders around leadership, AI and scaling.",
+    "confidence": "medium",
+    "seenOn": [
+      "Hidden Events",
+      "TechMeetups"
+    ]
+  },
+  {
+    "title": "Monthly Meetup - December 2026: AI, Business & E-Commerce",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "15:00-17:30",
+    "venue": "CodeTrappers, 2nd Floor, Sony World Signal, SJR Koramangala, 100 Feet Rd",
+    "area": "Koramangala",
+    "organizer": "Bengaluru WordPress",
+    "platform": "Meetup",
+    "url": "https://www.meetup.com/bengaluruwordpress/events/317606744/",
+    "domain": "Dev & Web",
+    "tags": [
+      "wordpress",
+      "ai",
+      "ecommerce"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "WordPress developers and site owners",
+    "description": "Monthly WordPress Bengaluru meetup focused on AI, business and e-commerce.",
+    "confidence": "high",
+    "seenOn": [
+      "HeapHeapHurray",
+      "Techsnap"
+    ]
+  },
+  {
+    "title": "WFC | Entrepreneurs Meet Bengaluru 2026",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": "10:30-13:30",
+    "venue": "2gethr @ORR, Outer Ring Road",
+    "area": "Outer Ring Road",
+    "organizer": "MOJO Startup Pvt Ltd",
+    "platform": "Eventbrite",
+    "url": "https://www.eventbrite.com/e/wfc-entrepreneurs-meet-bengaluru-2026-tickets-2005367124051",
+    "domain": "Startups",
+    "tags": [
+      "entrepreneurs",
+      "networking"
+    ],
+    "price": "Paid",
+    "perks": [],
+    "audience": "Entrepreneurs",
+    "description": "Entrepreneurs networking meet in Bengaluru.",
+    "confidence": "high",
+    "seenOn": [
+      "Techsnap"
+    ]
+  },
+  {
+    "title": "Brand Builders + Founders Mixer, Bangalore by SuperStuff",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": "17:00-21:00",
+    "venue": null,
+    "area": "Indiranagar",
+    "organizer": "SuperStuff",
+    "platform": "Luma",
+    "url": "https://luma.com/jqbvqqvu",
+    "domain": "Startups",
+    "tags": [
+      "founders",
+      "marketing",
+      "networking"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Founders, marketing leaders, brand builders",
+    "description": "Second edition of SuperStuff's Bangalore mixer bringing founders and marketing leaders together over drinks in Indiranagar.",
+    "confidence": "medium",
+    "seenOn": [
+      "Techsnap"
+    ]
+  },
+  {
+    "title": "Caffeinated Hours | Security Circle",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "16:00-18:00",
+    "venue": null,
+    "area": "HSR Layout",
+    "organizer": "Security Circle (Aditi Bhatnagar, Ayush)",
+    "platform": "Luma",
+    "url": "https://luma.com/tpvbpmjx",
+    "domain": "Security",
+    "tags": [
+      "security",
+      "community",
+      "informal"
+    ],
+    "price": "Free (pay for own order)",
+    "perks": [],
+    "audience": "Security professionals",
+    "description": "Informal cafe meetup for security folks with no talks or agenda, just conversations.",
+    "confidence": "medium",
+    "seenOn": [
+      "Bengaluru2Go"
+    ]
+  },
+  {
+    "title": "[Bangalore] Enterprise AI Meetup (December Edition)",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "10:00-13:00",
+    "venue": null,
+    "area": "Bellandur",
+    "organizer": "AICamp",
+    "platform": "Luma",
+    "url": "https://luma.com/kjj2efjt",
+    "domain": "AI & ML",
+    "tags": [
+      "enterprise-ai",
+      "genai",
+      "llm",
+      "agents"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Developers and AI engineers",
+    "description": "AICamp Enterprise AI showcase with tech talks on GenAI, LLMs and agents plus networking; speakers TBA.",
+    "confidence": "medium",
+    "seenOn": [
+      "Bengaluru2Go"
+    ]
+  },
+  {
+    "title": "Year End Celebration with Neon",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "18:00-22:00",
+    "venue": "Amicii Bar & Kitchen, 100 Feet Rd, Indiranagar 1st Stage",
+    "area": "Indiranagar",
+    "organizer": "Neon Fund",
+    "platform": "Luma",
+    "url": "https://luma.com/07seg8bl",
+    "domain": "Startups",
+    "tags": [
+      "vc",
+      "founders",
+      "networking"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Founders and investors",
+    "description": "Neon Fund's year-end get-together for its founders, investors and friends.",
+    "confidence": "high",
+    "seenOn": [
+      "Techsnap"
+    ]
+  },
+  {
+    "title": "Startup Mixer (Bengaluru)",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "17:00-20:00",
+    "venue": null,
+    "area": "Koramangala 6th Block",
+    "organizer": "Entrepreneurs Network",
+    "platform": "Eventbrite",
+    "url": "https://www.eventbrite.com/e/startup-mixer-bengaluru-tickets-2004495343532",
+    "domain": "Startups",
+    "tags": [
+      "startups",
+      "networking",
+      "investors"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Founders (MVP stage+), CXOs, investors",
+    "description": "Curated, limited-attendee networking mixer for founders, CXOs, investors and industry veterans.",
+    "confidence": "medium",
+    "seenOn": [
+      "Techsnap"
+    ]
+  },
+  {
+    "title": "CyberSwaraj: Privacy for Small Business Owners",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "12:00-15:00",
+    "venue": null,
+    "area": "Muneswara Nagar",
+    "organizer": "Bitshala Bitspace / CyberSwaraj",
+    "platform": "Luma",
+    "url": "https://luma.com/kas19tvr",
+    "domain": "Security",
+    "tags": [
+      "privacy",
+      "dpdp",
+      "compliance",
+      "workshop"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Small business owners",
+    "description": "Hands-on workshop on GDPR/CCPA/DPDP basics, privacy-friendly tools and transparent data policies for small businesses.",
+    "confidence": "medium",
+    "seenOn": [
+      "Bengaluru2Go",
+      "HeapHeapHurray"
+    ]
+  },
+  {
+    "title": "Hackyard House: Cohort 01",
+    "date": "2026-12-26",
+    "endDate": "2027-01-23",
+    "time": "12:00",
+    "venue": null,
+    "area": "BTM Layout",
+    "organizer": "Hackyard",
+    "platform": "Luma",
+    "url": "https://luma.com/uvr96v48",
+    "domain": "Startups",
+    "tags": [
+      "residency",
+      "founders",
+      "demo-day",
+      "ai"
+    ],
+    "price": "Free",
+    "perks": [
+      "No equity taken"
+    ],
+    "audience": "AI and deep-tech founders",
+    "description": "Four-week live-in residency for 20 AI/deep-tech founders building for global customers, ending with an investor Demo Day on 23 Jan; selection by interview.",
+    "confidence": "medium",
+    "seenOn": [
+      "Bengaluru2Go"
+    ]
+  },
+  {
+    "title": "Open Source Contribution Social | Bengaluru",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "11:00-13:00",
+    "venue": null,
+    "area": null,
+    "organizer": "Socialhoodhq",
+    "platform": "Luma",
+    "url": "https://luma.com/13x30mvk",
+    "domain": "Dev & Web",
+    "tags": [
+      "open-source",
+      "community"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Developers, students, first-time contributors",
+    "description": "Free in-person social for developers and first-time contributors to meet and learn about contributing to open source.",
+    "confidence": "medium",
+    "seenOn": [
+      "Bengaluru2Go"
+    ]
+  },
+  {
+    "title": "BNEW 2027: Bangalore Neuromorphic Engineering Workshop",
+    "date": "2027-01-04",
+    "endDate": "2027-01-17",
+    "time": null,
+    "venue": "Indian Institute of Science (IISc)",
+    "area": "IISc / Malleshwaram",
+    "organizer": "BNEW",
+    "platform": "Official site",
+    "url": "https://bnewworkshop.com/",
+    "domain": "Hardware & IoT",
+    "tags": [
+      "neuromorphic",
+      "hardware",
+      "research",
+      "workshop"
+    ],
+    "price": null,
+    "perks": [],
+    "audience": "Researchers and students",
+    "description": "Two-week training workshop in neuromorphic engineering, a sister workshop to Telluride, held at IISc Bangalore.",
+    "confidence": "high",
+    "seenOn": [
+      "Techsnap"
+    ]
+  },
+  {
+    "title": "Quarterly Large Scale Production Engineering (LSPE) meet up",
+    "date": "2027-03-13",
+    "endDate": null,
+    "time": "10:45-16:15",
+    "venue": "Yahoo!, Torrey Pines, EGL Business Park, Domlur",
+    "area": "Domlur",
+    "organizer": "Large Scale Production Engineering - India Forum",
+    "platform": "Meetup",
+    "url": "https://www.meetup.com/lspe-in/events/308930915/",
+    "domain": "Cloud & DevOps",
+    "tags": [
+      "sre",
+      "production-engineering",
+      "scale"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "SREs and production engineers",
+    "description": "Quarterly LSPE community meetup with keynote, talks (TBA) and open forum.",
+    "confidence": "high",
+    "seenOn": [
+      "Meetup"
+    ]
+  },
+  {
+    "title": "Python Meetup (BangPypers)",
+    "date": "2027-03-20",
+    "endDate": null,
+    "time": "10:30-14:00",
+    "venue": "To Be Announced",
+    "area": null,
+    "organizer": "BangPypers - Bangalore Python Users Group",
+    "platform": "Meetup",
+    "url": "https://www.meetup.com/bangpypers/events/315439160/",
+    "domain": "Dev & Web",
+    "tags": [
+      "python",
+      "community"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Python developers",
+    "description": "Monthly BangPypers Python meetup; venue and agenda to be announced, RSVP opens three weeks before.",
+    "confidence": "medium",
+    "seenOn": [
+      "Meetup"
+    ]
+  }
+]

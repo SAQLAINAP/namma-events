@@ -100,7 +100,8 @@ Each company names its event series, and the name is the key to search on:
 | Hands-on | "Immersion Day", "Workshop", "Bootcamp", "Hands-on Lab", "Build Day", "Jam" |
 | Executive | "Executive Roundtable", "CXO Dinner", "CISO Forum", "Leadership Breakfast", "Data for Breakfast" |
 | Partners | "Partner Day", "Partner Summit" |
-| Known names | ClickHouse "Open House" · Rubrik "Huddle for Resilience" · Snowflake "Data for Breakfast", "World Tour" · Databricks "Data + AI World Tour" · AWS "Community Day", "Immersion Day" · Google "Cloud Summit", "DevFest" · Salesforce "World Tour", "Agentforce World Tour" · Freshworks "Partner Day" · Miro "AI Workspace Roadshow" · MongoDB ".local" · Elastic "ElasticON" · Confluent "Data in Motion Tour" · Microsoft "AI Tour" |
+| Briefings and festivals | "Unpacked", "… Fest", "… Live", "Executive Assembly", "Hiring Hackathon", "Build Sprint" |
+| Known names | ClickHouse "Open House" · Rubrik "Huddle for Resilience" · Snowflake "Data for Breakfast", "World Tour" · Databricks "Data + AI World Tour" · AWS "Community Day", "Immersion Day" · Google "Cloud Summit", "DevFest" · Salesforce "World Tour", "Agentforce World Tour" · Freshworks "Partner Day" · Pega "PegaFest" · Splunk ".conf Unpacked" · StrategINK "Agenticon", "AI Next" · Miro "AI Workspace Roadshow" · MongoDB ".local" · Elastic "ElasticON" · Confluent "Data in Motion Tour" · Microsoft "AI Tour" |
 
 The search pattern is:
 
@@ -174,6 +175,59 @@ The vendor crawl found seven weaknesses in `hunt.py`, all now fixed:
 
 Guessing URLs works too. Atlassian's events page listed "Team for Builders: Bengaluru" without a link, and `events.atlassian.com/teamforbuilders-bengaluru` turned out to exist.
 
+### Misses found by hand (9 Dec 2026)
+
+Four Bengaluru events were missed. None of their pages was in `data/sources.json`, so no refresh ever looked at them:
+
+| Event | Where it lived | Why it was missed | Trace that finds it |
+|---|---|---|---|
+| PegaFest Bangalore (8 Dec) | `pega.com/events/pegafest/bangalore` | Pega wasn't a source. Found a day late. | Programme name "PegaFest" plus a city path; the `/events` index lists every stop. |
+| Splunk .conf26 Unpacked Bengaluru (16 Dec) | `discover.splunk.com/Bangalore_conf_unpacked.html` | Not linked from any index. The series page lists only EMEA cities. Only the Splunk user-group page was a source. | Siblings: London and Paris pages are `{City}_conf_unpacked.html`, so `Bangalore_` and `Mumbai_` exist too. "Bengaluru" in the name is a soft 404. Probe both spellings. |
+| Lenskart Vision Hack (19 Dec) | `growthx.club/events/…` | GrowthX wasn't a source. The event was mostly posted on LinkedIn. | GrowthX's events index lists date and city as plain text. |
+| StrategINK "From Data to Intelligence" roundtable (10 Dec) | `strategink.com/events/2026/roundtable/data-to-action` | StrategINK wasn't a source. The title doesn't mention its sponsors, MongoDB and Google Cloud. | StrategINK's `upcoming-events.php` lists title, date and city in one block. The slug has `/roundtable/`. |
+
+Lessons (now built into `hunt.py`):
+
+- **Event agencies run vendor events.** StrategINK, and companies like it, run roundtables and summits for IBM, AWS, MongoDB, Google Cloud and others. The vendor's own site often never lists them. Track the agency's calendar, not just the vendor.
+- **Communities run company hackathons.** GrowthX hosts hiring hackathons for other companies. The company's own site has no page.
+- **Probe city spellings.** Splunk uses `Bangalore` in the URL and `Bengaluru` in the title. Always probe both.
+- **A soft 404 is a miss.** `discover.splunk.com` redirects unknown pages to "page no longer found" with status 200. Check the page title, not just the status code.
+- **A "coming soon" page is an early signal.** `strategink.com/agenticon/2nd-edition/bengaluru/` exists as a coming-soon image while the Delhi stop is live. Check it again on the next run.
+
+What changed in `hunt.py`:
+
+- `siblings` reports `soft404` (judged by where the redirect landed and the page title) and `SOON` (placeholder pages), and always tries both Bengaluru and Bangalore.
+- `series` runs `siblings` on every seed in `data/series.json`: other-city pages of series that tour India. Add a seed whenever a new city series appears.
+- `listing <url>` reads calendars that list title, date and city as plain text, which is how agencies and communities publish. It prints each upcoming Bengaluru block with its link.
+- URL patterns now include `unpacked` and `…fest`, and `_` as a separator (`Bangalore_conf_unpacked`).
+- `dorks` adds agency and community queries: "in association with" roundtables, "powered by" hackathons, hiring hackathons, LinkedIn posts.
+
+### Recall check against a November list (9 Dec 2026)
+
+A hand-made list of 16 Bengaluru events from November was checked against every crawl file. We had 6: Elevate Bengaluru, Agent Builders Community Day, Build with IBM Bob, the Valkey meetup, Atlassian Team on Tour, and a GCC summit. The 10 misses:
+
+| Event | Where it lived | Why missed | Now covered by |
+|---|---|---|---|
+| ET GCC Annual Conclave (25 Nov, Sheraton Whitefield) | `gcc.economictimes.indiatimes.com` | Only the ETCIO and ETCISO portals were sources | ETGCCWorld and ET EnterpriseAI calendars. ET's vertical portals share one template with an embedded JSON listing. |
+| SAP Integration Day (24 Nov, SAP Labs Devanahalli) | `events.sap.com/in-…-bangalore/…` | events.sap.com refuses scripts. B2Bangalore had it, but our crawl of B2Bangalore didn't pick it up. | SAP India finder (browser only; its feed `sap.com/bin/sapdx/solrsearch` reads with a plain fetch) |
+| Altera Innovators Day (17 Nov) | `go.altera.com/innovators-day-bangalore-registration` | Altera wasn't a source (only Intel was) | Series page plus a series seed |
+| embedded world India (17–19 Nov, BIEC) | `embedded-world-india.com` | A trade show; the organiser's calendar wasn't a source | NürnbergMesse India calendar |
+| ManageEngine GSI Enablement Day (11 Nov) | Partner-only, LinkedIn | Not public | ManageEngine's JSON feed catches the public days (Full-Stack Observability Day, Bengaluru, 12 Nov) |
+| AlloyDB AI & Agentic Orchestrations Day (2 Nov, Google Ananta) | Google DevRel LinkedIn posts; B2Bangalore members-only | No public page | Google Cloud events (already a source, needs JavaScript) |
+| HPE Networking Day (20 Nov) | `rsvp.hpe.com/hpenetworkingday{city}` (Splash) | hpe.com and rsvp.hpe.com refuse scripts | HPE Networking Days page (browser only) |
+| Zenith Live Encore (27 Nov) | Earlier Bengaluru editions at `info.zscaler.com/zenith-live-encore-bengaluru…` | Zscaler wasn't a source | Zenith Live Encore city hub plus a series seed. India stops have been in January. |
+| "The AI-Powered Enterprise" (25 Nov, Marriott Whitefield) | Not found | Likely an invite-only vendor roundtable | — |
+| "Bridging Web-to-App Friction…" (25 Nov, Leela Palace) | Not found; closest is the e4m × Apptrove roundtable series | Marketing-tech roundtable, invite-only | — |
+
+Lessons:
+
+- **Media groups run one calendar per vertical.** If ETCIO lists events, ETGCC, ETCISO and ET EnterpriseAI do too. Add the whole family.
+- **"Needs JavaScript" usually means "has a JSON feed".** ManageEngine's events page loads `…catalystserverless.in/…/getupcomingevents`, and SAP's finder loads `solrsearch`. Open the browser's network tab once and save the feed URL as the source.
+- **Trade shows belong to their organisers.** NürnbergMesse, Messe Frankfurt, Informa and similar companies keep calendars of every show they run in India.
+- **Some sites refuse scripts outright** (events.sap.com, hpe.com, rsvp.hpe.com). Keep the honest user agent and read them in the browser. Never pose as a browser or as curl.
+- **Partner-only and invite-only events can't be found from public pages.** About a quarter of the list was like this. Accept the gap.
+- **A soft 404 can hide in a later `<title>`.** cloud.google.com puts "404. Page Not Found" there. `hunt.py` now checks every title and the first heading.
+
 ## What doesn't work, and how to handle it
 
 - **Pages that need a real browser.** Some sites, like rubrik.com, block scripted requests. Read them in a browser, then score the event links with `hunt.py page`. Don't disguise the script as a browser.
@@ -183,7 +237,8 @@ Guessing URLs works too. Atlassian's events page listed "Team for Builders: Beng
 
 ## Routine
 
-1. **Fortnightly:** run `hunt.py sitemap` across the company list (`data/sources.json`, the vendor slice), plus `hunt.py hub` for companies without a sitemap.
-2. **Monthly:** run `hunt.py dorks` with the current month through web search, and add any new company or programme name to the tables above.
-3. **When a new event series appears anywhere in APAC:** run `hunt.py siblings` on it.
-4. **Every hit:** add the company's events page to `data/sources.json` so the regular refresh covers it.
+1. **Fortnightly:** run `hunt.py sitemap` across the company list (`data/sources.json`, the vendor slice), plus `hunt.py hub` for companies without a sitemap. Run `hunt.py series` for the city series.
+2. **Weekly:** run `hunt.py listing` on the agency and community calendars (StrategINK, GrowthX and the others in `data/sources.json`).
+3. **Monthly:** run `hunt.py dorks` with the current month through web search, and add any new company or programme name to the tables above.
+4. **When a new event series appears anywhere in APAC:** run `hunt.py siblings` on it and add it to `data/series.json`.
+5. **Every hit:** add the company's events page to `data/sources.json` so the regular refresh covers it.

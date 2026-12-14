@@ -1,0 +1,617 @@
+[
+ {
+  "title": "Flutter + AI: Build Native Fast (Alliance University Students Only)",
+  "date": "2026-12-09",
+  "endDate": null,
+  "time": "11:00-14:00",
+  "venue": "B.Tech Block, Alliance University Main Campus, Bengaluru",
+  "area": "Anekal",
+  "organizer": "AWS SBG at Alliance University / Hack Club Alliance University",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/aws-sbg-at-alliance-university/events/317735484/",
+  "domain": "Dev & Web",
+  "tags": [
+   "flutter",
+   "ai-agents",
+   "mobile",
+   "workshop",
+   "students"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Current Alliance University students only (student ID required)",
+  "description": "Hands-on workshop on building a cross-platform mobile app with Flutter and AI agents, from setup to an APK demo. Timings and room are marked tentative on the page.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Build Agents That Do Things",
+  "date": "2026-12-10",
+  "endDate": null,
+  "time": "09:30-18:30",
+  "venue": "Quad AI School of Technology and Business, 27th Main Rd, beside RBIH, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "KNOTiC",
+  "platform": "Commudle",
+  "url": "https://www.commudle.com/communities/knotic/events/build-agents-that-do-things-92a2a9f9-6879-43e2-bd76-1bdd575dccba",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-agents",
+   "workshop",
+   "community"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": null,
+  "description": "In-person AI agents event by the KNOTiC community, listed on Commudle. Details taken from aggregator listings because the Commudle page needs JavaScript.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "Overnight Build Hackathon (Alliance University Students Only)",
+  "date": "2026-12-10",
+  "endDate": "2026-12-11",
+  "time": "17:00-05:00",
+  "venue": "LT713, B.Tech Block, Alliance University Main Campus, Bengaluru (tentative)",
+  "area": "Anekal",
+  "organizer": "AWS SBG at Alliance University / Hack Club Alliance University",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/aws-sbg-at-alliance-university/events/317735630/",
+  "domain": "Dev & Web",
+  "tags": [
+   "hackathon",
+   "overnight",
+   "students",
+   "aws"
+  ],
+  "price": "Free",
+  "perks": [
+   "AWS pens"
+  ],
+  "audience": "Current Alliance University students only (student ID required); team registration",
+  "description": "Overnight on-campus build sprint where student teams brainstorm, code and ship a working prototype in one night. The page body gives a tentative 19:00-05:00 slot and a tentative room.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Deep-Tech Fridays by Java Capital",
+  "date": "2026-12-11",
+  "endDate": null,
+  "time": "18:30-19:30",
+  "venue": "BHIVE Platinum 100ft Road, 271, 6th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru 560008",
+  "area": "Indiranagar",
+  "organizer": "Java Capital",
+  "platform": "Luma",
+  "url": "https://luma.com/77w45r3o",
+  "domain": "Startups",
+  "tags": [
+   "deep-tech",
+   "founders",
+   "investors",
+   "networking",
+   "weekly"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Founders, builders, investors and researchers interested in deep tech",
+  "description": "Open weekly informal meetup hosted by the Java Capital team to share ideas and grow Bengaluru's deep-tech ecosystem.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go",
+   "Jamao"
+  ]
+ },
+ {
+  "title": "Two Tokens · Ep 1: Garbage In, Garbage Out",
+  "date": "2026-12-11",
+  "endDate": null,
+  "time": "17:30-19:00",
+  "venue": "Sector 6, HSR Layout, Bengaluru (exact venue shared after registration approval)",
+  "area": "HSR Layout",
+  "organizer": "Think41",
+  "platform": "Luma",
+  "url": "https://luma.com/4bddbs67",
+  "domain": "Enterprise",
+  "tags": [
+   "enterprise-ai",
+   "leadership",
+   "roundtable",
+   "invite-only"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "High tea"
+  ],
+  "audience": "CXOs, GCC site leaders, heads of operations, HR, communications and delivery, and other AI practitioners",
+  "description": "First episode of Think41's invitation-only forum on enterprise AI: a short kick-off story and an open discussion on AI-written, AI-read workplace communication, under the Chatham House Rule.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Founder Poker Night",
+  "date": "2026-12-11",
+  "endDate": null,
+  "time": "19:00-22:00",
+  "venue": "Koramangala 4th Block, Bengaluru (exact venue shared after registration approval)",
+  "area": "Koramangala",
+  "organizer": "Forge Residency / Antler India",
+  "platform": "Luma",
+  "url": "https://luma.com/gal7gyds",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "ai-startups",
+   "vc",
+   "networking",
+   "social"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "AI startup founders and VCs",
+  "description": "Small curated poker night for AI startup founders and investors, hosted by Forge Residency and curated by Antler India; no pitches or agenda.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "Bangalore Kernel Meetup - Dec 2026",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "09:00-16:00",
+  "venue": "Red Hat India Pvt. Ltd., 10th Floor, Carina East, Bagmane Constellation Business Park, Doddanekundi Circle, Bengaluru 560037",
+  "area": "Doddanekundi",
+  "organizer": "Bangalore Kernel Meetup (Allen Pais)",
+  "platform": "Eventbrite",
+  "url": "https://www.eventbrite.com/e/bangalore-kernel-meetup-dec-2026-tickets-2006121992884",
+  "domain": "Dev & Web",
+  "tags": [
+   "linux",
+   "kernel",
+   "open-source",
+   "systems",
+   "meetup"
+  ],
+  "price": "Free (listed as sold out)",
+  "perks": [],
+  "audience": "Linux kernel enthusiasts and developers",
+  "description": "Linux kernel meetup bringing together kernel enthusiasts from in and around Bengaluru, hosted at Red Hat India.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Forge S1: \"The company brain\" from an FDE's point of view",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "11:30-13:00",
+  "venue": "RevRag AI, 4th Floor, Unicorn Club 2741, 15th Cross Road, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Delta4 (Ashutosh Singh, Harkirat Singh)",
+  "platform": "Luma",
+  "url": "https://luma.com/9olf3wwy",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-agents",
+   "forward-deployed-engineering",
+   "enterprise-ai",
+   "fireside-chat"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "AI engineers, forward deployed engineers, backend/full-stack engineers and founders building AI agents",
+  "description": "Fireside chat with Souradip Sen, Staff Forward Deployed Engineer at Within, on what it takes to build AI agents that understand how a business really works.",
+  "confidence": "high",
+  "seenOn": [
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Comminent presents Hacker Town",
+  "date": "2026-12-12",
+  "endDate": "2026-12-13",
+  "time": "14:00",
+  "venue": "B.M.S. College of Engineering, Bull Temple Road, Basavanagudi, Bengaluru 560019",
+  "area": "Basavanagudi",
+  "organizer": "BMSCE IEEE Student Branch",
+  "platform": "Unstop",
+  "url": "https://unstop.com/hackathons/comminent-presents-hacker-town-bmsce-ieee-student-branch-1844747",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "hackathon",
+   "iot",
+   "smart-city",
+   "embedded",
+   "students",
+   "ieee"
+  ],
+  "price": "Free for Round 1; registration fee for teams selected for Round 2",
+  "perks": [
+   "₹50,000 prize pool",
+   "Participation certificates",
+   "Interviews with Comminent for winning teams"
+  ],
+  "audience": "Undergraduate and postgraduate engineering students; teams of 2-4",
+  "description": "Two-round IEEE Week 2026 hackathon on smart-city device problems set by Comminent: online idea submission (registration closes 10 Dec), then a 24-hour simulation-only build at BMSCE on 12-13 December.",
+  "confidence": "high",
+  "seenOn": [
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "GTMxAI Leadership Circle - Bay Area to Bangalore",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "15:00-17:30",
+  "venue": "HSR Layout, Bengaluru (exact venue not listed)",
+  "area": "HSR Layout",
+  "organizer": "GTMxAI",
+  "platform": "Luma",
+  "url": "https://luma.com/b00852lp",
+  "domain": "Startups",
+  "tags": [
+   "gtm",
+   "ai",
+   "marketing",
+   "leadership",
+   "invite-only"
+  ],
+  "price": "Free (approval required; invite only)",
+  "perks": [],
+  "audience": "GTM and marketing leaders",
+  "description": "Closed-room leadership circle of 20+ GTM leaders sharing how they use AI in their marketing workflows, following GTMxAI's US tour.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Bangalore GTM Club - How do we keep deal context from getting lost?",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "16:00-18:30",
+  "venue": "Koramangala 1st Block, Bengaluru (venue shared with confirmed attendees)",
+  "area": "Koramangala",
+  "organizer": "Bangalore GTM Club × The AI Collective",
+  "platform": "Luma",
+  "url": "https://luma.com/o8xk601e",
+  "domain": "Enterprise",
+  "tags": [
+   "gtm",
+   "pre-sales",
+   "enterprise-sales",
+   "ai",
+   "roundtable"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Around 25 people across enterprise sales, pre-sales, solution architecture, procurement, security, legal, product and engineering",
+  "description": "Curated, invite-only conversation on enterprise deal handoffs and building a context layer across people, information and decisions, continuing a series on how AI is reshaping pre-sales. Supported by Anseru AI.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Is Vibe Coding Enough to Build AI Products?",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "16:30-18:00",
+  "venue": "Bengaluru (exact venue not listed)",
+  "area": null,
+  "organizer": "v18hub",
+  "platform": "Luma",
+  "url": "https://luma.com/eheewkob",
+  "domain": "AI & ML",
+  "tags": [
+   "vibe-coding",
+   "ai-coding-tools",
+   "ml-fundamentals",
+   "students",
+   "discussion"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Engineering students, aspiring AI/ML professionals, software developers and working professionals",
+  "description": "Free v18hub discussion on how AI coding tools work, why ML and engineering fundamentals still matter, and what separates an AI-generated prototype from a production-ready product, with live Q&A.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "AI, SaaS & Deeptech Founders Meetup",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Enzyme Citrine Coworking (8th floor, next to Hyatt Centric), Sanjeevini Nagar, Hebbal, Bengaluru 560092",
+  "area": "Hebbal",
+  "organizer": "openhour",
+  "platform": "Luma",
+  "url": "https://luma.com/ay5ayal6",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "ai",
+   "saas",
+   "deeptech",
+   "networking"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "AI, SaaS and deeptech founders, technical founders and CTOs, product and technology leaders, researchers and aspiring founders",
+  "description": "Evening of introductions and open conversations for founders building AI, SaaS and deeptech companies, covering product-market fit, fundraising and scaling.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Evening with StartupFounders in HSR - Edition 01",
+  "date": "2026-12-12",
+  "endDate": null,
+  "time": "18:00-19:00",
+  "venue": "HSR Layout, Bengaluru (exact venue shared after registration approval)",
+  "area": "HSR Layout",
+  "organizer": "The Ecosystem Community",
+  "platform": "Luma",
+  "url": "https://luma.com/u4zqtoe3",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "roundtable",
+   "networking",
+   "weekly"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Startup founders (10-15 approved per edition)",
+  "description": "First edition of a weekly one-hour Saturday sit-down where 10-15 approved startup founders discuss their goals, problems and the help they need.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "AI Workshop",
+  "date": "2026-12-13",
+  "endDate": null,
+  "time": "10:00-12:00",
+  "venue": "Ranga Shankara, 36/2, 8th Cross Rd, 2nd Phase, J. P. Nagar, Bengaluru 560078",
+  "area": "JP Nagar",
+  "organizer": "PAVAN M",
+  "platform": "Luma",
+  "url": "https://luma.com/im7u4x13",
+  "domain": "AI & ML",
+  "tags": [
+   "ai",
+   "workshop",
+   "beginners"
+  ],
+  "price": "Free (approval required; currently waitlist)",
+  "perks": [],
+  "audience": "Beginners and regular users of AI tools",
+  "description": "Short hands-on workshop for exploring what AI tools can do for everyday tasks; bring a question, idea or tedious task to work on.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Paid Workshop: Deep Dive into Design Thinking",
+  "date": "2026-12-13",
+  "endDate": null,
+  "time": "10:45-17:30",
+  "venue": "Dongle Desk Gardenia (Primate Advisory), 1st Floor, No. 421/J, Shri Krishna Temple Rd, Indira Nagar 1st Stage, Bengaluru",
+  "area": "Indiranagar",
+  "organizer": "Design Thinking Workshops & more (Primate Advisory)",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/design-thinking-workshops-more/events/317684848/",
+  "domain": "Product & Design",
+  "tags": [
+   "design-thinking",
+   "workshop",
+   "innovation",
+   "case-studies"
+  ],
+  "price": "₹3,200",
+  "perks": [
+   "The Design Thinker's Handbook",
+   "Certificate of participation"
+  ],
+  "audience": "Entrepreneurs, students and professionals",
+  "description": "Full-day interactive design thinking workshop with real-life examples and hands-on case studies, facilitated by Vishal Mimani of Primate Advisory.",
+  "confidence": "high",
+  "seenOn": [
+   "TechMeetups"
+  ]
+ },
+ {
+  "title": "AI, Code & Community | Year End Meet-up with Nasscom & Google Cloud & Venture Catalysts",
+  "date": "2026-12-16",
+  "endDate": null,
+  "time": "17:30-21:30",
+  "venue": "Central Business District (Shanthala Nagar), Bengaluru (exact venue shared after registration approval)",
+  "area": "CBD",
+  "organizer": "Nasscom, Google Cloud and Venture Catalysts",
+  "platform": "Luma",
+  "url": "https://luma.com/rw1ja1mg",
+  "domain": "AI & ML",
+  "tags": [
+   "ai",
+   "google-cloud",
+   "nasscom",
+   "founders",
+   "developers",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Swag for trivia winners",
+   "Drinks and dinner"
+  ],
+  "audience": "Startup founders, developers and engineers, and technology and product leaders working with AI and cloud",
+  "description": "Year-end evening with a Google AI expert briefing on the newest models, a founder talk on scaling AI in production, tech trivia and networking over drinks and dinner.",
+  "confidence": "medium",
+  "seenOn": [
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Bangalore AI Holiday Party",
+  "date": "2026-12-16",
+  "endDate": null,
+  "time": "19:00-22:00",
+  "venue": "HAL 2nd Stage, Indiranagar, Bengaluru (exact venue shared after registration approval)",
+  "area": "Indiranagar",
+  "organizer": "Activate (Pratyush Choudhury, Aakrit Vaish)",
+  "platform": "Luma",
+  "url": "https://luma.com/4vh5z023",
+  "domain": "Startups",
+  "tags": [
+   "ai",
+   "founders",
+   "investors",
+   "party",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "AI and internet founders and their investors",
+  "description": "Small year-end holiday party hosted by Activate for Bengaluru's AI and internet founders and the investors backing them.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Founders' Night Off",
+  "date": "2026-12-18",
+  "endDate": null,
+  "time": "18:00-22:00",
+  "venue": "Indiranagar 1st Stage, Bengaluru (exact venue shared after registration approval)",
+  "area": "Indiranagar",
+  "organizer": "Incentiv <> Mervex",
+  "platform": "Luma",
+  "url": "https://luma.com/erzjbksy",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "investors",
+   "mixer",
+   "game-night",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Food and drinks"
+  ],
+  "audience": "Startup founders and early-stage investors",
+  "description": "Startup mixer and game night bringing Bengaluru founders and a few early-stage investors together for conversations, board games, food and drinks.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Beyond the Black Box: Observability in the Age of AI",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "10:00-14:00",
+  "venue": "Harness.io R&D Labs, Ground floor, Urban Vault, Garden Layout, Sector 2, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Harness × Kong",
+  "platform": "Luma",
+  "url": "https://luma.com/9yqqenri",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "observability",
+   "llm",
+   "ai-gateway",
+   "tracing",
+   "sre",
+   "platform-engineering"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Refreshments, snacks and lunch"
+  ],
+  "audience": "AI/ML engineers, software developers, DevOps engineers, SREs and platform engineers",
+  "description": "Harness × Kong technical meetup on observability for AI applications, LLMs and agentic workflows, covering AI gateways, tracing, metrics, logs, reliability and cost.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "AI, SaaS & Deeptech Founders Meetup",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Enzyme HSR 22 (terrace), 06, 14th Main Rd, opp. Agara Lake, HSR Layout 5th Sector, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "openhour",
+  "platform": "Luma",
+  "url": "https://luma.com/mj2my4e8",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "ai",
+   "saas",
+   "deeptech",
+   "networking"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "AI, SaaS and deeptech founders, technical founders and CTOs, product and technology leaders, researchers and aspiring founders",
+  "description": "Evening of introductions and open conversations for founders building AI, SaaS and deeptech companies, covering product-market fit, fundraising and scaling.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Deloitte Tohmatsu Morning Pitch India - December 2026 Edition - Infrastructure and Environment impact Deep tech",
+  "date": "2026-12-23",
+  "endDate": null,
+  "time": "10:30-13:00",
+  "venue": "High Grounds, Bengaluru (exact venue shared after registration approval)",
+  "area": "High Grounds",
+  "organizer": "Morning Pitch Asia (Deloitte Tohmatsu)",
+  "platform": "Luma",
+  "url": "https://luma.com/ywzs3j4p",
+  "domain": "Startups",
+  "tags": [
+   "pitch",
+   "deep-tech",
+   "infrastructure",
+   "climate",
+   "corporates",
+   "investors"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Networking lunch"
+  ],
+  "audience": "Corporates, investors and startup founders",
+  "description": "Seven startups working on infrastructure and environment-impact deep tech pitch to corporates and investors, followed by a networking lunch; a Zoom webinar runs alongside for online viewers.",
+  "confidence": "medium",
+  "seenOn": [
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ }
+]
