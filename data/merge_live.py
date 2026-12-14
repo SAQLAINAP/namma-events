@@ -73,7 +73,8 @@ def price_info(e):
     if e["priceFrom"] and e["priceTo"] and e["priceTo"] < e["priceFrom"]: e["priceTo"] = e["priceFrom"]
     e["free"] = bool(e.get("free")) and not e["priceFrom"]
     lo = e["priceFrom"]
-    e["tier"] = 0 if e["free"] else None if not lo else 1 if lo <= 1500 else 2 if lo <= 4000 else 3 if lo <= 8000 else 4
+    # bands on the cheapest seat: ₹ ≤500 · ₹₹ ≤1.5K · ₹₹₹ ≤3K · ₹₹₹₹ ≤5K · gold ₹₹₹₹ ≤10K · gold ₹₹₹₹ + diamond above
+    e["tier"] = 0 if e["free"] else None if not lo else next(i for i, cap in enumerate((500, 1500, 3000, 5000, 10000, 10**9), 1) if lo <= cap)
     # the seat most people end up in: the median listed tier, or the cheapest one still on sale
     live = [t["price"] for t in tiers if t["price"] and not t["pkg"] and t["status"] in ("available", "few left")]
     e["typical"] = int(statistics.median(ps)) if len(ps) >= 3 else (live[0] if live else lo)

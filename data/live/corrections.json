@@ -658,15 +658,12 @@
    }
   ],
   "priceFrom": 4500,
-  "priceNote": "From the official BookMyShow page on 14 Dec: ₹4,500 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "priceNote": "From the official BookMyShow page on 2026-12-14: ₹4,500 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
   "signals": {
    "headliner": "international",
-   "capacity": null,
-   "soldOutTiers": 0,
-   "fastFilling": true,
-   "redditThreads": 0,
-   "redditUrls": []
-  }
+   "fastFilling": true
+  },
+  "pricesChecked": "2026-12-14"
  },
  "https://allevents.in/bangalore/kaushiki-chakraborty-music-raag-and-rhythm-blr/3900031046063129": {
   "tiers": [
@@ -1036,5 +1033,370 @@
  "https://in.bookmyshow.com/events/sunburn-arena-ft-francis-mercier/etqbe7m9w3": {
   "cancelled": true,
   "why": "BookMyShow's Francis Mercier India Tour page lists only Mumbai 24 Dec, Delhi-NCR 25 Dec, Hyderabad 26 Dec and Goa 27 Dec; no Bengaluru date (checked 2026-12-14)"
+ },
+ "https://www.district.in/events/eclipse-2027-dec31-2026-buy-tickets": {
+  "tiers": [
+   {
+    "name": "EB Female",
+    "price": 799,
+    "status": "available"
+   },
+   {
+    "name": "EB Male",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "EB Couple",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "EB VIP Female | Standing",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "EB VIP Male | Standing",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "EB VIP Couple | Standing",
+    "price": 2999,
+    "status": "available"
+   },
+   {
+    "name": "Ticket for 2 | VIP Standing Table",
+    "price": 7999,
+    "status": "available"
+   },
+   {
+    "name": "Entry | VVIP Seating",
+    "price": 10000,
+    "status": "available"
+   },
+   {
+    "name": "Ticket for 4 | VIP Standing Table",
+    "price": 14999,
+    "status": "available"
+   },
+   {
+    "name": "Couple | VVIP Seating",
+    "price": 20000,
+    "status": "available"
+   },
+   {
+    "name": "Ticket for 8 | VIP Standing Table",
+    "price": 27999,
+    "status": "available"
+   },
+   {
+    "name": "Ticket for 5 | VVIP Seating",
+    "price": 50000,
+    "status": "available"
+   },
+   {
+    "name": "Ticket for 10 | VVIP Seating",
+    "price": 80000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 799,
+  "priceNote": "From the official District page on 2026-12-14: ₹799 for the cheapest seat on sale now.",
+  "signals": {
+   "headliner": "international",
+   "capacity": 25000,
+   "fastFilling": false
+  },
+  "pricesChecked": "2026-12-14"
+ },
+ "https://www.district.in/events/novaland-2027-bangalores-biggest-new-year-party-dec31-2026-buy-tickets": {
+  "tiers": [
+   {
+    "name": "Early Bird Kids (5-12 yrs)",
+    "price": 799,
+    "status": "available"
+   },
+   {
+    "name": "GA Early Bird - Single",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "GA Early Bird - Couple",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "Fanpit Early Bird - Single",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "Fanpit Early Bird - Couple",
+    "price": 2999,
+    "status": "available"
+   },
+   {
+    "name": "Group of 5 General Pass",
+    "price": 4499,
+    "status": "available"
+   },
+   {
+    "name": "Group of 10 General Pass",
+    "price": 8499,
+    "status": "available"
+   },
+   {
+    "name": "Gold VIP Table - 6 pax",
+    "price": 75000,
+    "status": "available"
+   },
+   {
+    "name": "Diamond VIP Table - 8 pax",
+    "price": 100000,
+    "status": "available"
+   },
+   {
+    "name": "Platinum VIP Table - 10 pax",
+    "price": 149000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 799,
+  "priceNote": "From the official District page on 2026-12-14: ₹799 for the cheapest seat on sale now.",
+  "signals": {
+   "capacity": 10000,
+   "fastFilling": false
+  },
+  "pricesChecked": "2026-12-14"
+ },
+ "https://www.district.in/events/nye-after-zero-2027-dec31-2026-buy-tickets": {
+  "tiers": [
+   {
+    "name": "Early Bird - Kids",
+    "price": 299,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird - Female",
+    "price": 599,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird Pink Stand",
+    "price": 699,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird - Male",
+    "price": 799,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird - Couple",
+    "price": 1199,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird - Group of 5",
+    "price": 3499,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird - Group of 10",
+    "price": 6899,
+    "status": "available"
+   },
+   {
+    "name": "VIP 6 pax Silver",
+    "price": 60000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 6 pax Gold",
+    "price": 70000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 8 pax Silver",
+    "price": 70000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 6 pax Diamond",
+    "price": 80000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 8 pax Gold",
+    "price": 80000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 12 pax Silver",
+    "price": 80000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 8 pax Diamond",
+    "price": 90000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 12 pax Gold",
+    "price": 90000,
+    "status": "available"
+   },
+   {
+    "name": "VIP 12 pax Diamond",
+    "price": 100000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 299,
+  "priceNote": "From the official District page on 2026-12-14: ₹299 for the cheapest seat on sale now.",
+  "signals": {
+   "capacity": 15000,
+   "fastFilling": false
+  },
+  "pricesChecked": "2026-12-14"
+ },
+ "https://www.district.in/events/gorillaz-the-mountain-tour-bengaluru-2027-buy-tickets": {
+  "tiers": [
+   {
+    "name": "Early Bird | General Access",
+    "price": 4000,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 1 | General Access",
+    "price": 4500,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 2 | General Access",
+    "price": 5000,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird | Airtel Postpaid Advantage",
+    "price": 8500,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 1 | Airtel Postpaid Advantage",
+    "price": 9500,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird | Lounge",
+    "price": 26500,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 5000,
+  "priceNote": "From the official District page on 2026-12-14: ₹5,000 for the cheapest seat on sale now.",
+  "signals": {
+   "headliner": "international",
+   "capacity": 17000,
+   "soldOutTiers": 3,
+   "fastFilling": false
+  },
+  "pricesChecked": "2026-12-14"
+ },
+ "https://www.district.in/events/ishqe-javed-ali-feb27-2027-buy-tickets": {
+  "tiers": [
+   {
+    "name": "Early Bird (Gold)",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "VIP",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "Fan Pit (Standing)",
+    "price": 2999,
+    "status": "available"
+   },
+   {
+    "name": "Fan Pit (Sitting)",
+    "price": 3899,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 999,
+  "priceNote": "From the official District page on 2026-12-14: ₹999 for the cheapest seat on sale now.",
+  "signals": {
+   "headliner": "national",
+   "fastFilling": false
+  },
+  "pricesChecked": "2026-12-14"
+ },
+ "https://www.district.in/events/alan-walker-legend-of-atlantis-bengaluru-2027-buy-tickets": {
+  "tiers": [
+   {
+    "name": "Phase 1 | General Access",
+    "price": 1299,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 2 | General Access",
+    "price": 1799,
+    "status": "available"
+   },
+   {
+    "name": "Phase 1 | Mastercard First",
+    "price": 2999,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 1 | Family Zone",
+    "price": 2999,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 2 | Mastercard First",
+    "price": 3499,
+    "status": "available"
+   },
+   {
+    "name": "Phase 2 | Family Zone",
+    "price": 3499,
+    "status": "available"
+   },
+   {
+    "name": "Phase 1 | Fan Pit",
+    "price": 5499,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 2 | Fan Pit",
+    "price": 6799,
+    "status": "available"
+   },
+   {
+    "name": "Phase 1 | Lounge",
+    "price": 9999,
+    "status": "available"
+   },
+   {
+    "name": "Platinum",
+    "price": 500000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 1799,
+  "priceNote": "From the official District page on 2026-12-14: ₹1,799 for the cheapest seat on sale now.",
+  "signals": {
+   "headliner": "international",
+   "soldOutTiers": 4,
+   "fastFilling": false
+  },
+  "pricesChecked": "2026-12-14"
  }
 }
