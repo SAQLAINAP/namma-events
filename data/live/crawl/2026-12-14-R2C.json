@@ -1,0 +1,505 @@
+[
+ {
+  "title": "Nāda Sindhura Edition VII – Biennial Carnatic Music Festival",
+  "artists": [
+   "Ganesh & Kumaresh",
+   "Kunnakudi M. Balamuralikrishna",
+   "Akkarai Subbalakshmi",
+   "Ramana Balachandhran",
+   "Amit Nadig",
+   "Rakshitha Ramesh",
+   "Dushyanth Sridhar",
+   "Amrit Nataraj",
+   "Giridhar Udupa"
+  ],
+  "date": "2027-01-30",
+  "endDate": "2027-01-31",
+  "time": "9:30 AM",
+  "venue": "Prestige Centre for Performing Arts",
+  "area": "Konanakunte, Kanakapura Road",
+  "type": "Music festival",
+  "genres": [
+   "Classical"
+  ],
+  "languages": [
+   "Multilingual",
+   "Instrumental"
+  ],
+  "promoter": "Shruti Sindhura Academy of Music",
+  "url": "https://nadasindhura.shrutisindhura.com/",
+  "tiers": [
+   {
+    "name": "Season pass – Mishra (premium, eye level)",
+    "price": 3999,
+    "status": "available"
+   },
+   {
+    "name": "Season pass – Khanda",
+    "price": 3499,
+    "status": "available"
+   },
+   {
+    "name": "Season pass – Trishra",
+    "price": 2496,
+    "status": "available"
+   },
+   {
+    "name": "Sun 31 Jan evening – Mishra (early bird, near stage)",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "Sun 31 Jan evening – Khanda",
+    "price": 1499,
+    "status": "not on sale"
+   },
+   {
+    "name": "Sun 31 Jan evening – Trishra",
+    "price": 999,
+    "status": "not on sale"
+   },
+   {
+    "name": "Sat 30 Jan evening – Mishra",
+    "price": 1799,
+    "status": "not on sale"
+   },
+   {
+    "name": "Sat 30 Jan evening – Khanda",
+    "price": 1499,
+    "status": "not on sale"
+   },
+   {
+    "name": "Sat 30 Jan evening – Trishra",
+    "price": 999,
+    "status": "not on sale"
+   },
+   {
+    "name": "Sun 31 Jan morning (Ganesh & Kumaresh) – Mishra",
+    "price": 999,
+    "status": "not on sale"
+   },
+   {
+    "name": "Sun 31 Jan morning – Khanda",
+    "price": 699,
+    "status": "not on sale"
+   },
+   {
+    "name": "Sun 31 Jan morning – Trishra",
+    "price": 499,
+    "status": "not on sale"
+   }
+  ],
+  "priceFrom": 499,
+  "priceTo": 3999,
+  "priceNote": "Season pass covers Sat evening, Sun morning and Sun evening; Saturday morning percussion ensemble is free. Single-session tickets marked 'opening soon' on the official page.",
+  "signals": {
+   "headliner": "national",
+   "capacity": 1000,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": null,
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Two-day biennial Carnatic festival with seven performances: a 25-artist percussion ensemble, grand vocal and veena recitals, the Ganesh–Kumaresh violin duo, a venu–veena recital and a closing upanyasam by Dushyanth Sridhar.",
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://nadasindhura.shrutisindhura.com/"
+  ]
+ },
+ {
+  "title": "Fusion Express – Sumanth Manjunath ft. Bickram Ghosh (RASA – Roots to Rhythm)",
+  "artists": [
+   "Sumanth Manjunath",
+   "Bickram Ghosh",
+   "Giridhar Udupa",
+   "Banjo Rancho",
+   "Ned McGowan",
+   "Quinten Rutgers",
+   "Mysore Manjunath"
+  ],
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "7:45 PM",
+  "venue": "Prestige Centre for Performing Arts",
+  "area": "Konanakunte, Kanakapura Road",
+  "type": "Concert",
+  "genres": [
+   "Folk & Fusion",
+   "Classical"
+  ],
+  "languages": [
+   "Instrumental"
+  ],
+  "promoter": "RASA – Roots to Rhythm (HCG Foundation / IHDUA fundraiser)",
+  "url": "https://www.rasafestival.com/booking",
+  "tiers": [
+   {
+    "name": "Rows A–E",
+    "price": 5000,
+    "status": "available"
+   },
+   {
+    "name": "Rows F–J",
+    "price": 3000,
+    "status": "available"
+   },
+   {
+    "name": "Rows K–N",
+    "price": 2000,
+    "status": "available"
+   },
+   {
+    "name": "Rows O–R",
+    "price": 1500,
+    "status": "available"
+   },
+   {
+    "name": "Rows S–W",
+    "price": 1000,
+    "status": "available"
+   },
+   {
+    "name": "Rows X–ZC",
+    "price": 750,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 750,
+  "priceTo": 5000,
+  "priceNote": "Seat-row prices from the default seat map in rasafestival.com's booking code; the live seat map can override individual seats. Agam seats must be booked together with the same number of Fusion Express (9 Jan) seats. Fusion Express seats also unlock complimentary seats for Saturday's earlier auditorium dance shows.",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": null,
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Violinist Sumanth Manjunath's Indo-European fusion ensemble with tabla star Bickram Ghosh and a guest spot by violin maestro Mysore Manjunath, the Saturday headline show of the three-day RASA arts festival.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://www.rasafestival.com/",
+   "https://allevents.in/bangalore/fusion-express/3900031143595823",
+   "https://allevents.in/bangalore/rasa-roots-to-rhythm/200031272280850"
+  ]
+ },
+ {
+  "title": "Agam Band & Three Forces, One Stage",
+  "artists": [
+   "Agam",
+   "Harish Sivaramakrishnan",
+   "Sumanth Manjunath",
+   "Banjo Rancho"
+  ],
+  "date": "2027-01-08",
+  "endDate": null,
+  "time": "6:30 PM",
+  "venue": "Prestige Centre for Performing Arts",
+  "area": "Konanakunte, Kanakapura Road",
+  "type": "Concert",
+  "genres": [
+   "Folk & Fusion",
+   "Rock"
+  ],
+  "languages": [
+   "Multilingual"
+  ],
+  "promoter": "RASA – Roots to Rhythm (HCG Foundation / IHDUA fundraiser)",
+  "url": "https://www.rasafestival.com/booking",
+  "tiers": [
+   {
+    "name": "Rows A–E",
+    "price": 5000,
+    "status": "available"
+   },
+   {
+    "name": "Rows F–J",
+    "price": 3000,
+    "status": "available"
+   },
+   {
+    "name": "Rows K–N",
+    "price": 2000,
+    "status": "available"
+   },
+   {
+    "name": "Rows O–R",
+    "price": 1500,
+    "status": "available"
+   },
+   {
+    "name": "Rows S–W",
+    "price": 1000,
+    "status": "available"
+   },
+   {
+    "name": "Rows X–ZC",
+    "price": 750,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 750,
+  "priceTo": 5000,
+  "priceNote": "Seat-row prices from the default seat map in rasafestival.com's booking code; the live seat map can override individual seats. Agam seats must be booked together with the same number of Fusion Express (9 Jan) seats.",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": null,
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "NEW INFO for the known entry: this is the opening night of the RASA – Roots to Rhythm festival (8–10 Jan); Three Forces, One Stage at 6:30 PM, then Agam at 7:30 PM on one ticket, sold on rasafestival.com with seat-row prices.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://www.rasafestival.com/",
+   "https://allevents.in/bangalore/agam-band-and-three-forces-one-stage/3900031131583052"
+  ]
+ },
+ {
+  "title": "Kaushiki Chakraborty – Raag & Rhythm (Deccan Herald & Prajavani)",
+  "artists": [
+   "Kaushiki Chakraborty"
+  ],
+  "date": "2027-02-28",
+  "endDate": null,
+  "time": "5:30 PM",
+  "venue": "Chowdiah Memorial Hall",
+  "area": "Malleswaram",
+  "type": "Concert",
+  "genres": [
+   "Classical"
+  ],
+  "languages": [
+   "Hindi"
+  ],
+  "promoter": "Deccan Herald & Prajavani",
+  "url": "https://allevents.in/bangalore/kaushiki-chakraborty-music-raag-and-rhythm-blr/3900031046063129",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Face-value prices not verified (ticketing page is BookMyShow, which blocks scripts)",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "some",
+   "where": [
+    {
+     "site": "Passly",
+     "priceSeen": "₹3,500",
+     "note": "1 fan resale listing"
+    }
+   ]
+  },
+  "elsewhere": [],
+  "description": "Hindustani vocalist Kaushiki Chakraborty headlines Raag & Rhythm, a classical evening presented by Deccan Herald and Prajavani.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/kaushiki-chakraborty-music-raag-and-rhythm-blr/3900031046063129",
+   "https://www.passly.in/events/kaushikichakraborty-bengaluru"
+  ]
+ },
+ {
+  "title": "Dharohar – Ustad Shujaat Husain Khan Live in Concert",
+  "artists": [
+   "Shujaat Husain Khan"
+  ],
+  "date": "2027-03-07",
+  "endDate": null,
+  "time": "7:00 PM",
+  "venue": "Chowdiah Memorial Hall",
+  "area": "Malleswaram",
+  "type": "Concert",
+  "genres": [
+   "Classical"
+  ],
+  "languages": [
+   "Hindi",
+   "Instrumental"
+  ],
+  "promoter": "Dharohar",
+  "url": "https://allevents.in/bangalore/dharohar-ustad-shujaat-husain-khan-live-in-concert/3900031180798744",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Prices not verified (ticketing page is BookMyShow, which blocks scripts)",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": null,
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Sitar maestro Ustad Shujaat Husain Khan, son of Ustad Vilayat Khan, plays the annual Dharohar concert at Chowdiah Memorial Hall.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/dharohar-ustad-shujaat-husain-khan-live-in-concert/3900031180798744"
+  ]
+ },
+ {
+  "title": "Raghu Dixit Live at Christmas Market 2026, Ranch",
+  "artists": [
+   "Raghu Dixit"
+  ],
+  "date": "2026-12-27",
+  "endDate": null,
+  "time": "6:30 PM",
+  "venue": "Ranch, Big Banyan Vineyard & Resort",
+  "area": "Tavarekere, near Big Banyan Tree (off Magadi Road)",
+  "type": "Concert",
+  "genres": [
+   "Folk & Fusion"
+  ],
+  "languages": [
+   "Kannada",
+   "Multilingual"
+  ],
+  "promoter": "Ranch, Big Banyan Vineyard (Christmas Market 2026)",
+  "url": "https://allevents.in/bangalore/raghu-dixit-concert-in-christmas-market-at-ranch/3900031065179918",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Prices not verified (ticketing page is BookMyShow, which blocks scripts)",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": null,
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Bengaluru folk-rock star Raghu Dixit headlines an open-air evening at the European-style Christmas Market at Ranch, Big Banyan Vineyard (other nights feature smaller bands).",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/raghu-dixit-concert-in-christmas-market-at-ranch/3900031065179918",
+   "https://allevents.in/performer/raghu-dixit"
+  ]
+ },
+ {
+  "title": "Arjun Janya Live in Concert – Valentine's Day",
+  "artists": [
+   "Arjun Janya"
+  ],
+  "date": "2027-02-14",
+  "endDate": null,
+  "time": "6:00 PM",
+  "venue": "Orion Mall",
+  "area": "Rajajinagar",
+  "type": "Concert",
+  "genres": [
+   "Film music"
+  ],
+  "languages": [
+   "Kannada"
+  ],
+  "promoter": null,
+  "url": "https://allevents.in/bangalore/arjun-janya-live-in-concert/3900031198635941",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Ticketed; prices not verified (ticketing page is BookMyShow, which blocks scripts)",
+  "signals": {
+   "headliner": "regional",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": null,
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Kannada film composer Arjun Janya performs his chartbusters in a ticketed Valentine's Day concert at Orion Mall's event space (same venue as the Yohani show).",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/arjun-janya-live-in-concert/3900031198635941",
+   "https://allevents.in/performer/arjun-janya"
+  ]
+ },
+ {
+  "title": "Neram 19 – Sooraj Santhosh Live in Bengaluru",
+  "artists": [
+   "Sooraj Santhosh"
+  ],
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "5:00 PM",
+  "venue": "Forum South Bengaluru",
+  "area": "Konanakunte, Kanakapura Road",
+  "type": "Concert",
+  "genres": [
+   "Film music"
+  ],
+  "languages": [
+   "Malayalam",
+   "Multilingual"
+  ],
+  "promoter": null,
+  "url": "https://allevents.in/bangalore/sooraj-santhosh-live-in-bangalore-neram-19/3900030800670702",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "All ticket categories standing; prices not verified (ticketing page is BookMyShow, which blocks scripts)",
+  "signals": {
+   "headliner": "regional",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": null,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": null,
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Malayalam/Tamil playback singer Sooraj Santhosh plays a ticketed, standing-only multilingual set at Forum South mall.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/sooraj-santhosh-live-in-bangalore-neram-19/3900030800670702",
+   "https://allevents.in/performer/sooraj-santhosh"
+  ]
+ }
+]

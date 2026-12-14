@@ -6,5 +6,53 @@
  "https://www.ramanavami.org/": {
   "cancelled": true,
   "why": "Classical festival in a temple-festival pandal with no schedule until 1 Jan 2027; outside the big-show brief for now (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/madhavas-rock-band-live-bengaluru/3900030982650105": {
+  "cancelled": true,
+  "why": "Devotional band show; not a big-show headliner (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/arjun-kanungo-live-in-concert/3900030856533246": {
+  "cancelled": true,
+  "why": "Actually a club gig at Sunburn Union (21+, ₹699+) (checked 2026-12-14)"
+ },
+ "https://www.district.in/events/gajendra-verma-mann-mera-tour-at-phoenix-festival-2026-dec19-2026-buy-tickets": {
+  "cancelled": true,
+  "why": "Mall stage show (Phoenix Mall of Asia); listings conflict with a club date (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/rambha-ho-usha-uthup-live/3900031088522858": {
+  "cancelled": true,
+  "why": "Mall show (Mantri Square) (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/lakhwinder-wadali-india-tour-bengaluru/3900030668860447": {
+  "cancelled": true,
+  "why": "Mall venue and the listing copies a Hyderabad description; unverified (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/dhvani-bhanushali-live-in-bengaluru/3900030555036325": {
+  "cancelled": true,
+  "why": "Mall show (Phoenix Mall of Asia) (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/sajna-ve-sajna-gurdas-maan-tour-bengaluru/3900031073120337": {
+  "cancelled": true,
+  "why": "Only on AllEvents at a mall venue; not confirmed elsewhere (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/raghu-dixit-concert-in-christmas-market-at-ranch/3900031065179918": {
+  "cancelled": true,
+  "why": "Small Christmas-market stage (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/arjun-janya-live-in-concert/3900031198635941": {
+  "cancelled": true,
+  "why": "Mall show (Orion Mall) (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/sooraj-santhosh-live-in-bangalore-neram-19/3900030800670702": {
+  "cancelled": true,
+  "why": "Mall show (Forum South) (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/fusion-express/3900031143595823": {
+  "cancelled": true,
+  "why": "Duplicate of the RASA festival booking entry for Fusion Express (checked 2026-12-14)"
+ },
+ "https://www.district.in/events/yohani-live-in-concert-jan16-2027-buy-tickets": {
+  "cancelled": true,
+  "why": "Mall show (Orion Mall); dropped to keep malls out consistently (checked 2026-12-14)"
  }
 }

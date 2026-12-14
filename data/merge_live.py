@@ -9,22 +9,22 @@ data/live/sources.json between /*LSOURCES*/…/*LENDSOURCES*/. The tech and fitn
 """
 import glob, json, os, re, statistics
 from collections import Counter
-from datetime import date
+from datetime import date, timedelta
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 LIVE = os.path.join(HERE, "live")
 HTML = os.path.join(os.path.dirname(HERE), "live.html")
-UNTIL = "2027-05-31"
 FROM = date.today().isoformat()
+UNTIL = (date.today() + timedelta(days=170)).isoformat()   # about five and a half months ahead
 
-TYPES = ["Concert", "DJ & EDM", "Music festival", "New Year's Eve"]
+TYPES = ["Concert", "DJ & EDM", "Music festival", "New Year's Eve", "Campus & public fest"]
 HOSTS = [("district.in", "District"), ("bookmyshow", "BookMyShow"), ("allevents", "AllEvents"), ("skillboxes", "Skillbox"),
          ("insider.in", "District"), ("ticketmaster", "Ticketmaster"), ("sunburn", "Sunburn"), ("livenation", "Live Nation"),
          ("highape", "HighApe"), ("ticketnew", "TicketNew"), ("zomato", "District")]
 KEYS = ["title", "artists", "date", "endDate", "time", "venue", "area", "type", "genres", "languages", "promoter", "url",
         "platform", "tiers", "priceFrom", "priceTo", "priceNote", "signals", "resale", "elsewhere", "description",
-        "confidence", "checked", "sourceUrls"]
+        "confidence", "checked", "sourceUrls", "free"]
 
 
 def clean_url(u):
@@ -71,15 +71,17 @@ def price_info(e):
     e["priceFrom"] = num(e.get("priceFrom")) or (ps[0] if ps else None)
     e["priceTo"] = (ps[-1] if ps else None) or num(e.get("priceTo"))
     if e["priceFrom"] and e["priceTo"] and e["priceTo"] < e["priceFrom"]: e["priceTo"] = e["priceFrom"]
+    e["free"] = bool(e.get("free")) and not e["priceFrom"]
     lo = e["priceFrom"]
-    e["tier"] = None if not lo else 1 if lo <= 1500 else 2 if lo <= 4000 else 3 if lo <= 8000 else 4
+    e["tier"] = 0 if e["free"] else None if not lo else 1 if lo <= 1500 else 2 if lo <= 4000 else 3 if lo <= 8000 else 4
     # the seat most people end up in: the median listed tier, or the cheapest one still on sale
     live = [t["price"] for t in tiers if t["price"] and not t["pkg"] and t["status"] in ("available", "few left")]
     e["typical"] = int(statistics.median(ps)) if len(ps) >= 3 else (live[0] if live else lo)
     sold = sum(t["status"] == "sold out" for t in tiers)
     on = sum(t["status"] in ("available", "few left") for t in tiers)
     sig = e.get("signals") or {}
-    if tiers and sold == len(tiers): e["availability"] = "Sold out"
+    if e["free"]: e["availability"] = "Free entry"
+    elif tiers and sold == len(tiers): e["availability"] = "Sold out"
     elif tiers and all(t["status"] == "not on sale" for t in tiers): e["availability"] = "Not on sale yet"
     elif sold or sig.get("fastFilling") or any(t["status"] == "few left" for t in tiers): e["availability"] = "Selling fast"
     elif on: e["availability"] = "On sale"
@@ -148,6 +150,13 @@ for f in files:
             o = out[seen.get(k1, seen.get(k2))]
             for k, v in e.items():
                 if not o.get(k) and v: o[k] = v
+            R = {"none": 0, "some": 1, "high": 2}
+            if R[e["resale"]["level"]] > R[o["resale"]["level"]]: o["resale"] = e["resale"]
+            if isinstance(e.get("signals"), dict):
+                o["signals"] = {**{k: v for k, v in e["signals"].items() if v}, **{k: v for k, v in (o.get("signals") or {}).items() if v}}
+            cities = {x["city"] for x in o["elsewhere"]}
+            o["elsewhere"] += [x for x in e["elsewhere"] if x["city"] not in cities][:8 - len(o["elsewhere"])]
+            o["artists"] += [a for a in e["artists"] if a not in o["artists"]][:8 - len(o["artists"])]
             continue
         seen[k1] = seen[k2] = len(out); out.append(e)
 for e in out: price_info(e); hype(e)

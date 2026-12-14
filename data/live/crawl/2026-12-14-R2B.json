@@ -1,0 +1,73 @@
+[
+ {
+  "title": "Jameson Connects Bengaluru ft. Peter Cat Recording Co.",
+  "artists": ["Peter Cat Recording Co."],
+  "date": "2027-01-09", "endDate": null, "time": "6:00 PM",
+  "venue": "Bhartiya Mall Of Bengaluru (Bhartiya City)", "area": "Thanisandra Main Road, Kannuru",
+  "type": "Concert",
+  "genres": ["Indie", "Rock"],
+  "languages": ["Hindi", "English"],
+  "promoter": "Jameson Connects",
+  "url": "https://thumpn.com/event/9TZ6VB/peter-cat-recording-co-bengaluru",
+  "tiers": [],
+  "priceFrom": null, "priceTo": null,
+  "priceNote": "Tickets on thumpN; tier prices are not in the page's server-rendered data",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {"level": "none", "where": []},
+  "elsewhere": [
+   {"city": "Guwahati", "date": "2027-01-10", "venue": "Jyoti Bishnu Prekhyagriha", "url": "https://thumpn.com/event/946MK2/peter-cat-recording-co-guwahati"},
+   {"city": "Gurugram", "date": "2027-01-31", "venue": "Cyber Hub parking", "url": "https://thumpn.com/event/FF9YN3/peter-cat-recording-co-gurugram"},
+   {"city": "Mumbai", "date": "2027-02-19", "venue": "Mukesh Mills", "url": "https://thumpn.com/event/5C6GQK/peter-cat-recording-co-mumbai"}
+  ],
+  "description": "Delhi indie band Peter Cat Recording Co. opens its 2027 'Home Ground' India run with a Jameson Connects show at Bhartiya City.",
+  "confidence": "high",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://thumpn.com/event/9TZ6VB/peter-cat-recording-co-bengaluru",
+   "https://thumpn.com/tour/ZJZ7BC/peter-cat-recording-co-home-ground-2027"
+  ],
+  "free": false
+ },
+ {
+  "title": "Aditya Gadhvi – Gotilo India Tour | Bengaluru",
+  "artists": ["Aditya Gadhvi"],
+  "date": "2027-01-16", "endDate": null, "time": null,
+  "venue": "Koramangala Indoor Stadium", "area": "Koramangala",
+  "type": "Concert",
+  "genres": ["Folk & Fusion"],
+  "languages": ["Multilingual"],
+  "promoter": "TribeVibe Entertainment (a BookMyShow company)",
+  "url": null,
+  "tiers": [],
+  "priceFrom": null, "priceTo": null,
+  "priceNote": "Tickets sold only on BookMyShow (on sale since 28 Nov 2026). The BookMyShow page blocks scripts and no search snippet showed its URL or prices",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {"level": "none", "where": []},
+  "elsewhere": [
+   {"city": "Delhi-NCR", "date": "2027-01-30", "venue": "Yashobhoomi Convention Centre", "url": null},
+   {"city": "Kolkata", "date": "2027-02-20", "venue": "Dhono Dhanyo Auditorium", "url": null},
+   {"city": "Hyderabad", "date": "2027-02-27", "venue": "Shilpakala Vedika", "url": null}
+  ],
+  "description": "'Khalasi' singer Aditya Gadhvi opens his four-city Gotilo India Tour of Gujarati folk-fusion in Bengaluru.",
+  "confidence": "medium",
+  "checked": "2026-12-14",
+  "sourceUrls": [
+   "https://www.filmibeat.com/bollywood/news/2026/aditya-gadhvi-india-tour-2027-concert-dates-cities-venues-where-to-buy-tickets-online-all-you-n-539307.html"
+  ],
+  "free": false
+ }
+]
