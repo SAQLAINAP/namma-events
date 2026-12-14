@@ -843,8 +843,22 @@ const MODE_ON = !window.claude?.use;   // the switch is in the app and on the we
 const MODE_Q = new URLSearchParams(location.search).get("mode");   // ?mode=fitness or ?mode=tech opens that mode
 const LIVE_URL = "https://saqlainap.github.io/namma-tech-events/live.html";   // Live (beta): big concerts and DJ nights, a separate unlisted page
 const LIVE_HREF = /^https?:$/.test(location.protocol) ? "live.html" : LIVE_URL;   // the website and the app both ship live.html next to this page
-if(MODE_ON&&(MODE_Q==="live"||location.hash==="#live")) location.replace(LIVE_HREF);
+/* ---------- routes (hash based, so GitHub Pages and the app's bundled files both work without server rewrites) ----------
+   #/tech  #/tech/calendar  #/tech/find  #/tech/settings  #/tech/my-events  #/tech/saved  #/tech/event/<key>  — same under #/fitness.
+   #/live opens live.html. Old links (#calendar, #settings, #live…) still work. Every change is a history entry,
+   so the browser's and Android's back button step back through pages, modes and open events. */
+const VIEW_SLUG = {discover:"",calendar:"calendar",search:"find",settings:"settings",mine:"my-events",saved:"saved"};
+const SLUG_VIEW = Object.fromEntries(Object.entries(VIEW_SLUG).map(([v,s])=>[s,v]));
+function parseRoute(h){
+  const p=String(h||"").replace(/^#\/?/,"").split("/").map(x=>{ try{ return decodeURIComponent(x); }catch{ return x; } });
+  if(p[0]==="live") return {mode:"live"};
+  if(p[0]==="tech"||p[0]==="fitness") return p[1]==="event"?{mode:p[0],ev:p[2]||null}:{mode:p[0],view:SLUG_VIEW[p[1]||""]||null};
+  return {view:{search:"search",saved:"saved",calendar:"calendar",mine:"mine",settings:"settings"}[p[0]]||null};   // old #calendar style links
+}
+const ROUTE0 = parseRoute(location.hash);
+if(MODE_ON&&(MODE_Q==="live"||ROUTE0.mode==="live")) location.replace(LIVE_HREF);
 if(MODE_ON&&MODES[MODE_Q]) store.set("nte:mode",MODE_Q);
+if(MODE_ON&&MODES[ROUTE0.mode]) store.set("nte:mode",ROUTE0.mode);
 const MODE = MODES[MODE_ON&&store.get("nte:mode","tech")==="fitness"?"fitness":"tech"];
 const RAW = {get:store.get,set:store.set};   // unprefixed storage, for backups that cover both modes
 if(MODE.id==="fitness"){
@@ -1495,7 +1509,7 @@ function allModeNotifIds(){
 function setMode(m){
   if(!MODES[m]||m===MODE.id) return;
   store.set("nte:mode",m); store.set("nte:modeSwitched","1");
-  try{ history.replaceState(null,"",location.pathname+(S.view==="settings"?"#settings":"")); }catch{}
+  try{ history.pushState({nte:1},"",location.pathname+location.search+"#/"+m+(S.view==="settings"?"/settings":"")); }catch{}
   const fx=modeFX(m,"in");
   setTimeout(()=>location.reload(), fx?180:0);
   // failsafe: never leave the overlay up if the reload is slow or blocked
@@ -2088,11 +2102,26 @@ function renderChrome(){
   $("#nav").innerHTML = VIEWS.map(([k,l])=>`<button data-view="${k}" ${cur(k)}>${l}${k==="saved"&&S.saved.length?` <span class="n">${S.saved.length}</span>`:""}</button>`).join("");
   $("#tabbar").innerHTML = VIEWS.map(([k,l,ic])=>`<button data-view="${k}" ${cur(k)}>${ic}${k==="search"?(HOSTED?"Search":"Find"):l}</button>`).join("");
 }
-function go(scroll=true){
+const routeHash = () => "#/"+MODE.id+(VIEW_SLUG[S.view]?"/"+VIEW_SLUG[S.view]:"");
+function setRoute(h,how="push",st={}){
+  if(location.hash===h) return;
+  try{ history[how==="replace"?"replaceState":"pushState"]({nte:1,...st},"",location.pathname+location.search+h); }catch{}
+}
+function go(scroll=true,how="push"){
   renderChrome(); render();
   if(scroll) window.scrollTo(0,0);
-  try{history.replaceState(null,"",["search","saved","calendar"].includes(S.view)?"#"+S.view:location.pathname)}catch{}
+  setRoute(routeHash(),how);
 }
+/* back / forward: switch mode (reload), page, open event or filter sheet to match the address */
+addEventListener("popstate",()=>{
+  const r=parseRoute(location.hash);
+  if(MODE_ON&&r.mode==="live"){ location.replace(LIVE_HREF); return; }
+  if(MODE_ON&&MODES[r.mode]&&r.mode!==MODE.id){ store.set("nte:mode",r.mode); store.set("nte:modeSwitched","1"); const fx=modeFX(r.mode,"in"); setTimeout(()=>location.reload(),fx?180:0); return; }
+  if(S.sheet){ S.sheet=false; renderPanel(); }
+  const v=r.view&&VIEWS.some(x=>x[0]===r.view)?r.view:(r.ev?S.view:"discover");
+  if(v!==S.view){ S.view=v; renderChrome(); render(); window.scrollTo(0,0); }
+  if(r.ev) openDetail(r.ev,true); else if($("#overlay").innerHTML) $("#overlay").innerHTML="";
+});
 
 /* ---------- cards ---------- */
 const keyOf = e => e._id || ("lib-"+hashStr(e.title+e.date));
@@ -2304,8 +2333,8 @@ document.addEventListener("click",ev=>{
   else if(d.price){ S.price=d.price; S.view==="calendar"?render():refreshDisc(); }
   else if(d.toggleDomain){ S.domains.has(d.toggleDomain)?S.domains.delete(d.toggleDomain):S.domains.add(d.toggleDomain); render(); }
   else if("clearDomains" in d){ S.domains.clear(); render(); }
-  else if("closeSheet" in d){ S.sheet=false; renderPanel(); }
-  else if(b.id==="fbtn"){ S.sheet=true; renderPanel(); }
+  else if("closeSheet" in d){ closeSheet(); }
+  else if(b.id==="fbtn"){ S.sheet=true; renderPanel(); try{ history.pushState({nte:1,sheet:1},"",location.href); }catch{} }
 });
 document.addEventListener("change",ev=>{
   const t=ev.target;
@@ -2335,8 +2364,12 @@ function resetFilters(){ S.q=""; S.when="upcoming"; S.domains.clear(); S.plats.c
 function refreshDisc(){ if(S.view!=="discover"){S.view="discover";go();return;} renderPanel(); renderStage(); }
 
 /* ---------- detail drawer ---------- */
-function openDetail(k){
-  const e=REG.get(k)||window.__dsReg?.get(k); if(!e) return; drawerEv=e; learn(e,1);
+function openDetail(k,fromRoute=false){
+  let e=REG.get(k)||window.__dsReg?.get(k);
+  if(!e){ e=EVENTS.find(x=>keyOf(x)===k); if(e) REG.set(k,e); }
+  if(!e){ if(fromRoute) setRoute(routeHash(),"replace"); return; }
+  drawerEv=e; learn(e,1);
+  if(!fromRoute) setRoute("#/"+MODE.id+"/event/"+encodeURIComponent(k),"push",{ev:1});
   const u=safeUrl(e.url), cal=gcal(e), dom=domOf(e.domain), d=parseISO(e.date);
   const maps=e.venue?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(placeQuery(e))}`:null;
   $("#overlay").innerHTML=`<div class="scrim" data-dclose></div><aside class="drawer" role="dialog" aria-modal="true" aria-label="${esc(e.title)}" style="${dv(e)}">
@@ -2364,12 +2397,17 @@ function openDetail(k){
   $("#overlay .d-close").focus();
 }
 document.addEventListener("click",async ev=>{
-  if(ev.target.closest("[data-dclose]")) $("#overlay").innerHTML="";
+  if(ev.target.closest("[data-dclose]")) closeDetail();
   const c=ev.target.closest("[data-copy]"); if(c) copy(c.dataset.copy,c);
   const sh=ev.target.closest("[data-share]"); if(sh) shareEvent(sh.dataset.shareTitle,sh.dataset.share,sh.dataset.shareWhen);
-  const u=ev.target.closest("[data-unsave]"); if(u&&S.db){ try{ await S.db.collection("saved").doc(u.dataset.unsave).delete(); $("#overlay").innerHTML=""; toast("Removed"); }catch(e){ toast("Couldn't remove it: "+(e.code||"error")); } }
+  const u=ev.target.closest("[data-unsave]"); if(u&&S.db){ try{ await S.db.collection("saved").doc(u.dataset.unsave).delete(); closeDetail(); toast("Removed"); }catch(e){ toast("Couldn't remove it: "+(e.code||"error")); } }
 });
-document.addEventListener("keydown",e=>{ if(e.key==="Escape"){ $("#overlay").innerHTML=""; if(S.sheet){S.sheet=false;renderPanel();} } });
+function closeDetail(){
+  $("#overlay").innerHTML="";
+  if(parseRoute(location.hash).ev){ if(history.state?.ev) history.back(); else setRoute(routeHash(),"replace"); }
+}
+function closeSheet(){ S.sheet=false; renderPanel(); if(history.state?.sheet) history.back(); }
+document.addEventListener("keydown",e=>{ if(e.key==="Escape"){ if($("#overlay").innerHTML) closeDetail(); if(S.sheet) closeSheet(); } });
 
 /* ---------- query parsing (local) ---------- */
 const MONTHS={jan:0,feb:1,mar:2,apr:3,may:4,jun:5,jul:6,aug:7,sep:8,sept:8,oct:9,nov:10,dec:11};
@@ -2581,9 +2619,10 @@ document.addEventListener("click",async ev=>{
 });
 
 /* ---------- boot ---------- */
-const h0=location.hash.slice(1); if(["search","saved","calendar"].concat(APP?["mine","settings"]:[]).includes(h0)) S.view=h0;
+if(ROUTE0.view&&VIEWS.some(x=>x[0]===ROUTE0.view)) S.view=ROUTE0.view;
 if(APP) EVENTS=withFound(EVENTS);
-go(false);
+go(false,"replace");
+if(ROUTE0.ev) openDetail(ROUTE0.ev,true);
 if(APP){
   document.addEventListener("click",ev=>{
     const a=ev.target.closest('a[href^="http"]'); if(!a||!PLUG.Browser) return;
@@ -2594,6 +2633,14 @@ if(APP){
   fetch(LIVE_FEED+"?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
     if(!d) return; store.set("nte:live",JSON.stringify(d)); applyLive(d,true);
   }).catch(()=>{}).finally(afterData);
+  /* Android back: close what's open, else step back through pages and modes, else Discover, else tuck the app away (never a hard exit) */
+  PLUG.App?.addListener("backButton",({canGoBack})=>{
+    if($("#overlay").innerHTML){ closeDetail(); return; }
+    if(S.sheet){ closeSheet(); return; }
+    if(canGoBack){ history.back(); return; }
+    if(S.view!=="discover"){ S.view="discover"; go(true,"replace"); return; }
+    PLUG.App.minimizeApp().catch(()=>{});
+  }).catch?.(()=>{});
   syncStatusBar();
   matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",syncStatusBar);
   PLUG.SplashScreen?.hide().catch(()=>{});
