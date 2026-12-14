@@ -339,6 +339,23 @@ DESCRIPTION:Evening of conversations among founders on building technology
 URL:https://luma.com/bcu6sjea
 END:VEVENT
 BEGIN:VEVENT
+UID:4f5839005019496d-2026-12-16@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART:20261216T033000Z
+DTEND:20261216T053000Z
+SUMMARY:NI Roadshow: Intelligent Engineering for Smarter Testing
+LOCATION:Hotel Radha Regent\, 110C\, Electronic City Phase I\, near Wipro A
+ venue\, Electronic City\, Bengaluru
+DESCRIPTION:Day-long NI roadshow: keynote on intelligent test systems\, new
+  DAQ launches and the NIgel AI assistant\, a hands-on DAQ/FlexLogger and L
+ abVIEW lab with real hardware and temporary licences\, real-time control w
+ ith CompactRIO\, HIL and vehicle testing\, and ML for NVH anomaly detectio
+ n.\nRegister: https://www.vvdntools.com/events/intelligent-engineering-for
+ -smarter-testing
+URL:https://www.vvdntools.com/events/intelligent-engineering-for-smarter-te
+ sting
+END:VEVENT
+BEGIN:VEVENT
 UID:f08119a754d10779-2026-12-16@nammatechevents
 DTSTAMP:20261214T000000Z
 DTSTART:20261216T083000Z
@@ -2009,6 +2026,21 @@ DESCRIPTION:Hands-on NVIDIA session on autonomous agents\, from long-runnin
  g software agents to physical AI\, building with the NVIDIA stack and live
   demos.\nRegister: https://luma.com/mysa6bo6
 URL:https://luma.com/mysa6bo6
+END:VEVENT
+BEGIN:VEVENT
+UID:abe6dcc7a17a65a4-2027-01-15@nammatechevents
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Deep Tech Summit
+LOCATION:Bengaluru (venue not public yet)\, Bengaluru
+DESCRIPTION:Pan-industry summit with deep-tech sessions\, hands-on dev labs
+ \, live demos of emerging technology\, and talks on edge computing\, serve
+ rless and multi-cloud architectures. Listed members-only on B2Bangalore (n
+ ame\, venue and organiser hidden there)\; no public organiser page found y
+ et\, so check before planning around it.\nRegister: https://www.b2bangalor
+ e.com/events?date=2027-01-15
+URL:https://www.b2bangalore.com/events?date=2027-01-15
 END:VEVENT
 BEGIN:VEVENT
 UID:b0eee782e2c176f2-2027-01-16@nammatechevents

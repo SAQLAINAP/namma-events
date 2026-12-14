@@ -1,0 +1,40 @@
+[
+ {
+  "title": "NI Roadshow: Intelligent Engineering for Smarter Testing",
+  "date": "2026-12-16",
+  "endDate": null,
+  "time": "09:00-17:00",
+  "venue": "Hotel Radha Regent, 110C, Electronic City Phase I, near Wipro Avenue",
+  "area": "Electronic City",
+  "organizer": "VVDN Technologies with NI (National Instruments)",
+  "platform": "Official site",
+  "url": "https://www.vvdntools.com/events/intelligent-engineering-for-smarter-testing",
+  "domain": "Hardware & IoT",
+  "tags": ["ni", "labview", "daq", "compactrio", "test-and-measurement", "industry-4.0", "ai"],
+  "price": "Free (registration)",
+  "perks": ["Lunch", "Hands-on", "Demo zone", "Networking"],
+  "audience": "Test, validation and embedded engineers, OEMs and system integrators; first-time LabVIEW users welcome",
+  "description": "Day-long NI roadshow: keynote on intelligent test systems, new DAQ launches and the NIgel AI assistant, a hands-on DAQ/FlexLogger and LabVIEW lab with real hardware and temporary licences, real-time control with CompactRIO, HIL and vehicle testing, and ML for NVH anomaly detection.",
+  "confidence": "high",
+  "seenOn": ["B2Bangalore", "VVDN Tools events"]
+ },
+ {
+  "title": "Deep Tech Summit",
+  "date": "2027-01-15",
+  "endDate": null,
+  "time": null,
+  "venue": "Bengaluru (venue not public yet)",
+  "area": null,
+  "organizer": null,
+  "platform": "Other",
+  "url": "https://www.b2bangalore.com/events?date=2027-01-15",
+  "domain": "Cloud & DevOps",
+  "tags": ["deep-tech", "edge-computing", "serverless", "multi-cloud", "dev-labs", "live-demos"],
+  "price": null,
+  "perks": ["Lunch", "Hands-on"],
+  "audience": "Engineers",
+  "description": "Pan-industry summit with deep-tech sessions, hands-on dev labs, live demos of emerging technology, and talks on edge computing, serverless and multi-cloud architectures. Listed members-only on B2Bangalore (name, venue and organiser hidden there); no public organiser page found yet, so check before planning around it.",
+  "confidence": "low",
+  "seenOn": ["B2Bangalore (members-only listing)"]
+ }
+]
