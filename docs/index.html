@@ -186,7 +186,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .when.now{background:var(--accent);color:var(--accent-ink);border-color:transparent}
 .c-date{display:flex;align-items:baseline;gap:8px;position:relative}
 .c-date b{font-weight:700;font-stretch:80%;font-size:46px;line-height:.9;letter-spacing:-.03em}
-.c-date span{font-family:var(--f-mono);font-size:11px;color:var(--ink-2);text-transform:uppercase}
+.c-date span:not(.rs){font-family:var(--f-mono);font-size:11px;color:var(--ink-2);text-transform:uppercase}
 .c-body{padding:12px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
 .c-title{font-weight:650;font-size:15px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .c-meta{font-size:12.5px;color:var(--ink-2);display:flex;flex-direction:column;gap:1px;min-width:0}
@@ -201,8 +201,16 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .fl{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;padding:2px 8px 2px 6px;border-radius:999px;background:color-mix(in srgb,var(--fb) 18%,transparent);color:var(--ink);white-space:nowrap}
 .fl::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--fb)}
 .fl.emo::before{display:none}.fl.emo{padding-left:7px}.emo{font-size:1.05em;line-height:1}
-.rp{display:inline-flex;align-items:center;font-size:12.5px;font-weight:700;color:var(--ink-2);letter-spacing:-.02em;padding:1px 3px;cursor:default;line-height:1.2}
-.rp.t2{color:var(--ink)}.rp.t0{font-weight:600;color:var(--ink-3)}
+/* price marks, the same as Namma Live: cheapest ticket on four ₹ (unfilled ones faded), gold past ₹5,000, diamond past ₹10,000 */
+.rs{display:inline-flex;align-items:center;font-size:13px;font-weight:900;color:inherit;letter-spacing:-.04em;white-space:nowrap;cursor:default;line-height:1.2}
+.rs i{font-style:normal;opacity:.28}
+.rs.free{background:#0d7a52;color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em;padding:2px 6px;line-height:1.3}
+.rs.gold{padding:1px 6px 0;border:1.5px solid #6b4a00;color:#4a3200;letter-spacing:-.02em;
+  background:linear-gradient(115deg,#b8860b 0%,#f5d76e 28%,#fff6c8 45%,#e2b33c 62%,#a87408 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6);text-shadow:0 1px 0 rgba(255,246,200,.7)}
+.rs.gold.dia::after{content:"💎";margin-left:4px;font-size:11px;letter-spacing:0;text-shadow:none}
+.flairs .rs{align-self:center}
+dd .rs{margin-right:6px;vertical-align:1px}
 .fl.inf{background:transparent;box-shadow:inset 0 0 0 1px var(--line-2);color:var(--ink-2)}
 
 /* list rows */
@@ -212,12 +220,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .li:hover{background:var(--sunk)}
 .li .bar{align-self:stretch;background:var(--dc);margin-block:-12px}
 .li-date{text-align:center;line-height:1;display:flex;flex-direction:column;align-items:center;gap:2px}
-.li-date .rp{margin-top:5px;padding:0;font-size:12px}
-.rp.free{font-family:var(--f-mono);font-size:9.5px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--ok)}
-.c-date .rp{margin-left:6px;align-self:flex-end;padding:0 0 1px}
+.li-date .rs{margin-top:5px;font-size:12px}.li-date .rs.free{font-size:9px;padding:1px 4px}
+.c-date .rs{margin-left:6px;align-self:flex-end;margin-bottom:2px}
 .fl-more{font-size:11px;color:var(--ink-3);align-self:center;padding-left:1px}
 .li-date b{font-weight:700;font-stretch:80%;font-size:26px;display:block}
-.li-date span{font-family:var(--f-mono);font-size:10px;text-transform:uppercase;color:var(--ink-3)}
+.li-date span:not(.rs){font-family:var(--f-mono);font-size:10px;text-transform:uppercase;color:var(--ink-3)}
 .li-main{min-width:0;display:flex;flex-direction:column;gap:4px}
 .li-main b{font-weight:650;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .li-main .li-l{font-size:12.5px;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -741,17 +748,25 @@ function flairsOf(e){
     return null;
   }).filter(Boolean);
 }
-// Price tier: ₹ = entry from ₹1,000 or less, ₹₹ = more than that (cheapest listed ticket), ₹? = paid but no amount
-// listed. Free events already carry the "Free" flair, so they get no mark. Deliberately quiet: plain text, no pill.
-const priceTier = e => { if(priceKind(e)!=="paid") return null;
+// Price marks follow Namma Live: the cheapest listed ticket on a four-₹ scale (₹ up to ₹500 · ₹₹ up to ₹1,500 ·
+// ₹₹₹ up to ₹3,000 · ₹₹₹₹ up to ₹5,000 · gold ₹₹₹₹ up to ₹10,000 · gold ₹₹₹₹ + diamond above), FREE for free entry,
+// ₹? when it's paid but no amount is listed. No price at all: no mark.
+const PRICE_BANDS = [[500,"up to ₹500"],[1500,"₹500–1,500"],[3000,"₹1,500–3,000"],[5000,"₹3,000–5,000"],[10000,"₹5,000–10,000"],[Infinity,"above ₹10,000"]];
+const priceTier = e => { const k=priceKind(e); if(k==="free") return {t:0,tip:"Free entry"}; if(k!=="paid") return null;
   const n=[...(e.price||"").matchAll(/(?:₹|\brs\.?|\binr)\s*([\d,]+)/gi)].map(m=>+m[1].replace(/,/g,"")).filter(x=>x>0);
-  if(!n.length) return {mark:"₹?",tip:"Paid entry, amount not listed",t:0};
-  const lo=Math.min(...n); return {mark:lo<=1000?"₹":"₹₹",tip:`Paid entry, from ₹${lo.toLocaleString("en-IN")}`,t:lo<=1000?1:2}; };
-const priceMark = e => { const p=priceTier(e); return p?`<span class="rp t${p.t}" title="${p.tip}" aria-label="${p.tip}">${p.mark}</span>`:""; };
-// what goes under the date in list rows and cards: Free, ₹, ₹₹ or ₹?
-const priceUnder = e => priceKind(e)==="free" ? `<span class="rp free" title="Free entry">Free</span>` : priceMark(e);
+  if(!n.length) return {t:null,tip:"Paid entry, amount not listed"};
+  const lo=Math.min(...n), t=PRICE_BANDS.findIndex(([m])=>lo<=m)+1;
+  return {t,tip:`Paid entry from ₹${lo.toLocaleString("en-IN")} (${PRICE_BANDS[t-1][1]})`}; };
+const rsHTML = p => p.t===0 ? `<span class="rs free" title="Free entry">FREE</span>`
+  : p.t==null ? `<span class="rs" title="${p.tip}" aria-label="${p.tip}">₹?</span>`
+  : p.t>=5 ? `<span class="rs gold${p.t>5?" dia":""}" title="${p.tip}" aria-label="${p.tip}">₹₹₹₹</span>`
+  : `<span class="rs" title="${p.tip}" aria-label="${p.tip}">${"₹".repeat(p.t)}<i>${"₹".repeat(4-p.t)}</i></span>`;
+// paid entry only (free events carry the Free flair where flairs are shown)
+const priceMark = e => { const p=priceTier(e); return p&&p.t!==0?rsHTML(p):""; };
+// under the date in cards and list rows: FREE, ₹…₹₹₹₹, gold or ₹?
+const priceUnder = e => { const p=priceTier(e); return p?rsHTML(p):""; };
+const flairRow = (e,max,noPrice) => { const f=flairsOf(e).length?flairHTML(e,max):"", m=noPrice?"":priceMark(e); return f||m?`<div class="flairs">${f}${m}</div>`:""; };
 const realOrg = o => o && !/^(not stated|not listed|tbc|unknown)/i.test(o) ? o : "";
-const flairRow = (e,max) => { const f=flairsOf(e).length?flairHTML(e,max):"", m=priceMark(e); return f||m?`<div class="flairs">${f}${m}</div>`:""; };
 const flairHTML = (e,max=4,skip) => flairsOf(e).filter(f=>f.k!==skip).slice(0,max).map(f=>`<span class="fl ${f.special||(f.listed?"":"inf")}${f.e?" emo":""}" style="--fb:${f.b}" title="${f.listed?"Stated in the listing":"Mentioned in the description"}">${f.e?`<span aria-hidden="true">${f.e}</span>`:""}${esc(f.k)}</span>`).join("");
 function toast(msg){document.querySelectorAll(".toast").forEach(x=>x.remove());const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;document.body.append(t);setTimeout(()=>t.remove(),2400)}
 async function copy(text,btn){try{await navigator.clipboard.writeText(text);toast("Link copied")}catch{const el=btn?.closest(".reg,.m-body")?.querySelector(".url");if(el){const r=document.createRange();r.selectNodeContents(el);getSelection().removeAllRanges();getSelection().addRange(r);toast("Selected. Press Ctrl/Cmd+C")}}}
@@ -1432,7 +1447,7 @@ html[data-mode="fitness"] .card:hover,html[data-mode="fitness"] .card:focus-visi
 html[data-mode="fitness"] .shelf{padding:2px 8px 16px 2px;gap:16px}
 html[data-mode="fitness"] .grid{gap:18px}
 html[data-mode="fitness"] .c-art,html[data-mode="fitness"] .hero-l,html[data-mode="fitness"] .banner{background:var(--dc)!important;color:var(--blk);border-bottom:2px solid var(--frame)}
-html[data-mode="fitness"] .c-art .c-dom,html[data-mode="fitness"] .c-art .c-date span,html[data-mode="fitness"] .hero-l .c-dom,html[data-mode="fitness"] .hero-l .lbl,html[data-mode="fitness"] .banner .lbl,html[data-mode="fitness"] .banner .sub{color:#121212!important}
+html[data-mode="fitness"] .c-art .c-dom,html[data-mode="fitness"] .c-art .c-date span:not(.rs),html[data-mode="fitness"] .hero-l .c-dom,html[data-mode="fitness"] .hero-l .lbl,html[data-mode="fitness"] .banner .lbl,html[data-mode="fitness"] .banner .sub{color:#121212!important}
 html[data-mode="fitness"] .c-art .dot,html[data-mode="fitness"] .hero-l .dot{background:var(--blk);outline:0}
 html[data-mode="fitness"] .c-art .wm,html[data-mode="fitness"] .hero-l .wm,html[data-mode="fitness"] .banner .wm{color:var(--blk);opacity:.13}
 html[data-mode="fitness"] .c-date b{font-weight:800;font-stretch:75%}
@@ -2147,10 +2162,10 @@ function card(e){
   return `<button class="card ${isPast(e)?"past":""} ${isPremium(e)?"prem":""}" style="${dv(e)}" data-open="${esc(k)}" aria-label="${esc(e.title)}, ${esc(fmtDate(e))}, registration on ${esc(e.platform)}">
     <div class="c-art"><span class="wm">${dom.code}</span>
       <div class="c-row"><span class="c-dom">${dMark(dom)}${esc(dom.k)}</span>${whenHTML(e)}</div>
-      <div class="c-date"><b>${d?d.getDate():"TBC"}</b><span>${d?MON[d.getMonth()]+" · "+DOW[d.getDay()]:""}${e2&&e.endDate!==e.date?` → ${e2.getDate()} ${MON[e2.getMonth()]}`:""}</span>${priceKind(e)==="paid"?priceMark(e):""}</div></div>
+      <div class="c-date"><b>${d?d.getDate():"TBC"}</b><span>${d?MON[d.getMonth()]+" · "+DOW[d.getDay()]:""}${e2&&e.endDate!==e.date?` → ${e2.getDate()} ${MON[e2.getMonth()]}`:""}</span>${priceUnder(e)}</div></div>
     <div class="c-body"><div class="c-title">${esc(e.title)}</div>
       <div class="c-meta"><span>${esc(e.venue||"Venue TBC")}${distLabel(e)?` · ${distLabel(e)}`:""}</span><span>${esc(e.time||e.organizer||"")}</span></div>
-      ${flairsOf(e).length?`<div class="flairs">${flairHTML(e,3)}</div>`:""}</div>
+      ${flairsOf(e).filter(f=>f.k!=="Free").length?`<div class="flairs">${flairHTML(e,3,"Free")}</div>`:""}</div>
     <div class="c-foot"><span class="plat">${platIcon(e)}${esc(platLabel(e))}</span><span class="ver ${e.confidence==="high"?"hi":"md"}">${e.confidence==="high"?"✓ Verified":"To confirm"}</span></div>
   </button>`;
 }
@@ -2394,13 +2409,13 @@ function openDetail(k,fromRoute=false){
     <div class="d-body">
       <div class="actions"><span class="plat">${platIcon(e)}Registration on ${esc(platLabel(e))}</span><span class="ver ${e.confidence==="high"?"hi":"md"}">${e.confidence==="high"?"✓ Verified listing":"Details to confirm"}</span>${e._src==="saved"?`<span class="ver">★ Saved</span>`:""}</div>
       <h2>${esc(e.title)}</h2>
-      ${flairRow(e,8)}
+      ${flairRow(e,8,true)}
       ${e.description?`<p class="sub" style="font-size:14.5px">${esc(e.description)}</p>`:""}
       <dl class="kv"><dt>When</dt><dd>${esc(fmtDate(e))}${e.time?` · ${esc(e.time)}`:""}</dd>
         <dt>Where</dt><dd>${esc(e.venue||"TBC")}${e.area?`, ${esc(e.area)}`:""}${maps?` · <a href="${esc(maps)}" target="_blank" rel="noopener">Map ↗</a>`:""}</dd>
         ${e.organizer?`<dt>Organiser</dt><dd>${esc(e.organizer)}</dd>`:""}
         ${e.audience?`<dt>Best for</dt><dd>${esc(e.audience)}</dd>`:""}
-        ${e.price?`<dt>Entry</dt><dd>${esc(e.price)}</dd>`:""}
+        ${e.price?`<dt>Entry</dt><dd>${priceMark(e)}${esc(e.price)}</dd>`:""}
         ${e.perks?.length?`<dt>Includes</dt><dd>${esc(e.perks.join(", "))}</dd>`:""}
         ${e.seenOn?`<dt>Seen on</dt><dd>${esc(e.seenOn)}</dd>`:""}</dl>
       ${e.tags?.length?`<div class="tags">${e.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>`:""}
