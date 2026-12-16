@@ -1,0 +1,30 @@
+{
+ "https://www.meetup.com/softwarearchitectsbangalore/events/317478246/": {
+  "cancelled": true,
+  "why": "Meetup page says 'This event was canceled' (eventStatus EventCancelled)."
+ },
+ "https://luma.com/jud5uevc": {
+  "date": "2027-01-23",
+  "time": "10:30-18:00",
+  "why": "Luma page now shows 23 Jan 2027, 10:30-18:00 at the same venue (was 2026-12-19)."
+ },
+ "https://luma.com/h9mbh0x9": {
+  "date": "2026-12-26",
+  "endDate": "2026-12-27",
+  "why": "Luma page now shows 26-27 Dec 2026 at Bangalore Palace (was 2026-12-25); the page is also now titled 'GAVS Invitation to Startups: Join - Meet - Connect - Share'."
+ },
+ "https://luma.com/g5tjopji": {
+  "cancelled": true,
+  "why": "Not cancelled, but out of scope: the Luma page now lists it as an online Zoom event, 28-31 Dec 2026 (checked 2026-12-16)"
+ },
+ "https://luma.com/p2sra8ut": {
+  "venue": "Bizzhub (Aspire), 2nd Floor, SJR Koramangala, Sony World Signal, 100 Feet Rd, Koramangala, Bengaluru",
+  "area": "Koramangala",
+  "why": "Luma page now lists Bizzhub (Aspire), Koramangala (was Kaarya Shared Workspaces); date unchanged."
+ },
+ "https://luma.com/browse-alx5": {
+  "venue": "Urban Vault 477, 24th Main Rd, Parangi Palaya, 1st Sector, HSR Layout, Bengaluru",
+  "area": "HSR Layout",
+  "why": "Luma page now lists Urban Vault 477 (was Urban Vault 1515, 19th Main Rd); date unchanged."
+ }
+}
