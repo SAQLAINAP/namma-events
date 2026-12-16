@@ -1,0 +1,35 @@
+[
+ {
+  "title": "AWS AI Conclave 2027",
+  "date": "2027-01-21",
+  "endDate": null,
+  "time": "08:00 onwards",
+  "venue": "Sheraton Grand Bengaluru Whitefield Hotel & Convention Center",
+  "area": "Whitefield",
+  "organizer": "Amazon Web Services (AWS)",
+  "platform": "Official site",
+  "url": "https://aws.amazon.com/events/ai_conclave/",
+  "domain": "AI & ML",
+  "tags": [
+   "aws",
+   "agentic-ai",
+   "generative-ai",
+   "data",
+   "bedrock",
+   "workshops"
+  ],
+  "price": null,
+  "perks": [
+   "Breakfast",
+   "Lunch",
+   "Hands-on",
+   "Expo"
+  ],
+  "audience": "Developers, data and AI teams, startup founders, CIOs and CTOs",
+  "description": "AWS's flagship AI event in India, now in its 10th year: a keynote, four tracks (Technology, Business, Developer, Data & AI), hands-on workshops and the AI Hub expo, with the re:Invent launches explained. The 2026 edition was free, and AWS reviewed each registration before confirming a seat, so register early.",
+  "confidence": "high",
+  "seenOn": [
+   "AWS events"
+  ]
+ }
+]

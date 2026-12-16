@@ -251,3 +251,13 @@ Every event's `url` must be the organiser's event page or its registration page.
 - **Finding the real page.** A scraped Allevents page's Tickets button goes through `allevents.in/go.php?…`, and that hop names the real target (Luma, BookMyShow, 10times…). Bengaluru2Go copies Allevents. Swap the link in with a `*_corrections.json` entry keyed by the old URL.
 - **No direct page means no listing.** B2Bangalore's members-only "flagship" cards hide the name, venue and link (`"locked": true` in its page JSON). Its listing JSON gives `registration_url` for public events, so use that instead of the B2Bangalore page.
 - **Read listing times loosely.** B2Bangalore's times can be off by up to half an hour (Splunk 8:30 shown as 8:00, NI 9:00 as 8:30). Take the time from the organiser's page.
+
+### Yearly flagships at a fixed address (16 Dec 2026)
+
+AWS AI Conclave 2027 (21 Jan, Sheraton Grand Whitefield) was missed. Our only AWS source was `aws.amazon.com/events/`, and that index doesn't mention the conclave at all. The event lives at `aws.amazon.com/events/ai_conclave/`, the same address every year, so there is no new URL, sitemap entry or sibling page to spot. The only trace is a new date on a page that already existed.
+
+- **`hunt.py annual`** re-reads every such page in `data/series.json` (`annual`) and prints `NEW`, `CHECK` (our date differs), `listed`, `waiting`, `later` (over 150 days away), `OFF` (called off), `GONE` or `BLOCKED`. It runs weekly, because it is a handful of fetches and these are the biggest events of the year.
+- **Read the quoted text before adding.** The date can be a ticket deadline (Cypher's "First Access ends 12 Feb 2027") rather than the event.
+- **Add a seed** whenever a yearly Bengaluru event turns up at an address without a year in it.
+- **Subpages can lag.** The conclave's FAQ still described the 2026 edition while its overview and agenda showed 2027. Trust the overview page and the agenda.
+- GIDS 2027 (27–30 April) is called off: Saltmarch has paused the event.

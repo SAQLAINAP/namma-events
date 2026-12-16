@@ -2305,6 +2305,22 @@ DESCRIPTION:IMTMA's international machine tool and manufacturing technology
 URL:https://www.imtex.in/
 END:VEVENT
 BEGIN:VEVENT
+UID:2ca1f259490e3655-2027-01-21@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20270121T023000Z
+DTEND:20270121T043000Z
+SUMMARY:AWS AI Conclave 2027
+LOCATION:Sheraton Grand Bengaluru Whitefield Hotel & Convention Center\, Wh
+ itefield\, Bengaluru
+DESCRIPTION:AWS's flagship AI event in India\, now in its 10th year: a keyn
+ ote\, four tracks (Technology\, Business\, Developer\, Data & AI)\, hands-
+ on workshops and the AI Hub expo\, with the re:Invent launches explained. 
+ The 2026 edition was free\, and AWS reviewed each registration before conf
+ irming a seat\, so register early.\nRegister: https://aws.amazon.com/event
+ s/ai_conclave/
+URL:https://aws.amazon.com/events/ai_conclave/
+END:VEVENT
+BEGIN:VEVENT
 UID:35f02424af2b5475-2027-01-22@nammatechevents
 DTSTAMP:20261216T000000Z
 DTSTART:20270122T033000Z
