@@ -593,6 +593,21 @@ DESCRIPTION:In-person agent-building session hosted by Future AGI\; the reg
 URL:https://luma.com/future-bzpc
 END:VEVENT
 BEGIN:VEVENT
+UID:a457050098b524d9-2026-12-18@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20261218T130000Z
+DTEND:20261218T150000Z
+SUMMARY:AI-Native Engineering: Shaping the GCC Growth Agenda for 2027
+LOCATION:Artezia\, Bengaluru\, Bengaluru
+DESCRIPTION:Evening discussion for GCC leaders on building AI into the engi
+ neering lifecycle\, from team capabilities and productivity to governance 
+ and security. Thoughtworks leaders are listed as speakers.\nRegister: http
+ s://gcc.economictimes.indiatimes.com/ai-native-engineering-shaping-the-gcc
+ -growth-agenda-for-2027
+URL:https://gcc.economictimes.indiatimes.com/ai-native-engineering-shaping-
+ the-gcc-growth-agenda-for-2027
+END:VEVENT
+BEGIN:VEVENT
 UID:265a4f3c7f20d767-2026-12-18@nammatechevents
 DTSTAMP:20261216T000000Z
 DTSTART:20261218T130000Z
@@ -1511,6 +1526,21 @@ DESCRIPTION:Year-end community mixer where attendees share their biggest wi
 URL:https://luma.com/j0x621e7
 END:VEVENT
 BEGIN:VEVENT
+UID:7fec47912a9d28af-2026-12-26@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20261226T093000Z
+DTEND:20261226T113000Z
+SUMMARY:Startup Square by StartupParty
+LOCATION:HSR Layout\, Bengaluru (exact location shared with selected invite
+ es)\, HSR Layout\, Bengaluru
+DESCRIPTION:Invite-only startup social built around games\, for meeting col
+ laborators and potential co-founders. Attendees are picked from their regi
+ stration answers.\nRegister: https://www.eventbrite.com/e/startup-square-b
+ y-startupparty-tickets-2005857470691
+URL:https://www.eventbrite.com/e/startup-square-by-startupparty-tickets-200
+ 5857470691
+END:VEVENT
+BEGIN:VEVENT
 UID:7741f8dbd8866f00-2026-12-26@nammatechevents
 DTSTAMP:20261216T000000Z
 DTSTART:20261226T063000Z
@@ -1664,6 +1694,19 @@ DESCRIPTION:Hands-on session on organising a project in a GitHub repository
  \, publishing it with GitHub Pages and a first taste of GitHub Actions.\nR
  egister: https://luma.com/d74xiz76
 URL:https://luma.com/d74xiz76
+END:VEVENT
+BEGIN:VEVENT
+UID:010f429b0526ab44-2027-01-04@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20270104T033000Z
+DTEND:20270104T053000Z
+SUMMARY:Industry 4.0 Technologies Module (IISc D-CoE\, Cohort 5)
+LOCATION:Indian Institute of Science (IISc)\, CV Raman Road\, Bengaluru\, M
+ alleswaram\, Bengaluru
+DESCRIPTION:One-week module on Industry 4.0 technologies run by IISc's Cent
+ re of Excellence in Design\; an online option is also sold.\nRegister: htt
+ ps://konfhub.com/industry-40-technologies-module-cohort-5
+URL:https://konfhub.com/industry-40-technologies-module-cohort-5
 END:VEVENT
 BEGIN:VEVENT
 UID:81cfc96ccae13ffb-2027-01-05@nammatechevents
@@ -2056,6 +2099,21 @@ DESCRIPTION:Semiconductor exhibition in Bengaluru\, co-located with DCC Ind
 URL:https://chipconindiaexpo.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:99929ab586ab2626-2027-01-12@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20270112T123000Z
+DTEND:20270112T143000Z
+SUMMARY:Founder Talks by CEDAT
+LOCATION:Adda space\, 1031/1\, 40th Cross Rd\, Jayanagar 9th Block\, Bengal
+ uru 560041\, Jayanagar\, Bengaluru
+DESCRIPTION:Founders share candid stories of the risks\, setbacks and lesso
+ ns behind their startups\, with discussion and networking.\nRegister: http
+ s://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/31
+ 7798973/
+URL:https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/ev
+ ents/317798973/
+END:VEVENT
+BEGIN:VEVENT
 UID:8dfa91c593d53de3-2027-01-13@nammatechevents
 DTSTAMP:20261216T000000Z
 DTSTART:20270113T030000Z
@@ -2067,6 +2125,21 @@ DESCRIPTION:Hands-on NVIDIA session on autonomous agents\, from long-runnin
  g software agents to physical AI\, building with the NVIDIA stack and live
   demos.\nRegister: https://luma.com/mysa6bo6
 URL:https://luma.com/mysa6bo6
+END:VEVENT
+BEGIN:VEVENT
+UID:a8cca8d895c6c66c-2027-01-13@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20270113T123000Z
+DTEND:20270113T143000Z
+SUMMARY:Startup Ecosystem Meetup by CEDAT
+LOCATION:Institute of Product Leadership\, 3rd Floor\, KDP Building\, opp. 
+ Forum Mall\, S.G. Palya\, Bengaluru 560030\, S.G. Palya\, Bengaluru
+DESCRIPTION:Networking meetup where entrepreneurs\, industry experts and in
+ vestors share startup experiences and look for collaborations.\nRegister: 
+ https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/event
+ s/317820366/
+URL:https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/ev
+ ents/317820366/
 END:VEVENT
 BEGIN:VEVENT
 UID:e13d4aecf3df6aa9-2027-01-15@nammatechevents
@@ -2866,6 +2939,19 @@ DESCRIPTION:Two-day AI vibecoding hackathon.\nRegister: https://luma.com/ex
 URL:https://luma.com/exx7cd47
 END:VEVENT
 BEGIN:VEVENT
+UID:a7d0d909ba659ae5-2027-02-22@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20270222T033000Z
+DTEND:20270222T053000Z
+SUMMARY:Mechanical Prototyping Module (IISc D-CoE\, Cohort 5)
+LOCATION:Indian Institute of Science (IISc)\, CV Raman Road\, Bengaluru\, M
+ alleswaram\, Bengaluru
+DESCRIPTION:One-week module on mechanical prototyping run by IISc's Centre 
+ of Excellence in Design\; an online option is also sold.\nRegister: https:
+ //konfhub.com/mechanical-prototyping-module-361dcfff-cohort-5
+URL:https://konfhub.com/mechanical-prototyping-module-361dcfff-cohort-5
+END:VEVENT
+BEGIN:VEVENT
 UID:d8fc74737d342822-2027-02-24@nammatechevents
 DTSTAMP:20261216T000000Z
 DTSTART:20270224T033000Z
@@ -2954,6 +3040,19 @@ DESCRIPTION:Second flagship edition of AIBoomi ONE\, two days of hands-on l
  earning and talks for India's AI-native builders.\nRegister: https://luma.
  com/one27-tech
 URL:https://luma.com/one27-tech
+END:VEVENT
+BEGIN:VEVENT
+UID:a680d00eb75afabd-2027-03-01@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20270301T033000Z
+DTEND:20270301T053000Z
+SUMMARY:Electronics Prototyping Module (IISc D-CoE\, Cohort 5)
+LOCATION:Indian Institute of Science (IISc)\, CV Raman Road\, Bengaluru\, M
+ alleswaram\, Bengaluru
+DESCRIPTION:One-week module on electronics prototyping run by IISc's Centre
+  of Excellence in Design\; an online option is also sold.\nRegister: https
+ ://konfhub.com/copy-electronics-prototyping-module-cohort-5
+URL:https://konfhub.com/copy-electronics-prototyping-module-cohort-5
 END:VEVENT
 BEGIN:VEVENT
 UID:3202674e872c941f-2027-03-02@nammatechevents

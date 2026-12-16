@@ -38,7 +38,10 @@
   "https://www.audaxindia.in/event-e-10782": {
     "price": "₹750 (incl. gateway charges and taxes)",
     "why_price": "event page: 'Event Fee: ₹750' (checked 2026-12-09)",
-    "why": "price from event page (checked 2026-12-09)"
+    "why": "price from event page (checked 2026-12-09)",
+    "venue": "FKCCI Complex, KG Road",
+    "time": "06:00",
+    "why_venue": "event page now shows Start Time 06:00, Starting Point FKCCI Complex, KG Road (Nandi 200K); registration closed 11 Dec 2026 (checked 2026-12-16)"
   },
   "https://www.audaxindia.in/event-e-10783": {
     "price": "₹12,500 + gateway charges and taxes (₹2,000 to register)",
@@ -118,5 +121,11 @@
     "organizer": "Global Events & Entertainment",
     "price": "from ₹900 (3K), ₹990 (5K)",
     "why": "registration is on India Running, not only Allevents (checked 2026-12-14)"
+  },
+  "https://happeningnext.com/event/burn-x-fit-marathon-2027-eid1u7v9hhoxjf": {
+    "url": "https://in.bookmyshow.com/sports/burn-x-fit-marathon-2027/ET00525511",
+    "why": "BookMyShow page shows Sun 10 Jan 2027, 6:00 AM, Cubbon Park, ₹499 onwards (read in browser 2026-12-16)",
+    "time": "6:00 AM",
+    "price": "₹499 onwards"
   }
 }

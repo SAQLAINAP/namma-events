@@ -1,0 +1,288 @@
+[
+ {
+  "url": "https://www.district.in/events/eclipse-2027-dec31-2026-buy-tickets",
+  "onwards": 799,
+  "flag": null,
+  "merge": true,
+  "allsold": false,
+  "tiers": [
+   [
+    "Early Bird – Female",
+    799,
+    "available"
+   ],
+   [
+    "Early Bird – Male",
+    999,
+    "available"
+   ],
+   [
+    "Early Bird – Couple",
+    1499,
+    "available"
+   ],
+   [
+    "Early Bird – VIP Female",
+    1499,
+    "available"
+   ],
+   [
+    "Early Bird – VIP Male",
+    1999,
+    "available"
+   ],
+   [
+    "Early Bird – VIP Couple",
+    2999,
+    "available"
+   ],
+   [
+    "Ticket for 2 | VIP Standing Table",
+    7999,
+    "available"
+   ],
+   [
+    "Ticket for 4 | VIP Standing Table",
+    14999,
+    "available"
+   ],
+   [
+    "Ticket for 8 | VIP Standing Table",
+    27999,
+    "available"
+   ],
+   [
+    "Entry Ticket | VVIP Seating ",
+    10000,
+    "available"
+   ]
+  ]
+ },
+ {
+  "url": "https://www.district.in/events/novaland-2027-bangalores-biggest-new-year-party-dec31-2026-buy-tickets",
+  "onwards": 799,
+  "flag": null,
+  "merge": true,
+  "allsold": false,
+  "tiers": [
+   [
+    "EARLY BIRDS KIDS (5-12YRS)",
+    799,
+    "available"
+   ],
+   [
+    "GA EARLY BIRD - SINGLE ",
+    999,
+    "available"
+   ],
+   [
+    "GA EARLY BIRD – COUPLE",
+    1499,
+    "available"
+   ],
+   [
+    "FANPIT EARLY BIRD – SINGLE",
+    1999,
+    "available"
+   ],
+   [
+    "FANPIT EARLY BIRD – COUPLE",
+    2999,
+    "available"
+   ],
+   [
+    "GROUP OF 5 GENERAL PASS",
+    4499,
+    "available"
+   ],
+   [
+    "GROUP OF 10 GENERAL PASS",
+    8499,
+    "available"
+   ],
+   [
+    "GOLD VIP TABLE – 6 PAX",
+    75000,
+    "available"
+   ],
+   [
+    "DIAMOND VIP TABLE – 8 PAX",
+    100000,
+    "available"
+   ],
+   [
+    "PLATINUM VIP TABLE – 10 PAX",
+    149000,
+    "available"
+   ]
+  ],
+  "extra": "₹799 is the child (5–12) ticket; adult entry starts at ₹999."
+ },
+ {
+  "url": "https://www.district.in/events/nye-after-zero-2027-dec31-2026-buy-tickets",
+  "onwards": 299,
+  "flag": null,
+  "merge": true,
+  "allsold": false,
+  "tiers": [
+   [
+    "Early Bird - Kids",
+    299,
+    "available"
+   ],
+   [
+    "Early Bird - Male",
+    799,
+    "available"
+   ],
+   [
+    "Early Bird - Female",
+    599,
+    "available"
+   ],
+   [
+    "Early Bird - Couple",
+    1199,
+    "available"
+   ],
+   [
+    "Early Bird - Group of 5",
+    3499,
+    "available"
+   ],
+   [
+    "Early Bird - Group of 10",
+    6899,
+    "available"
+   ],
+   [
+    "Early Bird Pink Stand",
+    699,
+    "available"
+   ],
+   [
+    "VIP 12 PAX DIAMOND",
+    100000,
+    "available"
+   ],
+   [
+    "VIP 8 PAX DIAMOND",
+    90000,
+    "available"
+   ],
+   [
+    "VIP 6 PAX DIAMOND",
+    80000,
+    "available"
+   ]
+  ],
+  "extra": "₹299 is the kids' ticket; adult entry starts at ₹599."
+ },
+ {
+  "url": "https://www.district.in/events/gorillaz-the-mountain-tour-bengaluru-2027-buy-tickets",
+  "onwards": 5000,
+  "flag": null,
+  "merge": true,
+  "allsold": false,
+  "tiers": [
+   [
+    "Phase 2 | General Access",
+    5000,
+    "available"
+   ],
+   [
+    "Phase 1 | Airtel Postpaid Advantage",
+    9500,
+    "available"
+   ],
+   [
+    "Early Bird | Lounge",
+    26500,
+    "available"
+   ]
+  ]
+ },
+ {
+  "url": "https://www.district.in/events/ishqe-javed-ali-feb27-2027-buy-tickets",
+  "onwards": 999,
+  "flag": null,
+  "merge": true,
+  "allsold": false,
+  "tiers": [
+   [
+    "Early Bird ( Gold )",
+    999,
+    "available"
+   ],
+   [
+    "VIP",
+    1999,
+    "available"
+   ],
+   [
+    "Fan Pit ( Sitting )",
+    3899,
+    "available"
+   ]
+  ]
+ },
+ {
+  "url": "https://www.district.in/events/alan-walker-legend-of-atlantis-bengaluru-2027-buy-tickets",
+  "onwards": 1799,
+  "flag": null,
+  "merge": true,
+  "allsold": false,
+  "tiers": [
+   [
+    "Phase 1 | General Access",
+    1299,
+    "sold out"
+   ],
+   [
+    "Phase 2 | General Access",
+    1799,
+    "available"
+   ],
+   [
+    "Phase 1 | Mastercard First",
+    2999,
+    "sold out"
+   ],
+   [
+    "Phase 2 | Mastercard First",
+    3499,
+    "available"
+   ],
+   [
+    "Phase 1 | Family Zone",
+    2999,
+    "sold out"
+   ],
+   [
+    "Phase 2 | Family Zone",
+    3499,
+    "available"
+   ],
+   [
+    "Phase 1 | Fan Pit",
+    5499,
+    "sold out"
+   ],
+   [
+    "Phase 2 | Fan Pit",
+    6799,
+    "available"
+   ],
+   [
+    "Phase 1 | Lounge",
+    9999,
+    "available"
+   ],
+   [
+    "Platinum",
+    500000,
+    "available"
+   ]
+  ]
+ }
+]

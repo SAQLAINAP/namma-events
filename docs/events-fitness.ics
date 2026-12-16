@@ -50,6 +50,34 @@ DESCRIPTION:Cult Bellandur & Sarjapur Run Club's free Saturday group run fr
 URL:https://bengalururunners.in/clubs/cult-bellandur-sarjapur-run-club
 END:VEVENT
 BEGIN:VEVENT
+UID:5ef53c61c55c569c-2026-12-19@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T033000Z
+SUMMARY:Cycling Club – Group Ride at Cubbon Park
+LOCATION:Cubbon Park\, Cubbon Park\, Bengaluru
+DESCRIPTION:A relaxed Saturday morning group ride for beginners and regular
+  cyclists who want company while exploring the city.\nRegister: https://in
+ .bookmyshow.com/sports/cycling-club/etmbfs6o0h
+URL:https://in.bookmyshow.com/sports/cycling-club/etmbfs6o0h
+END:VEVENT
+BEGIN:VEVENT
+UID:e50c960917c0b175-2026-12-19@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20261219T060000Z
+DTEND:20261219T080000Z
+SUMMARY:Feather Shuttlers Open Badminton Tournament
+LOCATION:Feather Shuttlers\, Belathur Main Road\, Kumbena Agrahara\, Krishn
+ arajapuram\, Bengaluru
+DESCRIPTION:Round-robin badminton with men's beginner and intermediate even
+ ts plus open women's and mixed categories. Trophies and cash prizes\, with
+  the full amount paid only at 16 or more entries.\nRegister: https://www.p
+ laymatches.com/bengaluru/tournaments/feather-shuttlers-open-badminton-tour
+ nament/eef95355-16ca-481a-94ea-3ad9d6066a38
+URL:https://www.playmatches.com/bengaluru/tournaments/feather-shuttlers-ope
+ n-badminton-tournament/eef95355-16ca-481a-94ea-3ad9d6066a38
+END:VEVENT
+BEGIN:VEVENT
 UID:3bdea729fc1a541a-2026-12-19@nammatechevents
 DTSTAMP:20261216T000000Z
 DTSTART:20261219T013000Z
@@ -76,6 +104,22 @@ DESCRIPTION:Club's Endorfin page states 'We run on Saturday 6:30AM'\; meeti
  ion Run that day).\nRegister: https://www.endorfin.run/clubs/hsrrunsportsc
  lub
 URL:https://www.endorfin.run/clubs/hsrrunsportsclub
+END:VEVENT
+BEGIN:VEVENT
+UID:c7e9751517bc770e-2026-12-19@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20261219T043000Z
+DTEND:20261219T063000Z
+SUMMARY:Hustlers Premier Leagues 2026 – Pickleball\, Cricket & Table Tenn
+ is
+LOCATION:Wally Sports (pickleball)\, CULT Bellandur (cricket)\, EliteSpin A
+ cademy (table tennis)\, Bengaluru
+DESCRIPTION:A two-day\, three-sport tournament with round-robin groups foll
+ owed by knockouts\, held at a separate venue for each sport.\nRegister: ht
+ tps://playo.co/experience-details/hustlers-premier-leagues-2026-bengaluru-
+ 19th-20th-december-2026
+URL:https://playo.co/experience-details/hustlers-premier-leagues-2026-benga
+ luru-19th-20th-december-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:1b2905b90795cf4a-2026-12-19@nammatechevents
@@ -314,6 +358,22 @@ LOCATION:Jayamahal Park\, Jayamahal\, Bengaluru
 DESCRIPTION:Jayamahal Runners Club's free weekend group run from Jayamahal 
  Park.\nRegister: https://bengalururunners.in/clubs/jayamahal-runners-club
 URL:https://bengalururunners.in/clubs/jayamahal-runners-club
+END:VEVENT
+BEGIN:VEVENT
+UID:e4913c7a79fdb22c-2026-12-20@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20261220T023000Z
+DTEND:20261220T043000Z
+SUMMARY:Level Up Badminton League – Whitefield Badminton Academy
+LOCATION:Whitefield Sports Centre\, Seegehalli\, Kadugodi\, Whitefield\, Be
+ ngaluru
+DESCRIPTION:League-plus-knockout badminton day\, mostly junior age groups b
+ ut with open men's singles\, men's doubles and a parent-child doubles even
+ t from 4 PM. Entries close 18 December.\nRegister: https://www.playmatches
+ .com/bengaluru/tournaments/level-up-badminton-league-white-field-badminton
+ -academy/427fd69c-2e50-4ff3-b2fb-bc5e42f65817
+URL:https://www.playmatches.com/bengaluru/tournaments/level-up-badminton-le
+ ague-white-field-badminton-academy/427fd69c-2e50-4ff3-b2fb-bc5e42f65817
 END:VEVENT
 BEGIN:VEVENT
 UID:470bf4b24dc0d2ea-2026-12-20@nammatechevents
@@ -693,6 +753,20 @@ DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
 URL:https://bengalururunners.in/clubs/runners-bengaluru
 END:VEVENT
 BEGIN:VEVENT
+UID:6c3f39fa8f33b45a-2026-12-31@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20261231T182900Z
+DTEND:20261231T202900Z
+SUMMARY:11:59 Run – New Year's Eve Midnight Run
+LOCATION:Choose a start point: Cubbon Park\, Sankey Tank\, Lalbagh Main Gat
+ e or Church Street Social\, Central Bengaluru\, Bengaluru
+DESCRIPTION:A non-competitive night run that starts in the old year and end
+ s with a group countdown at an illuminated finish line\, with music checkp
+ oints on the way.\nRegister: https://in.bookmyshow.com/sports/11-59-run/et
+ 0ha8q9t2
+URL:https://in.bookmyshow.com/sports/11-59-run/et0ha8q9t2
+END:VEVENT
+BEGIN:VEVENT
 UID:f1e0e987d494cf21-2027-01-02@nammatechevents
 DTSTAMP:20261216T000000Z
 DTSTART:20270102T010000Z
@@ -905,10 +979,10 @@ END:VEVENT
 BEGIN:VEVENT
 UID:c4cccd933efd80ad-2027-01-09@nammatechevents
 DTSTAMP:20261216T000000Z
-DTSTART;VALUE=DATE:20270109
-DTEND;VALUE=DATE:20270110
+DTSTART:20270109T003000Z
+DTEND:20270109T023000Z
 SUMMARY:Bangalore Randonneurs 200 BRM (9 Jan 2027)
-LOCATION:Bangalore (start point not yet published)\, Bengaluru\, Bengaluru
+LOCATION:FKCCI Complex\, KG Road\, Bengaluru\, Bengaluru
 DESCRIPTION:ACP-sanctioned 200 km brevet (BRM) run by Bangalore Randonneurs
  \; route and start point not yet published on the AIR event page.\nRegiste
  r: https://www.audaxindia.in/event-e-10782
@@ -1062,7 +1136,7 @@ DESCRIPTION:5K and 10K run with cash prizes for toppers\, breakfast for all
 URL:https://www.indiarunning.com/events/bengaluru_run_by_kar_ies_34754
 END:VEVENT
 BEGIN:VEVENT
-UID:4bde42966ab8b773-2027-01-10@nammatechevents
+UID:b2ee3c58093f360f-2027-01-10@nammatechevents
 DTSTAMP:20261216T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
@@ -1070,9 +1144,9 @@ SUMMARY:Burn X Fit Marathon 2027
 LOCATION:Cubbon Park\, Cubbon Park\, Bengaluru
 DESCRIPTION:Morning run at Cubbon Park (6–11 AM) listing medal\, T-shirt\
  , hydration and a leaderboard\; distances and organiser page not found.\nR
- egister: https://happeningnext.com/event/burn-x-fit-marathon-2027-eid1u7v9
- hhoxjf
-URL:https://happeningnext.com/event/burn-x-fit-marathon-2027-eid1u7v9hhoxjf
+ egister: https://in.bookmyshow.com/sports/burn-x-fit-marathon-2027/ET00525
+ 511
+URL:https://in.bookmyshow.com/sports/burn-x-fit-marathon-2027/ET00525511
 END:VEVENT
 BEGIN:VEVENT
 UID:cba5360788a21034-2027-01-10@nammatechevents
@@ -1135,6 +1209,21 @@ DESCRIPTION:Namma Bengaluru Runners Club's free Sunday group run from the A
  tal Bihari Vajpayee Stadium in Arekere.\nRegister: https://bengalururunner
  s.in/clubs/namma-bengaluru-runners-club
 URL:https://bengalururunners.in/clubs/namma-bengaluru-runners-club
+END:VEVENT
+BEGIN:VEVENT
+UID:96295770891ec0c0-2027-01-10@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20270110T050000Z
+DTEND:20270110T070000Z
+SUMMARY:Pong Tribe Table Tennis Tournament
+LOCATION:Pong Tribe Table Tennis Academy\, opposite Ashmita Enterprises\, n
+ ear KSRP Campus\, Hosa Road\, Choodasandra\, Bengaluru
+DESCRIPTION:League-then-knockout table tennis with trophies for the top two
+  in each category. Registration closes at 12 PM on 9 January.\nRegister: h
+ ttps://www.playmatches.com/bengaluru/tournaments/pong-ttribe-table-tennis-
+ tournament/590fad18-ea4c-4e22-b740-8c3ecfa0dd6f
+URL:https://www.playmatches.com/bengaluru/tournaments/pong-ttribe-table-ten
+ nis-tournament/590fad18-ea4c-4e22-b740-8c3ecfa0dd6f
 END:VEVENT
 BEGIN:VEVENT
 UID:474904f65dabb3e3-2027-01-10@nammatechevents
@@ -1203,6 +1292,20 @@ DESCRIPTION:School-organised run with a chip-timed 10K\, 5K open run and 3K
   fun run\; proceeds support underprivileged education and teacher welfare.
  \nRegister: https://josephiterun.in/
 URL:https://josephiterun.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:5796f257567d43d8-2027-01-21@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20270121T013000Z
+DTEND:20270121T033000Z
+SUMMARY:Mercedes-Benz Indian Padel Tour – City Open Bengaluru 3.0
+LOCATION:7Padel\, Depot18\, Jayamahal Main Road\, Jayamahal\, Bengaluru
+DESCRIPTION:Four-day competitive padel tournament with IPT ranking points\,
+  a prize pool of up to ₹2 lakh and at least two or three matches per tea
+ m\, subject to entries.\nRegister: https://www.district.in/events/mercedes
+ benz-indian-padel-tour-city-open-bengaluru-30-jan21-2027-buy-tickets
+URL:https://www.district.in/events/mercedesbenz-indian-padel-tour-city-open
+ -bengaluru-30-jan21-2027-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:c8fab030ed488547-2027-01-22@nammatechevents
@@ -1347,6 +1450,20 @@ DESCRIPTION:Season 7 Bengaluru leg of SBI's sustainability-themed run with
  AIMS-certified timed 21K and 10K and a non-timed 5K.\nRegister: https://gr
  eenmarathon.in/cities/bengaluru.html
 URL:https://greenmarathon.in/cities/bengaluru.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ec51f099701bdea9-2027-01-31@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20270131T123000Z
+DTEND:20270131T143000Z
+SUMMARY:SMAK Cricket Premier League – Edition 1 (Box Cricket)
+LOCATION:SMAK Sports Arena\, Bengaluru
+DESCRIPTION:A one-evening floodlit box cricket knockout for eight teams\, p
+ layed with a Vicky ball. Cash prizes for winners and runners-up are still 
+ to be finalised.\nRegister: https://playo.co/experience-details/smak-crick
+ et-premier-league-edition-1-bengaluru-2027-01-31
+URL:https://playo.co/experience-details/smak-cricket-premier-league-edition
+ -1-bengaluru-2027-01-31
 END:VEVENT
 BEGIN:VEVENT
 UID:c1fe348f6d386e92-2027-01-31@nammatechevents
@@ -1503,6 +1620,21 @@ DESCRIPTION:Swimming competition on 28 Feb 2027 within the 14-sport Indian
  d a ₹66\,000 prize\; entry and fees are confirmed after a company expres
  sion of interest.\nRegister: https://indiancorporateolympics.com/
 URL:https://indiancorporateolympics.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:c4cd49c5db823791-2027-02-28@nammatechevents
+DTSTAMP:20261216T000000Z
+DTSTART:20270228T004500Z
+DTEND:20270228T024500Z
+SUMMARY:Racefor7 2027 Bengaluru – 12th Edition
+LOCATION:St. Joseph's Indian High School Grounds\, D'Souza Layout\, Ashok N
+ agar\, Bengaluru
+DESCRIPTION:Annual awareness run for India's rare disease community\, with 
+ a 3.5K and timed 7K and 10K. The 7K stands for the roughly 7\,000 known ra
+ re diseases.\nRegister: https://www.indiarunning.com/events/racefor7_2027_
+ bengaluru_12th_edition_43497
+URL:https://www.indiarunning.com/events/racefor7_2027_bengaluru_12th_editio
+ n_43497
 END:VEVENT
 BEGIN:VEVENT
 UID:3a96dae1720a915c-2027-03-06@nammatechevents

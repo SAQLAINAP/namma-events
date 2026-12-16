@@ -70,12 +70,12 @@
    "lastFetched": "2026-12-16"
   },
   {
-   "name": "Kure-Cal (AI)",
-   "url": "https://www.kure-cal.com/events/topic/ai/bengaluru",
+   "name": "Kure-Cal",
+   "url": "https://www.kure-cal.com/events?q=bengaluru",
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "GDG Cloud Bengaluru",
@@ -83,7 +83,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "B2Bangalore",
@@ -91,7 +91,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "dev.events",
@@ -99,7 +99,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "blr.today",
@@ -107,7 +107,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "AllEvents Bangalore",
@@ -131,7 +131,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "Eventbrite Bengaluru",
@@ -139,7 +139,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "HasGeek",
@@ -147,7 +147,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "Devfolio",
@@ -155,7 +155,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "Commudle",
@@ -163,7 +163,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "Google Developer Groups",
@@ -171,7 +171,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "ticketing",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "GDSC",
@@ -179,7 +179,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "FOSS United",
@@ -187,7 +187,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "CNCF Community",
@@ -195,7 +195,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "null Community",
@@ -203,7 +203,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "OWASP Bangalore",
@@ -219,7 +219,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "AI & ML Events",
@@ -227,7 +227,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "bi0s",
@@ -283,7 +283,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "Zoho User Group BLR",
@@ -299,7 +299,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "eventyay",
@@ -907,7 +907,7 @@
    "cadence": "weekly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "GrowthX events",
@@ -915,7 +915,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "Pega events (PegaFest)",
@@ -947,7 +947,7 @@
    "cadence": "weekly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "ETCISO events (Economic Times B2B)",
@@ -955,7 +955,7 @@
    "cadence": "weekly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "Elets Technomedia events",
@@ -1027,7 +1027,7 @@
    "cadence": "weekly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "ET EnterpriseAI events (ET B2B)",
@@ -1035,7 +1035,7 @@
    "cadence": "weekly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-16"
   },
   {
    "name": "ManageEngine events (JSON feed behind manageengine.com/in/events.html)",
@@ -1084,6 +1084,22 @@
    "group": "Conference & industry",
    "slice": "conferences",
    "lastFetched": "2026-12-09"
+  },
+  {
+   "name": "Open Community Groups (CNCF, Valkey, CDF) – Bengaluru",
+   "url": "https://ocgroups.dev/explore?entity=events&ts_query=bengaluru",
+   "cadence": "fortnightly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-16"
+  },
+  {
+   "name": "CEDAT startup community (Meetup)",
+   "url": "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/",
+   "cadence": "fortnightly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-16"
   }
  ]
 }
