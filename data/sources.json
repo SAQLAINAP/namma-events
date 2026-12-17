@@ -11,7 +11,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "luma_meetup",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-17"
   },
   {
    "name": "Meetup Bangalore tech",
@@ -19,7 +19,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "luma_meetup",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-17"
   },
   {
    "name": "Bengaluru2Go",
@@ -27,7 +27,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-17"
   },
   {
    "name": "Hidden Events",
@@ -35,7 +35,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-17"
   },
   {
    "name": "HeapHeapHurray",
@@ -43,7 +43,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-17"
   },
   {
    "name": "TechMeetups",
@@ -51,7 +51,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-17"
   },
   {
    "name": "Jamao",
@@ -59,7 +59,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-17"
   },
   {
    "name": "Techsnap",
@@ -67,7 +67,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-17"
   },
   {
    "name": "Kure-Cal",
@@ -115,7 +115,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-17"
   },
   {
    "name": "Unstop",
@@ -123,7 +123,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-17"
   },
   {
    "name": "Konfhub",

@@ -191,7 +191,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "endurance",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "ld+json event data parses cleanly; mostly road runs, but carried Devils Circuit with time/geo. Cycling category was empty."
   },
   {
@@ -236,7 +236,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "No run events listed on fetch; most Luma run pages found via search were past events."
   },
   {
@@ -245,7 +245,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "Surfaced Founders Running Club and Dazflo runs."
   },
   {
@@ -254,7 +254,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": ""
   },
   {
@@ -263,7 +263,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "Mostly ticketed races."
   },
   {
@@ -272,7 +272,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "No Bengaluru runs found."
   },
   {
@@ -281,7 +281,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "Directory of 25 Bengaluru clubs; few dated upcoming runs, most schedules not stated."
   },
   {
@@ -668,7 +668,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "Club's own events page (Webflow); lists every Stride and Slay Run Club event with its own page. Empty between announcements."
   },
   {
@@ -677,7 +677,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "~52K members; 'Next run' card plus partner events (e.g. ADRI). Instagram handle @stride_runclub_bengaluru (not crawled)."
   },
   {
@@ -686,7 +686,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "~40K members; weekday night city runs, weekend sunrise runs, DJ coffee raves; some events ticketed. Weekly sessions at Cubbon Park."
   },
   {
@@ -695,7 +695,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "~8.6K members; weekly road runs (e.g. Saturday long runs), brand takeovers (Play Blue, Koramangala)."
   },
   {
@@ -704,7 +704,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "Multi-city (Bengaluru, Mumbai, Delhi); keep only runs whose venue is in Bengaluru. Free weekend runs and shakeouts."
   },
   {
@@ -713,7 +713,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-16",
+   "lastFetched": "2026-12-17",
    "note": "Since 2016, Bengaluru + Mumbai; mostly logs races members ran, occasionally posts its own training runs."
   }
  ]

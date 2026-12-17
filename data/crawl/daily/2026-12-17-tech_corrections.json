@@ -1,0 +1,35 @@
+{
+ "https://luma.com/fgndo8ks": {
+  "venue": "Koramangala, Bengaluru (exact venue not listed)",
+  "area": "Koramangala",
+  "_why": "Luma page now lists Koramangala as the location (was 'Bengaluru, venue shared on approval'); date and time unchanged. (checked 2026-12-17)"
+ },
+ "https://luma.com/13x30mvk": {
+  "cancelled": true,
+  "_why": "Luma page shows 'Event Suspended' for a terms violation (checked 2026-12-17)"
+ },
+ "https://luma.com/4ihyqxis": {
+  "cancelled": true,
+  "_why": "Luma page shows 'Event Suspended' for a terms violation (checked 2026-12-17)"
+ },
+ "https://luma.com/39738mc4": {
+  "cancelled": true,
+  "_why": "Luma page returns 404 (checked 2026-12-17)"
+ },
+ "https://luma.com/swoe1ct4": {
+  "cancelled": true,
+  "_why": "Luma page returns 404 (checked 2026-12-17)"
+ },
+ "https://luma.com/cmuyaju1": {
+  "time": "17:00-20:00",
+  "_why": "Luma page shows new times (checked 2026-12-17)"
+ },
+ "https://luma.com/m6ql20yb": {
+  "time": "17:00-22:00",
+  "_why": "Luma page shows new times (checked 2026-12-17)"
+ },
+ "https://luma.com/sii8xnij": {
+  "time": "09:30-17:30",
+  "_why": "Luma page shows new times (checked 2026-12-17)"
+ }
+}
