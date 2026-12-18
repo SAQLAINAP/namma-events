@@ -1,0 +1,83 @@
+[
+  {
+    "title": "Daud Run Club – Training Bloc 006 (10K)",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "7:00 AM IST",
+    "venue": "Konark",
+    "area": null,
+    "organizer": "दौड़ RunClub (Daud Run Club)",
+    "platform": "Endorfin",
+    "url": "https://www.endorfin.run/clubs/daudrunclub/events/1345fe3e-3de6-4634-b7e2-99d1059649bf",
+    "domain": "Run clubs & Group runs",
+    "tags": [
+      "run club",
+      "10K",
+      "training run",
+      "group run"
+    ],
+    "price": "Free",
+    "perks": [
+      "Coffee on the house"
+    ],
+    "audience": "Runners comfortable with a 10K at about 6:00/km pace",
+    "description": "A 10K training run at pace 6 with Daud Run Club, ending with coffee on the house.",
+    "confidence": "medium",
+    "seenOn": [
+      "Endorfin"
+    ]
+  },
+  {
+    "title": "Daud Dopamine Menu – Sunday Community Run",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "7:00 AM IST",
+    "venue": "Bal Bhavan Gate, Cubbon Park",
+    "area": "Cubbon Park",
+    "organizer": "दौड़ RunClub (Daud Run Club)",
+    "platform": "Endorfin",
+    "url": "https://www.endorfin.run/clubs/daudrunclub/events/494b7549-5b43-44e0-bbfa-f82b03a6ddd4",
+    "domain": "Run clubs & Group runs",
+    "tags": [
+      "run club",
+      "community run",
+      "cubbon park"
+    ],
+    "price": "Free",
+    "perks": [],
+    "audience": "Open to all runners",
+    "description": "A Sunday morning community run in Cubbon Park with Daud Run Club, meeting at the Bal Bhavan gate.",
+    "confidence": "high",
+    "seenOn": [
+      "Endorfin"
+    ]
+  },
+  {
+    "title": "m1le Run Club – Mission: Christmas Scavenger Hunt Run",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "7:00 AM IST",
+    "venue": "Fuaark Store, Indiranagar",
+    "area": "Indiranagar",
+    "organizer": "m1le Run Club",
+    "platform": "Endorfin",
+    "url": "https://www.endorfin.run/clubs/mile-runclub/events/83df03db-1b89-4784-ac0d-8c25dca4b24a",
+    "domain": "Run clubs & Group runs",
+    "tags": [
+      "run club",
+      "christmas",
+      "scavenger hunt",
+      "fun run"
+    ],
+    "price": "Free",
+    "perks": [
+      "Post-run burger feast by The Burger Yin"
+    ],
+    "audience": "Open to all runners",
+    "description": "A festive Christmas scavenger hunt run with Fuaark, starting from the Fuaark store in Indiranagar, followed by a post-run burger feast by The Burger Yin.",
+    "confidence": "high",
+    "seenOn": [
+      "Endorfin"
+    ]
+  }
+]
