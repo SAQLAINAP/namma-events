@@ -51,10 +51,6 @@
     "cancelled": true,
     "why": "Duplicate of the RASA festival booking entry for Fusion Express (checked 2026-12-14)"
   },
-  "https://www.district.in/events/yohani-live-in-concert-jan16-2027-buy-tickets": {
-    "cancelled": true,
-    "why": "Mall show (Orion Mall); dropped to keep malls out consistently (checked 2026-12-14)"
-  },
   "https://in.bookmyshow.com/events/vijay-antony-live-in-concert-bangalore/et73y88w6z": {
     "tiers": [
       {
@@ -1810,21 +1806,5 @@
     },
     "checked": "2026-12-19",
     "why": "Passly resale ask rose from ₹3,500 to ₹5,500."
-  },
-  "https://in.bookmyshow.com/events/gajendra-verma-mann-mera-tour-live-in-bengaluru/ET00523943": {
-    "cancelled": true,
-    "why": "Mall show (Phoenix Mall of Asia); dropped to keep malls out consistently (checked 2026-12-19)"
-  },
-  "https://in.bookmyshow.com/events/arjun-janya-live-in-concerts/et963e2m6q": {
-    "cancelled": true,
-    "why": "Mall show (Orion Mall); dropped to keep malls out consistently (checked 2026-12-19)"
-  },
-  "https://in.bookmyshow.com/events/dhvani-bhanushali-live-in-bengaluru/ET00511501": {
-    "cancelled": true,
-    "why": "Mall show (Phoenix Mall of Asia); dropped to keep malls out consistently (checked 2026-12-19)"
-  },
-  "https://in.bookmyshow.com/events/sajna-ve-sajna-gurdas-maan-tour-bengaluru/et892g5z27": {
-    "cancelled": true,
-    "why": "Mall show (Phoenix Marketcity); dropped to keep malls out consistently (checked 2026-12-19)"
   }
 }

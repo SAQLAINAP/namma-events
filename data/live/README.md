@@ -20,8 +20,11 @@ Keep an event if at least one holds:
   or a large auditorium (Prestige Centre for Performing Arts, Chowdiah) WITH a well-known headliner.
 - An established promoter runs it (Sunburn, Live Nation, BookMyShow Live, District / Zomato Live, Percept, Gaana, Wizcraft, Fever/Candlelight is NOT large).
 - A touring international or nationally famous artist headlines.
-Drop: pub/brewery/bar/rooftop/club nights, brunches, open mics, jamming nights, small cafes, malls' free shows,
+Drop: pub/brewery/bar/rooftop/club nights, brunches, open mics, jamming nights, small cafes, free mall stage shows,
 theatre/plays, comedy, exhibitions, religious events, and NYE parties at a single pub/club.
+
+Mall concerts COUNT (user, 19 Dec 2026): a ticketed show by a known artist at a mall venue (Phoenix Marketcity,
+Phoenix Mall of Asia, Orion Mall, Forum, Mantri Square…) is kept, with the official ticket page as its url.
 
 ## Rules
 - Fetch with curl using the honest user agent `namma-tech-events-hunter/1.1` and
