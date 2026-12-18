@@ -25,6 +25,14 @@
     },
     "CapacitorHttp": {
       "enabled": true
+    },
+    "BackgroundRunner": {
+      "label": "io.github.saqlainap.nammatechevents.check",
+      "src": "runners/namma-check.js",
+      "event": "namma.check",
+      "repeat": true,
+      "interval": 180,
+      "autoStart": true
     }
   }
 }
