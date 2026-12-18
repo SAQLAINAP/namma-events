@@ -17,8 +17,26 @@ BASE_TAG = """<script>(function(){if(/(\\.github\\.io|\\.localhost)$/.test(locat
 # send these to the right page as ?p=<path>, which then puts the clean address back
 REDIRECT = """<script>(function(){var m=location.pathname.match(/^(\\/[^/]+\\/)(.*)$/);if(!m)return;var r=m[2].replace(/\\/+$/,""),s=r.split("/")[0];
 if(/^(tech|fitness|live)$/.test(s)){document.documentElement.style.visibility="hidden";location.replace(m[1]+(s==="live"?"live.html":"")+"?p="+encodeURIComponent(r)+location.hash);}})();</script>"""
+# event pictures (data/images.py): the organiser's own share image, by event url; data/images-blocked.json removes any on request
+_IMG = json.load(open(os.path.join(ROOT, "data", "images.json"))) if os.path.exists(os.path.join(ROOT, "data", "images.json")) else {}
+_IMG_BLOCK = set(json.load(open(os.path.join(ROOT, "data", "images-blocked.json")))) if os.path.exists(os.path.join(ROOT, "data", "images-blocked.json")) else set()
+_IMG_USES = {}
+for _u, _v in _IMG.items():
+    if _v.get("img"): _IMG_USES.setdefault(_v["img"], set()).add(_u)
+def with_images(text, a, b):
+    """Put "img" on every event in the /*a*/[...]/*b*/ block of a page (and return the list)."""
+    m = re.search(r"/\*%s\*/(.*?)/\*%s\*/" % (a, b), text, re.S)
+    if not m: return text, None
+    evs = json.loads(m.group(1).replace("<\\/", "</"))
+    for e in evs:
+        e.pop("img", None); i = (_IMG.get(e.get("url") or "") or {}).get("img")
+        if i and e["url"] not in _IMG_BLOCK and len(_IMG_USES.get(i, ())) < 4: e["img"] = i   # 4+ events sharing one = a site default
+    blob = json.dumps(evs, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return text[:m.start(1)] + blob + text[m.end(1):], evs
+
 src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
-events = json.loads(re.search(r"/\*EVENTS\*/(.*?)/\*END\*/", src, re.S).group(1).replace("<\\/", "</"))
+src, events = with_images(src, "EVENTS", "END")
+src, _fev = with_images(src, "FEVENTS", "FEND")
 n = len(events)
 
 # head-only pieces of the source move into <head>; everything after the stylesheet is the body
@@ -41,6 +59,7 @@ head = f"""<!doctype html>
 <meta name="theme-color" content="#f5f5f2" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -74,7 +93,7 @@ if os.path.exists(_qr):
     os.makedirs(os.path.join(OUT, "vendor"), exist_ok=True)
     shutil.copy(_qr, os.path.join(OUT, "vendor", "qrcode.js"))
 
-for name in ["favicon.svg", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "og.png"]:
+for name in ["favicon.svg", "favicon-48.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "og.png"]:
     shutil.copy(os.path.join(ASSETS, name), os.path.join(OUT, name))
 # background runner for the app's new-event check (APK 1.3+); capacitor.config.json points at runners/namma-check.js
 os.makedirs(os.path.join(OUT, "runners"), exist_ok=True)
@@ -110,6 +129,7 @@ if fit:
 _live = os.path.join(ROOT, "live.html")
 if os.path.exists(_live):
     lsrc = open(_live, encoding="utf-8").read()
+    lsrc, _lev = with_images(lsrc, "LEVENTS", "LEND")
     lev = json.loads(re.search(r"/\*LEVENTS\*/(.*?)/\*LEND\*/", lsrc, re.S).group(1).replace("<\\/", "</"))
     lsr = json.loads(re.search(r"/\*LSOURCES\*/(.*?)/\*LENDSOURCES\*/", lsrc, re.S).group(1).replace("<\\/", "</"))
     lsrc = re.sub(r'<meta charset="utf-8">\s*', "", lsrc)

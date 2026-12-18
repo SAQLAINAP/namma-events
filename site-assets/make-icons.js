@@ -26,6 +26,14 @@ const MASCOT = `
 <circle cx="44.5" cy="45" r="2.6" fill="${INK}"/><circle cx="58.5" cy="45" r="2.6" fill="${INK}"/>
 <path d="M44 56Q50 61 56 56" fill="none" stroke="${INK}" stroke-width="2.5" stroke-linecap="round"/>`;
 
+// favicon: just the head, drawn bolder (tab icons are 16-32 px, where legs and speed lines turn to mush)
+const HEAD = `
+<path d="M14 44Q50 -6 86 44" fill="none" stroke="${ACID}" stroke-width="9" stroke-linecap="round"/>
+<rect x="20" y="22" width="60" height="58" rx="14" fill="${RED}"/>
+<rect x="7" y="36" width="16" height="28" rx="7" fill="${ACID}"/><rect x="77" y="36" width="16" height="28" rx="7" fill="${ACID}"/>
+<circle cx="38" cy="46" r="10" fill="#fff"/><circle cx="62" cy="46" r="10" fill="#fff"/>
+<circle cx="40.5" cy="45" r="5" fill="${INK}"/><circle cx="64.5" cy="45" r="5" fill="${INK}"/>
+<path d="M38 64Q50 73 62 64" fill="none" stroke="${INK}" stroke-width="5" stroke-linecap="round"/>`;
 // the mascot scaled by s around the centre of a 100-unit square
 const placed = (s) => `<g transform="translate(${50 - 50 * s} ${50 - 52 * s}) scale(${s})">${MASCOT}</g>`;
 const svg = (body, { bg, rx = 0, w = 100, h = 100, vb = "0 0 100 100" } = {}) =>
@@ -42,7 +50,9 @@ async function png(svgText, px, out, h = px) {
   // website: favicon, install icons, share image
   const tile = svg(placed(0.95), { bg: INK, rx: 22 });
   fs.writeFileSync(path.join(SA, "mascot.svg"), svg(MASCOT));
-  fs.writeFileSync(path.join(SA, "favicon.svg"), tile);
+  const fav = svg(`<g transform="translate(3 5) scale(.94)">${HEAD}</g>`, { bg: INK, rx: 22 });
+  fs.writeFileSync(path.join(SA, "favicon.svg"), fav);
+  await png(fav, 48, path.join(SA, "favicon-48.png"));
   await png(tile, 192, path.join(SA, "icon-192.png"));
   await png(tile, 512, path.join(SA, "icon-512.png"));
   await png(svg(placed(0.95), { bg: INK }), 180, path.join(SA, "apple-touch-icon.png"));   // iOS rounds it itself

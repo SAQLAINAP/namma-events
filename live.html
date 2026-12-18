@@ -97,6 +97,13 @@ select{background:var(--sheet);border:2px solid var(--ink);border-radius:0;paddi
 .dt{position:relative;text-align:center}
 .dt b{display:block;font-family:var(--f-disp);font-size:56px;line-height:.85;font-weight:900;letter-spacing:-.04em;color:var(--ink);text-shadow:3px 3px 0 var(--sheet)}
 .dt span{font-family:var(--f-disp);font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--ink)}
+/* the organiser's share picture (data/images.py) over the poster colour; if it fails to load it removes itself */
+.poster img.pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.poster:has(>img.pic){height:auto;aspect-ratio:1.91/1;min-height:128px}
+.poster:has(>img.pic)::before{display:none}
+.poster:has(>img.pic) .dt{background:var(--sheet);border:2px solid var(--ink);padding:3px 10px 5px;transform:rotate(-3deg);align-self:flex-end;margin-bottom:-2px}
+.poster:has(>img.pic) .dt b{font-size:32px;text-shadow:none}
+.poster:has(>img.pic) .dt span{font-size:10px;letter-spacing:.16em}
 .poster .av{position:absolute;top:26px;right:10px;transform:rotate(7deg);background:var(--inv);color:var(--on-inv);border:0;font-family:var(--f-disp);font-weight:800;text-transform:uppercase;letter-spacing:.06em;border-radius:0;padding:2px 8px}
 .band{background:#1c1a17;color:var(--c);font:800 10.5px/22px var(--f-disp);letter-spacing:.2em;text-transform:uppercase;white-space:nowrap;overflow:hidden;padding-left:10px}
 .av{font-size:11.5px;font-weight:650;padding:2px 8px;border-radius:999px;border:1.5px solid currentColor}
@@ -319,12 +326,13 @@ function card(e,i){
   const st=e.availability==="Sold out"||e.availability==="Selling fast"?`<span class="av ${AVC[e.availability]}">${esc(e.availability)}</span>`:"";
   const ang=hash(e.title+"a")%360;
   return `<button class="card" data-i="${i}" style="--c:${c};--a:${ang}deg">
-    <div class="poster"><div class="dt"><b>${d.getDate()}</b><span>${MON[d.getMonth()]} · ${DOW[d.getDay()]}</span></div>${st}</div>
+    <div class="poster">${/^https:\/\//.test(e.img||"")?`<img class="pic" src="${esc(e.img)}" alt="" loading="lazy" decoding="async">`:""}<div class="dt"><b>${d.getDate()}</b><span>${MON[d.getMonth()]} · ${DOW[d.getDay()]}</span></div>${st}</div>
     <div class="band" aria-hidden="true">${(esc(e.type)+" ✦ ").repeat(6)}</div><span class="sr">${esc(e.type)}.</span>
     <div class="body"><h3>${esc(short(e.title))}</h3><div class="who">${esc((e.venue||"Venue TBA").split(",")[0].split(" (")[0])}</div>
       <div class="foot"><span class="price">${rsMark(e.tier)}<span class="pfrom">${e.free?"entry":e.priceFrom?`from ${inr(e.priceFrom)}`:"price soon"}</span></span>
         <span class="hy" title="Hype ${h.score} of 100">🔥 ${h.score} <span>${esc(h.label)}</span></span></div></div></button>`;
 }
+for(const t of ["error","load"]) document.addEventListener(t,ev=>{ const i=ev.target; if(i?.classList?.contains("pic")&&(t==="error"||i.naturalWidth<80)) i.remove(); },true);
 let VIEW=[];
 function render(){
   renderFilters();

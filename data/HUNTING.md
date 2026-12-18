@@ -274,3 +274,14 @@ Good sources are organisers who keep hosting: a Luma calendar, a Meetup group, o
   - Too sparse: Reskilll, Startup Grind Bangalore, Founders Cluster.
   - Out of scope: District's workshops, Collabnix.
 - The fortnightly refresh runs this every time.
+
+## Event pictures (19 Dec 2026)
+
+`python3 -I data/images.py` (run before `build_site.py` in every refresh) looks up the share picture
+(og:image / twitter:image) each upcoming event's own page publishes, and stores only its address in
+`data/images.json`. The build puts it on each event as `img`; cards show it, and fall back to a generated
+cover (a pattern picked from the title, in the category colour) when there's none or it fails to load.
+Rules: the page's and the image host's robots.txt must both allow our crawler (Meetup's image host doesn't,
+so Meetup events get covers); `noimageindex` pages, logos, listing-site auto banners and pictures shared
+by 4+ events are skipped; Instagram/Reddit never. Pages with no picture are asked again after 14 days.
+To take one down on request, add the event url to `data/images-blocked.json` (a JSON list) and rebuild.
