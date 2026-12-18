@@ -1,0 +1,56 @@
+[
+ {
+  "title": "The Christmas Run – PaceX",
+  "date": "2026-12-20",
+  "endDate": null,
+  "time": "07:00",
+  "venue": "Press Club, Cubbon Park",
+  "area": "Cubbon Park",
+  "organizer": "PaceX Run Club Bangalore",
+  "platform": "Endorfin",
+  "url": "https://www.endorfin.run/clubs/pacexrunclubbangalore/events/a1286d9b-5b53-4128-b34d-bc763f1372e8",
+  "domain": "Run clubs & Group runs",
+  "tags": [
+   "christmas",
+   "social run",
+   "free"
+  ],
+  "price": "Free to RSVP",
+  "perks": [
+   "Morning rave at PIXI after the run"
+  ],
+  "audience": "Open to all",
+  "description": "Festive red-and-white themed run through Cubbon Park followed by a morning rave at PIXI.",
+  "confidence": "high",
+  "seenOn": [
+   "endorfin.run"
+  ]
+ },
+ {
+  "title": "Last Breakfast Walk of 2026",
+  "date": "2026-12-20",
+  "endDate": null,
+  "time": "08:00",
+  "venue": "Benne Bengaluru, Sampige Road",
+  "area": "Malleshwaram",
+  "organizer": "Chai Club",
+  "platform": "Offlyn",
+  "url": "https://www.offlyn.life/e/rVfk1cy",
+  "domain": "Walks & Walkathons",
+  "tags": [
+   "walk",
+   "breakfast",
+   "social"
+  ],
+  "price": "From ₹299",
+  "perks": [
+   "Breakfast and conversation"
+  ],
+  "audience": "Solo attendees and friends",
+  "description": "Relaxed Sunday walk through old Malleshwaram followed by breakfast and conversation.",
+  "confidence": "high",
+  "seenOn": [
+   "offlyn.life"
+  ]
+ }
+]

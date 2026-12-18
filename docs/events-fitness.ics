@@ -467,6 +467,17 @@ URL:https://playo.co/experience-details/kiprun-community-run-with-decathlon
  -anubhava-bengaluru-2026-12-20
 END:VEVENT
 BEGIN:VEVENT
+UID:7f1626a28788ca59-2026-12-20@nammatechevents
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T023000Z
+DTEND:20261220T043000Z
+SUMMARY:Last Breakfast Walk of 2026
+LOCATION:Benne Bengaluru\, Sampige Road\, Malleshwaram\, Bengaluru
+DESCRIPTION:Relaxed Sunday walk through old Malleshwaram followed by breakf
+ ast and conversation.\nRegister: https://www.offlyn.life/e/rVfk1cy
+URL:https://www.offlyn.life/e/rVfk1cy
+END:VEVENT
+BEGIN:VEVENT
 UID:470bf4b24dc0d2ea-2026-12-20@nammatechevents
 DTSTAMP:20261219T000000Z
 DTSTART:20261220T020000Z
@@ -598,6 +609,19 @@ DESCRIPTION:A weekend long run from The AVG Run Club's Tata Mumbai Marathon
   preparation schedule\; meeting point not yet published.\nRegister: https:
  //www.endorfin.run/clubs/theavgrunclub/events/tmm-prep-long-run
 URL:https://www.endorfin.run/clubs/theavgrunclub/events/tmm-prep-long-run
+END:VEVENT
+BEGIN:VEVENT
+UID:85ed0833153f9dfd-2026-12-20@nammatechevents
+DTSTAMP:20261219T000000Z
+DTSTART:20261220T013000Z
+DTEND:20261220T033000Z
+SUMMARY:The Christmas Run – PaceX
+LOCATION:Press Club\, Cubbon Park\, Cubbon Park\, Bengaluru
+DESCRIPTION:Festive red-and-white themed run through Cubbon Park followed b
+ y a morning rave at PIXI.\nRegister: https://www.endorfin.run/clubs/pacexr
+ unclubbangalore/events/a1286d9b-5b53-4128-b34d-bc763f1372e8
+URL:https://www.endorfin.run/clubs/pacexrunclubbangalore/events/a1286d9b-5b
+ 53-4128-b34d-bc763f1372e8
 END:VEVENT
 BEGIN:VEVENT
 UID:a42521b94a07070f-2026-12-20@nammatechevents
