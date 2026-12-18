@@ -325,6 +325,70 @@ html[data-mode="fitness"] .cov{color:var(--blk);opacity:.13}
 .li-date{position:relative;overflow:hidden;border-radius:8px;align-self:stretch;justify-content:center;padding:6px 0}
 .li-date:has(>img.pic) span:not(.rs){color:rgba(255,255,255,.9)!important}
 .li-date>:not(.pic):not(.shade){position:relative}
+/* event details = a ticket (same idea as Live): poster on top, a perforated tear, the stub (date, time, venue, entry),
+   the details, and a Register bar pinned at the bottom. Floats in from the right on wide screens, rises as a sheet on phones. */
+.drawer.tkd{top:12px;right:12px;bottom:12px;width:min(500px,calc(100% - 24px));padding:0;border-radius:18px;overflow:hidden;
+  box-shadow:0 30px 70px -16px rgba(0,0,0,.5);animation:tkd-in .36s cubic-bezier(.16,1,.3,1)}
+.scrim{transition:opacity .2s}
+#overlay.out{pointer-events:none}
+#overlay.out .scrim{opacity:0}
+#overlay.out .drawer.tkd{animation:tkd-out .2s ease-in forwards}
+@keyframes tkd-in{from{transform:translateX(32px);opacity:0}}
+@keyframes tkd-out{to{transform:translateX(32px);opacity:0}}
+@keyframes tkd-up{from{transform:translateY(100%)}}
+@keyframes tkd-down{to{transform:translateY(100%)}}
+.tkd-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+.tkd .d-top,.tkd-stub{--n:radial-gradient(circle 13px at 0 var(--ny),#0000 12px,#000 12.5px) left/51% 100% no-repeat,radial-gradient(circle 13px at 100% var(--ny),#0000 12px,#000 12.5px) right/51% 100% no-repeat}
+.tkd .d-top{min-height:180px;justify-content:flex-end;padding:22px 22px 30px;--ny:100%;-webkit-mask:var(--n);mask:var(--n)}
+.tkd .d-top:has(>img.pic){aspect-ratio:1.91/1;min-height:0;max-height:min(270px,34vh);justify-content:flex-end}
+.tkd .d-top .wm{bottom:-18px}
+.tkd-stamp{position:absolute;z-index:1;right:20px;bottom:32px;font:800 12px/1 var(--f-sans);letter-spacing:.08em;text-transform:uppercase;
+  padding:7px 11px;border:2.5px solid currentColor;border-radius:6px;background:var(--sheet);color:var(--accent);transform:rotate(-4deg);
+  animation:tkd-press .34s cubic-bezier(.2,.7,.3,1) .22s backwards}
+.tkd-stamp.now{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.tkd-stamp.free{color:var(--ok)}
+.tkd-stamp.past{color:var(--ink-3)}
+@keyframes tkd-press{0%{opacity:0;transform:scale(1.8) rotate(-14deg)}60%{opacity:1;transform:scale(.94) rotate(-3deg)}100%{opacity:1;transform:scale(1) rotate(-4deg)}}
+.tkd-stub{position:relative;padding:24px 22px 4px;--ny:0;-webkit-mask:var(--n);mask:var(--n)}
+.tkd-stub::before{content:"";position:absolute;top:0;left:20px;right:20px;border-top:2px dashed var(--line-2)}
+.tkd-kind{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;font-size:13px;color:var(--ink-2)}
+.tkd-kind .k{display:inline-flex;align-items:center;gap:6px;font-weight:650;color:var(--ink)}
+.tkd-kind .ver{margin-left:auto}
+.tkd h2{margin:10px 0 0;font-size:26px;line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+.tkd-stub .flairs{margin-top:12px}
+.tkd-f{display:grid;grid-template-columns:1fr 1fr;margin:18px 0 0;border:1px solid var(--line-2);border-radius:var(--r);overflow:hidden}
+.tkd-f>div{padding:10px 14px 11px;border-top:1px solid var(--line-2);min-width:0}
+.tkd-f>div:nth-child(-n+2){border-top:0}
+.tkd-f>div:nth-child(2),.tkd-f>.w+div+div{border-left:1px solid var(--line-2)}
+.tkd-f>.w{grid-column:1/-1}
+.tkd-f dt{font-size:12px;color:var(--ink-3)}
+.tkd-f dd{margin:3px 0 0;font-size:15px;font-weight:600;line-height:1.35;overflow-wrap:anywhere;display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px}
+.tkd-f dd a{font-size:13px;font-weight:600;color:var(--ink);text-underline-offset:3px}
+.tkd-f .plat{font-size:15px;font-weight:600}
+.tkd .d-body{padding:20px 22px 24px;gap:16px}
+.tkd .d-body>p{margin:0;max-width:62ch}
+.tkd-cta{flex:none;display:flex;gap:8px;align-items:center;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);background:var(--sheet)}
+.tkd-cta .regbtn{flex:1;min-width:0;justify-content:center;min-height:46px}
+.tkd-cta .ibtn{width:46px;height:46px}
+.tkd-cta .note{flex:1}
+html[data-mode="fitness"] .drawer.tkd{border-radius:0;border:3px solid var(--frame);box-shadow:8px 8px 0 var(--frame)}
+html[data-mode="fitness"] .tkd-stamp{border-radius:0;font-weight:900;background:var(--blk);color:var(--hi);border-color:var(--blk)}
+html[data-mode="fitness"] .tkd-stamp.past{background:var(--sheet);color:var(--ink)}
+html[data-mode="fitness"] .tkd .d-top:not(:has(>img.pic)){background:var(--dc)!important;color:var(--blk)}
+html[data-mode="fitness"] .tkd .d-top:not(:has(>img.pic)) .lbl{color:var(--blk)!important}
+html[data-mode="fitness"] .tkd .d-top:not(:has(>img.pic)) .wm{color:var(--blk);opacity:.08}
+.tkd .d-close,.tkd .d-note{color:var(--ink)}
+html[data-mode="fitness"] .tkd-f{border-width:2px;border-radius:0}
+html[data-mode="fitness"] .tkd-f>div{border-top-width:2px}
+html[data-mode="fitness"] .tkd-f>div:nth-child(2),html[data-mode="fitness"] .tkd-f>.w+div+div{border-left-width:2px}
+html[data-mode="fitness"] .tkd h2{text-transform:uppercase;letter-spacing:-.01em}
+html[data-mode="fitness"] .tkd-cta{border-top:2px solid var(--frame)}
+@media (max-width:640px){
+  .drawer.tkd{top:auto;left:0;right:0;bottom:0;width:100%;max-height:94vh;max-height:94dvh;border-radius:20px 20px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.3);animation-name:tkd-up}
+  #overlay.out .drawer.tkd{animation-name:tkd-down}
+  html[data-mode="fitness"] .drawer.tkd{border-width:3px 0 0;box-shadow:none}
+  .tkd .d-top,.tkd-stub,.tkd .d-body{padding-left:18px;padding-right:18px}
+  .tkd h2{font-size:23px}}
 .d-close{all:unset;cursor:pointer;position:absolute;right:14px;top:14px;width:34px;height:34px;border-radius:50%;background:var(--sheet);display:grid;place-items:center;font-size:15px;box-shadow:inset 0 0 0 1px var(--line);z-index:1}
 .d-body{padding:22px;display:flex;flex-direction:column;gap:18px}
 .d-body h2{font-size:24px}
@@ -1265,7 +1329,7 @@ async function afterData(){ await checkNewEvents(); await scheduleDigests(); awa
    started up fine; one that fails is skipped and the app stays on the copy that worked.
    The APK itself (icon, name, native features): app-update.json names the newest release; an older APK shows a bar
    that downloads it. Installing a new APK goes back to the pages built into it (Capacitor resets on a new binary). */
-const WEB_VER = /*WEBVER*/"e6998330c4e9"/*ENDWEBVER*/;
+const WEB_VER = /*WEBVER*/"b5175e59d148"/*ENDWEBVER*/;
 const UPD_URL = "https://saqlainap.github.io/namma-events/app-update.json";
 const WEBVIEW = () => PLUG.WebView;
 function updBar(html,label,act){
@@ -2286,7 +2350,7 @@ addEventListener("popstate",()=>{
   if(S.sheet){ S.sheet=false; renderPanel(); }
   const v=r.view&&VIEWS.some(x=>x[0]===r.view)?r.view:(r.ev?S.view:"discover");
   if(v!==S.view){ S.view=v; renderChrome(); render(); window.scrollTo(0,0); }
-  if(r.ev) openDetail(r.ev,true); else if($("#overlay").innerHTML) $("#overlay").innerHTML="";
+  if(r.ev) openDetail(r.ev,true); else clearOverlay();
 });
 
 /* ---------- cards ---------- */
@@ -2519,6 +2583,7 @@ function openFresh(){
   const groups=MODE.cadence||[["daily","Daily","Listing sites and platforms that add events every day"],["weekly","Weekly","Ticketing platforms and community calendars"],["fortnightly","Fortnightly","Conferences, industry bodies and company event pages"]];
   const row=s=>{ const age=dayDiff(today,parseISO(s.lastFetched)); const due=age>=days[s.cadence]; return `<div class="src"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a><span class="mono">${age<=0?"today":age+"d ago"}</span><span class="state ${due?"due":"ok"}">${due?"Due":"Fresh"}</span></div>`; };
   const due=SOURCES.filter(s=>dayDiff(today,parseISO(s.lastFetched))>=days[s.cadence]).length;
+  $("#overlay").classList.remove("out"); clearTimeout(ovT);
   $("#overlay").innerHTML=`<div class="scrim" data-dclose></div><aside class="drawer" role="dialog" aria-modal="true" aria-label="Sources and freshness">
     <div class="d-body"><button class="d-close" data-dclose aria-label="Close" style="position:static;align-self:flex-end">✕</button>
       <div style="display:flex;flex-direction:column;gap:6px"><span class="lbl">Data</span><h2>Sources &amp; freshness</h2>
@@ -2538,28 +2603,37 @@ function openDetail(k,fromRoute=false){
   if(!fromRoute) setRoute(MODE.id+"/event/"+encodeURIComponent(k),"push",{ev:1});
   const u=safeUrl(e.url), cal=gcal(e), dom=domOf(e.domain), d=parseISO(e.date);
   const maps=e.venue?`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(placeQuery(e))}`:null;
-  $("#overlay").innerHTML=`<div class="scrim" data-dclose></div><aside class="drawer" role="dialog" aria-modal="true" aria-label="${esc(e.title)}" style="${dv(e)}">
+  const e2=parseISO(e.endDate), yr=x=>x.getFullYear()!==today.getFullYear()?` ${x.getFullYear()}`:"";
+  const dateTxt=!d?"Date to be confirmed":e2&&e.endDate!==e.date?`${DOW[d.getDay()]} ${d.getDate()}${e2.getMonth()!==d.getMonth()?" "+MON[d.getMonth()]:""} – ${DOW[e2.getDay()]} ${e2.getDate()} ${MON[e2.getMonth()]}${yr(e2)}`:`${DOW[d.getDay()]} ${d.getDate()} ${MON[d.getMonth()]}${yr(d)}`;
+  const w=whenLabel(e), pt=priceTier(e);
+  const stamp=w&&w[0]==="Ended"?["Ended","past"]:w&&w[1]==="now"?[w[0],"now"]:pt?.t===0?["Free","free"]:null;
+  $("#overlay").classList.remove("out"); clearTimeout(ovT);
+  $("#overlay").innerHTML=`<div class="scrim" data-dclose></div><aside class="drawer tkd" role="dialog" aria-modal="true" aria-label="${esc(e.title)}" style="${dv(e)}">
+    <div class="tkd-scroll">
     <div class="d-top">${art(e)}<span class="wm">${dom.code}</span>${APP?noteBtn(e):""}<button class="d-close" data-dclose aria-label="Close">✕</button>
-      <div class="c-row" style="padding-right:46px;justify-content:flex-start;gap:10px"><span class="c-dom">${dMark(dom)}${esc(dom.k)}</span>${whenHTML(e)}</div>
+      ${stamp?`<span class="tkd-stamp ${stamp[1]}">${esc(stamp[0])}</span>`:""}
       <div style="display:flex;align-items:baseline;gap:12px;position:relative"><b>${d?d.getDate():"TBC"}</b><span class="lbl" style="color:var(--ink-2)">${d?MONTHS_FULL[d.getMonth()]+" "+d.getFullYear()+" · "+DOW[d.getDay()]:""}</span></div></div>
-    <div class="d-body">
-      <div class="actions"><span class="plat">${platIcon(e)}Registration on ${esc(platLabel(e))}</span><span class="ver ${e.confidence==="high"?"hi":"md"}">${e.confidence==="high"?"✓ Verified listing":"Details to confirm"}</span>${e._src==="saved"?`<span class="ver">★ Saved</span>`:""}</div>
+    <div class="tkd-stub">
+      <div class="tkd-kind"><span class="k">${dMark(dom)}${esc(dom.k)}</span>${e.organizer?`<span>by ${esc(e.organizer)}</span>`:""}<span class="ver ${e.confidence==="high"?"hi":"md"}">${e.confidence==="high"?"✓ Verified":"Details to confirm"}</span></div>
       <h2>${esc(e.title)}</h2>
       ${flairRow(e,8,true)}
-      ${e.description?`<p class="sub" style="font-size:14.5px">${esc(e.description)}</p>`:""}
-      <dl class="kv"><dt>When</dt><dd>${esc(fmtDate(e))}${e.time?` · ${esc(e.time)}`:""}</dd>
-        <dt>Where</dt><dd>${esc(e.venue||"TBC")}${e.area?`, ${esc(e.area)}`:""}${maps?` · <a href="${esc(maps)}" target="_blank" rel="noopener">Map ↗</a>`:""}</dd>
-        ${e.organizer?`<dt>Organiser</dt><dd>${esc(e.organizer)}</dd>`:""}
-        ${e.audience?`<dt>Best for</dt><dd>${esc(e.audience)}</dd>`:""}
-        ${e.price?`<dt>Entry</dt><dd>${priceMark(e)}${esc(e.price)}</dd>`:""}
-        ${e.perks?.length?`<dt>Includes</dt><dd>${esc(e.perks.join(", "))}</dd>`:""}
-        ${e.seenOn?`<dt>Seen on</dt><dd>${esc(e.seenOn)}</dd>`:""}</dl>
+      <dl class="tkd-f">
+        <div><dt>Date</dt><dd>${esc(dateTxt)}</dd></div>
+        <div><dt>Time</dt><dd>${esc(e.time||"To be confirmed")}</dd></div>
+        <div class="w"><dt>Venue</dt><dd><span>${esc(e.venue||"To be confirmed")}${e.area?`, ${esc(e.area)}`:""}</span>${maps?`<a href="${esc(maps)}" target="_blank" rel="noopener">Map</a>`:""}</dd></div>
+        <div><dt>Entry</dt><dd>${pt?.t===0?"Free":e.price?`${priceMark(e)}${esc(e.price)}`:"Check the page"}</dd></div>
+        <div><dt>Register on</dt><dd><span class="plat">${platIcon(e)}${esc(platLabel(e))}</span></dd></div>
+      </dl></div>
+    <div class="d-body">
+      ${e._src==="saved"?`<span class="ver">★ Saved</span>`:""}
+      ${e.description?`<p class="sub" style="font-size:15px;line-height:1.6">${esc(e.description)}</p>`:""}
+      ${e.audience||e.perks?.length?`<dl class="kv">${e.audience?`<dt>Best for</dt><dd>${esc(e.audience)}</dd>`:""}${e.perks?.length?`<dt>Includes</dt><dd>${esc(e.perks.join(", "))}</dd>`:""}</dl>`:""}
       ${e.tags?.length?`<div class="tags">${e.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>`:""}
       ${APP?appActions(e):""}
-      ${u?`<div class="reg"><span class="lbl">Registration link</span><span class="url">${esc(u)}</span>
-        <div class="actions regrow">${regBtn(e,"Register")}<button class="ibtn" data-copy="${esc(u)}" aria-label="Copy link" title="Copy link">${I.copy}</button>${APP||navigator.share?`<button class="ibtn" data-share="${esc(u)}" data-share-title="${esc(e.title)}" data-share-when="${esc(e.date)}" aria-label="Share" title="Share">${I.share}</button>`:""}${cal&&!APP?`<a class="ibtn" href="${esc(cal)}" target="_blank" rel="noopener" aria-label="Add to Google Calendar" title="Add to Google Calendar">${I.calAdd}</a>`:""}</div></div>`:`<div class="note">No registration link recorded.</div>`}
       ${e._src==="saved"&&S.db?`<div><button class="btn ghost" data-unsave="${esc(e._id)}">Remove from library</button></div>`:""}
-    </div></aside>`;
+    </div></div>
+    <div class="tkd-cta">${u?`${regBtn(e,"Register")}<button class="ibtn" data-copy="${esc(u)}" aria-label="Copy link" title="Copy link">${I.copy}</button>${APP||navigator.share?`<button class="ibtn" data-share="${esc(u)}" data-share-title="${esc(e.title)}" data-share-when="${esc(e.date)}" aria-label="Share" title="Share">${I.share}</button>`:""}${cal&&!APP?`<a class="ibtn" href="${esc(cal)}" target="_blank" rel="noopener" aria-label="Add to Google Calendar" title="Add to Google Calendar">${I.calAdd}</a>`:""}`:`<div class="note">No registration link yet.</div>`}</div>
+    </aside>`;
   $("#overlay .d-close").focus();
 }
 document.addEventListener("click",async ev=>{
@@ -2568,8 +2642,16 @@ document.addEventListener("click",async ev=>{
   const sh=ev.target.closest("[data-share]"); if(sh) shareEvent(sh.dataset.shareTitle,sh.dataset.share,sh.dataset.shareWhen);
   const u=ev.target.closest("[data-unsave]"); if(u&&S.db){ try{ await S.db.collection("saved").doc(u.dataset.unsave).delete(); closeDetail(); toast("Removed"); }catch(e){ toast("Couldn't remove it: "+(e.code||"error")); } }
 });
+let ovT=0;
+// slide the sheet away, then empty the overlay (at once when motion is reduced)
+function clearOverlay(){
+  const o=$("#overlay"); if(!o.innerHTML||o.classList.contains("out")) return;
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches||!o.querySelector(".tkd")){ o.innerHTML=""; return; }
+  o.classList.add("out"); clearTimeout(ovT); ovT=setTimeout(()=>{ o.classList.remove("out"); o.innerHTML=""; },200);
+}
 function closeDetail(){
-  $("#overlay").innerHTML="";
+  if($("#overlay").classList.contains("out")) return;
+  clearOverlay();
   if(parseRoute(curRoute()).ev){ if(history.state?.ev) history.back(); else setRoute(routeHash(),"replace"); }
 }
 function closeSheet(){ S.sheet=false; renderPanel(); if(history.state?.sheet) history.back(); }
