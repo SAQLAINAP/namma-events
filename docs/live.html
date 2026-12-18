@@ -34,12 +34,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 .lbl{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 /* top bar: wristband yellow */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:21;background:var(--top)}
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--top);border-bottom:2px solid var(--top-line)}
 .top-in{display:flex;align-items:center;gap:20px;height:60px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-.brand{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;flex:none;color:var(--ink)}
+.brand{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;flex:none;min-width:0;color:var(--ink)}
+.brand b{overflow:hidden;text-overflow:ellipsis}
 .brand:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 .brand b{font-family:var(--f-disp);font-size:19px;font-weight:900;text-transform:uppercase;letter-spacing:-.02em;white-space:nowrap}
-.mark{width:30px;height:30px;flex:none;display:grid;place-items:center;background:var(--inv);color:var(--on-inv);font-weight:900;font-size:15px;transform:rotate(-6deg)}
+.mark{width:30px;height:30px;flex:none;display:grid;place-items:center;background:#111;overflow:hidden;transform:rotate(-6deg);box-shadow:0 0 0 2px var(--top-line)}
+.mark svg{width:100%;height:100%;display:block}
 .beta{font-family:var(--f-mono);font-size:10px;font-weight:700;letter-spacing:.1em;padding:2px 7px;background:var(--acc);color:#fff;transform:rotate(4deg)}
 .nav{display:flex;gap:2px;flex:1;min-width:0}
 .nav button{all:unset;cursor:pointer;padding:7px 12px;font-weight:700;font-size:14px;color:var(--ink-2);white-space:nowrap}
@@ -56,9 +59,11 @@ button{font:inherit;color:inherit;cursor:pointer}
 .theme button:focus-visible{outline:3px solid var(--acc)}
 .theme button[aria-pressed="true"]{background:var(--inv);color:var(--on-inv)}
 .theme svg{width:15px;height:15px}
-@media (max-width:860px){.top-in{height:54px;gap:12px}.nav{display:none}.brand{flex:1;min-width:0}}
+.beta-m{display:none;margin-right:10px;vertical-align:1px}
+@media (max-width:480px){.brand b{font-size:16.5px;letter-spacing:-.03em}.brand{gap:8px}}
+@media (max-width:440px){.top-in{gap:10px}.theme button{width:24px}}
+@media (max-width:860px){.top-in{height:54px;gap:12px}.nav{display:none}.brand{flex:1 1 auto;min-width:0}.brand .beta{display:none}.beta-m{display:inline-block}}
 @media (max-width:440px){.modesw a,.modesw .on{padding:0 7px}.modesw a span,.modesw .on span{display:none}}
-@media (max-width:400px){.beta{display:none}}
 @media (max-width:380px){.top-in{gap:8px;padding-left:14px;padding-right:14px}.modesw a,.modesw .on{padding:0 5px}.theme button{width:24px}.brand{gap:8px}.brand b{font-size:16px}}
 @media (max-width:360px){.top .theme{display:none}}
 /* scrolling wristband ticker */
@@ -213,7 +218,7 @@ footer b{color:var(--ink)!important}
 </head>
 <body>
 <header class="top" id="top"><div class="top-in">
-  <button class="brand" data-home aria-label="Namma Live, all shows"><span class="mark" aria-hidden="true">♪</span><b>Namma Live</b><span class="beta">BETA</span></button>
+  <button class="brand" data-home aria-label="Namma Live, all shows"><span class="mark" aria-hidden="true"><svg viewBox="6 8 88 88" width="30" height="30" aria-hidden="true"><path d="M12 46H21M9 54H20M13 62H21" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".45"/><path d="M44 66L38 75L31 78" fill="none" stroke="#4d6bff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M56 66L63 73L66 81" fill="none" stroke="#4d6bff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 76h8a3 3 0 0 1 0 6h-8a3 3 0 0 1 0-6z" fill="#fff"/><path d="M63 80h9a3 3 0 0 1 0 6h-9a3 3 0 0 1 0-6z" fill="#fff"/><rect x="26" y="53" width="5" height="3.5" rx="1" fill="#e04a2f"/><rect x="26" y="60" width="5" height="3.5" rx="1" fill="#e04a2f"/><rect x="69" y="53" width="5" height="3.5" rx="1" fill="#e04a2f"/><rect x="69" y="60" width="5" height="3.5" rx="1" fill="#e04a2f"/><rect x="30" y="30" width="40" height="38" rx="9" fill="#e04a2f"/><path d="M29 40Q50 10 71 40" fill="none" stroke="#e8ff3a" stroke-width="5" stroke-linecap="round"/><rect x="23" y="34" width="9" height="15" rx="4" fill="#e8ff3a"/><rect x="68" y="34" width="9" height="15" rx="4" fill="#e8ff3a"/><circle cx="43" cy="46" r="5.5" fill="#fff"/><circle cx="57" cy="46" r="5.5" fill="#fff"/><circle cx="44.5" cy="45" r="2.6" fill="#111"/><circle cx="58.5" cy="45" r="2.6" fill="#111"/><path d="M44 56Q50 61 56 56" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round"/></svg></span><b>Namma Live</b><span class="beta">BETA</span></button>
   <nav class="nav" aria-label="Sections"><button data-home aria-current="page">Shows</button><button data-about>How it works</button></nav>
   <div class="modesw" role="group" aria-label="Events mode">
     <a href="./#/tech" data-go-mode="tech" aria-label="Tech events" title="Tech events · Namma Tech Events"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg><span>Tech</span></a>
@@ -225,7 +230,7 @@ footer b{color:var(--ink)!important}
 <div class="tick" aria-hidden="true"><div>Namma Live ✦ Bengaluru ✦ Concerts ✦ DJ nights ✦ Festivals ✦ Big shows only ✦ Namma Live ✦ Bengaluru ✦ Concerts ✦ DJ nights ✦ Festivals ✦ Big shows only ✦ Namma Live ✦ Bengaluru ✦ Concerts ✦ DJ nights ✦ Festivals ✦ Big shows only ✦ Namma Live ✦ Bengaluru ✦ Concerts ✦ DJ nights ✦ Festivals ✦ Big shows only ✦ Namma Live ✦ Bengaluru ✦ Concerts ✦ DJ nights ✦ Festivals ✦ Big shows only ✦ Namma Live ✦ Bengaluru ✦ Concerts ✦ DJ nights ✦ Festivals ✦ Big shows only ✦ </div></div>
 <main class="wrap">
   <header class="hero">
-    <span class="lbl">Bengaluru · concerts, DJ nights &amp; festivals<span id="updS"></span></span>
+    <span class="lbl"><span class="beta beta-m">Beta</span>Bengaluru · concerts, DJ nights &amp; festivals<span id="updS"></span></span>
     <h1>The <em>big shows</em>,<br>sorted.</h1>
     <p class="lede">Only large, official shows: arenas, grounds and touring headliners. Tap a show for every seat price, its hype score, resale sightings and other cities.</p>
   </header>
