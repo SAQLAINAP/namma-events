@@ -1120,7 +1120,7 @@ function viewMine(){
     ${Object.keys(MINE.went).length?`<section class="mine-sec">${secHead("Events you went to",null,null,Object.keys(MINE.went).length)}${yearRecap()}<div class="list">${Object.values(MINE.went).sort((a,b)=>byDate(b,a)).slice(0,20).map(li).join("")}</div></section>`:""}
     <section class="mine-sec">${secHead("Notifications")}
       <div class="prefs">
-        <label class="sw-row"><span>New-event alerts<br><span class="sub" style="font-weight:400;font-size:12.5px">When the app finds new events in the ${MODE.doms} you follow</span></span><input type="checkbox" class="toggle" data-pref="alerts" ${P.alerts.on?"checked":""}></label>
+        <label class="sw-row"><span>New-event alerts<br><span class="sub" style="font-weight:400;font-size:12.5px">${PLUG.BackgroundRunner?`Checked every few hours, even when the app is closed, for new events in the ${MODE.doms} you follow`:`When the app finds new events in the ${MODE.doms} you follow (checked when you open the app)`}</span></span><input type="checkbox" class="toggle" data-pref="alerts" ${P.alerts.on?"checked":""}></label>
         <label class="sw-row"><span>Weekly digest<br><span class="sub" style="font-weight:400;font-size:12.5px">What's on in the coming week</span></span><input type="checkbox" class="toggle" data-pref="digest" ${P.digest.on?"checked":""}></label>
         <div class="row" style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding-bottom:12px" ${P.digest.on?"":"hidden"}>
           <select id="digDow" aria-label="Digest day">${days.map((d,i)=>`<option value="${i}" ${+P.digest.dow===i?"selected":""}>${d}</option>`).join("")}</select>
@@ -1149,11 +1149,21 @@ async function scheduleDigests(){
   }
   if(out.length) try{ await ln.schedule({notifications:out}); }catch{}
 }
+/* background check (APK 1.3+, Capacitor Background Runner): site-assets/runners/namma-check.js wakes every few hours
+   while the app is closed and announces new events itself. The app and the runner share what each has seen, so an
+   event is announced once. Older APKs have no BackgroundRunner plugin and skip all of this. */
+const BG_LABEL = "io.github.saqlainap.nammatechevents.check";
+async function bgSync(seen){
+  const b=PLUG.BackgroundRunner; if(!b) return [];
+  try{ const r=await b.dispatchEvent({label:BG_LABEL,event:"namma.sync",details:{mode:MODE.id,alerts:!!MINE.prefs.alerts.on,domains:MINE.prefs.domains,seen}});
+    return Array.isArray(r?.seen)?r.seen:[]; }catch{ return []; }
+}
 async function checkNewEvents(){
   const keys=EVENTS.filter(e=>!isPast(e)).map(mk);
-  if(!Array.isArray(MINE.seen)){ MINE.seen=keys; saveMine(); return; }   // first run: nothing is "new"
-  const seen=new Set(MINE.seen), fresh=EVENTS.filter(e=>!isPast(e)&&!seen.has(mk(e))&&follows(e)).sort(byDate);
-  MINE.seen=keys; saveMine();
+  if(!Array.isArray(MINE.seen)){ MINE.seen=keys; saveMine(); await bgSync(keys); return; }   // first run: nothing is "new"
+  const bgSeen=await bgSync([]);                                         // what the background check already announced
+  const seen=new Set([...MINE.seen,...bgSeen]), fresh=EVENTS.filter(e=>!isPast(e)&&!seen.has(mk(e))&&follows(e)).sort(byDate);
+  MINE.seen=keys; saveMine(); bgSync(keys);
   if(!fresh.length||!MINE.prefs.alerts.on||!LN()) return;
   try{ if((await LN().checkPermissions()).display!=="granted") return;
     await LN().schedule({notifications:[notif(ALERT_ID,`${fresh.length} new ${MODE.id==="fitness"?"run":"event"}${fresh.length>1?"s":""} in Bengaluru${MODE.id==="fitness"?" 🏃":""}`,
@@ -1256,12 +1266,12 @@ if(APP){
     if(t.closest("[data-rem-custom]")&&e){ const v=$("#remCustom")?.value; if(v) addReminder(e,new Date(v),"Your reminder"); return; }
     const rd=t.closest("[data-rem-del]"); if(rd){ await delReminder(rd.dataset.remDel); toast("Reminder deleted"); refreshMineUI(drawerEv); return; }
     if(t.closest("[data-clear-past]")){ for(const [k,v] of Object.entries(MINE.saved)) if(isPast(EVENTS.find(x=>mk(x)===k)||v)) delete MINE.saved[k]; saveMine(); render(); return; }
-    const fo=t.closest("[data-follow]"); if(fo){ const d=fo.dataset.follow, L=MINE.prefs.domains; L.includes(d)?L.splice(L.indexOf(d),1):L.push(d); saveMine(); fo.setAttribute("aria-pressed",L.includes(d)); scheduleDigests(); return; }
+    const fo=t.closest("[data-follow]"); if(fo){ const d=fo.dataset.follow, L=MINE.prefs.domains; L.includes(d)?L.splice(L.indexOf(d),1):L.push(d); saveMine(); fo.setAttribute("aria-pressed",L.includes(d)); scheduleDigests(); bgSync(MINE.seen||[]); return; }
     if(t.closest("[data-test-notif]")){ if(await notifReady()){ await LN().schedule({notifications:[notif(TEST_ID,"Notifications are on","You'll get reminders and updates from Namma Tech here.",new Date(Date.now()+2000),{},"updates")]}).catch(()=>{}); toast("Test notification in 2 seconds"); } return; }
   });
   document.addEventListener("change",async ev=>{
     const t=ev.target, P=MINE.prefs;
-    if(t.dataset?.pref==="alerts"){ P.alerts.on=t.checked; if(t.checked) await notifReady(); }
+    if(t.dataset?.pref==="alerts"){ P.alerts.on=t.checked; if(t.checked) await notifReady(); saveMine(); bgSync(MINE.seen||[]); }
     else if(t.dataset?.pref==="digest"){ P.digest.on=t.checked; if(t.checked&&!await notifReady()){ P.digest.on=false; } saveMine(); render(); }
     else if(t.id==="digDow") P.digest.dow=+t.value;
     else if(t.id==="digTime") P.digest.time=t.value||"09:00";
