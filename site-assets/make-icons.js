@@ -1,7 +1,7 @@
 // Draws every icon from one mascot: a chip (tech) in headphones (live music) running in sneakers (fitness).
 //   node site-assets/make-icons.js             website icons in site-assets/
 //   node site-assets/make-icons.js --android   also (on the app branch) the Android
-// launcher icons at their exact pixel sizes, the Android 12+ splash icon, and the older full-screen splash images.
+// launcher icons, the iOS icon at their exact pixel sizes, the Android 12+ splash icon, and the older full-screen splash images.
 // Everything is drawn from vectors at the final size, so nothing gets stretched (the old 192 px layers did).
 const fs = require("fs");
 const path = require("path");
@@ -85,9 +85,12 @@ async function png(svgText, px, out, h = px) {
 </adaptive-icon>
 `;
   for (const n of ["ic_launcher.xml", "ic_launcher_round.xml"]) fs.writeFileSync(path.join(RES, "mipmap-anydpi-v26", n), adaptive);
-  // older phones' full-screen splash (before Android 12): the mascot centred on ink, every size already in res/
-  for (const dir of fs.readdirSync(RES).filter((x) => x.startsWith("drawable"))) {
-    const f = path.join(RES, dir, "splash.png");
+  // full-screen splash images (Android before 12, and iOS): the mascot centred on ink, at each file's own size
+  const IOS = path.join(ROOT, "ios", "App", "App", "Assets.xcassets");
+  const splashes = fs.readdirSync(RES).filter((x) => x.startsWith("drawable")).map((d) => path.join(RES, d, "splash.png"));
+  if (fs.existsSync(path.join(IOS, "Splash.imageset")))
+    for (const f of fs.readdirSync(path.join(IOS, "Splash.imageset"))) if (f.endsWith(".png")) splashes.push(path.join(IOS, "Splash.imageset", f));
+  for (const f of splashes) {
     if (!fs.existsSync(f)) continue;
     const { width: w, height: h } = await sharp(f).metadata();
     const s = Math.min(w, h) * 0.34;   // mascot box, in px
@@ -95,5 +98,9 @@ async function png(svgText, px, out, h = px) {
     await sharp(Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}">${body}</svg>`)).png().toFile(f + ".tmp");
     fs.renameSync(f + ".tmp", f);
   }
-  console.log("android icons and splashes written");
+  // iOS home-screen icon: one 1024 px square, no transparency (iOS rounds the corners)
+  const ios = path.join(IOS, "AppIcon.appiconset", "AppIcon-512@2x.png");
+  if (fs.existsSync(ios)) await sharp(Buffer.from(svg(placed(0.92), { bg: INK })), { density: 72 * 10.24 * 2 })
+    .resize(1024, 1024).flatten({ background: INK }).removeAlpha().png().toFile(ios + ".tmp").then(() => fs.renameSync(ios + ".tmp", ios));
+  console.log("app icons and splashes written");
 })();
