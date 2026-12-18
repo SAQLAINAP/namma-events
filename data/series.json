@@ -37,5 +37,72 @@
    "name": "Zscaler Zenith Live Encore",
    "url": "https://info.zscaler.com/zenith-live-encore-gurugram"
   }
+ ],
+ "about_annual": "Yearly Bengaluru flagships that reuse one address. `hunt.py annual` re-reads each page and reports new dates. `match` is a regex for the title in our library; `tour` means the page lists several cities, so only dates next to Bengaluru count.",
+ "annual": [
+  {
+   "name": "AWS AI Conclave",
+   "url": "https://aws.amazon.com/events/ai_conclave/",
+   "match": "aws.*ai conclave"
+  },
+  {
+   "name": "AWS Summit Bengaluru",
+   "url": "https://aws.amazon.com/events/summits/bengaluru/",
+   "match": "aws summit"
+  },
+  {
+   "name": "Bengaluru Tech Summit",
+   "url": "https://www.bengalurutechsummit.com/",
+   "match": "bengaluru tech summit"
+  },
+  {
+   "name": "GIDS (Great International Developer Summit)",
+   "url": "https://developersummit.com/",
+   "match": "GIDS|international developer summit"
+  },
+  {
+   "name": "Cypher",
+   "url": "https://cypher.analyticsindiamag.com/",
+   "match": "cypher"
+  },
+  {
+   "name": "VLSI Design Conference",
+   "url": "https://vlsid.org/",
+   "match": "vlsi design|vlsid"
+  },
+  {
+   "name": "Microsoft AI Tour",
+   "url": "https://aitour.microsoft.com/",
+   "match": "microsoft ai tour",
+   "tour": true
+  },
+  {
+   "name": "Google Cloud events",
+   "url": "https://cloud.google.com/events",
+   "match": "google cloud",
+   "tour": true
+  },
+  {
+   "name": "IndiaFOSS",
+   "url": "https://fossunited.org/indiafoss",
+   "match": "indiafoss"
+  },
+  {
+   "name": "Snowflake World Tour",
+   "url": "https://www.snowflake.com/en/world-tour/",
+   "match": "snowflake.*world tour",
+   "tour": true
+  },
+  {
+   "name": "Databricks Data + AI World Tour",
+   "url": "https://www.databricks.com/dataaisummit/worldtour",
+   "match": "data \\+ ai world tour|databricks.*tour",
+   "tour": true
+  },
+  {
+   "name": "MongoDB.local Bengaluru",
+   "url": "https://www.mongodb.com/events/mongodb-local/bengaluru",
+   "match": "mongodb\\.local"
+  }
  ]
 }

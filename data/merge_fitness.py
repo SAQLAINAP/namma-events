@@ -53,6 +53,13 @@ def load(p, default):
 CORR = {clean_url(k) or k: v for k, v in load(os.path.join(FIT, "corrections.json"), {}).items() if isinstance(v, dict)}
 files = sorted(f for f in glob.glob(os.path.join(FIT, "crawl", "**", "*.json"), recursive=True)
                if not f.endswith(("_sources.json", "_corrections.json")))
+# Links must go straight to the event or its registration page (see data/merge.py): listing sites are for discovery only.
+LISTING_HOSTS = ("b2bangalore.com", "techsnap.in", "10times.com", "eventnews.in", "gracker.ai", "meetgrow.in", "bengaluru2go.in", "heapheaphurray.com")
+def is_listing(u):
+    s = urlsplit(u); h = s.netloc.lower().removeprefix("www.")
+    if any(h == x or h.endswith("." + x) for x in LISTING_HOSTS): return True
+    return h.endswith("allevents.in") and not re.search(r"-tickets/\d+/?$", s.path)
+dropped = []
 out, seen = [], {}
 for f in files:
     try: data = json.load(open(f, encoding="utf-8"))
@@ -67,6 +74,9 @@ for f in files:
             if CORR[u].get("cancelled"): continue
             e.update({k: v for k, v in CORR[u].items() if k != "cancelled"})
             e["url"] = clean_url(e["url"]) or u
+        if is_listing(e["url"]):
+            if (e.get("endDate") or e["date"]) >= FROM: dropped.append((e["date"], e["title"], e["url"]))
+            continue
         if (e.get("endDate") or e["date"]) < FROM or e["date"] > UNTIL: continue
         if e.get("domain") not in DOMS: print("  unknown category, skipped:", e.get("domain"), "·", e["title"]); continue
         e["platform"] = plat_from_url(e["url"])
@@ -88,6 +98,7 @@ for f in files:
             continue
         seen[k1] = seen[k2] = len(out); out.append(e)
 out.sort(key=lambda e: (e["date"], e["title"]))
+for d in sorted(set(dropped)): print("dropped listing link (needs a direct page):", *d)
 print("total", len(out))
 print(Counter(e["domain"] for e in out)); print(Counter(e["platform"] for e in out)); print(Counter(e["confidence"] for e in out))
 

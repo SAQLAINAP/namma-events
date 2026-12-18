@@ -1,0 +1,531 @@
+[
+ {
+  "title": "Hot Deeptech topics over a Hot Breakfast with GSF",
+  "date": "2026-12-16",
+  "endDate": null,
+  "time": "09:00-12:00",
+  "venue": "Cubbon Park area, Bengaluru (exact venue shared after registration approval)",
+  "area": "Cubbon Park",
+  "organizer": "GSF",
+  "platform": "Luma",
+  "url": "https://luma.com/crr5pxgm",
+  "domain": "Startups",
+  "tags": [
+   "deeptech",
+   "venture-capital",
+   "founders",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Breakfast"
+  ],
+  "audience": null,
+  "description": "Small breakfast gathering hosted by GSF to discuss where deeptech investment is heading in 2027.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "EXCEPTIONS-2026 (RVCE MCA technical fest)",
+  "date": "2026-12-17",
+  "endDate": "2026-12-18",
+  "time": null,
+  "venue": "RV College of Engineering, Bengaluru",
+  "area": null,
+  "organizer": "RV College of Engineering, Department of MCA",
+  "platform": "Devnovate",
+  "url": "https://devnovate.co/event/execeptions-2026",
+  "domain": "Dev & Web",
+  "tags": [
+   "hackathon",
+   "ctf",
+   "web-design",
+   "it-quiz",
+   "college-fest"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Teams of 2-4, all skill levels",
+  "description": "Two-day technical fest with seven contests, including a 10-hour hackathon, a security CTF, system administration and web design. Registration closed on 15 December.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "AI Founders Demo Night @ Sherlock.sh (Bangalore)",
+  "date": "2026-12-17",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Sherlock.sh India HQ, 2628, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Sherlock",
+  "platform": "Luma",
+  "url": "https://luma.com/8cmdbayo",
+  "domain": "AI & ML",
+  "tags": [
+   "ai",
+   "demo-night",
+   "founders",
+   "builders"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Builders, founders and investors",
+  "description": "Evening of live product demos with no slides or company pitches, where builders show side projects, internal tools and startups and get feedback.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go",
+   "HeapHeapHurray",
+   "Jamao"
+  ]
+ },
+ {
+  "title": "Sarvam Guild : Document AI",
+  "date": "2026-12-17",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Doopanahalli, Indiranagar, Bengaluru (exact venue shared after registration approval)",
+  "area": "Indiranagar",
+  "organizer": "Sarvam Guild",
+  "platform": "Luma",
+  "url": "https://luma.com/ae5uvcxa",
+  "domain": "AI & ML",
+  "tags": [
+   "document-ai",
+   "indian-languages",
+   "ocr",
+   "enterprise-ai"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Coffee and food"
+  ],
+  "audience": "Founders, CPOs, CTOs and engineering leaders who own document workflows",
+  "description": "Small evening on document AI where Sarvam shows its model on invoices, contracts and handwritten pages, and previews its next launch.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Techsnap",
+   "Jamao"
+  ]
+ },
+ {
+  "title": "Deep-Tech Fridays by Java Capital",
+  "date": "2026-12-18",
+  "endDate": null,
+  "time": "18:30-19:30",
+  "venue": "BHIVE Platinum 100ft Road, 271, 6th Main Rd, HAL 2nd Stage, Indiranagar, Bengaluru 560008",
+  "area": "Indiranagar",
+  "organizer": "Java Capital",
+  "platform": "Luma",
+  "url": "https://luma.com/buzot6mz",
+  "domain": "Startups",
+  "tags": [
+   "deeptech",
+   "founders",
+   "investors",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Deep-tech founders, builders, investors and researchers",
+  "description": "Weekly informal meetup run by the Java Capital team for people building, funding or researching deep tech in Bengaluru.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go",
+   "HeapHeapHurray"
+  ]
+ },
+ {
+  "title": "Ship Day by Airtribe - Build a Company in a Day - Bengaluru Edition",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "09:00-18:00",
+  "venue": "1st Sector, HSR Layout, Bengaluru (exact venue shared with confirmed participants)",
+  "area": "HSR Layout",
+  "organizer": "Airtribe",
+  "platform": "Luma",
+  "url": "https://luma.com/p6twbphi",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-agents",
+   "hackathon",
+   "product-building",
+   "gtm"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Founders, developers, product managers, growth marketers and AI enthusiasts",
+  "description": "One-day build sprint in which participants find a problem, ship a product or AI agent and try to win their first paying customers or 20 free users by evening.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Techsnap",
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "ContextCon Build: Bengaluru",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "10:00-19:00",
+  "venue": "Crustdata office, 6th Block, Bengaluru (exact address shared with selected builders)",
+  "area": "6th Block",
+  "organizer": "Crustdata",
+  "platform": "Luma",
+  "url": "https://luma.com/6va240ih",
+  "domain": "AI & ML",
+  "tags": [
+   "hackathon",
+   "ai-infrastructure",
+   "data",
+   "agents"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Breakfast, lunch and snacks",
+   "Prizes worth $6,500 for the top three teams",
+   "15,000 Crustdata API credits per builder"
+  ],
+  "audience": "Engineers, researchers, founders and students who have shipped something",
+  "description": "Application-only hackathon for 25 builders at Crustdata's office, focused on software infrastructure, with tech talks on web crawling and entity resolution.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Hidden Events",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "The hirist techground",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "13:00-20:30",
+  "venue": "CONCEPT01, 2nd Main Rd, S.T. Bed, 1st Block Koramangala, Bengaluru 560034",
+  "area": "Koramangala",
+  "organizer": "hirist",
+  "platform": "Luma",
+  "url": "https://luma.com/5a5y0igr",
+  "domain": "AI & ML",
+  "tags": [
+   "hackathon",
+   "mcp",
+   "hiring-tech",
+   "voice-ai"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Cash prize of Rs 50,000",
+   "One month of ElevenLabs Creator",
+   "$50 in Divyam.ai credits",
+   "Swag and certificate"
+  ],
+  "audience": "Developers, designers, data and ML practitioners",
+  "description": "Afternoon hackathon where teams of up to four use the hirist MCP to rethink how hiring works, then pitch to the room, which votes for the winner.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Bengaluru2Go",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "AI Alignment Meetup Bangalore",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "13:00-17:00",
+  "venue": "Matteo Coffea, 2, Church Street, Brigade Rd, Ashok Nagar, Bengaluru 560001",
+  "area": "Church Street",
+  "organizer": "Dhruva P Gowda, Aditya & Prem Tawar",
+  "platform": "Luma",
+  "url": "https://luma.com/k20yj8z4",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-safety",
+   "alignment",
+   "discussion",
+   "community"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Anyone interested in AI safety; no prior work in the field needed",
+  "description": "Small-group discussions on AI safety topics such as open versus closed models, alignment research agendas and neglected risks, followed by shared takeaways.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "IndieWebClub Meetup!",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "14:00-17:00",
+  "venue": "Underline Center, 3rd Floor, above Blue Tokai, 24, 3rd A Cross, 1st Main Rd, Domlur, Bengaluru 560071",
+  "area": "Domlur",
+  "organizer": "Underline Center",
+  "platform": "District",
+  "url": "https://www.district.in/events/indiewebclub-meetup-buy-tickets",
+  "domain": "Dev & Web",
+  "tags": [
+   "indieweb",
+   "personal-websites",
+   "blogging",
+   "community"
+  ],
+  "price": "₹249 onwards",
+  "perks": [],
+  "audience": "Anyone who wants to blog or run their own website; 18+",
+  "description": "Hands-on community session for people who want to own their web presence, with peer help on writing, building and improving personal sites.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "building inside YC - hosted by antimattr [YC F26]",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "17:30-20:30",
+  "venue": "Bengaluru (exact venue shared after registration approval)",
+  "area": null,
+  "organizer": "antimattr",
+  "platform": "Luma",
+  "url": "https://luma.com/sq8pgj9o",
+  "domain": "Startups",
+  "tags": [
+   "y-combinator",
+   "hardware",
+   "voice-ai",
+   "fundraising"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Early-stage founders, operators and investors backing AI companies",
+  "description": "The antimattr founders talk about their Y Combinator F26 batch, building voice-first hardware for AI agents and raising from YC, with open Q&A.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "eChai's Startup Open House in Bengaluru",
+  "date": "2026-12-20",
+  "endDate": null,
+  "time": "11:00-13:00",
+  "venue": "Founder Startup House Koramangala, No.384, 1st A Main Rd, 7th Block, Koramangala, Bengaluru 560095",
+  "area": "Koramangala",
+  "organizer": "eChai Ventures",
+  "platform": "Luma",
+  "url": "https://luma.com/c806yv12",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking",
+   "community"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders and startup professionals",
+  "description": "Informal walk-in gathering for founders and startup people across the city to meet and share what they are working on.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "The Curator: Design #2",
+  "date": "2026-12-26",
+  "endDate": null,
+  "time": "12:00-15:00",
+  "venue": "Tapas Reading Cafe, 2nd Floor, 2628, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Aretaxia",
+  "platform": "Luma",
+  "url": "https://luma.com/up3e10g7",
+  "domain": "Product & Design",
+  "tags": [
+   "design-fundamentals",
+   "ui-design",
+   "ai-tools",
+   "beginner"
+  ],
+  "price": "Free (food or drink order at the cafe requested)",
+  "perks": [],
+  "audience": "Beginners in design",
+  "description": "Beginner-friendly session on hierarchy, typography, layout and taste, and how to apply them with current design and AI tools.",
+  "confidence": "high",
+  "seenOn": [
+   "Hidden Events"
+  ]
+ },
+ {
+  "title": "Space Tech Soiree - An Industry Mixer",
+  "date": "2027-01-08",
+  "endDate": null,
+  "time": "17:30-20:00",
+  "venue": "Bengaluru (exact venue shared after registration approval)",
+  "area": null,
+  "organizer": "India Deep Tech Alliance (IDTA) & AWS",
+  "platform": "Luma",
+  "url": "https://luma.com/a7t0k8pf",
+  "domain": "Startups",
+  "tags": [
+   "spacetech",
+   "deeptech",
+   "investors",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Funded space-tech startups, venture capital firms and industry stakeholders",
+  "description": "Evening mixer after IDTA Space Tech Frontiers India 2027, connecting space-tech founders with investors on financing and commercialisation.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Hands On Workshop on Evaluating LLM Apps, RAG and Agents",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "09:30-16:00",
+  "venue": "Sahaj Software, 3rd Floor, Sulochana Building, 365, 1st Cross Rd, 3rd Block, Koramangala, Bengaluru 560034",
+  "area": "Koramangala",
+  "organizer": "DevDay Bangalore (Sahaj Software)",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/devday_bangalore/events/317820228/",
+  "domain": "AI & ML",
+  "tags": [
+   "llm-evaluation",
+   "rag",
+   "ai-agents",
+   "langsmith",
+   "workshop"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Developers building LLM applications (invite-only, screened registration)",
+  "description": "Workshop on building repeatable evaluations for prompts, RAG pipelines and tool-calling agents, including LLM-as-a-judge and production monitoring. Registration is through the Sahaj link on the Meetup page; an RSVP alone does not count.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup",
+   "Bengaluru2Go",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "Startup Day @ BHIVE: The Founders' Festival",
+  "date": "2027-01-16",
+  "endDate": null,
+  "time": "14:00-18:30",
+  "venue": "BHIVE Platinum Concorde Whitefield Campus, Chinnapanahalli Main Rd, Doddanakundi Industrial Area 2, Whitefield, Bengaluru 560048",
+  "area": "Whitefield",
+  "organizer": "BHIVE Startup Labs",
+  "platform": "Luma",
+  "url": "https://luma.com/startup-day-2027",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "fundraising",
+   "pitching",
+   "national-startup-day"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Goodies from startup stalls",
+   "Free BHIVE day pass",
+   "Pitch-deck template for workshop attendees"
+  ],
+  "audience": "Founders, aspiring entrepreneurs, startup teams, angels and VCs",
+  "description": "National Startup Day event with a founder and VC panel, a 40-seat fundraising workshop, replays of successful pitches and more than 20 startup stalls.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Zero to Rust: A Practical Kickoff for Developers",
+  "date": "2027-01-23",
+  "endDate": null,
+  "time": "10:00-13:00",
+  "venue": "Automation Anywhere Software Pvt Ltd, 12th Floor, Prestige Trade Tower, 45/1, Palace Rd, High Grounds, Bengaluru 560001",
+  "area": "High Grounds",
+  "organizer": "JavaScript Meetup",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/javascriptmeetup/events/317773395/",
+  "domain": "Dev & Web",
+  "tags": [
+   "rust",
+   "programming-languages",
+   "developers"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Developers",
+  "description": "Community meetup introducing Rust to working developers. The organisers are holding the date, with talk titles and speakers still to be announced.",
+  "confidence": "high",
+  "seenOn": [
+   "TechMeetups"
+  ]
+ },
+ {
+  "title": "Grand tech ambush (Webiz 2027)",
+  "date": "2027-02-11",
+  "endDate": "2027-02-12",
+  "time": "08:00-17:00",
+  "venue": "Prin. L.N. Welingkar Institute of Management Development and Research, 102/103, Hosur Rd, Electronic City Phase I, Bengaluru 560100",
+  "area": "Electronic City",
+  "organizer": "Prin. L.N. Welingkar Institute of Management Development and Research",
+  "platform": "Unstop",
+  "url": "https://unstop.com/competitions/grand-tech-ambush-webiz-2027-prin-ln-welingkar-institute-of-management-development-and-research-bengaluru-1854233",
+  "domain": "Data",
+  "tags": [
+   "analytics",
+   "prompt-engineering",
+   "case-competition",
+   "students"
+  ],
+  "price": null,
+  "perks": [
+   "Prizes worth ₹75,000"
+  ],
+  "audience": "Undergraduate and postgraduate students, teams of 2-3",
+  "description": "Two-day, game-themed analytics contest with an escape room, a strategy round, an AI image-prompting round and a data-driven business case.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "AWS Quick User Group - Bengaluru",
+  "date": "2027-02-19",
+  "endDate": null,
+  "time": "14:00-17:00",
+  "venue": "Amazon Development Center, Aquila, Block 12, Bagmane Constellation Business Park, Ferns City, Doddanekkundi, Bengaluru 560048",
+  "area": "Doddanekkundi",
+  "organizer": "AWS Quick User Group - Bengaluru",
+  "platform": "Luma",
+  "url": "https://luma.com/o2t75i0w",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "aws",
+   "ai-agents",
+   "business-intelligence",
+   "automation",
+   "workshop"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "AWS Quick users and builders, beginners included",
+  "description": "Second meetup of the group, covering AWS Quick launches from re:Invent, a customer story and a hands-on workshop on building custom agents and flows.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ }
+]

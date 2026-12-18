@@ -1,0 +1,337 @@
+[
+ {
+  "title": "Voice Agent Hackathon",
+  "date": "2026-12-17",
+  "endDate": null,
+  "time": "13:00-18:30",
+  "venue": "Roastea, 612/3, 80 Feet Rd, 4th Block, Koramangala, Bengaluru 560034",
+  "area": "Koramangala",
+  "organizer": "Rasa",
+  "platform": "Luma",
+  "url": "https://luma.com/4kdbd79k",
+  "domain": "AI & ML",
+  "tags": [
+   "voice-ai",
+   "agents",
+   "hackathon",
+   "conversation-design"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Food",
+   "Prizes"
+  ],
+  "audience": "Conversation designers, CX product leads and others who shape agent behaviour; no coding needed",
+  "description": "Build a working voice agent in one session, then see how it copes with difficult simulated callers. Finishes with demos.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Bengaluru2Go",
+   "Jamao"
+  ]
+ },
+ {
+  "title": "Crossroads - BengalURU",
+  "date": "2026-12-18",
+  "endDate": null,
+  "time": "17:00-19:00",
+  "venue": "A brewery in Nallurhalli, Whitefield, Bengaluru (exact venue shared after registration approval)",
+  "area": "Whitefield",
+  "organizer": "Crossbow Enterprise Cybersecurity",
+  "platform": "Luma",
+  "url": "https://luma.com/y2e7yxdx",
+  "domain": "Security",
+  "tags": [
+   "cybersecurity",
+   "cyber-resilience",
+   "compliance",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Security practitioners and technology leaders",
+  "description": "Small security community evening on keeping systems resilient as AI spreads, with short talks, a demo on continuous assurance and networking.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Sarvam Guild : Sarvam Code",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "16:00-18:00",
+  "venue": "Doopanahalli, Indiranagar, Bengaluru (exact venue shared after registration approval)",
+  "area": "Indiranagar",
+  "organizer": "Sarvam",
+  "platform": "Luma",
+  "url": "https://luma.com/ouxulji8",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-coding",
+   "developer-tools",
+   "product-launch"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Beta access",
+   "Free credits",
+   "Coffee and food"
+  ],
+  "audience": "Developers, founders and engineering leads",
+  "description": "First look at the Sarvam Code developer tool, with its team explaining how it was built and what comes next. Attendees can try it on their own laptops.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma (Sarvam Guild calendar)"
+  ]
+ },
+ {
+  "title": "Koramangala Edition: Bengaluru Startup Meetup (eChai)",
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Founder Startup House Bangalore, 384, 1st A Main Rd, 7th Block, Koramangala, Bengaluru 560095",
+  "area": "Koramangala",
+  "organizer": "eChai Ventures",
+  "platform": "Luma",
+  "url": "https://luma.com/wkfpjbpy",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "go-to-market",
+   "fundraising",
+   "networking"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, operators and startup professionals",
+  "description": "Panel with founders and operators on early wins, go-to-market, hiring and fundraising, followed by networking.",
+  "confidence": "high",
+  "seenOn": [
+   "Techsnap",
+   "Jamao",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Bangalore Founders Raising in San Francisco",
+  "date": "2026-12-24",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Sherlock.sh India HQ, 2628, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Metal.so and Sherlock.sh",
+  "platform": "Luma",
+  "url": "https://luma.com/luzk43ru",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "fundraising",
+   "venture-capital",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Food and drinks"
+  ],
+  "audience": "Founders raising, or planning to raise, from US investors",
+  "description": "Informal evening for 40-50 founders to compare notes on raising venture capital in San Francisco, from finding investors to shaping the pitch.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "AI Career Lab by TENCYS · Bengaluru",
+  "date": "2026-12-26",
+  "endDate": null,
+  "time": "14:00-18:00",
+  "venue": "Doddanakundi Industrial Area 2, Whitefield, Bengaluru (exact venue shared after registration approval)",
+  "area": "Whitefield",
+  "organizer": "TENCYS",
+  "platform": "Luma",
+  "url": "https://luma.com/08600dng",
+  "domain": "AI & ML",
+  "tags": [
+   "agents",
+   "careers",
+   "hands-on",
+   "workshop"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Students, graduates and working professionals, 18 or older; needs a laptop and an active Claude Pro plan",
+  "description": "Hands-on lab for 24 people: follow a real business process, find where AI helps, then build and demo an agent with TENCYS engineers.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Ship Night at Hackyard House: Ship It or Sell It Before Midnight",
+  "date": "2026-12-28",
+  "endDate": "2026-12-29",
+  "time": "20:00-02:00",
+  "venue": "Hackyard House, BTM Layout, Bengaluru (full address shared with approved guests)",
+  "area": "BTM Layout",
+  "organizer": "Hackyard",
+  "platform": "Luma",
+  "url": "https://luma.com/s396wnq7",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "build-night",
+   "demo",
+   "sales"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Bengaluru founders with a live product and real users or revenue",
+  "description": "Late-night session where founders either release a feature or close a paying user, then demo in 90 seconds. Winners are offered a place in the Hackyard House residency.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma (Hackyard calendar)"
+  ]
+ },
+ {
+  "title": "Crack with Us- MIND YOUR BUSINESS",
+  "date": "2026-12-30",
+  "endDate": null,
+  "time": "11:30-17:00",
+  "venue": "Bengaluru (venue not listed)",
+  "area": null,
+  "organizer": "MIND YOUR BUSINESS",
+  "platform": "Luma",
+  "url": "https://luma.com/ct15a5eg",
+  "domain": "AI & ML",
+  "tags": [
+   "hackathon",
+   "claude",
+   "cognition",
+   "stripe",
+   "ai-products"
+  ],
+  "price": "Free",
+  "perks": [
+   "Prizes"
+  ],
+  "audience": "Developers and product builders",
+  "description": "Final showcase of a month-long online build contest, where selected teams present AI products with Stripe payments to a jury.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray",
+   "AllEvents",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Coffee & Clarity (AWS Student Builder Group, DSCE)",
+  "date": "2026-12-31",
+  "endDate": null,
+  "time": "15:00-17:00",
+  "venue": "Building 10, Dayananda Sagar College of Engineering, Bengaluru",
+  "area": null,
+  "organizer": "AWS SBG at Dayananda Sagar College of Engineering",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/aws-sbg-at-dayananda-sagar-college-of-engineering/events/317847755/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "aws",
+   "student-community",
+   "networking"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Student builders",
+  "description": "Casual meetup of the college's AWS student builder group to swap ideas and find people to work with.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup"
+  ]
+ },
+ {
+  "title": "AI Researchers Demo Night @ Sherlock.sh (Bangalore)",
+  "date": "2027-01-07",
+  "endDate": null,
+  "time": "18:00-20:30",
+  "venue": "Sherlock.sh India HQ, 2628, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Sherlock.sh",
+  "platform": "Luma",
+  "url": "https://luma.com/lptuxeux",
+  "domain": "AI & ML",
+  "tags": [
+   "ai-research",
+   "demo-night",
+   "reinforcement-learning",
+   "world-models"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Food and drinks"
+  ],
+  "audience": "AI researchers and people training models or implementing papers",
+  "description": "Evening of research demos and discussion where unfinished work and failed experiments are welcome and company pitches are not.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "AIBoomi's AI Over Coffee",
+  "date": "2027-01-24",
+  "endDate": null,
+  "time": "08:30-10:00",
+  "venue": "Stage 2, Bengaluru (exact venue shared after registration approval)",
+  "area": null,
+  "organizer": "AIBoomi",
+  "platform": "Luma",
+  "url": "https://luma.com/aiovercoffeejan2027",
+  "domain": "Startups",
+  "tags": [
+   "ai-startups",
+   "founders",
+   "peer-learning"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Founders of early-stage or growing AI startups",
+  "description": "Small breakfast-hour gathering for AI founders to discuss what is and is not working in their companies. Luma showed registration as sold out on 17 December.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma (AIBoomi calendar)"
+  ]
+ },
+ {
+  "title": "Sherlock'D : A Detective-Themed CTF Challenge (Offline Finale)",
+  "date": "2027-01-30",
+  "endDate": null,
+  "time": null,
+  "venue": "RV College of Engineering, Bengaluru",
+  "area": null,
+  "organizer": "Google Developer Groups On Campus RVCE",
+  "platform": "Unstop",
+  "url": "https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
+  "domain": "Security",
+  "tags": [
+   "ctf",
+   "cybersecurity",
+   "forensics",
+   "cryptography",
+   "college"
+  ],
+  "price": "₹400 for teams that reach the finale",
+  "perks": [
+   "Cash prizes"
+  ],
+  "audience": "Teams of 1-3 with basic security and networking knowledge",
+  "description": "On-campus final of a mystery-themed capture-the-flag contest for the top 50 teams from an online qualifier on 20 December. Registration closes on 18 December.",
+  "confidence": "high",
+  "seenOn": [
+   "Unstop"
+  ]
+ }
+]

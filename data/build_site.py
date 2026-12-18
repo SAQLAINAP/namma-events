@@ -204,4 +204,18 @@ for seg, title, sub in (("tech", "Namma Tech Events", desc),
 <link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml"></head>
 <body><noscript><a href="{BASE}{'live.html' if seg == 'live' else '?mode=' + seg}">Open {title}</a></noscript></body></html>
 """)
+# app updates: the mobile app downloads these pages from here and runs them (see "updates from the website" in index.html).
+# The version is a hash of the files, so a rebuild that changes nothing keeps it; minBuild and the newest APK come from data/app.json.
+APP = json.load(open(os.path.join(ROOT, "data", "app.json")))
+WEB_FILES = ["index.html", "live.html", "vendor/qrcode.js", "favicon.svg", "manifest.webmanifest"]
+WEB_FILES = [p for p in WEB_FILES if os.path.exists(os.path.join(OUT, p))]
+_rd = lambda p: open(os.path.join(OUT, p), encoding="utf-8").read()
+ver = hashlib.sha256("\n".join(p + "\0" + _rd(p) for p in WEB_FILES).encode()).hexdigest()[:12]
+_ix = _rd("index.html")
+assert _ix.count('/*WEBVER*/"dev"/*ENDWEBVER*/') == 1, "WEB_VER marker missing from index.html"
+open(os.path.join(OUT, "index.html"), "w", encoding="utf-8").write(_ix.replace('/*WEBVER*/"dev"/*ENDWEBVER*/', f'/*WEBVER*/"{ver}"/*ENDWEBVER*/'))
+json.dump({"web": {"version": ver, "minBuild": APP["web"]["minBuild"],
+                   "files": [{"path": p, "sha256": hashlib.sha256(_rd(p).encode()).hexdigest()} for p in WEB_FILES]},
+           "apk": APP["apk"]}, open(os.path.join(OUT, "app-update.json"), "w"), indent=1)
+print(f"app pages {ver} ({len(WEB_FILES)} files)")
 print(f"built docs/ with {n} events")

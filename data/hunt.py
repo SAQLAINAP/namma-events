@@ -13,6 +13,7 @@ Usage:
   python3 -I data/hunt.py page <url> [<url>...]               # score pages
   python3 -I data/hunt.py siblings <url>                      # swap the city in an event URL, probe each twin
   python3 -I data/hunt.py series                              # run `siblings` on every seed in data/series.json
+  python3 -I data/hunt.py annual                              # yearly flagships at a fixed address (data/series.json): any new date?
   python3 -I data/hunt.py listing <url> [<url>...]            # calendars that list title/date/city as text (agencies, communities)
   python3 -I data/hunt.py dorks [Company ...]                 # print web-search queries
 See data/HUNTING.md for the reasoning behind each pattern.
@@ -298,6 +299,41 @@ def cmd_series():
         cmd_siblings([sd["url"]])
 
 
+# --- 4a. Yearly flagships ----------------------------------------------------
+# Some big events reuse one address every year (aws.amazon.com/events/ai_conclave/). The company's events index may
+# never link to it, and nothing in the URL changes, so the only trace is a new date on a page we already know.
+def cmd_annual():
+    """Re-read every fixed-address yearly event and report upcoming dates that aren't in the library yet."""
+    import os
+    here = os.path.dirname(os.path.abspath(__file__))
+    seeds = json.load(open(os.path.join(here, "series.json")))["annual"]
+    listed = json.load(open(os.path.join(os.path.dirname(here), "docs", "events.json")))["events"]
+    for sd in seeds:
+        u = sd["url"]
+        try: raw, final = fetch_full(u)
+        except Exception as e: print(f"  BLOCKED {getattr(e, 'code', e.__class__.__name__)}  {sd['name']}  {u}"); continue
+        if soft_404(raw, u, final): print(f"  GONE     {sd['name']}  {u}"); continue
+        body = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", raw)
+        text = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", body)))
+        found = {}
+        for m in RX_DATE.finditer(text):
+            d = page_date(m.group(0))
+            around = text[max(0, m.start() - 160):m.end() + 160]
+            # a touring event's page lists other cities too: keep only dates that sit next to Bengaluru
+            if d and d >= TODAY and (not sd.get("tour") or RX_CITY.search(around)): found.setdefault(d, around)
+        for m in RX_STARTDATE.finditer(raw):
+            d = date.fromisoformat(m.group(1))
+            if d >= TODAY and not sd.get("tour"): found.setdefault(d, "startDate in the page data")
+        if not found: print(f"  waiting  {sd['name']}: no upcoming date yet  {u}"); continue
+        d = min(found); key = re.compile(sd["match"], re.I)
+        hit = [e for e in listed if key.search(e["title"]) and e["date"] >= TODAY.isoformat()]
+        if any(e["date"] <= d.isoformat() <= (e.get("endDate") or e["date"]) for e in hit): print(f"  listed   {sd['name']}: {d}  {u}")
+        elif re.search(r"will not go ahead|cancell?ed|postponed|decided to pause", found[d], re.I): print(f"  OFF      {sd['name']}: {d} looks called off  {u}\n             {found[d].strip()[:300]}")
+        elif (d - TODAY).days > 150: print(f"  later    {sd['name']}: {d}, beyond the 150 days we list  {u}")
+        # read the quoted text before adding: the date can be a ticket deadline rather than the event
+        else: print(f"  {'CHECK   ' if hit else 'NEW     '} {sd['name']}: {d}" + (f" (library has {hit[0]['date']})" if hit else "") + f"  {u}\n             {found[d].strip()[:300]}")
+
+
 # --- 4b. Text listings -------------------------------------------------------
 # Event agencies (StrategINK runs MongoDB/Google Cloud/IBM roundtables) and communities (GrowthX hosts
 # Lenskart's hiring hackathon) list events as plain text blocks: title, date, city. The vendor's own site
@@ -387,6 +423,7 @@ if __name__ == "__main__":
     elif cmd == "hub": cmd_hub(args)
     elif cmd == "siblings": cmd_siblings(args)
     elif cmd == "series": cmd_series()
+    elif cmd == "annual": cmd_annual()
     elif cmd == "listing": cmd_listing(args)
     elif cmd == "dorks": print("\n".join(dorks(args)))
     else: sys.exit(__doc__)

@@ -11,7 +11,7 @@
    "cadence": "weekly",
    "group": "Race calendars",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Best Bengaluru road-race calendar; WP JSON at /wp-json/wp/v2/event_listing?search=bengaluru lists all"
   },
   {
@@ -20,7 +20,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Aggregates many local runs; dates sometimes wrong, verify"
   },
   {
@@ -29,7 +29,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Ticketing for Thump, Feed India, Empire, Times Internet, SBI Green"
   },
   {
@@ -38,7 +38,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Small local runs (Sarjapura, Unity, Kannadotsava)"
   },
   {
@@ -47,7 +47,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Event pages at /events/<slug> render; registrations.* subdomain is JS-only"
   },
   {
@@ -119,7 +119,7 @@
    "cadence": "weekly",
    "group": "Race calendars",
    "slice": "endurance",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Bangalore Randonneurs BRMs live at audaxindia.in/event-e-<id>; 2027 BR events are IDs 10782-10796 plus Fleche at 10835. eventsv2.php filter is JS-driven and returned 0 events to plain fetch; fetching event pages directly works. Start points get added closer to ride date."
   },
   {
@@ -182,7 +182,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "endurance",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "OCR series ticketing; also hosts HYFIT Games and HYROX-simulation listings."
   },
   {
@@ -191,7 +191,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "endurance",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "ld+json event data parses cleanly; mostly road runs, but carried Devils Circuit with time/geo. Cycling category was empty."
   },
   {
@@ -200,7 +200,7 @@
    "cadence": "weekly",
    "group": "Race calendars",
    "slice": "endurance",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Server-rendered list, mostly road runs; occasionally lists OCR (Devils Circuit)."
   },
   {
@@ -236,7 +236,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "No run events listed on fetch; most Luma run pages found via search were past events."
   },
   {
@@ -245,7 +245,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "Surfaced Founders Running Club and Dazflo runs."
   },
   {
@@ -254,7 +254,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": ""
   },
   {
@@ -263,7 +263,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "Mostly ticketed races."
   },
   {
@@ -272,7 +272,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "No Bengaluru runs found."
   },
   {
@@ -281,7 +281,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "Directory of 25 Bengaluru clubs; few dated upcoming runs, most schedules not stated."
   },
   {
@@ -290,7 +290,7 @@
    "cadence": "weekly",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Weekly Saturday 7 AM series; venue TBA."
   },
   {
@@ -299,7 +299,7 @@
    "cadence": "weekly",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Run For Change, Sundays 7 AM."
   },
   {
@@ -308,7 +308,7 @@
    "cadence": "weekly",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Free 5K every Sunday 8 AM, Cubbon Park."
   },
   {
@@ -317,7 +317,7 @@
    "cadence": "weekly",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Saturdays 6:30 AM."
   },
   {
@@ -326,7 +326,7 @@
    "cadence": "weekly",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Tue/Thu/Sat 5:30 AM Cubbon Park, paid coaching."
   },
   {
@@ -335,7 +335,7 @@
    "cadence": "weekly",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Lists Stride, ASICS RC, adidas Runners, Jayanagar Jaguars schedules (third-party, unverified)."
   },
   {
@@ -344,7 +344,7 @@
    "cadence": "weekly",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Paid training programs; no schedule on site."
   },
   {
@@ -353,7 +353,7 @@
    "cadence": "weekly",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Weekly Saturday runs, no time stated."
   },
   {
@@ -362,7 +362,7 @@
    "cadence": "weekly",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "No schedule stated; registrations open Wednesdays per hangout.in."
   },
   {
@@ -371,7 +371,7 @@
    "cadence": "weekly",
    "group": "Race calendars",
    "slice": "endurance",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Aggregator with ~30 dated Bengaluru runs Dec 2026–Mar 2027, incl. RunnersDuniya-published ones; event pages often lack organiser links, so verify elsewhere."
   },
   {
@@ -380,7 +380,7 @@
    "cadence": "weekly",
    "group": "Race calendars",
    "slice": "endurance",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "25 Bengaluru races; detail pages carry JSON-LD dates/venues and link out to the organiser or registration page (BibEvents, RaceIQ, IndiaRunning, official sites)."
   },
   {
@@ -416,7 +416,7 @@
    "cadence": "weekly",
    "group": "Race calendars",
    "slice": "endurance",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "HYROX tracker; shows HYROX Bengaluru 2027 as 19–23 May 2027 at BIEC Hall 4, tickets not on sale (updated 16 Nov 2026)."
   },
   {
@@ -452,7 +452,7 @@
    "cadence": "weekly",
    "group": "Race calendars",
    "slice": "swim_strength",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Bengaluru portal posting KSA meets (state masters, Gunjur Lake open-water swim); nothing dated in window"
   },
   {
@@ -461,7 +461,7 @@
    "cadence": "weekly",
    "group": "Race calendars",
    "slice": "swim_strength",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Sanctioned pool meets in Bengaluru (mostly inter-school); open-water circuits mentioned without dates"
   },
   {
@@ -470,7 +470,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "swim_strength",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Mostly spectator sports; occasional fitness competitions (e.g. HyFit 'Perform')"
   },
   {
@@ -488,7 +488,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "tournaments",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Best source: SSR listing + detail pages with fees/categories; times stored in UTC (+5:30). Mostly badminton."
   },
   {
@@ -497,7 +497,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "tournaments",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Tournament cards in __NEXT_DATA__; detail pages at /experience-details/<key>. Not blocked."
   },
   {
@@ -506,7 +506,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "tournaments",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "JSON-LD listings; mostly runs, occasional box cricket. Listing-only -> medium."
   },
   {
@@ -542,7 +542,7 @@
    "cadence": "weekly",
    "group": "Race calendars",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Bengaluru race hub with upcoming races by distance, in plain HTML (26 upcoming when added)."
   },
   {
@@ -551,7 +551,7 @@
    "cadence": "weekly",
    "group": "Race calendars",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Bengaluru race directory with prices and event links (also /running-events/10k-in/bengaluru and /half-marathon-in/bengaluru)."
   },
   {
@@ -560,7 +560,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Race management and registration platform for charity and corporate runs. Listings load with JavaScript, so a plain page read may come back empty; use a browser or Deep fetch."
   },
   {
@@ -578,7 +578,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Local ticketing for 5Ks, 10Ks and half marathons (e.g. Thump). Listings load with JavaScript, so a plain page read may come back empty; use a browser or Deep fetch."
   },
   {
@@ -587,7 +587,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "National registration and chip-timing portal; filter for Bengaluru. Listings load with JavaScript, so a plain page read may come back empty; use a browser or Deep fetch."
   },
   {
@@ -596,7 +596,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Ticketing for marathons and walkathons (Thump, MAHETHON, Feed India Run, Bengaluru Runners community runs). Listings load with JavaScript, so a plain page read may come back empty; use a browser or Deep fetch."
   },
   {
@@ -605,7 +605,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "road",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Race timing and ticketing listing 1000+ Indian races; filter for Bengaluru. Listings load with JavaScript, so a plain page read may come back empty; use a browser or Deep fetch."
   },
   {
@@ -614,7 +614,7 @@
    "cadence": "weekly",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Community calendar of free runs, long runs with pacers and time trials. Listings load with JavaScript, so a plain page read may come back empty; use a browser or Deep fetch."
   },
   {
@@ -632,7 +632,7 @@
    "cadence": "weekly",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-09",
+   "lastFetched": "2026-12-16",
    "note": "Zero-fee RSVP platform; weekly clubs (Cubbon Run, PaceX, Stride, Cadance, Frontrunners, BEL Bullets, JP Nagar RC, Daud RC)."
   },
   {
@@ -668,7 +668,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "Club's own events page (Webflow); lists every Stride and Slay Run Club event with its own page. Empty between announcements."
   },
   {
@@ -677,7 +677,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "~52K members; 'Next run' card plus partner events (e.g. ADRI). Instagram handle @stride_runclub_bengaluru (not crawled)."
   },
   {
@@ -686,7 +686,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "~40K members; weekday night city runs, weekend sunrise runs, DJ coffee raves; some events ticketed. Weekly sessions at Cubbon Park."
   },
   {
@@ -695,7 +695,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "~8.6K members; weekly road runs (e.g. Saturday long runs), brand takeovers (Play Blue, Koramangala)."
   },
   {
@@ -704,7 +704,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "Multi-city (Bengaluru, Mumbai, Delhi); keep only runs whose venue is in Bengaluru. Free weekend runs and shakeouts."
   },
   {
@@ -713,7 +713,7 @@
    "cadence": "daily",
    "group": "Run clubs",
    "slice": "clubs",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-18",
    "note": "Since 2016, Bengaluru + Mumbai; mostly logs races members ran, occasionally posts its own training runs."
   }
  ]

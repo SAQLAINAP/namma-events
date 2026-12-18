@@ -35,6 +35,16 @@ for cf in sorted(glob.glob(os.path.join(D, "v*", "*_corrections.json")))+sorted(
         for k, v in json.load(open(cf)).items():
             if k.startswith("http") and isinstance(v, dict): CORR.setdefault(clean_url(k) or k, {}).update(v)
     except Exception as e: print("bad corrections", cf, e)
+# Links must go straight to the event or its registration page, never to another event directory.
+# Listing sites are for discovery only: a correction (data/corrections.json or a daily *_corrections.json)
+# can swap in the direct page; anything still pointing at a listing is dropped.
+LISTING_HOSTS = ("b2bangalore.com", "techsnap.in", "10times.com", "eventnews.in", "gracker.ai", "meetgrow.in", "bengaluru2go.in", "heapheaphurray.com")
+def is_listing(u):
+    s = urlsplit(u); h = s.netloc.lower().removeprefix("www.")
+    if any(h == x or h.endswith("." + x) for x in LISTING_HOSTS): return True
+    # Allevents sells some events itself (".../<slug>-tickets/<id>"): that page is the registration page. Other Allevents pages are copies.
+    return h.endswith("allevents.in") and not re.search(r"-tickets/\d+/?$", s.path)
+dropped = []
 out, seen = [], {}
 for f in files:
     p = os.path.join(D, f)
@@ -53,6 +63,9 @@ for f in files:
             if CORR[u].get("cancelled"): continue
             e.update({k: v for k, v in CORR[u].items() if k != "cancelled"})
             u = e["url"] = clean_url(e["url"]) or u
+        if is_listing(u):
+            if (e.get("endDate") or e["date"]) >= TODAY: dropped.append((e["date"], e["title"], u))
+            continue
         e["platform"] = plat_from_url(u, e.get("platform"))
         if e.get("domain") not in DOMS: e["domain"] = "Dev & Web"
         if (e.get("endDate") or e["date"]) < TODAY or e["date"] > UNTIL: continue
@@ -70,6 +83,7 @@ for f in files:
             continue
         seen[k1] = seen[k2] = len(out); out.append(e)
 out.sort(key=lambda e: e["date"])
+for d in sorted(set(dropped)): print("dropped listing link (needs a direct page):", *d)
 print("total", len(out))
 from collections import Counter
 print(Counter(e["domain"] for e in out)); print(Counter(e["platform"] for e in out))
