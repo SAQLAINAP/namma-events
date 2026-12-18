@@ -100,6 +100,15 @@ select{background:var(--sheet);border:2px solid var(--ink);border-radius:0;paddi
   box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink);transition:transform .12s,box-shadow .12s}
 .card:hover,.card:focus-visible{transform:translate(-3px,-3px);box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink),7px 7px 0 5px var(--ink)}
 .card:focus-visible{outline:3px solid var(--acc);outline-offset:9px}
+/* each card is a ticket: a dashed tear under the poster band, punched notches at both ends of it */
+.card:active{transform:translate(-1px,-1px);box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--ink),3px 3px 0 5px var(--ink);transition-duration:.06s}
+.card .body{position:relative;background:linear-gradient(90deg,var(--ink-3) 55%,#0000 0) 0 0/10px 2px repeat-x}
+.card .body::before,.card .body::after{content:"";position:absolute;top:-10px;width:20px;height:20px;box-sizing:border-box;border-radius:50%;background:var(--bg);border:2px solid var(--ink);pointer-events:none}
+.card .body::before{left:-12px;clip-path:inset(0 0 0 50%)}
+.card .body::after{right:-12px;clip-path:inset(0 50% 0 0)}
+.poster .av{transition:transform .18s cubic-bezier(.3,1.5,.5,1)}
+.card:hover .poster .av{transform:rotate(3deg) scale(1.08)}
+@media (prefers-reduced-motion:reduce){.card,.poster .av{transition:none}.card:hover,.card:active{transform:none}.card:hover .poster .av{transform:rotate(7deg)}}
 .poster{position:relative;height:128px;background:var(--c);overflow:hidden;display:flex;align-items:flex-end;justify-content:center;padding-bottom:12px}
 .poster::before{content:"";position:absolute;inset:-6px;background-image:radial-gradient(var(--blue) 32%,transparent 34%);background-size:9px 9px;opacity:.5;
   -webkit-mask:linear-gradient(var(--a),#000,transparent 75%);mask:linear-gradient(var(--a),#000,transparent 75%);transform:translate(3px,2px)}
