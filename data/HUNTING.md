@@ -261,3 +261,16 @@ AWS AI Conclave 2027 (21 Jan, Sheraton Grand Whitefield) was missed. Our only AW
 - **Add a seed** whenever a yearly Bengaluru event turns up at an address without a year in it.
 - **Subpages can lag.** The conclave's FAQ still described the 2026 edition while its overview and agenda showed 2027. Trust the overview page and the agenda.
 - GIDS 2027 (27–30 April) is called off: Saltmarch has paused the event.
+
+### Finding new sources (18 Dec 2026)
+
+Good sources are organisers who keep hosting: a Luma calendar, a Meetup group, or an events page on their own site. A site built for one event is not a source. Our crawl history already shows who the recurring organisers are.
+
+- **`hunt.py organisers [tech|fitness]`** ranks organisers by how many distinct dates they ran in every saved crawl, and leaves out the ones a source already covers. For each lead, find its recurring page and add it if it has upcoming Bengaluru events.
+- The first pass (18 Dec) added 27 tech sources (eChai, 10 Luma calendars such as AI House and AIBoomi, 16 Meetup groups such as BangPypers and CEDAT) and 2 fitness sources (JP Nagar Run Club, Banashankari Cycling Club).
+- **Rejected, and why:**
+  - Pure listings: Startup Grants India.
+  - Unreadable without JavaScript, or blocking our honest user agent: Townscript's city index, Devnovate, Khelomore, MyRaceIndia, Hudle, BookMyShow sports.
+  - Too sparse: Reskilll, Startup Grind Bangalore, Founders Cluster.
+  - Out of scope: District's workshops, Collabnix.
+- The fortnightly refresh runs this every time.

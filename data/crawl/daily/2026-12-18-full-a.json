@@ -1,0 +1,21 @@
+[
+  {
+    "title": "Data Engineering Summit 2027 (DES 2027)",
+    "date": "2027-05-13",
+    "endDate": "2027-05-14",
+    "time": null,
+    "venue": "NIMHANS Convention Centre, Hosur Road, Lakkasandra, Bengaluru 560029",
+    "area": "Lakkasandra",
+    "organizer": "AIM (Analytics India Magazine)",
+    "platform": "Official site",
+    "url": "https://des.analyticsindiamag.com/tickets",
+    "domain": "Data",
+    "tags": ["data engineering", "agentic data stack", "streaming", "data governance", "platform engineering", "conference"],
+    "price": "₹6,000 + GST",
+    "perks": ["Lunch and refreshments both days"],
+    "audience": "Data engineers, data platform teams and data leaders",
+    "description": "Sixth edition of AIM's two-day, four-track data engineering conference, themed 'The Agentic Data Stack', with talks, panels, an expo and optional hands-on workshops.",
+    "confidence": "high",
+    "seenOn": ["aim.media/discover-events"]
+  }
+]

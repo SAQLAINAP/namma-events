@@ -74,7 +74,7 @@ if os.path.exists(_qr):
     os.makedirs(os.path.join(OUT, "vendor"), exist_ok=True)
     shutil.copy(_qr, os.path.join(OUT, "vendor", "qrcode.js"))
 
-for name in ["favicon.svg", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "og.png"]:
+for name in ["favicon.svg", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "og.png"]:
     shutil.copy(os.path.join(ASSETS, name), os.path.join(OUT, name))
 
 json.dump({
@@ -84,6 +84,7 @@ json.dump({
     "icons": [
         {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
         {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
+        {"src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"},
         {"src": "favicon.svg", "sizes": "any", "type": "image/svg+xml"},
     ],
 }, open(os.path.join(OUT, "manifest.webmanifest"), "w"), indent=2)

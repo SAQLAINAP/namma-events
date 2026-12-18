@@ -907,6 +907,33 @@ DESCRIPTION:Informal walk-in gathering for founders and startup people acro
 URL:https://luma.com/c806yv12
 END:VEVENT
 BEGIN:VEVENT
+UID:ad7b78e15ac2e20a-2026-12-20@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART:20261220T123000Z
+DTEND:20261220T143000Z
+SUMMARY:Founders Meet Up - Namma Weekend Community
+LOCATION:Bagelstein Koramangala\, Intermediate Ring Road\, 4th Block\, Kora
+ mangala\, Bengaluru
+DESCRIPTION:Networking evening for founders and investors with speed networ
+ king and pitch feedback.\nRegister: https://www.aroundu.in/plan/6b1f9e0a65
+ 686e2a9ef5aa4e
+URL:https://www.aroundu.in/plan/6b1f9e0a65686e2a9ef5aa4e
+END:VEVENT
+BEGIN:VEVENT
+UID:333e235be2d31e97-2026-12-20@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART:20261220T053000Z
+DTEND:20261220T073000Z
+SUMMARY:100x Ambition Hackathon
+LOCATION:LocalHost Bangalore office (address shown to approved guests)\, Be
+ ngaluru
+DESCRIPTION:One-day AI hackathon with a Research track for ambitious AI-for
+ -science projects and a Whimsical Ideas track for playful builds\, ending 
+ with demos from every team. Spots are confirmed after host approval.\nRegi
+ ster: https://luma.com/m5rbtyjn
+URL:https://luma.com/m5rbtyjn
+END:VEVENT
+BEGIN:VEVENT
 UID:fe933c702a1f0882-2026-12-20@nammatechevents
 DTSTAMP:20261218T000000Z
 DTSTART:20261220T103000Z
@@ -2181,6 +2208,21 @@ DESCRIPTION:AWS's flagship AI event in India\, now in its 10th year: a keyn
 URL:https://aws.amazon.com/events/ai_conclave/
 END:VEVENT
 BEGIN:VEVENT
+UID:5518d9e868a19f59-2027-01-21@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART:20270121T113000Z
+DTEND:20270121T133000Z
+SUMMARY:Google Cloud AI Forum: Gemini - Voice for Bharat (Bengaluru)
+LOCATION:The Ritz-Carlton\, 99 Residency Road\, Shanthala Nagar\, Ashok Nag
+ ar\, Bengaluru 560025\, Residency Road / Ashok Nagar\, Bengaluru
+DESCRIPTION:Closed-door Google Cloud leadership forum with live demos of Ge
+ mini real-time multilingual voice AI for customer conversations\, peer ben
+ chmarks and a private CXO dinner. Registrations are reviewed\; approved gu
+ ests get a confirmation.\nRegister: https://rsvp.withgoogle.com/events/gem
+ ini-voiceforbharat-blr
+URL:https://rsvp.withgoogle.com/events/gemini-voiceforbharat-blr
+END:VEVENT
+BEGIN:VEVENT
 UID:35f02424af2b5475-2027-01-22@nammatechevents
 DTSTAMP:20261218T000000Z
 DTSTART:20270122T033000Z
@@ -2972,6 +3014,20 @@ DESCRIPTION:Academic conference on AI\, big data\, cloud computing\, sustai
 URL:https://icoeca.com/2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:bb57de2f6291fa01-2027-03-11@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:CIO Leadership Live India AI Roadshow - Bengaluru
+LOCATION:Bengaluru (venue to be announced)\, Bengaluru
+DESCRIPTION:Bengaluru stop of Foundry's CIO Leadership Live India roadshow 
+ (after Mumbai and Delhi)\, on the 2027 theme of scaling AI from pilot to m
+ easurable ROI\, with industry tracks for BFSI\, manufacturing\, ITES\, ret
+ ail\, healthcare and government.\nRegister: https://event.foundryco.com/ci
+ o-100-leadership-live-in/
+URL:https://event.foundryco.com/cio-100-leadership-live-in/
+END:VEVENT
+BEGIN:VEVENT
 UID:d4c6c8d06a1e0995-2027-03-13@nammatechevents
 DTSTAMP:20261218T000000Z
 DTSTART:20270313T051500Z
@@ -3155,5 +3211,19 @@ DESCRIPTION:STeP-IN's automotive technology conference bringing together ex
  perts and innovators from the automotive industry.\nRegister: https://konf
  hub.com/automotive-tech-conference-2027
 URL:https://konfhub.com/automotive-tech-conference-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:00ad313985878dc5-2027-05-13@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270515
+SUMMARY:Data Engineering Summit 2027 (DES 2027)
+LOCATION:NIMHANS Convention Centre\, Hosur Road\, Lakkasandra\, Bengaluru 5
+ 60029\, Lakkasandra\, Bengaluru
+DESCRIPTION:Sixth edition of AIM's two-day\, four-track data engineering co
+ nference\, themed 'The Agentic Data Stack'\, with talks\, panels\, an expo
+  and optional hands-on workshops.\nRegister: https://des.analyticsindiamag
+ .com/tickets
+URL:https://des.analyticsindiamag.com/tickets
 END:VEVENT
 END:VCALENDAR

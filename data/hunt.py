@@ -14,8 +14,11 @@ Usage:
   python3 -I data/hunt.py siblings <url>                      # swap the city in an event URL, probe each twin
   python3 -I data/hunt.py series                              # run `siblings` on every seed in data/series.json
   python3 -I data/hunt.py annual                              # yearly flagships at a fixed address (data/series.json): any new date?
+  python3 -I data/hunt.py organisers [tech|fitness]            # organisers who keep hosting events but have no source of their own
   python3 -I data/hunt.py listing <url> [<url>...]            # calendars that list title/date/city as text (agencies, communities)
   python3 -I data/hunt.py dorks [Company ...]                 # print web-search queries
+  python3 -I data/hunt.py social [tech|fitness|all]           # web-search queries for public X / Reddit / Instagram posts
+  python3 -I data/hunt.py social-score <results.txt> [...]    # regex-score saved search results; print leads + registration links
 See data/HUNTING.md for the reasoning behind each pattern.
 """
 import json, re, sys, gzip, html
@@ -334,6 +337,48 @@ def cmd_annual():
         else: print(f"  {'CHECK   ' if hit else 'NEW     '} {sd['name']}: {d}" + (f" (library has {hit[0]['date']})" if hit else "") + f"  {u}\n             {found[d].strip()[:300]}")
 
 
+# --- 4c. Recurring organisers -------------------------------------------------
+# New sources come from organisers who host again and again (a Luma calendar, a Meetup group, their own events page),
+# never from one-off event sites. Every crawl we ever saved shows who those are: rank organisers by how many distinct
+# dates they ran, and drop the ones a source already covers. Then find each one's calendar/group page and add it.
+PLATFORM_HOSTS = {"luma.com", "lu.ma", "meetup.com", "konfhub.com", "unstop.com", "eventbrite.com", "eventbrite.co.uk",
+                  "district.in", "in.bookmyshow.com", "allevents.in", "townscript.com", "devfolio.co", "commudle.com",
+                  "hasgeek.com", "playo.co", "playmatches.com", "offlyn.life", "aroundu.in", "instagram.com", "forms.gle",
+                  "docs.google.com", "linkedin.com", "x.com", "twitter.com", "youtube.com"}
+
+def cmd_organisers(args):
+    import glob, os
+    from collections import defaultdict
+    here = os.path.dirname(os.path.abspath(__file__))
+    mode = (args or ["tech"])[0]
+    crawl = os.path.join(here, "fitness", "crawl") if mode == "fitness" else os.path.join(here, "crawl")
+    reg = json.load(open(os.path.join(here, "fitness", "sources.json") if mode == "fitness" else os.path.join(here, "sources.json")))["sources"]
+    host = lambda u: (urlsplit(u or "").hostname or "").lower().removeprefix("www.")
+    covered_hosts = {host(x["url"]) for x in reg} - PLATFORM_HOSTS
+    covered_text = " ".join((x["name"] + " " + x.get("note", "") + " " + x["url"]).lower() for x in reg)
+    norm = lambda o: re.sub(r"\s+", " ", re.sub(r"\(.*?\)|[^a-z0-9 &.+-]", " ", (o or "").lower())).strip()
+    seen = defaultdict(lambda: {"dates": set(), "hosts": defaultdict(int), "name": ""})
+    for f in glob.glob(os.path.join(crawl, "**", "*.json"), recursive=True):
+        if f.endswith("_corrections.json"): continue
+        try: rows = json.load(open(f, encoding="utf-8"))
+        except Exception: continue
+        if not isinstance(rows, list): continue
+        for e in rows:
+            if not isinstance(e, dict): continue
+            k = norm(e.get("organizer"))
+            if len(k) < 3 or re.match(r"^(not stated|not listed|tbc|unknown|various|multiple)", k): continue
+            r = seen[k]; r["name"] = r["name"] or e.get("organizer"); r["dates"].add(e.get("date")); r["hosts"][host(e.get("url"))] += 1
+    rows = []
+    for k, r in seen.items():
+        own = [h for h in r["hosts"] if h and h not in PLATFORM_HOSTS]
+        short = k.split(" - ")[0].strip()   # "BangPypers - Bangalore Python Users Group" -> "bangpypers"
+        if any(h in covered_hosts for h in own) or (len(short) > 4 and short in covered_text): continue
+        if len(r["dates"]) >= 3: rows.append((len(r["dates"]), r["name"], dict(sorted(r["hosts"].items(), key=lambda x: -x[1])[:3])))
+    print(f"{len(rows)} recurring {mode} organisers without a source (3+ distinct dates in past crawls). Find each one's")
+    print("Luma calendar / Meetup group / own events page, check it has upcoming Bengaluru events, then add it:")
+    for n, name, hosts in sorted(rows, reverse=True)[:40]: print(f"  {n:3d} dates  {name[:60]:60s}  {hosts}")
+
+
 # --- 4b. Text listings -------------------------------------------------------
 # Event agencies (StrategINK runs MongoDB/Google Cloud/IBM roundtables) and communities (GrowthX hosts
 # Lenskart's hiring hackathon) list events as plain text blocks: title, date, city. The vendor's own site
@@ -415,6 +460,67 @@ def dorks(companies):
     return general + per
 
 
+# --- 6. social posts (X, Reddit, Instagram) --------------------------------
+# Many small events are announced only in a post. We never scrape these sites (login walls, robots.txt):
+# we run site-restricted web searches, save the results (title / url / snippet) to a text file, and score
+# the text with regex. A lead only becomes an event once its own registration page (Luma, Meetup, Konfhub,
+# District, Endorfin, a Google Form, the organiser's site) confirms date and venue.
+SOCIAL_SITES = {"x": "(site:x.com OR site:twitter.com)", "reddit": "site:reddit.com", "instagram": "site:instagram.com"}
+SOCIAL_TOPICS = {
+    "tech": ['(meetup OR hackathon OR "build night" OR workshop OR "demo day")', '(AI OR LLM OR "GenAI" OR devs OR founders) (meetup OR mixer OR hackathon)',
+             '("tech talk" OR "community meetup" OR "user group")', '(luma OR "lu.ma" OR meetup.com OR konfhub) (RSVP OR register)'],
+    "fitness": ['("run club" OR "group run" OR "social run")', '(5K OR 10K OR "half marathon" OR marathon OR "trail run")',
+                '(HYROX OR "fitness race" OR "obstacle race" OR cyclothon OR ride)', '(pickleball OR badminton OR "box cricket" OR football) tournament'],
+}
+REG_LINK = re.compile(r"https?://(?:www\.)?(?:lu\.ma|luma\.com|meetup\.com|konfhub\.com|district\.in|eventbrite\.[a-z.]+|endorfin\.run|"
+                      r"forms\.gle|docs\.google\.com/forms|tally\.so|typeform\.com|commudle\.com|devfolio\.co|unstop\.com|hasgeek\.com|"
+                      r"playo\.co|playmatches\.com|hudle\.in|strideclub\.in|novarace\.in|indiarunning\.com|townscript\.com)[^\s\"'<>)\]]*", re.I)
+RX_WHEN = re.compile(rf"\b(\d{{1,2}}(st|nd|rd|th)?\s*({MONTHS})[a-z]*|({MONTHS})[a-z]*\s*\d{{1,2}}(st|nd|rd|th)?|\d{{1,2}}[/.-]\d{{1,2}}([/.-]\d{{2,4}})?|"
+                     r"this (sat|sun|saturday|sunday|weekend|friday)|tomorrow|tonight|next (week|saturday|sunday))\b", re.I)
+RX_INTENT = re.compile(r"\b(register|registration|rsvp|sign ?up|tickets?|join us|link in bio|limited (seats|spots)|spots? left|"
+                       r"see you (there|at)|happening|we're hosting|hosting|meetup|hackathon|run club|group run|5k|10k|marathon|tournament)\b", re.I)
+RX_PAST = re.compile(r"\b(recap|was (great|amazing|awesome)|thank(s| you) (for|to) (everyone|all) who|highlights from|last (week|month)'s|yesterday's)\b", re.I)
+RX_NOISE = re.compile(r"\b(hiring|job opening|we are hiring|for sale|rent|flat|pg\b|roommate)\b", re.I)
+
+
+def social_queries(mode="all"):
+    y, mon = TODAY.year, TODAY.strftime("%B")
+    nxt = date(y + (TODAY.month == 12), TODAY.month % 12 + 1, 1).strftime("%B")
+    out = []
+    for m in (["tech", "fitness"] if mode == "all" else [mode]):
+        for site in SOCIAL_SITES.values():
+            for t in SOCIAL_TOPICS[m]:
+                out.append(f'{site} (Bengaluru OR Bangalore) {t} ("{mon}" OR "{nxt}" OR "this Saturday" OR "this Sunday")')
+        out.append(f'site:reddit.com/r/bangalore OR site:reddit.com/r/bengaluru ({"meetup OR hackathon OR event" if m == "tech" else "run OR running OR marathon OR tournament"}) {y}')
+    return out
+
+
+def social_score(text):
+    """Split saved search results into blocks (blank-line separated) and score each one."""
+    leads = []
+    for block in re.split(r"\n\s*\n", text):
+        b = block.strip()
+        if not b: continue
+        n, why = 0, []
+        if RX_CITY.search(b): n += 2; why.append("city")
+        if RX_WHEN.search(b): n += 2; why.append("date:" + RX_WHEN.search(b).group(0))
+        if RX_INTENT.search(b): n += 1; why.append("intent")
+        links = sorted(set(m.group(0).rstrip(".,") for m in REG_LINK.finditer(b)))
+        if links: n += 3; why.append("reg-link")
+        if RX_PAST.search(b): n -= 3; why.append("past")
+        if RX_NOISE.search(b): n -= 2; why.append("noise")
+        src = next((u for u in re.findall(r"https?://\S+", b) if re.search(r"(x|twitter|reddit|instagram)\.com", u)), "")
+        leads.append((n, why, src, links, b.splitlines()[0][:140]))
+    return sorted(leads, key=lambda x: -x[0])
+
+
+def cmd_social_score(paths):
+    for p in paths:
+        for n, why, src, links, head in social_score(open(p, encoding="utf-8").read()):
+            if n < 3: continue
+            print(f"{n:>2}  {head}\n    {src}\n    {' '.join(why)}" + (f"\n    links: {' '.join(links)}" if links else ""))
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 2: sys.exit(__doc__)
     cmd, args = sys.argv[1], sys.argv[2:]
@@ -424,6 +530,9 @@ if __name__ == "__main__":
     elif cmd == "siblings": cmd_siblings(args)
     elif cmd == "series": cmd_series()
     elif cmd == "annual": cmd_annual()
+    elif cmd == "organisers": cmd_organisers(args)
     elif cmd == "listing": cmd_listing(args)
     elif cmd == "dorks": print("\n".join(dorks(args)))
+    elif cmd == "social": print("\n".join(social_queries(args[0] if args else "all")))
+    elif cmd == "social-score": cmd_social_score(args)
     else: sys.exit(__doc__)
