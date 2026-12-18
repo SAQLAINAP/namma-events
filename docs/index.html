@@ -1180,7 +1180,7 @@ async function scheduleDigests(){
   }
   if(out.length) try{ await ln.schedule({notifications:out}); }catch{}
 }
-/* background check (APK 1.2+, Capacitor Background Runner): site-assets/runners/namma-check.js wakes every few hours
+/* background check (APK 1.3+, Capacitor Background Runner): site-assets/runners/namma-check.js wakes every few hours
    while the app is closed and announces new events itself. The app and the runner share what each has seen, so an
    event is announced once. Older APKs have no BackgroundRunner plugin and skip all of this. */
 const BG_LABEL = "io.github.saqlainap.nammatechevents.check";
@@ -1222,7 +1222,7 @@ async function afterData(){ await checkNewEvents(); await scheduleDigests(); awa
    started up fine; one that fails is skipped and the app stays on the copy that worked.
    The APK itself (icon, name, native features): app-update.json names the newest release; an older APK shows a bar
    that downloads it. Installing a new APK goes back to the pages built into it (Capacitor resets on a new binary). */
-const WEB_VER = /*WEBVER*/"e0814aca0d6a"/*ENDWEBVER*/;
+const WEB_VER = /*WEBVER*/"596c9bebfbed"/*ENDWEBVER*/;
 const UPD_URL = "https://saqlainap.github.io/namma-events/app-update.json";
 const WEBVIEW = () => PLUG.WebView;
 function updBar(html,label,act){

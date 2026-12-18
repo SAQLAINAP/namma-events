@@ -76,7 +76,7 @@ if os.path.exists(_qr):
 
 for name in ["favicon.svg", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "og.png"]:
     shutil.copy(os.path.join(ASSETS, name), os.path.join(OUT, name))
-# background runner for the app's new-event check (APK 1.2+); capacitor.config.json points at runners/namma-check.js
+# background runner for the app's new-event check (APK 1.3+); capacitor.config.json points at runners/namma-check.js
 os.makedirs(os.path.join(OUT, "runners"), exist_ok=True)
 shutil.copy(os.path.join(ASSETS, "runners", "namma-check.js"), os.path.join(OUT, "runners", "namma-check.js"))
 
