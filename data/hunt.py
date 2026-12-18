@@ -16,6 +16,8 @@ Usage:
   python3 -I data/hunt.py annual                              # yearly flagships at a fixed address (data/series.json): any new date?
   python3 -I data/hunt.py listing <url> [<url>...]            # calendars that list title/date/city as text (agencies, communities)
   python3 -I data/hunt.py dorks [Company ...]                 # print web-search queries
+  python3 -I data/hunt.py social [tech|fitness|all]           # web-search queries for public X / Reddit / Instagram posts
+  python3 -I data/hunt.py social-score <results.txt> [...]    # regex-score saved search results; print leads + registration links
 See data/HUNTING.md for the reasoning behind each pattern.
 """
 import json, re, sys, gzip, html
@@ -415,6 +417,67 @@ def dorks(companies):
     return general + per
 
 
+# --- 6. social posts (X, Reddit, Instagram) --------------------------------
+# Many small events are announced only in a post. We never scrape these sites (login walls, robots.txt):
+# we run site-restricted web searches, save the results (title / url / snippet) to a text file, and score
+# the text with regex. A lead only becomes an event once its own registration page (Luma, Meetup, Konfhub,
+# District, Endorfin, a Google Form, the organiser's site) confirms date and venue.
+SOCIAL_SITES = {"x": "(site:x.com OR site:twitter.com)", "reddit": "site:reddit.com", "instagram": "site:instagram.com"}
+SOCIAL_TOPICS = {
+    "tech": ['(meetup OR hackathon OR "build night" OR workshop OR "demo day")', '(AI OR LLM OR "GenAI" OR devs OR founders) (meetup OR mixer OR hackathon)',
+             '("tech talk" OR "community meetup" OR "user group")', '(luma OR "lu.ma" OR meetup.com OR konfhub) (RSVP OR register)'],
+    "fitness": ['("run club" OR "group run" OR "social run")', '(5K OR 10K OR "half marathon" OR marathon OR "trail run")',
+                '(HYROX OR "fitness race" OR "obstacle race" OR cyclothon OR ride)', '(pickleball OR badminton OR "box cricket" OR football) tournament'],
+}
+REG_LINK = re.compile(r"https?://(?:www\.)?(?:lu\.ma|luma\.com|meetup\.com|konfhub\.com|district\.in|eventbrite\.[a-z.]+|endorfin\.run|"
+                      r"forms\.gle|docs\.google\.com/forms|tally\.so|typeform\.com|commudle\.com|devfolio\.co|unstop\.com|hasgeek\.com|"
+                      r"playo\.co|playmatches\.com|hudle\.in|strideclub\.in|novarace\.in|indiarunning\.com|townscript\.com)[^\s\"'<>)\]]*", re.I)
+RX_WHEN = re.compile(rf"\b(\d{{1,2}}(st|nd|rd|th)?\s*({MONTHS})[a-z]*|({MONTHS})[a-z]*\s*\d{{1,2}}(st|nd|rd|th)?|\d{{1,2}}[/.-]\d{{1,2}}([/.-]\d{{2,4}})?|"
+                     r"this (sat|sun|saturday|sunday|weekend|friday)|tomorrow|tonight|next (week|saturday|sunday))\b", re.I)
+RX_INTENT = re.compile(r"\b(register|registration|rsvp|sign ?up|tickets?|join us|link in bio|limited (seats|spots)|spots? left|"
+                       r"see you (there|at)|happening|we're hosting|hosting|meetup|hackathon|run club|group run|5k|10k|marathon|tournament)\b", re.I)
+RX_PAST = re.compile(r"\b(recap|was (great|amazing|awesome)|thank(s| you) (for|to) (everyone|all) who|highlights from|last (week|month)'s|yesterday's)\b", re.I)
+RX_NOISE = re.compile(r"\b(hiring|job opening|we are hiring|for sale|rent|flat|pg\b|roommate)\b", re.I)
+
+
+def social_queries(mode="all"):
+    y, mon = TODAY.year, TODAY.strftime("%B")
+    nxt = date(y + (TODAY.month == 12), TODAY.month % 12 + 1, 1).strftime("%B")
+    out = []
+    for m in (["tech", "fitness"] if mode == "all" else [mode]):
+        for site in SOCIAL_SITES.values():
+            for t in SOCIAL_TOPICS[m]:
+                out.append(f'{site} (Bengaluru OR Bangalore) {t} ("{mon}" OR "{nxt}" OR "this Saturday" OR "this Sunday")')
+        out.append(f'site:reddit.com/r/bangalore OR site:reddit.com/r/bengaluru ({"meetup OR hackathon OR event" if m == "tech" else "run OR running OR marathon OR tournament"}) {y}')
+    return out
+
+
+def social_score(text):
+    """Split saved search results into blocks (blank-line separated) and score each one."""
+    leads = []
+    for block in re.split(r"\n\s*\n", text):
+        b = block.strip()
+        if not b: continue
+        n, why = 0, []
+        if RX_CITY.search(b): n += 2; why.append("city")
+        if RX_WHEN.search(b): n += 2; why.append("date:" + RX_WHEN.search(b).group(0))
+        if RX_INTENT.search(b): n += 1; why.append("intent")
+        links = sorted(set(m.group(0).rstrip(".,") for m in REG_LINK.finditer(b)))
+        if links: n += 3; why.append("reg-link")
+        if RX_PAST.search(b): n -= 3; why.append("past")
+        if RX_NOISE.search(b): n -= 2; why.append("noise")
+        src = next((u for u in re.findall(r"https?://\S+", b) if re.search(r"(x|twitter|reddit|instagram)\.com", u)), "")
+        leads.append((n, why, src, links, b.splitlines()[0][:140]))
+    return sorted(leads, key=lambda x: -x[0])
+
+
+def cmd_social_score(paths):
+    for p in paths:
+        for n, why, src, links, head in social_score(open(p, encoding="utf-8").read()):
+            if n < 3: continue
+            print(f"{n:>2}  {head}\n    {src}\n    {' '.join(why)}" + (f"\n    links: {' '.join(links)}" if links else ""))
+
+
 if __name__ == "__main__":
     if len(sys.argv) < 2: sys.exit(__doc__)
     cmd, args = sys.argv[1], sys.argv[2:]
@@ -426,4 +489,6 @@ if __name__ == "__main__":
     elif cmd == "annual": cmd_annual()
     elif cmd == "listing": cmd_listing(args)
     elif cmd == "dorks": print("\n".join(dorks(args)))
+    elif cmd == "social": print("\n".join(social_queries(args[0] if args else "all")))
+    elif cmd == "social-score": cmd_social_score(args)
     else: sys.exit(__doc__)

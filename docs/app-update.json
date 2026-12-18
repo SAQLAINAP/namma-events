@@ -1,11 +1,11 @@
 {
  "web": {
-  "version": "20169b5810a2",
+  "version": "43a2bf7cd000",
   "minBuild": 2,
   "files": [
    {
     "path": "index.html",
-    "sha256": "640f6bda54b46ade50d402a19fb46f61a77d6d59f930bd535c44da79af4863e8"
+    "sha256": "41b946e28d4d7aaf100f55dd00c8af2c2eefa1c95c4cd08802ac216dffaf1cab"
    },
    {
     "path": "live.html",
@@ -21,13 +21,13 @@
    },
    {
     "path": "manifest.webmanifest",
-    "sha256": "f7829c9f08198af54b2e140a1039d48fe3e183672bc52298aa442534c96985a1"
+    "sha256": "8b8470c12a20a12a32a07cdf8d92b0e0cf94b9ce91de6d7278a0481965bfd470"
    }
   ]
  },
  "apk": {
-  "version": "1.0.0",
-  "build": 1,
+  "version": "1.1.0",
+  "build": 2,
   "url": "https://github.com/SAQLAINAP/namma-events/releases/latest",
   "notes": ""
  }
