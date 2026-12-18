@@ -1,0 +1,12 @@
+{
+ "about": "What the app's update check announces. web.minBuild: the oldest APK (versionCode) that can run today's pages; raise it when the pages start using a native feature older APKs lack. apk: the newest released APK; bump it with each GitHub release so older installs show the Download bar.",
+ "web": {
+  "minBuild": 2
+ },
+ "apk": {
+  "version": "1.0.0",
+  "build": 1,
+  "url": "https://github.com/SAQLAINAP/namma-events/releases/latest",
+  "notes": ""
+ }
+}

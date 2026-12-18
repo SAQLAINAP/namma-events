@@ -308,6 +308,12 @@ dd .rs{margin-right:6px;vertical-align:1px}
 .links a{font-size:12.5px;font-weight:600;text-decoration:none;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--sheet);color:var(--ink-2)}
 .links a:hover{color:var(--ink);border-color:var(--line-2)}
 details summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-2)}
+/* app: "new version" bar (pages ready to reload, or a new APK to install) */
+.updbar{position:fixed;left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:31;display:flex;align-items:center;gap:10px;
+  background:var(--ink);color:var(--bg);padding:10px 10px 10px 14px;border-radius:12px;font-size:13.5px;line-height:1.35;box-shadow:0 6px 24px rgba(0,0,0,.25);max-width:560px;margin:0 auto}
+.updbar span{flex:1;min-width:0}.updbar b{font-weight:700}
+.updbar button{font:inherit;font-weight:700;border:0;border-radius:8px;padding:7px 12px;background:var(--accent);color:var(--accent-ink,#fff);cursor:pointer;white-space:nowrap}
+.updbar button.x{background:transparent;color:inherit;opacity:.7;padding:7px 8px}
 .toast{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:9px 16px;border-radius:999px;font-weight:600;font-size:13.5px;z-index:30}
 .tabbar,.sheet-foot{display:none}
 .legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink-2)}
@@ -345,6 +351,7 @@ details summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-2)
   .tabbar button[aria-current="page"]{color:var(--accent)}
   .tabbar svg{width:21px;height:21px}
   .toast{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+  .updbar{bottom:calc(72px + env(safe-area-inset-bottom,0px))}
   .day{min-height:64px;padding:6px}
   .day .c{display:none}
 }
@@ -1162,6 +1169,80 @@ async function appSetup(){
   });
 }
 async function afterData(){ await checkNewEvents(); await scheduleDigests(); await writeWidget(); }
+
+/* ---------- app: updates from the website ----------
+   Pages (this file, live.html…): every launch the app reads app-update.json from the website. If the pages there differ
+   from these, it downloads them into its own storage, checks each file, and switches to them (now if you tap Reload,
+   else at the next launch). The downloaded copy is what opens offline. A new copy only becomes the default once it has
+   started up fine; one that fails is skipped and the app stays on the copy that worked.
+   The APK itself (icon, name, native features): app-update.json names the newest release; an older APK shows a bar
+   that downloads it. Installing a new APK goes back to the pages built into it (Capacitor resets on a new binary). */
+const WEB_VER = /*WEBVER*/"dev"/*ENDWEBVER*/;
+const UPD_URL = "https://saqlainap.github.io/namma-events/app-update.json";
+const WEBVIEW = () => PLUG.WebView;
+function updBar(html,label,act){
+  document.querySelector(".updbar")?.remove();
+  const b=document.createElement("div"); b.className="updbar"; b.setAttribute("role","status");
+  b.innerHTML=`<span>${html}</span><button type="button">${esc(label)}</button><button type="button" class="x" aria-label="Not now">✕</button>`;
+  const [go_,x]=b.querySelectorAll("button"); go_.onclick=()=>{ b.remove(); act(); }; x.onclick=()=>b.remove();
+  document.body.append(b);
+}
+const sha256 = async t => [...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t)))].map(x=>x.toString(16).padStart(2,"0")).join("");
+async function useWeb(p){   // switch to a downloaded copy of the pages (reloads the app)
+  store.set("nte:webTry",p.version);
+  await WEBVIEW().setServerBasePath({path:p.path});
+}
+/* at start-up: confirm this copy works, or retry/skip a pending one. Returns true when it is switching (a reload follows). */
+async function webStartup(info){
+  const W=WEBVIEW(); if(!W) return false;
+  const pend=(()=>{ try{ return JSON.parse(store.get("nte:webPending","null")); }catch{ return null; } })();
+  const here=(await W.getServerBasePath().catch(()=>({path:""}))).path||"";
+  if(WEB_VER!=="dev"&&here.endsWith("/web/"+WEB_VER)){   // running a downloaded copy, and it started: make it the default
+    await W.persistServerBasePath().catch(()=>{});
+    store.set("nte:webOk",WEB_VER); if(pend?.version===WEB_VER) store.set("nte:webPending","null");
+    return false;
+  }
+  if(!pend||pend.version===WEB_VER||String(pend.build)!==String(info?.build)) return false;   // nothing waiting, or it was for another APK
+  if(store.get("nte:webTry",null)===pend.version){        // it was tried and we are back here: it didn't start, so skip it
+    store.set("nte:webFailed",pend.version); store.set("nte:webPending","null"); return false;
+  }
+  try{ await useWeb(pend); return true; }catch{ store.set("nte:webPending","null"); return false; }
+}
+async function checkUpdates(info){
+  let m; try{ const r=await fetch(UPD_URL+"?t="+Date.now(),{cache:"no-store"}); if(!r.ok) return; m=await r.json(); }catch{ return; }
+  const build=+(info?.build||0);
+  // a newer APK: icon, name or native features changed, so the pages alone can't bring it
+  if(m.apk&&build&&+m.apk.build>build&&+(store.get("nte:apkLater:"+m.apk.build,0))<Date.now()){
+    updBar(`<b>Namma Events ${esc(m.apk.version)}</b> is out.${m.apk.notes?" "+esc(m.apk.notes):""}`,"Download",()=>{
+      const u=m.apk.url||APP_RELEASES; (PLUG.Browser?PLUG.Browser.open({url:u}):Promise.reject()).catch(()=>window.open(u,"_blank")); });
+    // "not now" quiets it for three days
+    document.querySelector(".updbar .x").addEventListener("click",()=>store.set("nte:apkLater:"+m.apk.build,String(Date.now()+3*864e5)));
+    return;
+  }
+  const w=m.web, W=WEBVIEW(), F=PLUG.Filesystem;
+  if(!w?.version||!W||!F||w.version===WEB_VER||store.get("nte:webFailed",null)===w.version) return;
+  if(+w.minBuild>build) return;                            // these pages need a newer APK
+  const pend=(()=>{ try{ return JSON.parse(store.get("nte:webPending","null")); }catch{ return null; } })();
+  const dir="web/"+w.version, base=UPD_URL.replace(/[^/]+$/,"");
+  if(pend?.version!==w.version) try{
+    for(const f of w.files){
+      const r=await fetch(base+f.path+"?v="+w.version,{cache:"no-store"}); if(!r.ok) throw new Error(f.path+" "+r.status);
+      const t=await r.text();
+      if(await sha256(t)!==f.sha256) throw new Error(f.path+" changed while downloading");
+      if(/\.html$/.test(f.path)) new DOMParser().parseFromString(t,"text/html").querySelectorAll("script:not([src])").forEach(x=>new Function(x.textContent));   // syntax check: a broken page is never switched to
+      await F.writeFile({path:dir+"/"+f.path,data:t,directory:"DATA",encoding:"utf8",recursive:true});
+    }
+    const {uri}=await F.getUri({path:dir,directory:"DATA"});
+    store.set("nte:webPending",JSON.stringify({version:w.version,path:decodeURI(uri.replace(/^file:\/\//,"")),build:String(info?.build)}));
+    // keep only this copy and the one running now
+    const keep=new Set([w.version,WEB_VER]);
+    for(const x of (await F.readdir({path:"web",directory:"DATA"}).catch(()=>({files:[]}))).files||[]){
+      const n=x.name||x; if(!keep.has(n)) await F.rmdir({path:"web/"+n,directory:"DATA",recursive:true}).catch(()=>{});
+    }
+  }catch{ await F.rmdir({path:dir,directory:"DATA",recursive:true}).catch(()=>{}); return; }
+  const p=JSON.parse(store.get("nte:webPending","null")||"null"); if(!p) return;
+  updBar("<b>Updated pages are ready.</b> They open next time, or now.","Reload",()=>useWeb(p).catch(()=>{}));
+}
 if(APP){
   document.addEventListener("click",async ev=>{
     const t=ev.target, e=drawerEv;
@@ -2629,6 +2710,9 @@ if(APP){
   },true);
   try{ const c=store.get("nte:live",null); if(c) applyLive(JSON.parse(c),false); }catch{}
   appSetup();
+  const WEB_BOOT=(async()=>{ const info=await PLUG.App?.getInfo?.().catch(()=>null);
+    if(await webStartup(info).catch(()=>false)) return true;   // switching to newer pages: they take over from here
+    setTimeout(()=>checkUpdates(info).catch(()=>{}),2500); return false; })();
   fetch(LIVE_FEED+"?t="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
     if(!d) return; store.set("nte:live",JSON.stringify(d)); applyLive(d,true);
   }).catch(()=>{}).finally(afterData);
@@ -2642,7 +2726,8 @@ if(APP){
   }).catch?.(()=>{});
   syncStatusBar();
   matchMedia("(prefers-color-scheme: dark)").addEventListener?.("change",syncStatusBar);
-  PLUG.SplashScreen?.hide().catch(()=>{});
+  // keep the splash up while switching to newer pages (they hide it), so the old ones never flash
+  WEB_BOOT.then(sw=>{ if(!sw) PLUG.SplashScreen?.hide().catch(()=>{}); });
 }
 (async()=>{
   if(!window.claude?.use) return;
