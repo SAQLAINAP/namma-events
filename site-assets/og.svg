@@ -1,17 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 -285 1200 1200">
-<rect y="-285" width="1200" height="1200" fill="#111111"/>
-<g transform="translate(80 80)"><rect width="88" height="88" rx="20" fill="#e04a2f"/><rect x="17" y="23" width="54" height="46" rx="7" fill="none" stroke="#fff" stroke-width="5.5"/><path d="M17 37h54M30 15v13M58 15v13" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/><circle cx="33" cy="53" r="4.6" fill="#fff"/><circle cx="46" cy="53" r="4.6" fill="#fff" opacity=".55"/><circle cx="59" cy="53" r="4.6" fill="#fff" opacity=".55"/></g>
-<text x="80" y="300" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="92" fill="#ececE8" letter-spacing="-3">Namma Tech Events</text>
-<text x="82" y="370" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="36" fill="#a9a9a4">Every tech event in Bengaluru, by domain and registration platform</text>
-<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="26" fill="#ececE8">
-<circle cx="92" cy="470" r="10" fill="#e8603c"/><text x="112" y="479">AI &amp; ML</text>
-<circle cx="262" cy="470" r="10" fill="#3d6be0"/><text x="282" y="479">Cloud</text>
-<circle cx="392" cy="470" r="10" fill="#2f9e77"/><text x="412" y="479">Data</text>
-<circle cx="512" cy="470" r="10" fill="#d9a514"/><text x="532" y="479">Dev</text>
-<circle cx="622" cy="470" r="10" fill="#c2414b"/><text x="642" y="479">Security</text>
-<circle cx="792" cy="470" r="10" fill="#8a63d2"/><text x="812" y="479">Web3</text>
-<circle cx="922" cy="470" r="10" fill="#2aa7b8"/><text x="942" y="479">Startups</text>
-</g>
-<rect x="80" y="540" width="1040" height="2" fill="#2a2a28"/>
-<text x="80" y="590" font-family="Menlo, monospace" font-size="22" fill="#74746f">LUMA · MEETUP · KONFHUB · HASGEEK · UNSTOP · OFFICIAL SITES</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#111111"/>
+<g transform="translate(50 120) scale(3.9)"><g transform="translate(0 -2) scale(1)">
+<path d="M12 46H21M9 54H20M13 62H21" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".45"/>
+<path d="M44 66L38 75L31 78" fill="none" stroke="#4d6bff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56 66L63 73L66 81" fill="none" stroke="#4d6bff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 76h8a3 3 0 0 1 0 6h-8a3 3 0 0 1 0-6z" fill="#fff"/>
+<path d="M63 80h9a3 3 0 0 1 0 6h-9a3 3 0 0 1 0-6z" fill="#fff"/>
+<rect x="26" y="53" width="5" height="3.5" rx="1" fill="#e04a2f"/><rect x="26" y="60" width="5" height="3.5" rx="1" fill="#e04a2f"/>
+<rect x="69" y="53" width="5" height="3.5" rx="1" fill="#e04a2f"/><rect x="69" y="60" width="5" height="3.5" rx="1" fill="#e04a2f"/>
+<rect x="30" y="30" width="40" height="38" rx="9" fill="#e04a2f"/>
+<path d="M29 40Q50 10 71 40" fill="none" stroke="#e8ff3a" stroke-width="5" stroke-linecap="round"/>
+<rect x="23" y="34" width="9" height="15" rx="4" fill="#e8ff3a"/><rect x="68" y="34" width="9" height="15" rx="4" fill="#e8ff3a"/>
+<circle cx="43" cy="46" r="5.5" fill="#fff"/><circle cx="57" cy="46" r="5.5" fill="#fff"/>
+<circle cx="44.5" cy="45" r="2.6" fill="#111111"/><circle cx="58.5" cy="45" r="2.6" fill="#111111"/>
+<path d="M44 56Q50 61 56 56" fill="none" stroke="#111111" stroke-width="2.5" stroke-linecap="round"/></g></g>
+<text x="480" y="270" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="88" fill="#ececE8" letter-spacing="-3">Namma Events</text>
+<text x="483" y="335" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" fill="#a9a9a4">Tech meetups, runs and big gigs in Bengaluru</text>
+<g font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">
+<rect x="483" y="385" width="112" height="46" rx="23" fill="#e04a2f"/><text x="539" y="417" text-anchor="middle" fill="#fff">Tech</text>
+<rect x="609" y="385" width="134" height="46" rx="23" fill="#4d6bff"/><text x="676" y="417" text-anchor="middle" fill="#fff">Fitness</text>
+<rect x="757" y="385" width="104" height="46" rx="23" fill="#e8ff3a"/><text x="809" y="417" text-anchor="middle" fill="#111111">Live</text>
+</g></svg>
