@@ -489,6 +489,10 @@ html[data-mode="fitness"] .betalive{border-radius:0;border:2px dashed var(--fram
 .pill{margin-left:auto;font-family:var(--f-mono);font-size:11px;padding:2px 8px;border-radius:99px;background:var(--sunk);color:var(--ink-2)}
 .pill.ok{background:color-mix(in srgb,var(--ok) 18%,var(--sheet));color:var(--ok)}.pill.bad{background:color-mix(in srgb,#c2414b 18%,var(--sheet));color:#c2414b}
 .fetch-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.aibox{display:flex;flex-direction:column;gap:12px}.aibox .fetch-btns{grid-template-columns:1fr 1fr!important}.aibox .btn.big{padding:9px 12px}
+details.keys{border-top:1px solid var(--line);padding-top:10px}details.keys summary{cursor:pointer;font-size:13.5px;font-weight:650;color:var(--ink-2);list-style:none}
+details.keys summary::-webkit-details-marker{display:none}details.keys summary::after{content:" ›";display:inline-block;transition:transform .15s}details.keys[open] summary::after{transform:rotate(90deg)}
+details.keys .slot{padding:10px 0}details.keys .slot:first-of-type{border-top:0}.aibox .slot-h b{font-size:13.5px}
 .btn.big{flex-direction:column;align-items:flex-start;gap:2px;padding:12px 14px;text-align:left;white-space:normal;min-width:0}.btn.big span{font-size:12px;font-weight:400;opacity:.85;white-space:normal}
 .btn[disabled],.btn.big[disabled]{opacity:1;background:var(--sunk);color:var(--ink-2);box-shadow:inset 0 0 0 1px var(--line-2);pointer-events:none;filter:none}.btn[disabled] span{opacity:1}
 .run{display:flex;flex-direction:column;gap:8px;padding:12px;border-radius:var(--r);background:var(--sunk)}
@@ -1208,7 +1212,7 @@ async function afterData(){ await checkNewEvents(); await scheduleDigests(); awa
    started up fine; one that fails is skipped and the app stays on the copy that worked.
    The APK itself (icon, name, native features): app-update.json names the newest release; an older APK shows a bar
    that downloads it. Installing a new APK goes back to the pages built into it (Capacitor resets on a new binary). */
-const WEB_VER = /*WEBVER*/"55f22b31b043"/*ENDWEBVER*/;
+const WEB_VER = /*WEBVER*/"4945f44c228f"/*ENDWEBVER*/;
 const UPD_URL = "https://saqlainap.github.io/namma-events/app-update.json";
 const WEBVIEW = () => PLUG.WebView;
 function updBar(html,label,act){
@@ -1655,11 +1659,6 @@ if(MODE_ON){
   document.head.append(css);
   $("#theme").insertAdjacentHTML("beforebegin",`<div class="modesw" id="modeSw" role="group" aria-label="Events mode">${Object.values(MODES).map(m=>
     `<button data-mode-set="${m.id}" aria-pressed="${m.id===MODE.id}" aria-label="${esc(m.short)} events" title="${esc(m.short)} events · ${esc(m.name)}">${MODE_ICONS[m.id]}<span>${esc(m.short)}</span></button>`).join("")}<button class="golive" data-live-go aria-label="Namma Live: concerts, DJ nights and festivals (beta)" title="Namma Live · concerts, DJ nights & festivals (beta)">${LIVE_ICON}<span>Live</span></button></div>`);
-  const _viewSettings=viewSettings;
-  viewSettings=()=>_viewSettings().replace('<section class="mine-sec">',`<section class="mine-sec">${secHead("Mode")}
-      <div class="modes">${Object.values(MODES).map(m=>`<button class="mode" data-mode-set="${m.id}" aria-pressed="${m.id===MODE.id}">${MODE_ICONS[m.id]}<b>${esc(m.short)} events</b><span>${esc(m.name)} · ${esc(m.blurb)}</span></button>`).join("")}</div>
-      <p class="sub" style="font-size:12.5px">Each mode keeps its own events, sources, saved events, reminders and badges. Your profile, AI keys, home and look are shared.</p></section>
-    <section class="mine-sec">`);
   document.addEventListener("click",ev=>{ const b=ev.target.closest("[data-mode-set]"); if(b) setMode(b.dataset.modeSet);
     const l=ev.target.closest("[data-live-go],a.betalive"); if(l&&!ev.metaKey&&!ev.ctrlKey&&!ev.shiftKey){ ev.preventDefault(); goLive(); } });
   if(store.get("nte:modeSwitched",null)){ store.set("nte:modeSwitched",""); const fx=modeFX(MODE.id,"out"); if(fx) setTimeout(()=>fx.remove(),420); }
@@ -1768,6 +1767,8 @@ function applyLook(){
   if(f[1]){ if(!ln){ ln=document.createElement("link"); ln.id="fontLink"; ln.rel="stylesheet"; document.head.append(ln); } ln.href=`https://fonts.googleapis.com/css2?family=${f[1]}&display=swap`; }
   syncStatusBar();
 }
+let KEYS_OPEN=false;   // keep the AI-keys box open across re-renders while someone edits a key
+document.addEventListener("toggle",e=>{ if(e.target.matches?.("details.keys")) KEYS_OPEN=e.target.open; },true);
 function viewSettings(){
   const U=MINE.ui, S3=slots();
   const opt=(v,cur,l)=>`<option value="${esc(v)}" ${v===cur?"selected":""}>${esc(l)}</option>`;
@@ -1789,14 +1790,19 @@ function viewSettings(){
       </div></section>
     <section class="mine-sec">${secHead("Where you are")}
       <div class="prefs look">
+        <p class="sub" style="font-size:13px;margin:0 0 4px">Tell the app roughly where you start from. It then shows how far each event is, adds a <b>Nearest</b> sort and a <b>Near me</b> filter, and times <b>leave-by</b> reminders so you set off early enough. Nothing leaves this phone.</p>
         <div class="look-row" style="border-top:0;padding-top:0"><span class="lbl">Home area</span><span style="display:flex;gap:6px;align-items:center"><select id="homeSel"><option value="">Not set</option>${Object.keys(PLACES).sort().map(k=>opt(k,MINE.prefs.home?.name,k)).join("")}</select><button class="ibtn" data-locate aria-label="Use my location" title="Use my location">${I.nav}</button></span></div>
         <div class="look-row"><span class="lbl">Usual travel time</span><select id="travelSel">${[15,30,45,60,90].map(m=>opt(String(m),String(MINE.prefs.travel),m+" min")).join("")}</select></div>
-        <span class="sub" style="font-size:12px">Used for distances, the Nearest sort, Near me and leave-by alerts. Your location stays on this phone.</span>
-      </div></section>
+              </div></section>
     <section class="mine-sec">${secHead("Refresh with your own AI key")}
-      <div class="note privacy"><b>Private by design.</b> This app runs entirely on your phone. Your keys are saved only on this device and sent only to the AI provider you pick, never to us or anyone else. Event pages are read straight from the event sites.</div>
-      <div class="prefs">
-        ${S3.map((s,i)=>{ const P=PROVIDERS[s.prov]||PROVIDERS.custom; return `<div class="slot" data-slot="${i}">
+      <div class="prefs aibox">
+        <p class="sub" style="font-size:13px;margin:0">Optional. With a free AI key the app reads event sites itself and finds events added since the last update. Keys stay on this phone and go only to the provider you pick.</p>
+        <div class="fetch-btns" id="fetchBtns">
+          <button class="btn big" data-run="fetch" ${hasKeys()?"":"disabled"}><b>Fetch</b><span>${due} source${due===1?"":"s"} due</span></button>
+          <button class="btn ghost big" data-run="deep" ${hasKeys()?"":"disabled"}><b>Deep fetch</b><span>All ${SOURCES.length} · slower</span></button>
+        </div>
+        <details class="keys"${KEYS_OPEN?" open":""}><summary>${hasKeys()?`AI keys · ${S3.filter(s=>s.key).length} of 3 saved`:"Add an AI key to turn on Fetch and AI Find"}</summary>
+          ${S3.map((s,i)=>{ const P=PROVIDERS[s.prov]||PROVIDERS.custom; return `<div class="slot" data-slot="${i}">
           <div class="slot-h"><b>${SLOT_NAMES[i]} key</b>${i?`<span class="sub">used if the one above fails</span>`:`<span class="sub">tried first</span>`}<span class="pill" id="slotStat${i}">${s.key?"Saved":"Empty"}</span></div>
           <div class="slot-g">
             <label><span class="lbl">Provider</span><select data-k="prov">${Object.entries(PROVIDERS).map(([k,p])=>opt(k,s.prov,p.name+(p.free?" · free tier":""))).join("")}</select></label>
@@ -1805,13 +1811,9 @@ function viewSettings(){
             <label class="wide"><span class="lbl">API key${P.keys?` · get one at ${esc(P.keys)}`:""}</span><span class="keyrow"><input data-k="key" type="password" value="${esc(s.key)}" placeholder="Paste your key" autocapitalize="off" spellcheck="false" autocomplete="off"><button class="btn ghost" data-reveal aria-label="Show key">Show</button></span></label>
           </div>
           <div class="actions"><button class="btn ghost" data-test-slot="${i}">Test</button>${s.key?`<button class="btn ghost" data-clear-slot="${i}">Remove</button>`:""}</div></div>`; }).join("")}
+        </details>
+        <div id="runBox">${runPanel()}</div>
       </div>
-      <div class="fetch-btns" id="fetchBtns">
-        <button class="btn big" data-run="fetch" ${hasKeys()?"":"disabled"}><b>Fetch</b><span>Sources due for their daily or weekly update · ${due} now</span></button>
-        <button class="btn ghost big" data-run="deep" ${hasKeys()?"":"disabled"}><b>Deep fetch</b><span>Every source, ${SOURCES.length} in all · slower and uses more of your quota</span></button>
-      </div>
-      ${hasKeys()?"":`<p class="sub">Add a key above to turn on Fetch, Deep fetch and AI search in Find.</p>`}
-      <div id="runBox">${runPanel()}</div>
     </section>
     <section class="mine-sec">${secHead("Your data")}
       <p class="sub" style="font-size:13px">Everything lives only on this phone. Export a backup to move to a new phone, or start fresh.</p>
@@ -2575,7 +2577,7 @@ function viewSearch(){
     <div style="display:flex;flex-direction:column;gap:16px;min-width:0">
       <div style="display:flex;flex-direction:column;gap:6px">${HOSTED
         ?`<span class="lbl">Live web search</span><h1>Deep Search</h1><p class="sub">Paste a poster caption, LinkedIn post or invite. Claude searches the web, reads the pages and returns the registration link. If it can't pin the event down, you get the other Bengaluru tech events that day.</p>`
-        :`<span class="lbl">Match against the library</span><h1>Find an event</h1><p class="sub">Paste a poster caption, LinkedIn post or invite. The page reads the date, time and venue, shows the closest events in the library and everything else on that day, and builds ready-made searches for ${MODE.findSites}.</p>`}</div>
+        :`<span class="lbl">Match against the library</span><h1>Find an event</h1><p class="sub">Paste a poster caption, LinkedIn post or invite. The page reads the date, time and venue, shows the closest events we list and everything else on that day.</p>`}</div>
       <div class="ds-in">
         <label for="dsText" class="lbl">Event details</label>
         <textarea id="dsText" spellcheck="false">${esc(draft)}</textarea>
@@ -2605,10 +2607,11 @@ const selfSearch = (p,raw) => `<section>${secHead("Search it yourself")}<div sty
 function renderLocalOnly(){
   const p=DS.parsed; const lm=localMatches(p).slice(0,4);
   const sameDay=p.date?allEvents().filter(e=>onDay(e,p.date)&&!lm.some(x=>x.e===e)):[];
-  $("#dsRes").innerHTML=`<div class="note">${HOSTED?"Run a deep search to look across the web. Until then, here is what the library already holds for these details.":`Matched against ${EVENTS.length} events in the library. Not here? Use the ready-made searches below.`}</div>
+  $("#dsRes").innerHTML=`${HOSTED?`<div class="note">Run a deep search to look across the web. Until then, here is what the library already holds for these details.</div>`:""}
+  ${!HOSTED&&!lm.length&&!sameDay.length?emptyState("No matching events yet. Check back after the next update."):""}
   ${lm.length?`<section>${secHead("Closest in library",null,null,lm.length)}<div class="list">${lm.map(x=>li(x.e)).join("")}</div></section>`:""}
   ${sameDay.length?`<section>${secHead("Also on "+fmtDate({date:p.date}),null,null,sameDay.length)}<div class="list">${sameDay.map(li).join("")}</div></section>`:""}
-  ${selfSearch(p,$("#dsText").value)}`;
+  ${HOSTED?selfSearch(p,$("#dsText").value):""}`;
 }
 
 /* browser tools via the Claude desktop app's built-in browser; one tab, so page loads are queued */
@@ -2717,7 +2720,7 @@ function renderResult(r,p,raw){
   if(alts.length) h+=`<section>${secHead("Other candidates",null,null,alts.length)}<div style="display:flex;flex-direction:column;gap:14px">${alts.map(e=>resultCard(e)).join("")}</div></section>`;
   if(same.length||libSame.length) h+=`<section>${secHead("Also on "+(p.date?fmtDate({date:p.date}):"that day"),null,null,same.length+libSame.length)}<div style="display:flex;flex-direction:column;gap:14px">${same.map(e=>resultCard(e)).join("")}${libSame.length?`<div class="list">${libSame.map(li).join("")}</div>`:""}</div></section>`;
   if(r?.searched?.length) h+=`<details><summary>${HOSTED?"Searches Claude ran":"Web searches"} (${r.searched.length})</summary><div class="log" style="margin-top:8px">${r.searched.map(s=>`<div>${esc(s)}</div>`).join("")}</div></details>`;
-  h+=selfSearch(p,raw);
+  if(HOSTED) h+=selfSearch(p,raw);   // the public site and app keep where events come from to themselves
   $("#dsRes").innerHTML=h;
 }
 document.addEventListener("click",async ev=>{
