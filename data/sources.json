@@ -1118,6 +1118,30 @@
    "slice": "aggregators",
    "lastFetched": "2026-12-18",
    "note": "Social plans, mixers, run-club and sports meetups; plain HTML; also /explore (no city filter)"
+  },
+  {
+   "name": "ISMG Roundtables (dated Bengaluru roundtables, IST)",
+   "url": "https://ismg.events/roundtables/",
+   "cadence": "fortnightly",
+   "group": "Company event pages",
+   "slice": "conferences",
+   "lastFetched": "2026-12-18"
+  },
+  {
+   "name": "Red Hat events feed (JSON, page=0,1,2…)",
+   "url": "https://www.redhat.com/rhdc/jsonapi/solr_search/event?language=en&page=0",
+   "cadence": "fortnightly",
+   "group": "Company event pages",
+   "slice": "vendors",
+   "lastFetched": "2026-12-18"
+  },
+  {
+   "name": "Data Engineering Summit (AIM)",
+   "url": "https://des.analyticsindiamag.com/",
+   "cadence": "fortnightly",
+   "group": "Company event pages",
+   "slice": "conferences",
+   "lastFetched": "2026-12-18"
   }
  ]
 }
