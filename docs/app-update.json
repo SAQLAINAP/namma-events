@@ -1,11 +1,11 @@
 {
  "web": {
-  "version": "9bef21aac129",
+  "version": "e0814aca0d6a",
   "minBuild": 2,
   "files": [
    {
     "path": "index.html",
-    "sha256": "ce8a3b6a6a6c9854fef28a7ee4a84084fdf7a5e060025a39992ee3dea03ec904"
+    "sha256": "cf2dacf7012d915dd859c25eb94db438ad52011435685aa08fd1fa7a315964dc"
    },
    {
     "path": "live.html",
