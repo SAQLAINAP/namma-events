@@ -76,6 +76,17 @@ DESCRIPTION:A relaxed Saturday morning group ride for beginners and regular
 URL:https://in.bookmyshow.com/sports/cycling-club/etmbfs6o0h
 END:VEVENT
 BEGIN:VEVENT
+UID:f830e4c1f81faa2e-2026-12-19@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T013000Z
+DTEND:20261219T033000Z
+SUMMARY:Dash Fun Run
+LOCATION:BBMP Park\, 4th/5th Block\, Koramangala\, Koramangala\, Bengaluru
+DESCRIPTION:Beginner-friendly 2K/4K/6K fun run with circuit training by DAS
+ H Run Club in Koramangala.\nRegister: https://www.offlyn.life/e/ccTvdRn
+URL:https://www.offlyn.life/e/ccTvdRn
+END:VEVENT
+BEGIN:VEVENT
 UID:1f8f7fa3f858a360-2026-12-19@nammatechevents
 DTSTAMP:20261218T000000Z
 DTSTART:20261219T013000Z
@@ -270,6 +281,31 @@ DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
  lub in Dollars Colony.\nRegister: https://bengalururunners.in/clubs/runner
  s-bengaluru
 URL:https://bengalururunners.in/clubs/runners-bengaluru
+END:VEVENT
+BEGIN:VEVENT
+UID:0cf42c08cc3395d0-2026-12-19@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T133000Z
+DTEND:20261219T153000Z
+SUMMARY:Strangers On Court III
+LOCATION:Aero Smaash Badminton Centre\, Neeladri Road\, Bettadasanapura\, E
+ lectronic City\, Bengaluru
+DESCRIPTION:Two-hour all-levels badminton mixer with random partners and ro
+ tating doubles.\nRegister: https://www.aroundu.in/plan/6b1daabb65686e2a9ef
+ 59e7a
+URL:https://www.aroundu.in/plan/6b1daabb65686e2a9ef59e7a
+END:VEVENT
+BEGIN:VEVENT
+UID:4b6f90ecb83d0bf3-2026-12-19@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART:20261219T093000Z
+DTEND:20261219T113000Z
+SUMMARY:The Blr Cup
+LOCATION:Social Grid Koramangala (earlier Coolulu Turfpark)\, 3rd Cross Roa
+ d\, Jakkasandra Extension\, Koramangala\, Bengaluru
+DESCRIPTION:Beginner multi-sport team competition (teams of five) at a Kora
+ mangala turf.\nRegister: https://www.offlyn.life/e/theblrcup
+URL:https://www.offlyn.life/e/theblrcup
 END:VEVENT
 BEGIN:VEVENT
 UID:8b0856eaa5bebfb3-2026-12-20@nammatechevents
@@ -473,6 +509,17 @@ DESCRIPTION:Namma Bengaluru Runners Club's free Sunday group run from the A
 URL:https://bengalururunners.in/clubs/namma-bengaluru-runners-club
 END:VEVENT
 BEGIN:VEVENT
+UID:ccb33d019f9af96d-2026-12-20@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART:20261220T020000Z
+DTEND:20261220T040000Z
+SUMMARY:One Last Run. One Big Finish. (Whitefield Run Club year-end run)
+LOCATION:Kadugodi Tree Park\, Kadugodi\, Whitefield\, Bengaluru
+DESCRIPTION:Free year-end 3 km run and 2 km walk by Whitefield Run Club at 
+ Kadugodi Tree Park.\nRegister: https://www.offlyn.life/e/NFqNmKA
+URL:https://www.offlyn.life/e/NFqNmKA
+END:VEVENT
+BEGIN:VEVENT
 UID:f47d68e93c6889e1-2026-12-20@nammatechevents
 DTSTAMP:20261218T000000Z
 DTSTART:20261220T023000Z
@@ -510,6 +557,19 @@ DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
  lub in Dollars Colony.\nRegister: https://bengalururunners.in/clubs/runner
  s-bengaluru
 URL:https://bengalururunners.in/clubs/runners-bengaluru
+END:VEVENT
+BEGIN:VEVENT
+UID:f66b5cc579be4050-2026-12-20@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART:20261220T011500Z
+DTEND:20261220T031500Z
+SUMMARY:Santa's Run - Play & Celebrate
+LOCATION:DINKLR Pickleball Cafe\, Kyalasanahalli\, Jigani\, Jigani\, Bengal
+ uru
+DESCRIPTION:Christmas morning of pickleball\, beach volleyball and games at
+  a lakeside venue.\nRegister: https://www.aroundu.in/plan/6b2503252b4ee544
+ 8336a55e
+URL:https://www.aroundu.in/plan/6b2503252b4ee5448336a55e
 END:VEVENT
 BEGIN:VEVENT
 UID:46bd5537011944a0-2026-12-20@nammatechevents
@@ -609,6 +669,18 @@ DESCRIPTION:RunAddicts' sixth ultra offers 33-mile and 50-mile races on 25
  ari Temple in RR Nagar.\nRegister: https://www.runaddicts.in/events/ultra-
  6
 URL:https://www.runaddicts.in/events/ultra-6
+END:VEVENT
+BEGIN:VEVENT
+UID:c035ade976eebb8b-2026-12-25@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART:20261225T013000Z
+DTEND:20261225T033000Z
+SUMMARY:XMAS RUN & RAVE
+LOCATION:FUAARK Store\, 80 Feet Road\, near Sony Signal\, HAL 2nd Stage\, I
+ ndiranagar\, Bengaluru
+DESCRIPTION:Christmas morning 5 km run with games\, challenges and a rave i
+ n Indiranagar.\nRegister: https://www.offlyn.life/e/Xmasrunrave
+URL:https://www.offlyn.life/e/Xmasrunrave
 END:VEVENT
 BEGIN:VEVENT
 UID:8b0856eaa5bebfb3-2026-12-26@nammatechevents

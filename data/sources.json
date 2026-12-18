@@ -1100,6 +1100,24 @@
    "group": "Communities",
    "slice": "communities",
    "lastFetched": "2026-12-16"
+  },
+  {
+   "name": "Offlyn – Bengaluru",
+   "url": "https://www.offlyn.life/event/events-in-bengaluru",
+   "cadence": "daily",
+   "group": "Listing sites",
+   "slice": "aggregators",
+   "lastFetched": "2026-12-18",
+   "note": "Social events and run clubs; plain HTML, more pages at ?page=N; event pages /e/<id>"
+  },
+  {
+   "name": "AroundU – Bengaluru",
+   "url": "https://www.aroundu.in/city/bengaluru",
+   "cadence": "daily",
+   "group": "Listing sites",
+   "slice": "aggregators",
+   "lastFetched": "2026-12-18",
+   "note": "Social plans, mixers, run-club and sports meetups; plain HTML; also /explore (no city filter)"
   }
  ]
 }

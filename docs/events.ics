@@ -907,6 +907,19 @@ DESCRIPTION:Informal walk-in gathering for founders and startup people acro
 URL:https://luma.com/c806yv12
 END:VEVENT
 BEGIN:VEVENT
+UID:ad7b78e15ac2e20a-2026-12-20@nammatechevents
+DTSTAMP:20261218T000000Z
+DTSTART:20261220T123000Z
+DTEND:20261220T143000Z
+SUMMARY:Founders Meet Up - Namma Weekend Community
+LOCATION:Bagelstein Koramangala\, Intermediate Ring Road\, 4th Block\, Kora
+ mangala\, Bengaluru
+DESCRIPTION:Networking evening for founders and investors with speed networ
+ king and pitch feedback.\nRegister: https://www.aroundu.in/plan/6b1f9e0a65
+ 686e2a9ef5aa4e
+URL:https://www.aroundu.in/plan/6b1f9e0a65686e2a9ef5aa4e
+END:VEVENT
+BEGIN:VEVENT
 UID:333e235be2d31e97-2026-12-20@nammatechevents
 DTSTAMP:20261218T000000Z
 DTSTART:20261220T053000Z
