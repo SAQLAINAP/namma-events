@@ -1,0 +1,21 @@
+[
+  {
+    "title": "100x Ambition Hackathon",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": "11:00 - 21:00",
+    "venue": "LocalHost Bangalore office (address shown to approved guests)",
+    "area": null,
+    "organizer": "LocalHost Events (with Dhandha School and ProjectX)",
+    "platform": "Luma",
+    "url": "https://luma.com/m5rbtyjn",
+    "domain": "AI & ML",
+    "tags": ["hackathon", "AI", "builders", "founders"],
+    "price": "Invite only",
+    "perks": ["Snacks", "Possible $5,000 microgrant for an exceptional idea"],
+    "audience": "Engineers, founders and creative builders",
+    "description": "One-day AI hackathon with a Research track for ambitious AI-for-science projects and a Whimsical Ideas track for playful builds, ending with demos from every team. Spots are confirmed after host approval.",
+    "confidence": "medium",
+    "seenOn": ["HackathonMaxxing"]
+  }
+]
