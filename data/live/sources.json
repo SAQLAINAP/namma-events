@@ -9,7 +9,7 @@
    "url": "https://allevents.in/bangalore/concerts",
    "cadence": "weekly",
    "group": "discovery",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Main lead list; ld+json Events with venue. Also /music, /edm, /festivals, /parties (NYE).",
    "slice": "discovery"
   },
@@ -18,7 +18,7 @@
    "url": "https://allevents.in/bangalore/edm",
    "cadence": "weekly",
    "group": "discovery",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "DJ nights; mostly pubs and clubs, keep only big venues.",
    "slice": "discovery"
   },
@@ -27,7 +27,7 @@
    "url": "https://allevents.in/bangalore/parties",
    "cadence": "fortnightly",
    "group": "discovery",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "New Year's Eve leads in December.",
    "slice": "discovery"
   },
@@ -36,7 +36,7 @@
    "url": "https://www.district.in/events/music-in-bengaluru-book-tickets",
    "cadence": "weekly",
    "group": "tickets",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Official tickets (ex-Paytm Insider). City music list now works; event pages embed prices in ld+json. Also /upcoming-events-in-bengaluru.",
    "slice": "tickets"
   },
@@ -45,7 +45,7 @@
    "url": "https://in.bookmyshow.com/explore/music-shows-bengaluru",
    "cadence": "weekly",
    "group": "tickets",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Returns 403 to scripts; read prices from search-engine snippets only.",
    "slice": "tickets"
   },
@@ -54,7 +54,7 @@
    "url": "https://sunburn.in/events/?ical=1",
    "cadence": "fortnightly",
    "group": "promoter",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Sunburn's own iCal / wp-json event feed with ticket links.",
    "slice": "promoters"
   },
@@ -63,7 +63,7 @@
    "url": "https://www.livenation.in/",
    "cadence": "fortnightly",
    "group": "promoter",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "International tours in India.",
    "slice": "promoters"
   },
@@ -72,7 +72,7 @@
    "url": "https://www.lollapaloozaindia.com/",
    "cadence": "fortnightly",
    "group": "promoter",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Festivals and 'Road to Lolla' shows.",
    "slice": "promoters"
   },
@@ -81,7 +81,7 @@
    "url": "https://www.reddit.com/r/bangalore/",
    "cadence": "fortnightly",
    "group": "hype",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Thread counts from search results only; reddit.com is not fetched.",
    "slice": "signals"
   },
@@ -90,7 +90,7 @@
    "url": "https://www.viagogo.com/",
    "cadence": "weekly",
    "group": "resale",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Viagogo, Ticombo, StubHub and 'selling tickets' posts, from search results only; never opened or bought.",
    "slice": "signals"
   },
@@ -100,7 +100,7 @@
    "cadence": "weekly",
    "group": "discovery",
    "slice": "discovery",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Event pages give price and the BookMyShow link; also lists each venue's upcoming shows."
   },
   {
@@ -109,7 +109,7 @@
    "cadence": "weekly",
    "group": "discovery",
    "slice": "discovery",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Venue, prices and SkillBox ticket links in page data."
   },
   {
@@ -118,7 +118,7 @@
    "cadence": "weekly",
    "group": "tickets",
    "slice": "tickets",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Event and tour pages carry ld+json with date, venue and every tour city (Arijit, PCRC)."
   },
   {
@@ -127,7 +127,7 @@
    "cadence": "fortnightly",
    "group": "tickets",
    "slice": "tickets",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Each artist's live dates across cities: best for national acts and 'other cities'."
   },
   {
@@ -136,7 +136,7 @@
    "cadence": "weekly",
    "group": "signals",
    "slice": "signals",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Fan resale asks for big Bengaluru shows; demand signal only."
   },
   {
@@ -145,7 +145,7 @@
    "cadence": "fortnightly",
    "group": "discovery",
    "slice": "discovery",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Also /carnatic, /kannada, /tamil, /festivals."
   },
   {
@@ -154,7 +154,7 @@
    "cadence": "fortnightly",
    "group": "discovery",
    "slice": "discovery",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "National gig calendar."
   },
   {
@@ -163,7 +163,7 @@
    "cadence": "fortnightly",
    "group": "discovery",
    "slice": "discovery",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Curated roundup; early leads (Ruhaniyat, BLOND:ISH)."
   },
   {
@@ -172,7 +172,7 @@
    "cadence": "fortnightly",
    "group": "promoters",
    "slice": "promoters",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Arijit Singh, Darshan Raval and other national tours."
   },
   {
@@ -181,7 +181,7 @@
    "cadence": "fortnightly",
    "group": "fests",
    "slice": "fests",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "College pro-nites (Unmaad, Invincia, Spring Fest, Pravega) have been ticketed here."
   },
   {
@@ -190,7 +190,7 @@
    "cadence": "fortnightly",
    "group": "fests",
    "slice": "fests",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Low yield until January."
   },
   {
@@ -199,7 +199,7 @@
    "cadence": "fortnightly",
    "group": "fests",
    "slice": "fests",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Usually late January; also booking.christuniversity.in."
   },
   {
@@ -208,7 +208,7 @@
    "cadence": "fortnightly",
    "group": "fests",
    "slice": "fests",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Ticketed pro-nites, usually Jan–Feb."
   },
   {
@@ -217,7 +217,7 @@
    "cadence": "fortnightly",
    "group": "fests",
    "slice": "fests",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Late March / early April; past pro-nites Mohit Chauhan, Shaan."
   },
   {
@@ -226,7 +226,7 @@
    "cadence": "fortnightly",
    "group": "fests",
    "slice": "fests",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "May."
   },
   {
@@ -235,7 +235,7 @@
    "cadence": "fortnightly",
    "group": "fests",
    "slice": "fests",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Official festival API (the site itself is a JS app). Free and donor passes."
   },
   {
@@ -244,7 +244,7 @@
    "cadence": "fortnightly",
    "group": "fests",
    "slice": "fests",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Official tickets; daily schedule due 1 Jan. Also ramanavami.org/celebration."
   },
   {
@@ -253,7 +253,7 @@
    "cadence": "fortnightly",
    "group": "fests",
    "slice": "fests",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "State events list."
   },
   {
@@ -262,7 +262,7 @@
    "cadence": "fortnightly",
    "group": "fests",
    "slice": "fests",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Civic festival; next edition probably Dec 2027."
   },
   {
@@ -271,8 +271,43 @@
    "cadence": "fortnightly",
    "group": "fests",
    "slice": "fests",
-   "lastFetched": "2026-12-14",
+   "lastFetched": "2026-12-19",
    "note": "Annual, January, with J-pop concerts."
+  },
+  {
+   "name": "Songkick, Bangalore",
+   "url": "https://www.songkick.com/metro-areas/29403-india-bangalore",
+   "cadence": "fortnightly",
+   "slice": "discovery",
+   "lastFetched": "2026-12-19"
+  },
+  {
+   "name": "HighApe, Bangalore",
+   "url": "https://highape.com/bangalore",
+   "cadence": "weekly",
+   "slice": "discovery",
+   "lastFetched": "2026-12-19"
+  },
+  {
+   "name": "AllEvents music, Bangalore",
+   "url": "https://allevents.in/bangalore/music",
+   "cadence": "weekly",
+   "slice": "discovery",
+   "lastFetched": "2026-12-19"
+  },
+  {
+   "name": "AllEvents festivals, Bangalore",
+   "url": "https://allevents.in/bangalore/festivals",
+   "cadence": "weekly",
+   "slice": "discovery",
+   "lastFetched": "2026-12-19"
+  },
+  {
+   "name": "AllEvents New Year, Bangalore",
+   "url": "https://allevents.in/bangalore/new-year",
+   "cadence": "weekly",
+   "slice": "discovery",
+   "lastFetched": "2026-12-19"
   }
  ]
 }
