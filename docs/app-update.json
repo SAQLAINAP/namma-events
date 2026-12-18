@@ -26,9 +26,9 @@
   ]
  },
  "apk": {
-  "version": "1.1.0",
-  "build": 2,
+  "version": "1.2.0",
+  "build": 3,
   "url": "https://github.com/SAQLAINAP/namma-events/releases/latest",
-  "notes": ""
+  "notes": "New logo and a sharper app icon."
  }
 }
