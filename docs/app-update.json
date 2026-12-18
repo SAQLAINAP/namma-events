@@ -1,11 +1,11 @@
 {
  "web": {
-  "version": "4945f44c228f",
+  "version": "9bef21aac129",
   "minBuild": 2,
   "files": [
    {
     "path": "index.html",
-    "sha256": "adef64109e7600b5c827abfa9bd3a9bee6605a525e1353ab679b39f5059db11e"
+    "sha256": "ce8a3b6a6a6c9854fef28a7ee4a84084fdf7a5e060025a39992ee3dea03ec904"
    },
    {
     "path": "live.html",
@@ -17,11 +17,11 @@
    },
    {
     "path": "favicon.svg",
-    "sha256": "a6f3caeb47c73238830f3838b31f67bd2be91428a479e2409a58a135863d8995"
+    "sha256": "949a218cc767a2dc071342f3d4f3f14a4b946a2791af886ba4004fb8ae6e9345"
    },
    {
     "path": "manifest.webmanifest",
-    "sha256": "6352073697f929a7edb6d3b193de03d48353bbe2ef5a0020eaba221cd7d481ca"
+    "sha256": "bf6ebcab2c086f866208319cf6ac2e7d1e604bed3c286da2f6139a3a8c1dfbeb"
    }
   ]
  },
