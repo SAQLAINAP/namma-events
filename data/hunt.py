@@ -14,6 +14,7 @@ Usage:
   python3 -I data/hunt.py siblings <url>                      # swap the city in an event URL, probe each twin
   python3 -I data/hunt.py series                              # run `siblings` on every seed in data/series.json
   python3 -I data/hunt.py annual                              # yearly flagships at a fixed address (data/series.json): any new date?
+  python3 -I data/hunt.py organisers [tech|fitness]            # organisers who keep hosting events but have no source of their own
   python3 -I data/hunt.py listing <url> [<url>...]            # calendars that list title/date/city as text (agencies, communities)
   python3 -I data/hunt.py dorks [Company ...]                 # print web-search queries
   python3 -I data/hunt.py social [tech|fitness|all]           # web-search queries for public X / Reddit / Instagram posts
@@ -336,6 +337,48 @@ def cmd_annual():
         else: print(f"  {'CHECK   ' if hit else 'NEW     '} {sd['name']}: {d}" + (f" (library has {hit[0]['date']})" if hit else "") + f"  {u}\n             {found[d].strip()[:300]}")
 
 
+# --- 4c. Recurring organisers -------------------------------------------------
+# New sources come from organisers who host again and again (a Luma calendar, a Meetup group, their own events page),
+# never from one-off event sites. Every crawl we ever saved shows who those are: rank organisers by how many distinct
+# dates they ran, and drop the ones a source already covers. Then find each one's calendar/group page and add it.
+PLATFORM_HOSTS = {"luma.com", "lu.ma", "meetup.com", "konfhub.com", "unstop.com", "eventbrite.com", "eventbrite.co.uk",
+                  "district.in", "in.bookmyshow.com", "allevents.in", "townscript.com", "devfolio.co", "commudle.com",
+                  "hasgeek.com", "playo.co", "playmatches.com", "offlyn.life", "aroundu.in", "instagram.com", "forms.gle",
+                  "docs.google.com", "linkedin.com", "x.com", "twitter.com", "youtube.com"}
+
+def cmd_organisers(args):
+    import glob, os
+    from collections import defaultdict
+    here = os.path.dirname(os.path.abspath(__file__))
+    mode = (args or ["tech"])[0]
+    crawl = os.path.join(here, "fitness", "crawl") if mode == "fitness" else os.path.join(here, "crawl")
+    reg = json.load(open(os.path.join(here, "fitness", "sources.json") if mode == "fitness" else os.path.join(here, "sources.json")))["sources"]
+    host = lambda u: (urlsplit(u or "").hostname or "").lower().removeprefix("www.")
+    covered_hosts = {host(x["url"]) for x in reg} - PLATFORM_HOSTS
+    covered_text = " ".join((x["name"] + " " + x.get("note", "") + " " + x["url"]).lower() for x in reg)
+    norm = lambda o: re.sub(r"\s+", " ", re.sub(r"\(.*?\)|[^a-z0-9 &.+-]", " ", (o or "").lower())).strip()
+    seen = defaultdict(lambda: {"dates": set(), "hosts": defaultdict(int), "name": ""})
+    for f in glob.glob(os.path.join(crawl, "**", "*.json"), recursive=True):
+        if f.endswith("_corrections.json"): continue
+        try: rows = json.load(open(f, encoding="utf-8"))
+        except Exception: continue
+        if not isinstance(rows, list): continue
+        for e in rows:
+            if not isinstance(e, dict): continue
+            k = norm(e.get("organizer"))
+            if len(k) < 3 or re.match(r"^(not stated|not listed|tbc|unknown|various|multiple)", k): continue
+            r = seen[k]; r["name"] = r["name"] or e.get("organizer"); r["dates"].add(e.get("date")); r["hosts"][host(e.get("url"))] += 1
+    rows = []
+    for k, r in seen.items():
+        own = [h for h in r["hosts"] if h and h not in PLATFORM_HOSTS]
+        short = k.split(" - ")[0].strip()   # "BangPypers - Bangalore Python Users Group" -> "bangpypers"
+        if any(h in covered_hosts for h in own) or (len(short) > 4 and short in covered_text): continue
+        if len(r["dates"]) >= 3: rows.append((len(r["dates"]), r["name"], dict(sorted(r["hosts"].items(), key=lambda x: -x[1])[:3])))
+    print(f"{len(rows)} recurring {mode} organisers without a source (3+ distinct dates in past crawls). Find each one's")
+    print("Luma calendar / Meetup group / own events page, check it has upcoming Bengaluru events, then add it:")
+    for n, name, hosts in sorted(rows, reverse=True)[:40]: print(f"  {n:3d} dates  {name[:60]:60s}  {hosts}")
+
+
 # --- 4b. Text listings -------------------------------------------------------
 # Event agencies (StrategINK runs MongoDB/Google Cloud/IBM roundtables) and communities (GrowthX hosts
 # Lenskart's hiring hackathon) list events as plain text blocks: title, date, city. The vendor's own site
@@ -487,6 +530,7 @@ if __name__ == "__main__":
     elif cmd == "siblings": cmd_siblings(args)
     elif cmd == "series": cmd_series()
     elif cmd == "annual": cmd_annual()
+    elif cmd == "organisers": cmd_organisers(args)
     elif cmd == "listing": cmd_listing(args)
     elif cmd == "dorks": print("\n".join(dorks(args)))
     elif cmd == "social": print("\n".join(social_queries(args[0] if args else "all")))

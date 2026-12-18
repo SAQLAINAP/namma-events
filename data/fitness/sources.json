@@ -733,6 +733,24 @@
    "slice": "clubs",
    "lastFetched": "2026-12-18",
    "note": "Social plans, mixers, run-club and sports meetups; plain HTML; also /explore (no city filter)"
+  },
+  {
+   "name": "JP Nagar Run Club (JPRC)",
+   "url": "https://www.jprc.in/",
+   "cadence": "weekly",
+   "group": "Run clubs",
+   "slice": "clubs",
+   "lastFetched": "2026-12-01",
+   "note": "Added by source discovery 18 Dec 2026: Every Sunday 6 AM 5K from Clarence Public School, JP Nagar; 'Register for next run' on the site; 5 runs in our crawls"
+  },
+  {
+   "name": "Banashankari Cycling Club (Meetup)",
+   "url": "https://www.meetup.com/banashankari-cycling/events/",
+   "cadence": "weekly",
+   "group": "Clubs & associations",
+   "slice": "clubs",
+   "lastFetched": "2026-12-01",
+   "note": "Added by source discovery 18 Dec 2026: Morning Ride to Lalbagh 19, 20, 26 Dec (every Sat/Sun)"
   }
  ]
 }
