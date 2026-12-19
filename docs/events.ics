@@ -803,6 +803,21 @@ DESCRIPTION:Evening hosted by two Nexus Venture Partners investors on where
 URL:https://luma.com/1zocvrjd
 END:VEVENT
 BEGIN:VEVENT
+UID:127c195714ee7da7-2026-12-22@nammatechevents
+DTSTAMP:20261219T000000Z
+DTSTART:20261222T130000Z
+DTEND:20261222T150000Z
+SUMMARY:Mappls World Builder Night: Build real world apps\, games\, experie
+ nces\, solutions
+LOCATION:MapmyIndia\, 4th Floor\, 1134\, 100 Feet Rd\, HAL 2nd Stage\, Indi
+ ranagar\, Bengaluru 560008\, Indiranagar\, Bengaluru
+DESCRIPTION:Hands-on evening at the Mappls Indiranagar office building apps
+ \, games and experiences on Mappls World\, a realistic 3D world model of E
+ arth\, with a demo and quickstart\; teams form on the day.\nRegister: http
+ s://luma.com/hs1ahssl
+URL:https://luma.com/hs1ahssl
+END:VEVENT
+BEGIN:VEVENT
 UID:35b10fd8ef110932-2026-12-23@nammatechevents
 DTSTAMP:20261219T000000Z
 DTSTART:20261223T123000Z
@@ -1074,6 +1089,32 @@ DESCRIPTION:Hands-on lab for 24 people: follow a real business process\, fi
 URL:https://luma.com/08600dng
 END:VEVENT
 BEGIN:VEVENT
+UID:7a25dcb36dab4550-2026-12-26@nammatechevents
+DTSTAMP:20261219T000000Z
+DTSTART:20261226T123000Z
+DTEND:20261226T143000Z
+SUMMARY:eChai Startup Demo Day in Bengaluru : HSR Edition
+LOCATION:Urban Vault 477\, 18th Cross Rd\, Parangi Palaya\, 1st Sector\, HS
+ R Layout\, Bengaluru 560102\, HSR Layout\, Bengaluru
+DESCRIPTION:eChai demo day where founders show what they're building\, HSR 
+ Layout edition.\nRegister: https://echai.ventures/events/echai-startup-dem
+ o-day-in-bengaluru-hsr-edition-dec-26-2026
+URL:https://echai.ventures/events/echai-startup-demo-day-in-bengaluru-hsr-e
+ dition-dec-26-2026
+END:VEVENT
+BEGIN:VEVENT
+UID:8bc12d1cdce9f13a-2026-12-26@nammatechevents
+DTSTAMP:20261219T000000Z
+DTSTART:20261226T130000Z
+DTEND:20261226T150000Z
+SUMMARY:Shots by Taskies 4.0
+LOCATION:Brookefield\, Bengaluru\, Brookefield\, Bengaluru
+DESCRIPTION:Fourth edition of Taskies' live-coding meetup with coding chall
+ enges\, friendly competition and hands-on experiments with Taskies\, an AI
+  desktop assistant.\nRegister: https://luma.com/dmzwtvqc
+URL:https://luma.com/dmzwtvqc
+END:VEVENT
+BEGIN:VEVENT
 UID:f28d144c8a01ca24-2026-12-27@nammatechevents
 DTSTAMP:20261219T000000Z
 DTSTART:20261227T033000Z
@@ -1228,6 +1269,20 @@ DESCRIPTION:Community evening for people starting up or relaunching in 2027
  : bring an idea\, get honest feedback and leave with first steps and accou
  ntability partners.\nRegister: https://luma.com/irkyn5nv
 URL:https://luma.com/irkyn5nv
+END:VEVENT
+BEGIN:VEVENT
+UID:52c79c50f9266ee2-2027-01-03@nammatechevents
+DTSTAMP:20261219T000000Z
+DTSTART:20270103T070000Z
+DTEND:20270103T090000Z
+SUMMARY:The Curator: Software #1
+LOCATION:Tapas Reading Cafe\, 2nd Floor\, 2628\, 27th Main Rd\, 1st Sector\
+ , HSR Layout\, Bengaluru 560102\, HSR Layout\, Bengaluru
+DESCRIPTION:Session on where personal and malleable software is heading in 
+ 2027\, beyond vibecoding\, new interfaces and a live look at the hosts' Sa
+ ndbox tool\, with an optional build hangout afterwards.\nRegister: https:/
+ /luma.com/11kwhmu8
+URL:https://luma.com/11kwhmu8
 END:VEVENT
 BEGIN:VEVENT
 UID:97d5f27b95755a02-2027-01-04@nammatechevents
@@ -1856,6 +1911,19 @@ DESCRIPTION:Cysinfo community meetup with talks on MQTT reconnaissance (SWA
 URL:https://luma.com/uwjy8huc
 END:VEVENT
 BEGIN:VEVENT
+UID:6d02abf27c7d617b-2027-01-16@nammatechevents
+DTSTAMP:20261219T000000Z
+DTSTART:20270116T043000Z
+DTEND:20270116T063000Z
+SUMMARY:SAFL AI Research Symposium 2027
+LOCATION:Secure AI Hub\, Bengaluru (exact location shared upon approval)\, 
+ Bengaluru
+DESCRIPTION:Day-long symposium on current trends and the future of AI with 
+ talk sessions\, Q&As\, presentations and networking.\nRegister: https://lu
+ ma.com/8qj4cthz
+URL:https://luma.com/8qj4cthz
+END:VEVENT
+BEGIN:VEVENT
 UID:1c1fdfe65c8e54db-2027-01-18@nammatechevents
 DTSTAMP:20261219T000000Z
 DTSTART:20270118T033000Z
@@ -1883,6 +1951,20 @@ DESCRIPTION:Nasscom event on how AI\, software-defined vehicles and automot
  itches of live engineering challenges and deeptech demos.\nRegister: https
  ://luma.com/nasscom-zbop
 URL:https://luma.com/nasscom-zbop
+END:VEVENT
+BEGIN:VEVENT
+UID:f2155712a11b67aa-2027-01-19@nammatechevents
+DTSTAMP:20261219T000000Z
+DTSTART:20270119T123000Z
+DTEND:20270119T143000Z
+SUMMARY:Airwallex AI Exchange: SF × BLR
+LOCATION:Koramangala\, Bengaluru (exact location shown after registration)\
+ , Koramangala\, Bengaluru
+DESCRIPTION:Invite-only founder-investor forum by Airwallex connecting the 
+ San Francisco and Bengaluru AI ecosystems\, covering networks\, investment
+  and cross-border finance for startups (date marked as a working date).\nR
+ egister: https://luma.com/zq35sbf2
+URL:https://luma.com/zq35sbf2
 END:VEVENT
 BEGIN:VEVENT
 UID:23d98def1916bde7-2027-01-20@nammatechevents

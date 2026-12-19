@@ -154,6 +154,11 @@
 "img": "https://echai.ventures/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTQ2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--60e2a56ec671b642ce955620e80574473d869e6f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxNjAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--6b478a64ee1d1eed50be1bdd66ac4a33b42e886f/eChai%20at%20Urban%20Vault.jpg",
 "why": "og:image"
 },
+"https://echai.ventures/events/echai-startup-demo-day-in-bengaluru-hsr-edition-dec-26-2026": {
+"checked": "2026-12-19",
+"img": "https://echai.ventures/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTQ2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--60e2a56ec671b642ce955620e80574473d869e6f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxNjAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--6b478a64ee1d1eed50be1bdd66ac4a33b42e886f/eChai%20at%20Urban%20Vault.jpg",
+"why": "og:image"
+},
 "https://event.foundryco.com/cio-100-leadership-live-in/": {
 "checked": "2026-12-19",
 "img": "https://event.foundryco.com/wp-content/uploads/sites/10/2025/11/CIO-100-Leadership.png",
@@ -249,10 +254,20 @@
 "img": null,
 "why": "no share image"
 },
+"https://in.bookmyshow.com/activities/raghu-dixit-live-in-concert/et908p2c6h": {
+"checked": "2026-12-19",
+"img": null,
+"why": "page 403"
+},
 "https://in.bookmyshow.com/events/agam-band-three-forces-one-stage/et3qly3iit": {
 "checked": "2026-12-19",
 "img": null,
 "why": "page 403"
+},
+"https://in.bookmyshow.com/events/arjun-janya-live-in-concerts/et963e2m6q": {
+"checked": "2026-12-19",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et963e2m6q-vbgjyywrxb-landscape.jpg",
+"why": "og:image"
 },
 "https://in.bookmyshow.com/events/bollywood-night-live-with-arunita-kanjilal-nihal/ET00525619": {
 "checked": "2026-12-19",
@@ -269,10 +284,20 @@
 "img": null,
 "why": "page 403"
 },
+"https://in.bookmyshow.com/events/dhvani-bhanushali-live-in-bengaluru/ET00511501": {
+"checked": "2026-12-19",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et00511501-ugnyevtgpu-landscape.jpg",
+"why": "og:image"
+},
 "https://in.bookmyshow.com/events/foo-fighters-india-tour-2027-bengaluru/ET00502948": {
 "checked": "2026-12-19",
 "img": null,
 "why": "page 403"
+},
+"https://in.bookmyshow.com/events/gajendra-verma-mann-mera-tour-live-in-bengaluru/ET00523943": {
+"checked": "2026-12-19",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et00523943-majedplpjk-landscape.jpg",
+"why": "og:image"
 },
 "https://in.bookmyshow.com/events/gotilo-india-tour-ft-aditya-gadhvi-bengaluru/etp2yee752": {
 "checked": "2026-12-19",
@@ -285,6 +310,11 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/khan-saab-roohdari-india-tour/et5x4p5tze": {
+"checked": "2026-12-19",
+"img": null,
+"why": "page 403"
+},
+"https://in.bookmyshow.com/events/sajna-ve-sajna-gurdas-maan-tour-bengaluru/et892g5z27": {
 "checked": "2026-12-19",
 "img": null,
 "why": "page 403"
@@ -449,6 +479,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hq/88a2a3ca-ca1c-424e-b543-d8af7638f792.png",
 "why": "og:image"
 },
+"https://luma.com/11kwhmu8": {
+"checked": "2026-12-19",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/sr/312832f9-d88e-4f42-adb2-140f45cdbfb7.png",
+"why": "og:image"
+},
 "https://luma.com/1zocvrjd": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/mk/6b137b3c-69a5-44cb-a4f0-4cf2dbd3d3e5.png",
@@ -502,6 +537,11 @@
 "https://luma.com/7ezgb1yq": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/1a/ede408d6-7490-4b06-af5b-0cf3ec8621fb.png",
+"why": "og:image"
+},
+"https://luma.com/8qj4cthz": {
+"checked": "2026-12-19",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/zc/2268d708-90e1-40a0-a92d-44e990791c7b.png",
 "why": "og:image"
 },
 "https://luma.com/8zvkfude": {
@@ -614,6 +654,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/6y/f3c6297d-b213-41aa-9a23-e0f8c0eb634b.png",
 "why": "og:image"
 },
+"https://luma.com/dmzwtvqc": {
+"checked": "2026-12-19",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/my/6ebe3c81-d3ee-46a3-9bc2-191eb7f5bb25.png",
+"why": "og:image"
+},
 "https://luma.com/e3rcmofr": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/6s/8ac94ef4-b5bf-41fa-906f-f1d475f3c380.png",
@@ -652,6 +697,11 @@
 "https://luma.com/h9mbh0x9": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hj/093aff1b-ae6e-43d9-b3fb-a674d1a978d9.png",
+"why": "og:image"
+},
+"https://luma.com/hs1ahssl": {
+"checked": "2026-12-19",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wb/2c4fdb15-1117-4a9e-8d6c-a1b444754708.png",
 "why": "og:image"
 },
 "https://luma.com/irkyn5nv": {
@@ -959,6 +1009,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/p9/6399f907-7b33-476b-aa02-a9c0dff31bef.png",
 "why": "og:image"
 },
+"https://luma.com/zq35sbf2": {
+"checked": "2026-12-19",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ze/7339e45e-c0c4-4cd5-92ab-821b837b722e.png",
+"why": "og:image"
+},
 "https://luma.com/zuen55bm": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/la/b18a3157-7b85-47b3-a03c-c9dbcb7c3aad.png",
@@ -1239,6 +1294,11 @@
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M6GTS13YA6PFQF4E79PY5M1F.jpg",
 "why": "og:image"
 },
+"https://www.district.in/events/blondish-live-cavore-dec25-2026-buy-tickets": {
+"checked": "2026-12-19",
+"img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M9ABHVE0WFVM4HDX1TSQF6ZY.png",
+"why": "og:image"
+},
 "https://www.district.in/events/eclipse-2027-dec31-2026-buy-tickets": {
 "checked": "2026-12-19",
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M9GJAB6AQS5536JSRX3JNF1H.jpeg",
@@ -1247,6 +1307,11 @@
 "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets": {
 "checked": "2026-12-19",
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M6G1DG13SDWWH1S2C3QA9T9R.jpeg",
+"why": "og:image"
+},
+"https://www.district.in/events/francis-mercier-live-cavore-dec23-2026-buy-tickets": {
+"checked": "2026-12-19",
+"img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M9AW1K87KFR33RHXKGJ4AR9D.png",
 "why": "og:image"
 },
 "https://www.district.in/events/gorillaz-the-mountain-tour-bengaluru-2027-buy-tickets": {
@@ -1304,6 +1369,11 @@
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M3C7JS53EJ63PJ1K258VFCMK.jpeg",
 "why": "og:image"
 },
+"https://www.district.in/events/sooraj-santhosh-live-in-bangalore-neram-19-dec19-2026-buy-tickets": {
+"checked": "2026-12-19",
+"img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M6KH3RVGXXAFXH49SQXNBTEE.jpeg",
+"why": "og:image"
+},
 "https://www.district.in/events/syed-nadeem-mar6-2027-buy-tickets": {
 "checked": "2026-12-19",
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M89AXH3RW2684123XASNGWNM.jpg",
@@ -1317,6 +1387,11 @@
 "https://www.district.in/events/times-internet-half-marathon--bangalore-buy-tickets": {
 "checked": "2026-12-19",
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M8BEBAZTV78FZDYRZYKDTWSA.jpg",
+"why": "og:image"
+},
+"https://www.district.in/events/yohani-live-in-concert-jan16-2027-buy-tickets": {
+"checked": "2026-12-19",
+"img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M7AE98Q9ABBN4PW7YF5R5FGR.jpg",
 "why": "og:image"
 },
 "https://www.endorfin.run/clubs/daudrunclub/events/1345fe3e-3de6-4634-b7e2-99d1059649bf": {
@@ -1335,6 +1410,11 @@
 "why": "image host's robots.txt says no"
 },
 "https://www.endorfin.run/clubs/mile-runclub/events/83df03db-1b89-4784-ac0d-8c25dca4b24a": {
+"checked": "2026-12-19",
+"img": null,
+"why": "image host's robots.txt says no"
+},
+"https://www.endorfin.run/clubs/pacexrunclubbangalore/events/a1286d9b-5b53-4128-b34d-bc763f1372e8": {
 "checked": "2026-12-19",
 "img": null,
 "why": "image host's robots.txt says no"
@@ -1707,6 +1787,11 @@
 "https://www.offlyn.life/e/ccTvdRn": {
 "checked": "2026-12-19",
 "img": "https://offlyn.life/e/ccTvdRn/card/52391a50a58d",
+"why": "og:image"
+},
+"https://www.offlyn.life/e/rVfk1cy": {
+"checked": "2026-12-19",
+"img": "https://offlyn.life/e/rVfk1cy/card/608ba5780468",
 "why": "og:image"
 },
 "https://www.offlyn.life/e/theblrcup": {
