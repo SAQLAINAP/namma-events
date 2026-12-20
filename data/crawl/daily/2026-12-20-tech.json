@@ -1,0 +1,317 @@
+[
+ {
+  "endDate": null,
+  "time": null,
+  "perks": [],
+  "price": null,
+  "tags": [
+   "hackathon",
+   "ai",
+   "product"
+  ],
+  "seenOn": [
+   "HeapHeapHurray"
+  ],
+  "title": "Paytm Build for India AI Hackathon – Bengaluru",
+  "date": "2026-12-20",
+  "venue": "Paytm, 1st Floor, B Wing, The Hub, Sarjapur Main Road, Bellandur, Bengaluru 560103",
+  "area": "Bellandur",
+  "organizer": "Paytm Community",
+  "platform": "devSemble",
+  "url": "https://devsemble.com/hackathons/paytm-build-for-india-ai-hackathon-bengaluru-by-paytm",
+  "domain": "AI & ML",
+  "audience": "Product managers, product associates, developers and AI builders",
+  "description": "Bengaluru edition of Paytm's Build for India AI Hackathon, where PMs, developers and AI builders propose and build innovative product ideas.",
+  "confidence": "high"
+ },
+ {
+  "endDate": null,
+  "time": "11:00-14:00",
+  "perks": [],
+  "price": "₹999",
+  "tags": [
+   "bitcoin",
+   "crypto",
+   "workshop",
+   "beginners"
+  ],
+  "seenOn": [
+   "Bengaluru2Go"
+  ],
+  "title": "How to Bitcoin by BitcoinHer",
+  "date": "2026-12-20",
+  "venue": "365 Spaces - Green Board, 455, 17th Cross Service Rd, Sector 6, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "BitcoinHer",
+  "platform": "District",
+  "url": "https://www.district.in/events/how-to-bitcoin-by-bitcoinher-dec20-2026-buy-tickets",
+  "domain": "Web3",
+  "audience": "Beginners curious about Bitcoin",
+  "description": "A small, beginner-friendly Bitcoin workshop covering money and technology without jargon; no prior knowledge needed.",
+  "confidence": "high"
+ },
+ {
+  "endDate": null,
+  "time": "15:00-18:00",
+  "perks": [],
+  "price": "Free",
+  "tags": [
+   "speculative-design",
+   "mobility",
+   "design-fiction",
+   "workshop"
+  ],
+  "seenOn": [
+   "Jamao"
+  ],
+  "title": "Future of Mobility: A Speculative Design Workshop",
+  "date": "2026-12-20",
+  "venue": "HSR Layout, Bengaluru",
+  "area": "HSR Layout",
+  "organizer": "Deepshikha Yadav (World we Desire)",
+  "platform": "Luma",
+  "url": "https://luma.com/l2mtrsg5",
+  "domain": "Product & Design",
+  "audience": "Designers and anyone interested in the future of mobility",
+  "description": "A speculative design fiction workshop imagining futures shaped by EVs, autonomous systems, drones and AI-powered mobility.",
+  "confidence": "medium"
+ },
+ {
+  "endDate": "2026-12-27",
+  "time": "10:00-19:00",
+  "perks": [],
+  "price": "Free",
+  "tags": [
+   "startups",
+   "founders",
+   "investors",
+   "conclave"
+  ],
+  "seenOn": [
+   "Techsnap"
+  ],
+  "title": "Startup Conclave 2026 - Global Accelerator Vision Summit (GAVS)",
+  "date": "2026-12-26",
+  "venue": "Bangalore Palace, Palace Cross Rd, Vasanth Nagar, Bengaluru 560006",
+  "area": "Vasanth Nagar",
+  "organizer": "Global Accelerator Vision Summit with CEDAT",
+  "platform": "Luma",
+  "url": "https://luma.com/qvw5kzkx",
+  "domain": "Startups",
+  "audience": "Startups, founders, investors and ecosystem enablers",
+  "description": "Two-day GAVS Startup Conclave with panels, keynotes and speaker sessions from entrepreneurs and investors, open for startups to walk in and connect.",
+  "confidence": "high"
+ },
+ {
+  "endDate": null,
+  "time": "18:00-21:00",
+  "perks": [],
+  "price": "Free",
+  "tags": [
+   "ai-engineering",
+   "agents",
+   "talks",
+   "meetup"
+  ],
+  "seenOn": [
+   "Luma Bengaluru",
+   "Techsnap",
+   "Bengaluru2Go"
+  ],
+  "title": "Modal Bangalore AI Engineering Night",
+  "date": "2027-01-06",
+  "venue": "Bengaluru (address shared with registered guests)",
+  "area": null,
+  "organizer": "Modal",
+  "platform": "Luma",
+  "url": "https://luma.com/modal-bhbu",
+  "domain": "AI & ML",
+  "audience": "AI engineers, researchers and founders",
+  "description": "Modal's first engineering meetup in India: short technical talks on building AI agents and systems, plus networking.",
+  "confidence": "medium"
+ },
+ {
+  "endDate": null,
+  "time": "16:00-19:00",
+  "perks": [],
+  "price": "Free",
+  "tags": [
+   "agi",
+   "evals",
+   "reinforcement-learning",
+   "ai-safety"
+  ],
+  "seenOn": [
+   "Luma Bengaluru",
+   "Techsnap"
+  ],
+  "title": "Collinear Bangalore: The Road to AGI",
+  "date": "2027-01-07",
+  "venue": "WeWork Vista Earth Centre, Tower B, Phase 2, EPIP Zone, Whitefield, Bengaluru 560066",
+  "area": "Whitefield",
+  "organizer": "Collinear AI",
+  "platform": "Luma",
+  "url": "https://luma.com/g5bu7n6l",
+  "domain": "AI & ML",
+  "audience": "AI builders, researchers and founders",
+  "description": "Collinear gathers Bangalore AI builders to discuss agent evaluation beyond benchmarks, RL environments and making agents reliable.",
+  "confidence": "high"
+ },
+ {
+  "endDate": "2027-01-10",
+  "time": "12:00 (overnight, ends 15:00 next day)",
+  "perks": [
+   "Food, snacks and refreshments",
+   "Nap rooms"
+  ],
+  "price": "Free",
+  "tags": [
+   "hackathon",
+   "world-models",
+   "v-jepa",
+   "ml-research"
+  ],
+  "seenOn": [
+   "Bengaluru2Go"
+  ],
+  "title": "World Models Overnight Hackathon",
+  "date": "2027-01-09",
+  "venue": "Sherlock.sh India HQ, 2628, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Sherlock.sh",
+  "platform": "Luma",
+  "url": "https://luma.com/2y5hhotz",
+  "domain": "AI & ML",
+  "audience": "AI researchers and ML engineers",
+  "description": "Overnight hackathon focused on training and fine-tuning world models (V-JEPA) rather than building apps on top of models.",
+  "confidence": "high"
+ },
+ {
+  "endDate": null,
+  "time": "17:00-22:00",
+  "perks": [],
+  "price": "Free",
+  "tags": [
+   "deeptech",
+   "vc",
+   "startups",
+   "aws",
+   "networking"
+  ],
+  "seenOn": [
+   "Bengaluru2Go"
+  ],
+  "title": "AWS Bengaluru Frontier Circle - A Deeptech VC-Startup Mixer",
+  "date": "2027-01-11",
+  "venue": "Bengaluru (venue not disclosed)",
+  "area": null,
+  "organizer": "Elevate Ecosystem",
+  "platform": "Luma",
+  "url": "https://luma.com/k48qt98p",
+  "domain": "Startups",
+  "audience": "Deeptech founders and VCs",
+  "description": "Evening mixer bringing together India's deeptech founders and VCs across AI, semiconductors, space, robotics and defence tech to kick off 2027.",
+  "confidence": "medium"
+ },
+ {
+  "endDate": "2027-02-07",
+  "time": "10:00-17:00",
+  "perks": [],
+  "price": "₹2,000",
+  "tags": [
+   "cybersecurity",
+   "ai",
+   "workshop"
+  ],
+  "seenOn": [
+   "Bengaluru2Go"
+  ],
+  "title": "Cyber Security with AI 2 Days Workshop at IIIT Bangalore",
+  "date": "2027-02-06",
+  "venue": "IIIT Bangalore, 26/C, Hosur Rd, Electronics City Phase 1, Bengaluru 560100",
+  "area": "Electronic City",
+  "organizer": "Techobytes Technologies",
+  "platform": "District",
+  "url": "https://www.district.in/events/cyber-security-with-ai-2-days-workshop-at-iiit-bangalore-feb6-2027-buy-tickets",
+  "domain": "Security",
+  "audience": "Students and early-career engineers",
+  "description": "Two-day hands-on Cyber Security with AI workshop held at IIIT Bangalore.",
+  "confidence": "high"
+ },
+ {
+  "endDate": "2027-02-07",
+  "time": "10:00-17:00",
+  "perks": [],
+  "price": "₹2,000",
+  "tags": [
+   "generative-ai",
+   "agentic-ai",
+   "workshop"
+  ],
+  "seenOn": [
+   "Bengaluru2Go"
+  ],
+  "title": "Generative and Agentic AI Workshop at IIIT Bangalore",
+  "date": "2027-02-06",
+  "venue": "IIIT Bangalore, 26/C, Hosur Rd, Electronics City Phase 1, Bengaluru 560100",
+  "area": "Electronic City",
+  "organizer": "Techobytes Technologies",
+  "platform": "District",
+  "url": "https://www.district.in/events/generative-agentic-ai-workshop-at-iiit-bangalore-feb6-2027-buy-tickets",
+  "domain": "AI & ML",
+  "audience": "Students and early-career engineers",
+  "description": "Two-day hands-on Generative and Agentic AI Workshop workshop held at IIIT Bangalore.",
+  "confidence": "high"
+ },
+ {
+  "endDate": "2027-02-07",
+  "time": "10:00-17:00",
+  "perks": [],
+  "price": "₹2,000",
+  "tags": [
+   "iot",
+   "robotics",
+   "ros",
+   "workshop"
+  ],
+  "seenOn": [
+   "Bengaluru2Go"
+  ],
+  "title": "IOT-Robotics-ROS at IIIT Bangalore",
+  "date": "2027-02-06",
+  "venue": "IIIT Bangalore, 26/C, Hosur Rd, Electronics City Phase 1, Bengaluru 560100",
+  "area": "Electronic City",
+  "organizer": "Techobytes Technologies",
+  "platform": "District",
+  "url": "https://www.district.in/events/iotroboticsros-at-iiit-bangalore-feb6-2027-buy-tickets",
+  "domain": "Hardware & IoT",
+  "audience": "Students and early-career engineers",
+  "description": "Two-day hands-on IOT-Robotics-ROS workshop held at IIIT Bangalore.",
+  "confidence": "high"
+ },
+ {
+  "endDate": "2027-04-23",
+  "time": "09:00-17:00",
+  "perks": [],
+  "price": "₹10,672.56",
+  "tags": [
+   "engineering",
+   "technology",
+   "conference"
+  ],
+  "seenOn": [
+   "Bengaluru2Go"
+  ],
+  "title": "EngiTech 2027",
+  "date": "2027-04-22",
+  "venue": "Ibis Bengaluru Hebbal, opposite Manyata Tech Park Road, Bengaluru 560045",
+  "area": "Hebbal",
+  "organizer": "IFERP",
+  "platform": "Eventbrite",
+  "url": "https://www.eventbrite.com/e/engitech-2027-tickets-2007199926011",
+  "domain": "Hardware & IoT",
+  "audience": "Engineering and tech enthusiasts",
+  "description": "In-person engineering and technology gathering with ideas, demos and networking.",
+  "confidence": "high"
+ }
+]
