@@ -1,0 +1,84 @@
+[
+  {
+    "title": "STARS Badminton Tournament – Whitefield Badminton Centre",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "10:00",
+    "venue": "Whitefield Sports Centre (Badminton), Seegehalli, Kadugodi",
+    "area": "Whitefield",
+    "organizer": "STARS Badminton (via Playmatches)",
+    "platform": "Playmatches",
+    "url": "https://www.playmatches.com/bengaluru/tournaments/stars-badminton-tournament-whitefield-badminton-centre/427fd69c-2e50-4ff3-b2fb-bc5e42f65817",
+    "domain": "Racquet & Team tournaments",
+    "tags": [
+      "badminton",
+      "tournament",
+      "men's singles",
+      "men's doubles",
+      "parent-child"
+    ],
+    "price": "₹650–₹1,000",
+    "perks": [],
+    "audience": "Open men's singles and doubles, parent-child doubles, plus U9–U17 age groups",
+    "description": "One-day league-plus-knockout badminton tournament with open men's singles and doubles alongside junior age categories and a parent-and-kid doubles event.",
+    "confidence": "high",
+    "seenOn": [
+      "https://www.playmatches.com/bengaluru/tournaments"
+    ]
+  },
+  {
+    "title": "Aspirepro Foundation Parent & Kid Badminton Tournament (2nd Edition)",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": "16:00",
+    "venue": "AspirePro Badminton Center, Begur–Hulimavu Road, Hulimavu",
+    "area": "Hulimavu",
+    "organizer": "AspirePro Badminton Academy",
+    "platform": "Playmatches",
+    "url": "https://www.playmatches.com/bengaluru/tournaments/aspirepro-foundation-presents-parent-kid-badminton-tournament-2nd-edition/4065b3e2-0a81-4ce3-8d3a-31eea0aa88d6",
+    "domain": "Racquet & Team tournaments",
+    "tags": [
+      "badminton",
+      "tournament",
+      "doubles",
+      "parent-child",
+      "family"
+    ],
+    "price": "₹600–₹800",
+    "perks": [
+      "Prize money"
+    ],
+    "audience": "Parent-and-child pairs, beginner and intermediate",
+    "description": "Parent-and-kid doubles badminton tournament in beginner and intermediate categories, round robin then knockout, with cash prizes when categories fill.",
+    "confidence": "high",
+    "seenOn": [
+      "https://www.playmatches.com/bengaluru/tournaments"
+    ]
+  },
+  {
+    "title": "Hyrox Adda at The Fit Ground",
+    "date": "2026-12-26",
+    "endDate": null,
+    "time": "16:00",
+    "venue": "The Fit Ground, 8th Main Rd, 3rd Block, Koramangala",
+    "area": "Koramangala",
+    "organizer": "The Fit Ground (Punith Kumar Basavaraju)",
+    "platform": "District",
+    "url": "https://www.district.in/events/hyrox-adda-dec14-2025-buy-tickets",
+    "domain": "HYROX & Functional",
+    "tags": [
+      "hyrox",
+      "functional fitness",
+      "race simulation",
+      "indoor"
+    ],
+    "price": "₹990",
+    "perks": [],
+    "audience": "Adults 16+",
+    "description": "HYROX station technique masterclass followed by a full race simulation and cool-down at a Koramangala gym; same slot and price as the separately listed Hyrox Simulation, so it may be a parallel listing of that session.",
+    "confidence": "high",
+    "seenOn": [
+      "https://www.district.in/events/sports-events-in-bengaluru-book-tickets"
+    ]
+  }
+]

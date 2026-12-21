@@ -4,8 +4,8 @@
     "why": "Sarakki Lake Community Run: the Luma page is marked Past Event, so the weekly dates can't be confirmed (checked 2026-11-30)"
   },
   "https://hyrox.com/event/hyrox-bengaluru/": {
-    "confidence": "medium",
-    "why": "the official page shows 19-23 May 2027 in the header and 12-16 May 2027 in the text (checked 2026-11-30)",
+    "confidence": "high",
+    "why": "official page confirms 19-23 May 2027 at BIEC (checked 2026-12-21)",
     "price": "Tickets not on sale yet",
     "why_price": "event page: 'Tickets to go live soon' (checked 2026-12-09)"
   },
@@ -129,5 +129,13 @@
   "https://www.playmatches.com/bengaluru/tournaments/level-up-badminton-league-white-field-badminton-academy/427fd69c-2e50-4ff3-b2fb-bc5e42f65817": {
     "cancelled": true,
     "why": "now a junior-only event (checked 2026-12-18)"
+  },
+  "https://www.meetup.com/banashankari-cycling/events/317805892/": {
+    "url": "https://www.meetup.com/banashankari-cycling/events/317893063/",
+    "why": "317805892 is the 19 Dec instance; the 26 Dec Morning Ride to Lalbagh (6:15 AM, KTM Showroom Hosakerehalli) has its own page, the last in the series"
+  },
+  "https://www.instagram.com/bengalurufrontrunners/": {
+    "url": "https://www.endorfin.run/clubs/bengalurufrontrunners",
+    "why": "known url is an Instagram profile (social pages not allowed); the club's Endorfin page confirms weekly Cubbon Park meetups (Sunday 7:30 AM is per Event Flo, not stated there)"
   }
 }
