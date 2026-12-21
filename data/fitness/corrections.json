@@ -137,5 +137,21 @@
   "https://www.instagram.com/bengalurufrontrunners/": {
     "url": "https://www.endorfin.run/clubs/bengalurufrontrunners",
     "why": "known url is an Instagram profile (social pages not allowed); the club's Endorfin page confirms weekly Cubbon Park meetups (Sunday 7:30 AM is per Event Flo, not stated there)"
+  },
+  "https://www.endorfin.run/clubs/striderunclub/events/783a6847-2859-4cba-ba49-b9819e63d2e6": {
+    "url": "https://adrigames.in/events",
+    "title": "ADRI Speed Summit, Bengaluru",
+    "organizer": "ADRI Games",
+    "venue": "Lakshyan Sports Academy, Bengaluru",
+    "price": "₹3,250–₹6,500",
+    "perks": [
+      "Finisher medal",
+      "Race tee",
+      "Live leaderboard",
+      "HD photos"
+    ],
+    "description": "Hybrid fitness race: 4 workout stations and 5 sandbag sprints on one competition clock, with points-based scoring. Divisions: men's and women's singles (₹3,250), mixed doubles (₹6,500) and non-competitive men's or women's doubles (₹4,500).",
+    "confidence": "high",
+    "why": "organiser's own page adrigames.in/events lists the 9 Jan 2027 stop with divisions and prices (checked 2026-12-21); was linked to Stride Run Club's Endorfin page"
   }
 }

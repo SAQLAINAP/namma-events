@@ -308,6 +308,42 @@
    "cadence": "weekly",
    "slice": "discovery",
    "lastFetched": "2026-12-19"
+  },
+  {
+   "name": "District event pages (sitemap)",
+   "url": "https://cdn.district.in/sitemap/event-detail-pages.xml",
+   "cadence": "weekly",
+   "group": "tickets",
+   "slice": "tickets",
+   "lastFetched": "2026-12-21",
+   "note": "Every District event page; filter for Bengaluru, then read each page's ld+json Event (dates, venue, prices)."
+  },
+  {
+   "name": "AllEvents concerts by month, Bangalore",
+   "url": "https://allevents.in/bangalore/concerts--january",
+   "cadence": "fortnightly",
+   "group": "discovery",
+   "slice": "discovery",
+   "lastFetched": "2026-12-21",
+   "note": "Month pages (/bangalore/concerts--january, --february, ...): reach further ahead than the main list. Leads only; link the organiser's or ticket seller's page."
+  },
+  {
+   "name": "Hypebot concerts, Bengaluru",
+   "url": "https://concerts.hypebot.com/cities/popular/bengaluru-india",
+   "cadence": "weekly",
+   "group": "signals",
+   "slice": "signals",
+   "lastFetched": "2026-12-21",
+   "note": "Tour-date listings: leads only, never the event link. Good for touring acts announced before tickets open."
+  },
+  {
+   "name": "Loudest.in tour news",
+   "url": "https://www.loudest.in/",
+   "cadence": "weekly",
+   "group": "signals",
+   "slice": "signals",
+   "lastFetched": "2026-12-21",
+   "note": "Indie music news; follow its India tour tags for Bengaluru dates. Leads only. Did not answer a plain fetch on 21 Dec; skip it if it still times out."
   }
  ]
 }

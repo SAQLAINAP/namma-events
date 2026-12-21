@@ -971,18 +971,18 @@ DESCRIPTION:Ticketed group run of one full ~5 km loop of Cubbon Park's insi
 URL:https://www.district.in/events/run-club-dec11-2026-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:884ef0c56aa1c2b7-2027-01-09@nammatechevents
+UID:b6b36de42444875a-2027-01-09@nammatechevents
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
-SUMMARY:ADRI Hybrid Fitness Challenge
-LOCATION:Lakshyan Sports Academy\, Bengaluru
-DESCRIPTION:A hybrid fitness challenge testing strength and endurance acros
- s multiple categories\, listed by Stride Run Club.\nRegister: https://www.
- endorfin.run/clubs/striderunclub/events/783a6847-2859-4cba-ba49-b9819e63d2
- e6
-URL:https://www.endorfin.run/clubs/striderunclub/events/783a6847-2859-4cba-
- ba49-b9819e63d2e6
+SUMMARY:ADRI Speed Summit\, Bengaluru
+LOCATION:Lakshyan Sports Academy\, Bengaluru\, Bengaluru
+DESCRIPTION:Hybrid fitness race: 4 workout stations and 5 sandbag sprints o
+ n one competition clock\, with points-based scoring. Divisions: men's and 
+ women's singles (₹3\,250)\, mixed doubles (₹6\,500) and non-competitiv
+ e men's or women's doubles (₹4\,500).\nRegister: https://adrigames.in/ev
+ ents
+URL:https://adrigames.in/events
 END:VEVENT
 BEGIN:VEVENT
 UID:865eafd04a9fe264-2027-01-09@nammatechevents
