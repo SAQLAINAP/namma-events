@@ -15,6 +15,9 @@ Rules (why this is fine to show):
   * Never instagram.com or reddit.com pages. A site's own hotlink blocks are respected (no referrer tricks).
   * A picture used by 4 or more different events is a site-wide default, not the event's own: dropped.
   * Remove one on request: put the event url in data/images-blocked.json (a list) and rebuild.
+  * When the event's own page can't give one (e.g. the ticket site blocks crawlers), data/images-alt.json may list
+    other official pages for the SAME event (organiser or another ticket seller, never listings or news): the first
+    that passes every rule above supplies the picture. Artist home pages and festival-wide pages don't count.
 
 Answers live in data/images.json: {event_url: {"img": url-or-null, "checked": "YYYY-MM-DD", "why": "..."}}.
 build_site.py copies "img" onto each event in the pages and feeds.
@@ -24,10 +27,11 @@ from datetime import date, timedelta
 from urllib.parse import urljoin, urlsplit
 
 D = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(D)
-CACHE = os.path.join(D, "images.json"); BLOCKED = os.path.join(D, "images-blocked.json")
+CACHE = os.path.join(D, "images.json"); BLOCKED = os.path.join(D, "images-blocked.json"); ALT = os.path.join(D, "images-alt.json")
 UA = "namma-tech-events-hunter/1.1"
 NEVER = ("instagram.com", "reddit.com")
 RETRY_NONE_DAYS = 14       # a page with no picture is asked again after this long
+RETRY_BLOCKED_DAYS = 3     # ...sooner when the site refused us (403/429), which is often temporary
 TODAY = date.today().isoformat()
 
 def feeds():
@@ -110,16 +114,32 @@ def check(url):
     except Exception: return {"img": None, "why": "image unreachable"}
     return {"img": img, "why": why}
 
+def check_with_alt(url, alt):
+    res = check(url)
+    if res.get("img"): return res
+    for page in alt.get(url, []):
+        r = check(page)
+        if r.get("img"): return {"img": r["img"], "why": f"{r['why']} of {urlsplit(page).netloc} (same event; own page: {res['why']})", "via": page}
+    return res
+
 def main():
     cache = json.load(open(CACHE)) if os.path.exists(CACHE) else {}
+    alt = json.load(open(ALT)) if os.path.exists(ALT) else {}
     evs = feeds(); urls = sorted({e["url"] for e in evs})
     if "--stats" not in sys.argv:
         stale = (date.today() - timedelta(days=RETRY_NONE_DAYS)).isoformat()
-        todo = [u for u in urls if u not in cache or (not cache[u].get("img") and cache[u].get("checked", "") < stale)]
+        stale_b = (date.today() - timedelta(days=RETRY_BLOCKED_DAYS)).isoformat()
+        def due(u):
+            c = cache.get(u)
+            if c is None: return True
+            if c.get("img"): return False
+            if u in alt and c.get("checked", "") < TODAY and not c.get("altTried"): return True
+            return c.get("checked", "") < (stale_b if re.match(r"page (403|429)", c.get("why", "")) else stale)
+        todo = [u for u in urls if due(u)]
         print(f"{len(urls)} upcoming event pages, {len(todo)} to check")
         with cf.ThreadPoolExecutor(8) as ex:
-            for i, (u, res) in enumerate(zip(todo, ex.map(check, todo)), 1):
-                cache[u] = dict(res, checked=TODAY)
+            for i, (u, res) in enumerate(zip(todo, ex.map(lambda u: check_with_alt(u, alt), todo)), 1):
+                cache[u] = dict(res, checked=TODAY, **({"altTried": True} if u in alt else {}))
                 if i % 25 == 0: print(f"  {i}/{len(todo)}"); json.dump(cache, open(CACHE, "w"), indent=0, sort_keys=True)
         json.dump(cache, open(CACHE, "w"), indent=0, sort_keys=True)
     have = [u for u in urls if (cache.get(u) or {}).get("img")]

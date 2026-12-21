@@ -360,9 +360,11 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/kaushiki-chakraborty-music-raag-rhythm-blr/et79n3v0ap": {
-"checked": "2026-12-19",
-"img": null,
-"why": "page 403"
+"altTried": true,
+"checked": "2026-12-21",
+"img": "https://enwctkkznlolpjxaitfp.supabase.co/storage/v1/object/public/event-images/kaushiki-chakraborty-raag-rhythm.jpg",
+"via": "https://www.passly.in/events/kaushikichakraborty-bengaluru",
+"why": "og:image of www.passly.in (same event; own page: page 403)"
 },
 "https://in.bookmyshow.com/events/khan-saab-roohdari-india-tour/et5x4p5tze": {
 "checked": "2026-12-19",
@@ -375,9 +377,11 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/sunburn-arena-ft-martin-garrix-bengaluru/et384d3032": {
-"checked": "2026-12-19",
-"img": null,
-"why": "page 403"
+"altTried": true,
+"checked": "2026-12-21",
+"img": "https://sunburn.in/wp-content/uploads/2026/11/MG_Website_multicity.jpg",
+"via": "https://sunburn.in/event/martin-garrix-india-tour-2027/",
+"why": "og:image of sunburn.in (same event; own page: page 403)"
 },
 "https://in.bookmyshow.com/events/sunburn-arena-ft-the-chainsmokers/ET00498933": {
 "checked": "2026-12-19",
@@ -465,9 +469,11 @@
 "why": "og:image"
 },
 "https://japanhabba.org/": {
-"checked": "2026-12-19",
-"img": null,
-"why": "no share image"
+"altTried": true,
+"checked": "2026-12-21",
+"img": "https://media.konfhub.com/e673ed04-8f17-40ab-a193-f4a985aab84a/thumbnail/poster_thumbnail.png",
+"via": "https://konfhub.com/japan-habba-2027",
+"why": "og:image of konfhub.com (same event; own page: no share image)"
 },
 "https://josephiterun.in/": {
 "checked": "2026-12-19",
