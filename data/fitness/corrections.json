@@ -1,157 +1,161 @@
 {
-  "https://luma.com/ithtlq3u": {
-    "cancelled": true,
-    "why": "Sarakki Lake Community Run: the Luma page is marked Past Event, so the weekly dates can't be confirmed (checked 2026-11-30)"
-  },
-  "https://hyrox.com/event/hyrox-bengaluru/": {
-    "confidence": "high",
-    "why": "official page confirms 19-23 May 2027 at BIEC (checked 2026-12-21)",
-    "price": "Tickets not on sale yet",
-    "why_price": "event page: 'Tickets to go live soon' (checked 2026-12-09)"
-  },
-  "https://bibevents.com/events/nammahejje2027": {
-    "cancelled": true,
-    "why": "registration page says the event is closed (checked 2026-11-30)"
-  },
-  "https://happeningnext.com/event/vidhiathon-bengaluru-2027-eid3a0ed692h7": {
-    "cancelled": true,
-    "why": "listing only; the organiser's registration link points to the October 2026 edition (checked 2026-11-30)"
-  },
-  "https://runnershigh.in/training_structure.html": {
-    "cancelled": true,
-    "why": "members-only paid coaching sessions, closer to classes than events"
-  },
-  "https://www.playmatches.com/bengaluru/tournaments/krida-station-in-association-with-paanchajanya-table-tennis-academy-pytta-presents-mixed-corporate-table-tennis-tournament/a1b49a5e-214b-4260-8dd0-80cdf43dbc0a": {
-    "confidence": "medium",
-    "why": "the page text also says 28-29 Nov; 12-13 Dec is from the listing (checked 2026-11-30)",
-    "date": "2026-12-13",
-    "why_d60": "60-day crawl (checked 2026-12-09)"
-  },
-  "https://www.meetup.com/founders-running-club-bangalore/events/316521619/": {
-    "url": "https://www.meetup.com/founders-running-club-bangalore/events/317353085/",
-    "why": "Founders Running Club 2 Jan 2027 run: the old link now shows the past 5 Dec 2026 run; the 2 Jan run is at event 317353085 (checked 2026-12-09)"
-  },
-  "https://www.meetup.com/dazflo/events/317371528/": {
-    "url": "https://www.meetup.com/dazflo/events/317731156/",
-    "why": "Run For Change (Dazflo): the old link now shows the past 6 Dec 2026 run; the series continues on 13, 20 and 27 Dec, starting with event 317731156 (checked 2026-12-09)"
-  },
-  "https://www.audaxindia.in/event-e-10782": {
-    "price": "₹750 (incl. gateway charges and taxes)",
-    "why_price": "event page: 'Event Fee: ₹750' (checked 2026-12-09)",
-    "why": "price from event page (checked 2026-12-09)",
-    "venue": "FKCCI Complex, KG Road",
-    "time": "06:00",
-    "why_venue": "event page now shows Start Time 06:00, Starting Point FKCCI Complex, KG Road (Nandi 200K); registration closed 11 Dec 2026 (checked 2026-12-16)"
-  },
-  "https://www.audaxindia.in/event-e-10783": {
-    "price": "₹12,500 + gateway charges and taxes (₹2,000 to register)",
-    "why_price": "event page: regular fee Rs 12,500, initial payment Rs 2,000 (checked 2026-12-09)",
-    "why": "price from event page (checked 2026-12-09)"
-  },
-  "https://devilscircuit.com/city/Bengaluru/": {
-    "price": "Sold out",
-    "why_price": "find-your-race lists Bengaluru 12-13 Dec as Sold Out (checked 2026-12-09)"
-  },
-  "https://letsrun.co.in/": {
-    "price": "₹799 (3K) / ₹999 (5K) / ₹1,099 (10K)",
-    "why": "60-day crawl (checked 2026-12-09)"
-  },
-  "https://www.meetup.com/banashankari-cycling/events/317719601/": {
-    "price": "Free",
-    "why": "price from event page (checked 2026-12-09)",
-    "url": "https://www.meetup.com/banashankari-cycling/events/317805892/",
-    "why_url": "Morning Ride to Lalbagh: the old link now shows the past 12 Dec 2026 ride; the series continues at event 317805892 (19 Dec), 317817612 (20 Dec) and xqksbvyjcqbjc (26 Dec); date, time and venue unchanged (checked 2026-12-14)"
-  },
-  "https://www.meetup.com/founders-running-club-bangalore/events/316521620/": {
-    "price": "Free",
-    "why": "price from event page (checked 2026-12-09)"
-  },
-  "https://www.meetup.com/real-free-market/events/317539773/": {
-    "price": "Free",
-    "why": "price from event page (checked 2026-12-09)"
-  },
-  "https://www.meetup.com/dazflo/events/317731156/": {
-    "cancelled": true,
-    "why": "this page is the past 13 Dec run; the 20 and 27 Dec runs have their own pages (checked 2026-12-18)"
-  },
-  "https://www.meetup.com/founders-running-club-bangalore/events/317353084/": {
-    "price": "Free",
-    "why": "price from event page (checked 2026-12-09)"
-  },
-  "https://www.meetup.com/founders-running-club-bangalore/events/317353083/": {
-    "price": "Free",
-    "why": "price from event page (checked 2026-12-09)"
-  },
-  "https://www.meetup.com/founders-running-club-bangalore/events/317353085/": {
-    "price": "Free",
-    "why": "price from event page (checked 2026-12-09)"
-  },
-  "https://www.racesindia.com/races/bengaluru-mountain-festival": {
-    "price": "₹999 (5K) / ₹1,699 (10K) / ₹1,899 (21K)",
-    "why": "price from event page (checked 2026-12-09)"
-  },
-  "https://www.endorfin.run/running-events/chalo_bharat_walkathon_bengaluru_edition_2026_43370": {
-    "cancelled": true,
-    "why": "stale 20 Dec 2026 date; the same walkathon is on 14 Mar 2027 per IndiaRunning and Endorfin's chalo_bengaluru page, and this page says booking closes 11 Mar 2027 (checked 2026-12-09)"
-  },
-  "https://www.indiarunning.com/events/chalo_bharat_walkathon_bengaluru_edition_2026_43370": {
-    "price": "₹850 (3K), ₹1,050 (5K), ₹1,250 (10K)",
-    "why_price": "IndiaRunning event page (checked 2026-12-09)"
-  },
-  "https://www.marathonmitra.com/events/vidhiathon-bengaluru-2027-bengaluru": {
-    "cancelled": true,
-    "why": "listing only; the organiser's registration still points to the October 2026 edition (checked 2026-12-09)"
-  },
-  "https://www.jprc.in/": {
-    "venue": "JP Nagar (meeting point on jprc.in)",
-    "time": null,
-    "why": "SoleMiles says Clarence Public School 6:00 AM; the club's site mentions Puttenahalli Lake and 7:15 AM (checked 2026-12-09)"
-  },
-  "https://allevents.in/bangalore/bangalore-5k-challenge-2026/3900030978195259": {
-    "url": "https://in.bookmyshow.com/sports/bangalore-5k-challenge-2026/ET00525588",
-    "organizer": "4 Athletes Champs",
-    "time": "06:00-08:30",
-    "confidence": "medium",
-    "why": "Allevents Tickets button → BookMyShow, which blocks our user agent, so the page is unchecked (checked 2026-12-14)"
-  },
-  "https://allevents.in/bangalore/bengaluru-corporate-wellness-run-2027-tickets/80001337443417": {
-    "url": "https://www.indiarunning.com/events/bengaluru_corporate_wellness_run_2026_27940",
-    "organizer": "Global Events & Entertainment",
-    "price": "from ₹900 (3K), ₹990 (5K)",
-    "why": "registration is on India Running, not only Allevents (checked 2026-12-14)"
-  },
-  "https://happeningnext.com/event/burn-x-fit-marathon-2027-eid1u7v9hhoxjf": {
-    "url": "https://in.bookmyshow.com/sports/burn-x-fit-marathon-2027/ET00525511",
-    "why": "BookMyShow page shows Sun 10 Jan 2027, 6:00 AM, Cubbon Park, ₹499 onwards (read in browser 2026-12-16)",
-    "time": "6:00 AM",
-    "price": "₹499 onwards"
-  },
-  "https://www.playmatches.com/bengaluru/tournaments/level-up-badminton-league-white-field-badminton-academy/427fd69c-2e50-4ff3-b2fb-bc5e42f65817": {
-    "cancelled": true,
-    "why": "now a junior-only event (checked 2026-12-18)"
-  },
-  "https://www.meetup.com/banashankari-cycling/events/317805892/": {
-    "url": "https://www.meetup.com/banashankari-cycling/events/317893063/",
-    "why": "317805892 is the 19 Dec instance; the 26 Dec Morning Ride to Lalbagh (6:15 AM, KTM Showroom Hosakerehalli) has its own page, the last in the series"
-  },
-  "https://www.instagram.com/bengalurufrontrunners/": {
-    "url": "https://www.endorfin.run/clubs/bengalurufrontrunners",
-    "why": "known url is an Instagram profile (social pages not allowed); the club's Endorfin page confirms weekly Cubbon Park meetups (Sunday 7:30 AM is per Event Flo, not stated there)"
-  },
-  "https://www.endorfin.run/clubs/striderunclub/events/783a6847-2859-4cba-ba49-b9819e63d2e6": {
-    "url": "https://adrigames.in/events",
-    "title": "ADRI Speed Summit, Bengaluru",
-    "organizer": "ADRI Games",
-    "venue": "Lakshyan Sports Academy, Bengaluru",
-    "price": "₹3,250–₹6,500",
-    "perks": [
-      "Finisher medal",
-      "Race tee",
-      "Live leaderboard",
-      "HD photos"
-    ],
-    "description": "Hybrid fitness race: 4 workout stations and 5 sandbag sprints on one competition clock, with points-based scoring. Divisions: men's and women's singles (₹3,250), mixed doubles (₹6,500) and non-competitive men's or women's doubles (₹4,500).",
-    "confidence": "high",
-    "why": "organiser's own page adrigames.in/events lists the 9 Jan 2027 stop with divisions and prices (checked 2026-12-21); was linked to Stride Run Club's Endorfin page"
-  }
+ "https://luma.com/ithtlq3u": {
+  "cancelled": true,
+  "why": "Sarakki Lake Community Run: the Luma page is marked Past Event, so the weekly dates can't be confirmed (checked 2026-11-30)"
+ },
+ "https://hyrox.com/event/hyrox-bengaluru/": {
+  "confidence": "high",
+  "why": "official page confirms 19-23 May 2027 at BIEC (checked 2026-12-21)",
+  "price": "Tickets not on sale yet",
+  "why_price": "event page: 'Tickets to go live soon' (checked 2026-12-09)"
+ },
+ "https://bibevents.com/events/nammahejje2027": {
+  "cancelled": true,
+  "why": "registration page says the event is closed (checked 2026-11-30)"
+ },
+ "https://happeningnext.com/event/vidhiathon-bengaluru-2027-eid3a0ed692h7": {
+  "cancelled": true,
+  "why": "listing only; the organiser's registration link points to the October 2026 edition (checked 2026-11-30)"
+ },
+ "https://runnershigh.in/training_structure.html": {
+  "cancelled": true,
+  "why": "members-only paid coaching sessions, closer to classes than events"
+ },
+ "https://www.playmatches.com/bengaluru/tournaments/krida-station-in-association-with-paanchajanya-table-tennis-academy-pytta-presents-mixed-corporate-table-tennis-tournament/a1b49a5e-214b-4260-8dd0-80cdf43dbc0a": {
+  "confidence": "medium",
+  "why": "the page text also says 28-29 Nov; 12-13 Dec is from the listing (checked 2026-11-30)",
+  "date": "2026-12-13",
+  "why_d60": "60-day crawl (checked 2026-12-09)"
+ },
+ "https://www.meetup.com/founders-running-club-bangalore/events/316521619/": {
+  "url": "https://www.meetup.com/founders-running-club-bangalore/events/317353085/",
+  "why": "Founders Running Club 2 Jan 2027 run: the old link now shows the past 5 Dec 2026 run; the 2 Jan run is at event 317353085 (checked 2026-12-09)"
+ },
+ "https://www.meetup.com/dazflo/events/317371528/": {
+  "url": "https://www.meetup.com/dazflo/events/317731156/",
+  "why": "Run For Change (Dazflo): the old link now shows the past 6 Dec 2026 run; the series continues on 13, 20 and 27 Dec, starting with event 317731156 (checked 2026-12-09)"
+ },
+ "https://www.audaxindia.in/event-e-10782": {
+  "price": "₹750 (incl. gateway charges and taxes)",
+  "why_price": "event page: 'Event Fee: ₹750' (checked 2026-12-09)",
+  "why": "price from event page (checked 2026-12-09)",
+  "venue": "FKCCI Complex, KG Road",
+  "time": "06:00",
+  "why_venue": "event page now shows Start Time 06:00, Starting Point FKCCI Complex, KG Road (Nandi 200K); registration closed 11 Dec 2026 (checked 2026-12-16)"
+ },
+ "https://www.audaxindia.in/event-e-10783": {
+  "price": "₹12,500 + gateway charges and taxes (₹2,000 to register)",
+  "why_price": "event page: regular fee Rs 12,500, initial payment Rs 2,000 (checked 2026-12-09)",
+  "why": "price from event page (checked 2026-12-09)"
+ },
+ "https://devilscircuit.com/city/Bengaluru/": {
+  "price": "Sold out",
+  "why_price": "find-your-race lists Bengaluru 12-13 Dec as Sold Out (checked 2026-12-09)"
+ },
+ "https://letsrun.co.in/": {
+  "price": "₹799 (3K) / ₹999 (5K) / ₹1,099 (10K)",
+  "why": "60-day crawl (checked 2026-12-09)"
+ },
+ "https://www.meetup.com/banashankari-cycling/events/317719601/": {
+  "price": "Free",
+  "why": "price from event page (checked 2026-12-09)",
+  "url": "https://www.meetup.com/banashankari-cycling/events/317805892/",
+  "why_url": "Morning Ride to Lalbagh: the old link now shows the past 12 Dec 2026 ride; the series continues at event 317805892 (19 Dec), 317817612 (20 Dec) and xqksbvyjcqbjc (26 Dec); date, time and venue unchanged (checked 2026-12-14)"
+ },
+ "https://www.meetup.com/founders-running-club-bangalore/events/316521620/": {
+  "price": "Free",
+  "why": "price from event page (checked 2026-12-09)"
+ },
+ "https://www.meetup.com/real-free-market/events/317539773/": {
+  "price": "Free",
+  "why": "price from event page (checked 2026-12-09)"
+ },
+ "https://www.meetup.com/dazflo/events/317731156/": {
+  "cancelled": true,
+  "why": "this page is the past 13 Dec run; the 20 and 27 Dec runs have their own pages (checked 2026-12-18)"
+ },
+ "https://www.meetup.com/founders-running-club-bangalore/events/317353084/": {
+  "price": "Free",
+  "why": "price from event page (checked 2026-12-09)"
+ },
+ "https://www.meetup.com/founders-running-club-bangalore/events/317353083/": {
+  "price": "Free",
+  "why": "price from event page (checked 2026-12-09)"
+ },
+ "https://www.meetup.com/founders-running-club-bangalore/events/317353085/": {
+  "price": "Free",
+  "why": "price from event page (checked 2026-12-09)"
+ },
+ "https://www.racesindia.com/races/bengaluru-mountain-festival": {
+  "price": "₹999 (5K) / ₹1,699 (10K) / ₹1,899 (21K)",
+  "why": "price from event page (checked 2026-12-09)"
+ },
+ "https://www.endorfin.run/running-events/chalo_bharat_walkathon_bengaluru_edition_2026_43370": {
+  "cancelled": true,
+  "why": "stale 20 Dec 2026 date; the same walkathon is on 14 Mar 2027 per IndiaRunning and Endorfin's chalo_bengaluru page, and this page says booking closes 11 Mar 2027 (checked 2026-12-09)"
+ },
+ "https://www.indiarunning.com/events/chalo_bharat_walkathon_bengaluru_edition_2026_43370": {
+  "price": "₹850 (3K), ₹1,050 (5K), ₹1,250 (10K)",
+  "why_price": "IndiaRunning event page (checked 2026-12-09)"
+ },
+ "https://www.marathonmitra.com/events/vidhiathon-bengaluru-2027-bengaluru": {
+  "cancelled": true,
+  "why": "listing only; the organiser's registration still points to the October 2026 edition (checked 2026-12-09)"
+ },
+ "https://www.jprc.in/": {
+  "venue": "JP Nagar (meeting point on jprc.in)",
+  "time": null,
+  "why": "SoleMiles says Clarence Public School 6:00 AM; the club's site mentions Puttenahalli Lake and 7:15 AM (checked 2026-12-09)"
+ },
+ "https://allevents.in/bangalore/bangalore-5k-challenge-2026/3900030978195259": {
+  "url": "https://in.bookmyshow.com/sports/bangalore-5k-challenge-2026/ET00525588",
+  "organizer": "4 Athletes Champs",
+  "time": "06:00-08:30",
+  "confidence": "medium",
+  "why": "Allevents Tickets button → BookMyShow, which blocks our user agent, so the page is unchecked (checked 2026-12-14)"
+ },
+ "https://allevents.in/bangalore/bengaluru-corporate-wellness-run-2027-tickets/80001337443417": {
+  "url": "https://www.indiarunning.com/events/bengaluru_corporate_wellness_run_2026_27940",
+  "organizer": "Global Events & Entertainment",
+  "price": "from ₹900 (3K), ₹990 (5K)",
+  "why": "registration is on India Running, not only Allevents (checked 2026-12-14)"
+ },
+ "https://happeningnext.com/event/burn-x-fit-marathon-2027-eid1u7v9hhoxjf": {
+  "url": "https://in.bookmyshow.com/sports/burn-x-fit-marathon-2027/ET00525511",
+  "why": "BookMyShow page shows Sun 10 Jan 2027, 6:00 AM, Cubbon Park, ₹499 onwards (read in browser 2026-12-16)",
+  "time": "6:00 AM",
+  "price": "₹499 onwards"
+ },
+ "https://www.playmatches.com/bengaluru/tournaments/level-up-badminton-league-white-field-badminton-academy/427fd69c-2e50-4ff3-b2fb-bc5e42f65817": {
+  "cancelled": true,
+  "why": "now a junior-only event (checked 2026-12-18)"
+ },
+ "https://www.meetup.com/banashankari-cycling/events/317805892/": {
+  "url": "https://www.meetup.com/banashankari-cycling/events/317893063/",
+  "why": "317805892 is the 19 Dec instance; the 26 Dec Morning Ride to Lalbagh (6:15 AM, KTM Showroom Hosakerehalli) has its own page, the last in the series"
+ },
+ "https://www.instagram.com/bengalurufrontrunners/": {
+  "url": "https://www.endorfin.run/clubs/bengalurufrontrunners",
+  "why": "known url is an Instagram profile (social pages not allowed); the club's Endorfin page confirms weekly Cubbon Park meetups (Sunday 7:30 AM is per Event Flo, not stated there)"
+ },
+ "https://www.endorfin.run/clubs/striderunclub/events/783a6847-2859-4cba-ba49-b9819e63d2e6": {
+  "url": "https://adrigames.in/events",
+  "title": "ADRI Speed Summit, Bengaluru",
+  "organizer": "ADRI Games",
+  "venue": "Lakshyan Sports Academy, Bengaluru",
+  "price": "₹3,250–₹6,500",
+  "perks": [
+   "Finisher medal",
+   "Race tee",
+   "Live leaderboard",
+   "HD photos"
+  ],
+  "description": "Hybrid fitness race: 4 workout stations and 5 sandbag sprints on one competition clock, with points-based scoring. Divisions: men's and women's singles (₹3,250), mixed doubles (₹6,500) and non-competitive men's or women's doubles (₹4,500).",
+  "confidence": "high",
+  "why": "organiser's own page adrigames.in/events lists the 9 Jan 2027 stop with divisions and prices (checked 2026-12-21); was linked to Stride Run Club's Endorfin page"
+ },
+ "https://www.indiarunning.com/events/theglampieslakerunfebruary2027edition-49763": {
+  "url": "https://beathlit.bibevents.com/beathlit-lake-run-feb-2027",
+  "platform": "BibEvents"
+ }
 }

@@ -24,6 +24,19 @@ URL:https://playo.co/experience-details/the-fifty-championship-bengalurus-u
  ltimate-turf-battle-bengaluru-12th-december-2026-6th-february-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:fec3711ebf278652-2026-12-23@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART:20261223T133000Z
+DTEND:20261223T153000Z
+SUMMARY:Football Americano Round II
+LOCATION:Depot18 – Sports\, Jayamahal Main Road (opp. Jayamahal Palace)\,
+  Jayamahal\, Bengaluru
+DESCRIPTION:Round-robin evening football tournament of 8-minute matches whe
+ re every registered team plays every other team and a leaderboard decides 
+ the winner.\nRegister: https://offlyn.life/e/67footballamericano
+URL:https://offlyn.life/e/67footballamericano
+END:VEVENT
+BEGIN:VEVENT
 UID:dc5a4e8ec5b4f1d5-2026-12-25@nammatechevents
 DTSTAMP:20261221T000000Z
 DTSTART:20261225T013000Z
@@ -284,6 +297,22 @@ DESCRIPTION:Free neighbourhood running group in Vidyaranyapura that meets o
 URL:https://bengalururunners.in/clubs/zone97-runners
 END:VEVENT
 BEGIN:VEVENT
+UID:9132f40c37df146d-2026-12-27@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261228
+SUMMARY:6S Championship – Junior Badminton Tournament
+LOCATION:6S Badminton Arena\, Annayappa Layout Road\, Geddalahalli (Sanjay 
+ Nagar)\, Sanjay Nagar\, Bengaluru
+DESCRIPTION:Knockout junior badminton singles tournament with trophies and 
+ cash prizes for winners and runners-up\; the listing header says 27 Dec bu
+ t its description still says 20 Dec\, so confirm the date.\nRegister: http
+ s://www.playmatches.com/bengaluru/tournaments/6s-championship/31f2543b-cff
+ 0-4258-b31f-078652ecbcc5
+URL:https://www.playmatches.com/bengaluru/tournaments/6s-championship/31f25
+ 43b-cff0-4258-b31f-078652ecbcc5
+END:VEVENT
+BEGIN:VEVENT
 UID:f6774f833a384d3c-2026-12-27@nammatechevents
 DTSTAMP:20261221T000000Z
 DTSTART:20261227T003000Z
@@ -322,6 +351,21 @@ DESCRIPTION:Bengaluru Runners' free year-end community run with 5K and 10K
 URL:https://bengalururunners.com/events
 END:VEVENT
 BEGIN:VEVENT
+UID:d8689de89d4332db-2026-12-27@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART:20261227T043000Z
+DTEND:20261227T063000Z
+SUMMARY:CRISTMAS CUP 2026 – Junior Badminton Tournament
+LOCATION:Aries Sports Arena\, Ganesha Block\, Sultanpalya\, Hebbal\, Bengal
+ uru
+DESCRIPTION:Christmas-weekend knockout badminton tournament with U9–U17 b
+ oys' and girls' singles categories played with hybrid shuttles.\nRegister:
+  https://www.playmatches.com/bengaluru/tournaments/cristmas-cup-2026/e110a
+ 9b5-49a8-489a-a622-90cdeb5715ce
+URL:https://www.playmatches.com/bengaluru/tournaments/cristmas-cup-2026/e11
+ 0a9b5-49a8-489a-a622-90cdeb5715ce
+END:VEVENT
+BEGIN:VEVENT
 UID:ca59a73d9a394f32-2026-12-27@nammatechevents
 DTSTAMP:20261221T000000Z
 DTSTART:20261227T023000Z
@@ -357,6 +401,22 @@ DESCRIPTION:Easy-pace run with pacers followed by coffee and networking\; a
   Sunday Luma listing separate from the club's Saturday Meetup runs.\nRegis
  ter: https://luma.com/r30ljhvc
 URL:https://luma.com/r30ljhvc
+END:VEVENT
+BEGIN:VEVENT
+UID:ecac162d3a7b38c4-2026-12-27@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART:20261227T023000Z
+DTEND:20261227T043000Z
+SUMMARY:HAP N WEL Kids Badminton Tournament – Fixed Cash Prize
+LOCATION:Happiness and Wellness\, Neraluru Road\, Bendaganahalli Village\, 
+ Neraluru (Attibele)\, Bengaluru
+DESCRIPTION:League-plus-knockout kids' badminton tournament with fixed cash
+  prizes\, a parent-and-kid duo category\, lunch and a surprise gift for ev
+ ery participant.\nRegister: https://www.playmatches.com/bengaluru/tourname
+ nts/hap-n-wel-kids-tournament-fixed-cash-prize/60dc63ea-5703-44a1-bf99-c12
+ 80deea29b
+URL:https://www.playmatches.com/bengaluru/tournaments/hap-n-wel-kids-tourna
+ ment-fixed-cash-prize/60dc63ea-5703-44a1-bf99-c1280deea29b
 END:VEVENT
 BEGIN:VEVENT
 UID:f336beeca89ee791-2026-12-27@nammatechevents
@@ -534,6 +594,21 @@ DESCRIPTION:One-day league-plus-knockout badminton tournament with open men
  ff3-b2fb-bc5e42f65817
 URL:https://www.playmatches.com/bengaluru/tournaments/stars-badminton-tourn
  ament-whitefield-badminton-centre/427fd69c-2e50-4ff3-b2fb-bc5e42f65817
+END:VEVENT
+BEGIN:VEVENT
+UID:c9b071e6ba16e51c-2026-12-27@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261229
+SUMMARY:Shuttle Stars All India Open Junior Badminton Tournament
+LOCATION:Nagarbhavi Sports Arena\, Kuvempu Road\, 8th Block\, Nagarbhavi\, 
+ Bengaluru
+DESCRIPTION:Two-day knockout junior badminton open with feather shuttles wh
+ ere every participant gets a trophy and certificate.\nRegister: https://ww
+ w.playmatches.com/bengaluru/tournaments/shuttle-stars-all-india-open-junio
+ r-badminton-tournament/90e6fc27-b81b-4769-b516-0717a0cb9f47
+URL:https://www.playmatches.com/bengaluru/tournaments/shuttle-stars-all-ind
+ ia-open-junior-badminton-tournament/90e6fc27-b81b-4769-b516-0717a0cb9f47
 END:VEVENT
 BEGIN:VEVENT
 UID:c95aaadc3468320a-2026-12-27@nammatechevents
@@ -945,6 +1020,20 @@ DESCRIPTION:Beginner-friendly Sunday community run for people looking for m
 URL:https://bengalururunners.in/clubs/somberi-run-club
 END:VEVENT
 BEGIN:VEVENT
+UID:ef0144d1e6e6f3e9-2027-01-03@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART:20270103T030000Z
+DTEND:20270103T050000Z
+SUMMARY:Team Takeover | RivalHouse Padel Tournament at YSL Soho & Sky
+LOCATION:YSL Sports Soho & Sky\, Srirampura Village\, Jakkur\, Jakkur\, Ben
+ galuru
+DESCRIPTION:Squad-based padel tournament where teams of four play three dou
+ bles matches\, with ₹60\,000 cash for the winning team (subject to entri
+ es).\nRegister: https://hudle.in/events/team-takeover-rivalhouse-at-ysl-so
+ ho-sky/541896
+URL:https://hudle.in/events/team-takeover-rivalhouse-at-ysl-soho-sky/541896
+END:VEVENT
+BEGIN:VEVENT
 UID:e0e6b063872a18d3-2027-01-03@nammatechevents
 DTSTAMP:20261221T000000Z
 DTSTART:20270103T003000Z
@@ -1003,6 +1092,19 @@ URL:https://www.playmatches.com/bengaluru/tournaments/aspirepro-foundation-
  3a-31eea0aa88d6
 END:VEVENT
 BEGIN:VEVENT
+UID:0b6000460666923e-2027-01-09@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART:20270109T023000Z
+DTEND:20270109T043000Z
+SUMMARY:Bangalore Picklers Season 4
+LOCATION:Go Picklers (2nd Main Road\, Gandhi Nagar\, Yelahanka) & Dink & Sm
+ ash Sports Hub\, Yelahanka\, Bengaluru
+DESCRIPTION:Two-day DUPR-rated pickleball tournament with 20 skill and age-
+ based categories\; ₹1\,250 singles\, ₹2\,500 doubles.\nRegister: https
+ ://hudle.in/events/bangalore-picklers-season-4/149671
+URL:https://hudle.in/events/bangalore-picklers-season-4/149671
+END:VEVENT
+BEGIN:VEVENT
 UID:c4cccd933efd80ad-2027-01-09@nammatechevents
 DTSTAMP:20261221T000000Z
 DTSTART:20270109T003000Z
@@ -1039,6 +1141,21 @@ DESCRIPTION:Free run club led by cult champions\; the KTPO Whitefield chapt
 URL:https://bengalururunners.in/clubs/cult-champion-s-run-club
 END:VEVENT
 BEGIN:VEVENT
+UID:b131852e012333b3-2027-01-09@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART:20270109T033000Z
+DTEND:20270109T053000Z
+SUMMARY:Elite 4S Junior Open Badminton Tournament
+LOCATION:Elite4S Krida Academy\, Kodigehalli Main Road\, Sadaramangala\, KR
+  Puram\, Bengaluru
+DESCRIPTION:Junior open badminton tournament with a 15-point league stage a
+ nd 21-point knockouts\, played with feather shuttles\, with cash prizes an
+ d trophies.\nRegister: https://www.playmatches.com/bengaluru/tournaments/j
+ unior-open-badminton-tournament/6ea89af7-4dec-4124-b938-965ee64676be
+URL:https://www.playmatches.com/bengaluru/tournaments/junior-open-badminton
+ -tournament/6ea89af7-4dec-4124-b938-965ee64676be
+END:VEVENT
+BEGIN:VEVENT
 UID:98331a0b790ee0fd-2027-01-09@nammatechevents
 DTSTAMP:20261221T000000Z
 DTSTART;VALUE=DATE:20270109
@@ -1051,6 +1168,21 @@ DESCRIPTION:Saturday 3K and 5K run\, jog or walk at Cubbon Park where each
  g.com/events/green_heartfulness_run_bengaluru__4th_editio_36558
 URL:https://www.indiarunning.com/events/green_heartfulness_run_bengaluru__4
  th_editio_36558
+END:VEVENT
+BEGIN:VEVENT
+UID:720057b064a63baa-2027-01-09@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART:20270109T033000Z
+DTEND:20270109T053000Z
+SUMMARY:HOP FEST Bengaluru – Family Fitness Carnival & GRIT Kids Obstacle
+  Race
+LOCATION:Bengaluru City University\, Central College Campus\, Ambedkar Veed
+ hi\, Central Bengaluru\, Bengaluru
+DESCRIPTION:Family fitness carnival with the GRIT obstacle race (ages 6–1
+ 5)\, Mini-GRIT (ages 3–6)\, parent-child plank and relay races\, and a F
+ ittest Family Challenge.\nRegister: https://www.district.in/events/hop-fes
+ t--bengaluru-buy-tickets
+URL:https://www.district.in/events/hop-fest--bengaluru-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:f792d762fcfe7a5f-2027-01-09@nammatechevents
@@ -1428,6 +1560,19 @@ DESCRIPTION:Beginner-friendly Sunday community run for people looking for m
 URL:https://bengalururunners.in/clubs/somberi-run-club
 END:VEVENT
 BEGIN:VEVENT
+UID:0a13f4cc7f52d490-2027-01-10@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART:20270110T003000Z
+DTEND:20270110T023000Z
+SUMMARY:Walk2HEAL 2027 – Walkathon (5th Edition)
+LOCATION:KSGEA Grounds\, Cubbon Park\, Cubbon Park\, Bengaluru
+DESCRIPTION:GoPals' zero-waste charity walk through Cubbon Park for native 
+ cows and natural farming\, with check-in at 6:00 AM\, warm-up yoga and fla
+ g-off at 7:30 AM.\nRegister: https://www.wegopals.com/gopals-walk2heal-202
+ 7/
+URL:https://www.wegopals.com/gopals-walk2heal-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:77b7d25441aaa0b7-2027-01-10@nammatechevents
 DTSTAMP:20261221T000000Z
 DTSTART:20270110T003000Z
@@ -1494,6 +1639,20 @@ DESCRIPTION:School-organised run with a chip-timed 10K\, 5K open run and 3K
   fun run\; proceeds support underprivileged education and teacher welfare.
  \nRegister: https://josephiterun.in/
 URL:https://josephiterun.in/
+END:VEVENT
+BEGIN:VEVENT
+UID:23d09354b8bd3ce5-2027-01-17@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART:20270117T013000Z
+DTEND:20270117T033000Z
+SUMMARY:The Wellness Carnival – Bangalore (Endurance Race & Fitness Day)
+LOCATION:Depot18 – Sports\, Jayamahal Main Road\, Jayamahal\, Bengaluru
+DESCRIPTION:Full-day fitness carnival with a new endurance race of strength
+  and stamina challenges (10 AM–5 PM)\, workouts with studios and Stride 
+ Run Club\, a padel clinic and a recovery zone.\nRegister: https://www.dist
+ rict.in/events/the-wellness-carnival-bangalore-jan17-2027-buy-tickets
+URL:https://www.district.in/events/the-wellness-carnival-bangalore-jan17-20
+ 27-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:5796f257567d43d8-2027-01-21@nammatechevents
@@ -1667,6 +1826,21 @@ DESCRIPTION:Annual trail-running festival at Avathi near Devanahalli with 5
 URL:https://www.racesindia.com/races/bengaluru-mountain-festival
 END:VEVENT
 BEGIN:VEVENT
+UID:924ce8d4b5999983-2027-01-31@nammatechevents
+DTSTAMP:20261221T000000Z
+DTSTART:20270131T033000Z
+DTEND:20270131T053000Z
+SUMMARY:Junior Champions Badminton Tournament 2027
+LOCATION:Spark7 Sports Arena\, Bagalur Main Road\, Kattigenahalli\, Yelahan
+ ka\, Bengaluru
+DESCRIPTION:Knockout junior badminton championship with singles and doubles
+  across U9 to U17 boys' and girls' categories.\nRegister: https://www.play
+ matches.com/bengaluru/tournaments/junior-champions-badminton-tournament-20
+ 27/d4b402ba-f494-4d54-8e04-67e4a40fc72d
+URL:https://www.playmatches.com/bengaluru/tournaments/junior-champions-badm
+ inton-tournament-2027/d4b402ba-f494-4d54-8e04-67e4a40fc72d
+END:VEVENT
+BEGIN:VEVENT
 UID:9b7b77908eae36eb-2027-01-31@nammatechevents
 DTSTAMP:20261221T000000Z
 DTSTART:20270131T003000Z
@@ -1819,7 +1993,7 @@ DESCRIPTION:Charity run with 3K\, 5K and 10K categories at St. Joseph's Sch
 URL:https://www.novarace.in/events/mypragati-founders-run-2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:8453d8444c688f56-2027-02-14@nammatechevents
+UID:17b1e5b20d5f5dd5-2027-02-14@nammatechevents
 DTSTAMP:20261221T000000Z
 DTSTART:20270214T003000Z
 DTEND:20270214T023000Z
@@ -1828,10 +2002,9 @@ LOCATION:Choice of Bengaluru lakes (Arekere\, Agara\, Sankey Tank\, Ulsoor\
  , Malathahalli\, Attur)\, Bengaluru
 DESCRIPTION:BeAthlit's monthly self-paced lake run: pick a lake\, collect y
  our T-shirt between 6 and 9 AM\, log the run on a fitness app and claim a 
- medal.\nRegister: https://www.indiarunning.com/events/theglampieslakerunfe
- bruary2027edition-49763
-URL:https://www.indiarunning.com/events/theglampieslakerunfebruary2027editi
- on-49763
+ medal.\nRegister: https://beathlit.bibevents.com/beathlit-lake-run-feb-202
+ 7
+URL:https://beathlit.bibevents.com/beathlit-lake-run-feb-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:de44fef52f326c93-2027-02-21@nammatechevents

@@ -69,6 +69,11 @@
 "img": null,
 "why": "no share image"
 },
+"https://beathlit.bibevents.com/beathlit-lake-run-feb-2027": {
+"checked": "2026-12-21",
+"img": "https://res.cloudinary.com/dkes8zeid/image/upload/c_fill,w_1200,h_630,f_auto,q_auto/v1795068131/bibevents/banner-slides/ejauiwtv6cwz0hy6ktoo.jpg",
+"why": "og:image"
+},
 "https://beathlit.bibevents.com/beathlitlakerun-jan-2027": {
 "checked": "2026-12-19",
 "img": "https://res.cloudinary.com/dkes8zeid/image/upload/c_fill,w_1200,h_630,f_auto,q_auto/v1795068131/bibevents/banner-slides/ejauiwtv6cwz0hy6ktoo.jpg",
@@ -283,6 +288,16 @@
 "checked": "2026-12-19",
 "img": null,
 "why": "no share image"
+},
+"https://hudle.in/events/bangalore-picklers-season-4/149671": {
+"checked": "2026-12-21",
+"img": "https://d3mt0x61rkkfy3.cloudfront.net/event/889cafd8-04ef-42d4-9049-d62365cf7081/original/1794304825-1000413518.jpg?v=b993ffa3358e2e0cfd4f4e13437e5507",
+"why": "og:image"
+},
+"https://hudle.in/events/team-takeover-rivalhouse-at-ysl-soho-sky/541896": {
+"checked": "2026-12-21",
+"img": "https://d3mt0x61rkkfy3.cloudfront.net/event/9db7208b-eb46-421f-ac5f-089a7233b848/original/1796999253-rival_house_team_takeover_1280x720.png?v=b993ffa3358e2e0cfd4f4e13437e5507",
+"why": "og:image"
 },
 "https://hyrox.com/event/hyrox-bengaluru/": {
 "checked": "2026-12-19",
@@ -1180,6 +1195,11 @@
 "img": "https://ocgroups.dev/images/og/819686db7f8691c4ce7b36dccf218b3db15c26a2ec08dd8617c0e83019fa96ec.webp",
 "why": "og:image"
 },
+"https://offlyn.life/e/67footballamericano": {
+"checked": "2026-12-21",
+"img": "https://offlyn.life/e/67footballamericano/card/0a692e2ae493",
+"why": "og:image"
+},
 "https://pgconf.in/": {
 "checked": "2026-12-19",
 "img": null,
@@ -1455,6 +1475,11 @@
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01KZ3AXKF9CMHW7GY6SGRTMMH0.jpg",
 "why": "og:image"
 },
+"https://www.district.in/events/hop-fest--bengaluru-buy-tickets": {
+"checked": "2026-12-21",
+"img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M63ST2KKV5SG8BHWYQ0BFHP1.png",
+"why": "og:image"
+},
 "https://www.district.in/events/how-to-bitcoin-by-bitcoinher-dec20-2026-buy-tickets": {
 "checked": "2026-12-20",
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M9CZS2R3JPE77X8VNYMQ9H76.jpg",
@@ -1528,6 +1553,11 @@
 "https://www.district.in/events/syed-nadeem-mar6-2027-buy-tickets": {
 "checked": "2026-12-19",
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M89AXH3RW2684123XASNGWNM.jpg",
+"why": "og:image"
+},
+"https://www.district.in/events/the-wellness-carnival-bangalore-jan17-2027-buy-tickets": {
+"checked": "2026-12-21",
+"img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M787WFVXSD148MEQNHYAAT1Z.png",
 "why": "og:image"
 },
 "https://www.district.in/events/thump-celebration-bengaluru-12-marathon-and-10k-run-2026-dec19-2026-buy-tickets": {
@@ -1965,6 +1995,11 @@
 "img": "https://offlyn.life/e/theblrcup/card/8f82b2efbef9",
 "why": "og:image"
 },
+"https://www.playmatches.com/bengaluru/tournaments/6s-championship/31f2543b-cff0-4258-b31f-078652ecbcc5": {
+"checked": "2026-12-21",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/31f2543b-cff0-4258-b31f-078652ecbcc5.jpeg?v=1797183878102",
+"why": "og:image"
+},
 "https://www.playmatches.com/bengaluru/tournaments/aptha-badminton-academy-senior-s-badminton-tournament/03e624a9-0383-4b65-ac95-6b5a4cd0444a": {
 "checked": "2026-12-19",
 "img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/03e624a9-0383-4b65-ac95-6b5a4cd0444a.jpeg",
@@ -1985,6 +2020,11 @@
 "img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/e351860d-51c9-4b53-a2a0-13fd191d54f9.jpeg?v=1797478595591",
 "why": "og:image"
 },
+"https://www.playmatches.com/bengaluru/tournaments/cristmas-cup-2026/e110a9b5-49a8-489a-a622-90cdeb5715ce": {
+"checked": "2026-12-21",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/e110a9b5-49a8-489a-a622-90cdeb5715ce.jpeg?v=1797058184235",
+"why": "og:image"
+},
 "https://www.playmatches.com/bengaluru/tournaments/feather-shuttlers-open-badminton-tournament/eef95355-16ca-481a-94ea-3ad9d6066a38": {
 "checked": "2026-12-19",
 "img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/eef95355-16ca-481a-94ea-3ad9d6066a38.jpeg?v=1797181332137",
@@ -1993,6 +2033,21 @@
 "https://www.playmatches.com/bengaluru/tournaments/free-style-smashers-badminton-tournament/a856ca80-66eb-48fb-a974-4b8ededd5336": {
 "checked": "2026-12-19",
 "img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/a856ca80-66eb-48fb-a974-4b8ededd5336.jpeg",
+"why": "og:image"
+},
+"https://www.playmatches.com/bengaluru/tournaments/hap-n-wel-kids-tournament-fixed-cash-prize/60dc63ea-5703-44a1-bf99-c1280deea29b": {
+"checked": "2026-12-21",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/60dc63ea-5703-44a1-bf99-c1280deea29b.jpeg?v=1796870096869",
+"why": "og:image"
+},
+"https://www.playmatches.com/bengaluru/tournaments/junior-champions-badminton-tournament-2027/d4b402ba-f494-4d54-8e04-67e4a40fc72d": {
+"checked": "2026-12-21",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/d4b402ba-f494-4d54-8e04-67e4a40fc72d.jpeg",
+"why": "og:image"
+},
+"https://www.playmatches.com/bengaluru/tournaments/junior-open-badminton-tournament/6ea89af7-4dec-4124-b938-965ee64676be": {
+"checked": "2026-12-21",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/6ea89af7-4dec-4124-b938-965ee64676be.jpeg?v=1796231598304",
 "why": "og:image"
 },
 "https://www.playmatches.com/bengaluru/tournaments/krida-station-presents-open-intermediate-doubles-tournament/a110ffcd-4edc-4f41-82a7-1b6df8f65444": {
@@ -2023,6 +2078,11 @@
 "https://www.playmatches.com/bengaluru/tournaments/rally-x-badminton-championship/4351c54e-09ef-4d0f-88ba-10cf5d70cda4": {
 "checked": "2026-12-19",
 "img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/4351c54e-09ef-4d0f-88ba-10cf5d70cda4.jpeg",
+"why": "og:image"
+},
+"https://www.playmatches.com/bengaluru/tournaments/shuttle-stars-all-india-open-junior-badminton-tournament/90e6fc27-b81b-4769-b516-0717a0cb9f47": {
+"checked": "2026-12-21",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/90e6fc27-b81b-4769-b516-0717a0cb9f47.jpeg",
 "why": "og:image"
 },
 "https://www.playmatches.com/bengaluru/tournaments/stars-badminton-tournament-whitefield-badminton-centre/427fd69c-2e50-4ff3-b2fb-bc5e42f65817": {
@@ -2084,5 +2144,10 @@
 "checked": "2026-12-19",
 "img": null,
 "why": "no share image"
+},
+"https://www.wegopals.com/gopals-walk2heal-2027/": {
+"checked": "2026-12-21",
+"img": "https://esfqc9riepu.exactdn.com/wp-content/uploads/2026/08/GoPals_12_yrs_OG_image.jpg",
+"why": "og:image:secure_url"
 }
 }
