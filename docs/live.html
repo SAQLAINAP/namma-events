@@ -36,7 +36,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* top bar: wristband yellow */
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:21;background:var(--top)}
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--top);border-bottom:2px solid var(--top-line)}
-.top-in{display:flex;align-items:center;gap:20px;height:60px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+.top-in{display:flex;align-items:center;gap:20px;height:59px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
 .brand{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;flex:none;min-width:0;color:var(--ink)}
 .brand b{overflow:hidden;text-overflow:ellipsis}
 .brand:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
@@ -49,7 +49,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .nav button:hover{color:var(--ink);background:color-mix(in srgb,var(--ink) 9%,transparent)}
 .nav button:focus-visible{outline:3px solid var(--acc)}
 .nav button[aria-current="page"]{color:var(--ink);background:var(--sheet);box-shadow:inset 0 0 0 2px var(--ink)}
-.modesw,.theme{display:flex;border:2px solid var(--ink);border-radius:999px;padding:2px;background:var(--sheet);flex:none}
+.modesw,.theme{display:flex;border:2px solid var(--ink);border-radius:999px;padding:1px;background:var(--sheet);flex:none}
 .modesw a,.modesw .on{height:26px;padding:0 9px 0 7px;display:flex;align-items:center;gap:4px;border-radius:999px;color:var(--ink-2);text-decoration:none;font-size:12px;font-weight:700}
 .modesw a:hover{color:var(--ink);background:var(--sunk)}
 .modesw .on{background:var(--inv);color:var(--on-inv)}
@@ -62,10 +62,10 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .beta-m{display:none;margin-right:10px;vertical-align:1px}
 @media (max-width:480px){.brand b{font-size:16.5px;letter-spacing:-.03em}.brand{gap:8px}}
 @media (max-width:440px){.top-in{gap:10px}.theme button{width:24px}}
-@media (max-width:860px){.top-in{height:54px;gap:12px}.nav{display:none}.brand{flex:1 1 auto;min-width:0}.brand .beta{display:none}.beta-m{display:inline-block}}
-@media (max-width:440px){.modesw a,.modesw .on{padding:0 7px}.modesw a span,.modesw .on span{display:none}}
+@media (max-width:860px){.top-in{height:53px;gap:12px}.nav{display:none}.brand{flex:1 1 auto;min-width:0}.brand .beta{display:none}.beta-m{display:inline-block}}
+@media (max-width:440px){.top-in{gap:10px}.modesw a,.modesw .on{padding:0 7px}.modesw a span,.modesw .on span{display:none}}
 @media (max-width:380px){.top-in{gap:8px;padding-left:14px;padding-right:14px}.modesw a,.modesw .on{padding:0 5px}.theme button{width:24px}.brand{gap:8px}.brand b{font-size:16px}}
-@media (max-width:360px){.top .theme{display:none}}
+@media (max-width:339px){.top .theme{display:none}}
 /* scrolling wristband ticker */
 .tick{background:var(--inv);color:var(--on-inv);overflow:hidden;white-space:nowrap;font:800 12px/30px var(--f-disp);letter-spacing:.16em;text-transform:uppercase}
 .tick div{display:inline-block;animation:tick 40s linear infinite}
@@ -207,6 +207,10 @@ td.s{text-align:right;width:110px}
 footer{border-top:2px solid var(--ink);padding:18px 0 36px;color:var(--ink-2);font-size:13px;background:var(--sunk)}
 footer p{margin:0 0 8px;max-width:760px}
 footer b{color:var(--ink)!important}
+footer .lnk{display:inline-block;padding:4px 0}
+/* the header's 'How it works' tab is hidden on phones, so the hero carries it there */
+.lnk.how-m{display:none;margin-top:10px;padding:8px 0;font-size:14px}
+@media (max-width:860px){.lnk.how-m{display:inline-block}}
 
 /* top-bar icons */
 /* filter bar: one row of dropdowns, one shared panel */
@@ -360,6 +364,7 @@ footer b{color:var(--ink)!important}
     <span class="lbl"><span class="beta beta-m">Beta</span>Bengaluru · concerts, DJ nights &amp; festivals<span id="updS"></span></span>
     <h1>The <em>big shows</em>,<br>sorted.</h1>
     <p class="lede">Only large, official shows: arenas, grounds and touring headliners. Tap a show for every seat price, its hype score, resale sightings and other cities.</p>
+    <button class="lnk how-m" data-about>How it works</button>
   </header>
   <section class="filters" aria-label="Filters">
     <div class="frow"><input id="q" class="search" type="search" placeholder="Search artists, venues, genres" aria-label="Search">
@@ -378,12 +383,12 @@ footer b{color:var(--ink)!important}
   <div class="grid" id="grid"></div>
 </main>
 <footer><div class="wrap">
-  <p>Prices change by phase and usually exclude GST and booking fees: always confirm on the ticket site. <button class="lnk" data-about>How this works &amp; sources</button></p>
+  <p>Prices change by phase and usually exclude GST and booking fees: always confirm on the ticket site. <button class="lnk" data-about>How Namma Live works</button></p>
 </div></footer>
 <dialog id="about" aria-labelledby="aTitle"><div class="sheet">
   <div class="sh-top" style="--c:#e8ff3a"><button class="x" data-close aria-label="Close">✕</button><h2 id="aTitle">How Namma Live works</h2></div>
   <div class="sec"><h4>Where shows come from</h4><p class="est">Checked every week against each show's official ticket page. Only large, official shows: arenas, grounds and touring headliners.</p></div>
-  <div class="sec"><h4>Hypometer</h4><p class="est">A 0–100 score built from public signals: how big the headliner and venue are, sold-out tiers, "fast filling" notices, Reddit threads, resale listings and the size of the tour. Each show's breakdown is in its details.</p></div>
+  <div class="sec"><h4>Hypometer</h4><p class="est">A 0–100 score built from public signals: how big the headliner and venue are, sold-out tiers, "fast filling" notices, fan chatter online, resale listings and the size of the tour. Each show's breakdown is in its details.</p></div>
   <div class="sec"><h4>Resale</h4><p class="est">We only report that resale listings exist, as a sign of demand. Resale is unofficial, usually against the ticket seller's terms, and scams are common: buy from the official site.</p></div>
   <div class="sec"><h4>Prices</h4><p class="est">Seat prices exclude GST and booking fees unless noted, and change by phase. The ₹ marks grade the cheapest seat: ₹ up to ₹500 · ₹₹ up to ₹1,500 · ₹₹₹ up to ₹3,000 · ₹₹₹₹ up to ₹5,000 · gold ₹₹₹₹ up to ₹10,000 · gold ₹₹₹₹ with a diamond above that.</p></div>
   <div class="actions"><span class="small" id="updLong"></span><button class="btn ghost" data-close style="margin-left:auto">Close</button></div>
@@ -553,7 +558,7 @@ function open(e,c0,fromRoute=false){
       ${el.length?`<section class="tk-sec"><h3>Also playing in</h3><ul class="list">${el.map(x=>{const xd=pd(x.date);return `<li>${safeUrl(x.url)?`<a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.city)}</b></a>`:`<b>${esc(x.city)}</b>`}${xd?`, ${xd.getDate()} ${mon(xd)}`:""}${x.venue?` <span class="small">${esc(x.venue)}</span>`:""}</li>`}).join("")}</ul></section>`:""}
       <p class="tk-note" style="margin:22px 0 0">Checked ${esc(iso(e.checked||UPDATED))}${e.confidence==="high"?", against the ticket page":""}.</p>
     </div></div>
-    <div class="tk-cta"><div class="tk-price"><b>${esc(price)}</b><span>${tiers.length>1?`${tiers.length} seat tiers`:e.free?"Registration may be needed":"Excludes booking fees"}</span></div>
+    <div class="tk-cta"><div class="tk-price"><b>${esc(price)}</b><span>${tiers.length>1?`${tiers.length} seat tiers`:e.free?"Registration may be needed":e.priceFrom?"Excludes booking fees":"Check the ticket site"}</span></div>
       ${url?`<a class="tk-go" href="${esc(url)}" target="_blank" rel="noopener"><span>${(pd(e.endDate||e.date)||today)<today?"Event page":"Get tickets"}${e.platform&&e.platform!=="Official site"?`<small>on ${esc(e.platform)}</small>`:""}</span>${arrow}</a>`:`<span class="tk-none">Ticket link isn't out yet</span>`}</div>`;
   if(!$("dlg").open) $("dlg").showModal(); $("sheet").querySelector(".tk-scroll").scrollTop=0;
   if(!fromRoute&&route().b!==sid(e)) history.pushState({lv:1},"",rURL("show/"+encodeURIComponent(sid(e))));

@@ -172,7 +172,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
 .sec-head .left{display:flex;align-items:center;gap:10px;min-width:0}
 .sec-head .n{font-family:var(--f-mono);font-size:12px;color:var(--ink-3)}
-.sec-head button{all:unset;cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-3);white-space:nowrap}
+.sec-head button{all:unset;cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-3);white-space:nowrap;padding:10px 0 10px 12px;margin:-10px 0}
 .sec-head button:hover{color:var(--accent)}
 
 /* cards */
@@ -1090,7 +1090,7 @@ function loadArchive(){
     ARCHIVE=(d?.events||[]).filter(e=>!have.has((e.url||"")+"|"+e.date)); ARCH_STATE="ok"; render();
   }).catch(()=>{ ARCH_STATE="failed"; render(); });
 }
-const wantsArchive = () => S.when==="past"||S.when==="all"||(S.view==="calendar"&&S.calMonth<new Date(today.getFullYear(),today.getMonth(),1));
+const wantsArchive = () => S.when==="past"||S.when==="all"||(S.view==="calendar"&&S.calMonth<=new Date(today.getFullYear(),today.getMonth(),1)&&today.getDate()>1);
 const allEvents = () => [...EVENTS.map(e=>({...e,_src:"library"})), ...S.saved.map(e=>({...e,_src:"saved"})), ...ARCHIVE.map(e=>({...e,_src:"archive"}))];
 const WHEN = [["today","Today"],["tomorrow","Tomorrow"],["week","Next 7 days"],["month","Next 30 days"],["upcoming","All upcoming"],["all","Include past"],["past","Past events"]].filter(w=>w[0]!=="past"||!window.claude?.use);
 if(!WHEN.some(w=>w[0]===S.when)) S.when="upcoming";
@@ -1370,7 +1370,7 @@ async function afterData(){ await checkNewEvents(); await scheduleDigests(); awa
    started up fine; one that fails is skipped and the app stays on the copy that worked.
    The APK itself (icon, name, native features): app-update.json names the newest release; an older APK shows a bar
    that downloads it. Installing a new APK goes back to the pages built into it (Capacitor resets on a new binary). */
-const WEB_VER = /*WEBVER*/"f7fef7920810"/*ENDWEBVER*/;
+const WEB_VER = /*WEBVER*/"3c5b021f25ba"/*ENDWEBVER*/;
 const UPD_URL = "https://saqlainap.github.io/namma-events/app-update.json";
 const WEBVIEW = () => PLUG.WebView;
 function updBar(html,label,act){
@@ -1658,7 +1658,10 @@ html[data-mode="fitness"] .dot{border-radius:0;outline:1.5px solid var(--frame);
 html[data-mode="fitness"] .top{background:var(--bg);backdrop-filter:none;border-bottom:3px solid var(--frame)}
 html[data-mode="fitness"] .brand b{font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:19px;letter-spacing:.01em}
 html[data-mode="fitness"] .mark{border-radius:0;box-shadow:2px 2px 0 var(--frame);outline:2px solid var(--frame)}
-html[data-mode="fitness"] .modesw,html[data-mode="fitness"] .theme{border:2px solid var(--frame);border-radius:0;padding:0}
+html[data-mode="fitness"] .modesw,html[data-mode="fitness"] .theme{border:2px solid var(--frame);border-radius:0;padding:0 1px}
+/* keep the switches where Tech and Live put them: the 3px frame takes 2px more than the 1px line */
+html[data-mode="fitness"] .top-in{height:58px;padding-top:2px}
+@media (max-width:860px){html[data-mode="fitness"] .top-in{height:52px}}
 html[data-mode="fitness"] .modesw button,html[data-mode="fitness"] .theme button{border-radius:0;height:28px}
 html[data-mode="fitness"] .modesw button[aria-pressed="true"]{background:var(--hi);color:var(--blk)}
 html[data-mode="fitness"] .gear{border-radius:0}
@@ -1668,7 +1671,7 @@ html[data-mode="fitness"] .tabbar button[aria-current="page"]{color:var(--ink);b
 html[data-mode="fitness"] .sec-head{border-top:3px solid var(--frame);padding-top:10px;align-items:center}
 html[data-mode="fitness"] .sec-head h2{font-stretch:75%;font-weight:800;text-transform:uppercase;font-size:24px;letter-spacing:0}
 html[data-mode="fitness"] .sec-head .n{background:var(--frame);color:var(--bg);padding:1px 6px;font-size:11px}
-html[data-mode="fitness"] .sec-head button{font-family:var(--f-mono);text-transform:uppercase;font-size:11px;color:var(--ink);border-bottom:2px solid var(--frame)}
+html[data-mode="fitness"] .sec-head button{font-family:var(--f-mono);text-transform:uppercase;font-size:11px;color:var(--ink);text-decoration:underline 2px var(--frame);text-underline-offset:4px}
 /* inputs and controls */
 html[data-mode="fitness"] .search,html[data-mode="fitness"] .seg,html[data-mode="fitness"] select,html[data-mode="fitness"] input[type=time],html[data-mode="fitness"] input[type=datetime-local],html[data-mode="fitness"] textarea{border:2px solid var(--frame);border-radius:0;box-shadow:none}
 html[data-mode="fitness"] .seg button{border-radius:0}
@@ -1815,7 +1818,7 @@ if(MODE_ON){
 @media (max-width:440px){.modesw button{padding:0 7px}.modesw button span{display:none}.top-in{gap:12px}}
 @media (max-width:440px){.top-in{gap:10px}.theme button{width:24px}.brand b{font-size:15px}.brand .bx{display:none}}
 @media (max-width:380px){.top-in{gap:8px;padding-left:14px;padding-right:14px}.modesw button{padding:0 5px}.theme button{width:24px}.brand{gap:8px}.brand b{font-size:15px}}
-@media (max-width:360px){.top .theme{display:none}}
+@media (max-width:339px){.top .theme{display:none}}
 .modes{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .modes .mode{all:unset;cursor:pointer;display:flex;flex-direction:column;gap:4px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--sheet)}
 .modes .mode svg{width:22px;height:22px;color:var(--ink-2)}
