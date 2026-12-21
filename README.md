@@ -147,3 +147,13 @@ python3 -I data/build_site.py      # writes docs/, including events-fitness.json
 ```
 
 The app loads `events-fitness.json` from the website at launch in Fitness mode, the same way it loads `events.json` in Tech mode. Until `main` publishes that file, the app uses the events built into it.
+
+## Past events (archive)
+
+Events don't vanish when they end. Each merge (`merge.py`, `merge_fitness.py`, `merge_live.py`) also writes
+`data/archive/<tech|fitness|live>.json`: every event that ended in the last 365 days, deduplicated the same way as the
+live feed, newest first. `build_site.py` publishes them as `docs/archive-<mode>.json`. The pages fetch an archive only
+when someone asks for the past: **Past events** or **Include past** in the When filter, an earlier month in the calendar,
+the **Past events** link at the foot of Discover, or **Past shows** on Live. Past events show "Ended", and their button
+reads "Event page" instead of "Register". The crawl files keep every event, so the archive is rebuilt in full on each merge.
+

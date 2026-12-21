@@ -17,6 +17,7 @@ FIT = os.path.join(HERE, "fitness")
 HTML = os.path.join(os.path.dirname(HERE), "index.html")
 UNTIL = "2027-05-31"          # last start date kept
 FROM = date.today().isoformat()
+ARCHIVE_FROM = date.fromordinal(date.today().toordinal() - 365).isoformat()   # past events kept for the archive
 
 DOMS = ["Marathon & Half", "5K/10K & Fun runs", "Trail & Ultra", "Run clubs & Group runs", "HYROX & Functional",
         "Obstacle races", "Tri & Duathlon", "Cycling", "Walks & Walkathons", "Swim & Open water", "Strength & CrossFit",
@@ -61,6 +62,7 @@ def is_listing(u):
     return h.endswith("allevents.in") and not re.search(r"-tickets/\d+/?$", s.path)
 dropped = []
 out, seen = [], {}
+arch, aseen = [], {}
 for f in files:
     try: data = json.load(open(f, encoding="utf-8"))
     except Exception as e: print("bad json", f, e); continue
@@ -77,7 +79,8 @@ for f in files:
         if is_listing(e["url"]):
             if (e.get("endDate") or e["date"]) >= FROM: dropped.append((e["date"], e["title"], e["url"]))
             continue
-        if (e.get("endDate") or e["date"]) < FROM or e["date"] > UNTIL: continue
+        past = (e.get("endDate") or e["date"]) < FROM
+        if (past and e["date"] < ARCHIVE_FROM) or e["date"] > UNTIL: continue
         if e.get("domain") not in DOMS: print("  unknown category, skipped:", e.get("domain"), "·", e["title"]); continue
         e["platform"] = plat_from_url(e["url"])
         e = {k: e.get(k) for k in KEYS}
@@ -88,16 +91,23 @@ for f in files:
         # recurring club runs share one page, so the URL alone isn't a key for them
         k1 = urlsplit(e["url"]).netloc.lower().removeprefix("www.") + unquote(urlsplit(e["url"]).path).rstrip("/").lower() + "|" + e["date"]
         k2 = norm_title(e["title"]) + e["date"]
-        prev = seen.get(k1, seen.get(k2))
+        L, SEEN = (arch, aseen) if past else (out, seen)
+        prev = SEEN.get(k1, SEEN.get(k2))
         if prev is not None:
-            o = out[prev]
+            o = L[prev]
             for k, v in e.items():
                 if not o.get(k) and v: o[k] = v
             o["seenOn"] = sorted(set(o["seenOn"] or []) | set(e["seenOn"]))
             if e["confidence"] == "high": o["confidence"] = "high"
             continue
-        seen[k1] = seen[k2] = len(out); out.append(e)
+        SEEN[k1] = SEEN[k2] = len(L); L.append(e)
 out.sort(key=lambda e: (e["date"], e["title"]))
+
+# archive: events that ended in the last 365 days, newest first (the site's "Past events" view loads it on demand)
+os.makedirs(os.path.join(os.path.dirname(os.path.abspath(__file__)), "archive"), exist_ok=True)
+arch.sort(key=lambda e: (e.get("endDate") or e["date"], e["title"]), reverse=True)
+json.dump(arch, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "archive", "fitness.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+print("archive", len(arch))
 for d in sorted(set(dropped)): print("dropped listing link (needs a direct page):", *d)
 print("total", len(out))
 print(Counter(e["domain"] for e in out)); print(Counter(e["platform"] for e in out)); print(Counter(e["confidence"] for e in out))

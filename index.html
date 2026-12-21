@@ -564,6 +564,7 @@ html[data-mode="fitness"] .betalive{border-radius:0;border:2px dashed var(--fram
 .pill{margin-left:auto;font-family:var(--f-mono);font-size:11px;padding:2px 8px;border-radius:99px;background:var(--sunk);color:var(--ink-2)}
 .pill.ok{background:color-mix(in srgb,var(--ok) 18%,var(--sheet));color:var(--ok)}.pill.bad{background:color-mix(in srgb,#c2414b 18%,var(--sheet));color:#c2414b}
 .fetch-btns{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pastlink{all:unset;cursor:pointer;box-sizing:border-box;display:flex;align-items:center;gap:10px;width:100%;padding:12px 14px;border:1px dashed var(--line-2);border-radius:var(--r);color:var(--ink-2);font-size:13.5px}.pastlink span:first-child{font-weight:700;color:var(--ink)}.pastlink .sub{flex:1;font-size:12.5px}.pastlink:hover{border-color:var(--ink-3)}
 .aibox{display:flex;flex-direction:column;gap:12px}.aibox .fetch-btns{grid-template-columns:1fr 1fr!important}.aibox .btn.big{padding:9px 12px}
 details.keys{border-top:1px solid var(--line);padding-top:10px}details.keys summary{cursor:pointer;font-size:13.5px;font-weight:650;color:var(--ink-2);list-style:none}
 details.keys summary::-webkit-details-marker{display:none}details.keys summary::after{content:" ›";display:inline-block;transition:transform .15s}details.keys[open] summary::after{transform:rotate(90deg)}
@@ -1038,8 +1039,20 @@ applyTheme(store.get("nte:theme","auto"));
 
 /* ---------- state ---------- */
 const S = { view:"discover", q:"", when:store.get("nte:when","upcoming"), domains:new Set(), plats:new Set(), flairs:new Set(), price:"any", verified:false, sub:null, sort:store.get("nte:sort","date"), layout:store.get("nte:layout","grid"), showAllPlats:false, showAllDoms:false, open:new Set(JSON.parse(store.get("nte:open",'["when","domain"]'))), calMonth:new Date(today.getFullYear(),today.getMonth(),1), calDay:iso(today), saved:[], db:null, sheet:false };
-const allEvents = () => [...EVENTS.map(e=>({...e,_src:"library"})), ...S.saved.map(e=>({...e,_src:"saved"}))];
-const WHEN = [["today","Today"],["tomorrow","Tomorrow"],["week","Next 7 days"],["month","Next 30 days"],["upcoming","All upcoming"],["all","Include past"]];
+/* archive: events that ended in the last 12 months (docs/archive-<mode>.json), fetched only when someone asks for
+   the past: the "Past events" or "Include past" filters, or an earlier month in the calendar */
+let ARCHIVE = [], ARCH_STATE = "";   // "" | "loading" | "ok" | "failed"
+const ARCH_URL = /^(localhost|127\.)/.test(location.hostname) ? `/archive-${MODE.id}.json` : new URL(`archive-${MODE.id}.json`, MODE.feed).href;
+function loadArchive(){
+  if(ARCH_STATE||HOSTED) return; ARCH_STATE="loading";
+  fetch(ARCH_URL,{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+    const have=new Set(EVENTS.map(e=>(e.url||"")+"|"+e.date));
+    ARCHIVE=(d?.events||[]).filter(e=>!have.has((e.url||"")+"|"+e.date)); ARCH_STATE="ok"; render();
+  }).catch(()=>{ ARCH_STATE="failed"; render(); });
+}
+const wantsArchive = () => S.when==="past"||S.when==="all"||(S.view==="calendar"&&S.calMonth<new Date(today.getFullYear(),today.getMonth(),1));
+const allEvents = () => [...EVENTS.map(e=>({...e,_src:"library"})), ...S.saved.map(e=>({...e,_src:"saved"})), ...ARCHIVE.map(e=>({...e,_src:"archive"}))];
+const WHEN = [["today","Today"],["tomorrow","Tomorrow"],["week","Next 7 days"],["month","Next 30 days"],["upcoming","All upcoming"],["all","Include past"],["past","Past events"]].filter(w=>w[0]!=="past"||!window.claude?.use);
 if(!WHEN.some(w=>w[0]===S.when)) S.when="upcoming";
 // Entry: "free" when the listed price says free, "paid" when it names a fee; null when the page gives no price
 // (those still show under "All", never guessed into either side).
@@ -1053,6 +1066,7 @@ function passes(e,skip={}){
     if(S.when==="today"&&!onDay(e,iso(today))) return false;
     if(S.when==="tomorrow"&&!onDay(e,tomorrowISO)) return false;
     if(S.when==="upcoming"&&ended) return false;
+    if(S.when==="past"&&!ended) return false;
     if(S.when==="week"&&(ended||dd>7)) return false;
     if(S.when==="month"&&(ended||dd>30)) return false;
   }
@@ -1080,7 +1094,8 @@ const SORTS = [
 ];
 if(!SORTS.some(s=>s[0]===S.sort)) S.sort="date";
 function filtered(list=allEvents(),skip){
-  return list.filter(e=>passes(e,skip)).sort(SORTS.find(s=>s[0]===S.sort)[2]);
+  const L=list.filter(e=>passes(e,skip)).sort(SORTS.find(s=>s[0]===S.sort)[2]);
+  return S.when==="past"&&S.sort==="date"?L.reverse():L;   // past events: most recent first
 }
 const isFiltering = () => !!(S.q.trim()||S.domains.size||S.plats.size||S.flairs.size||S.price!=="any"||S.verified||S.weekend||S.near||S.when!=="upcoming");
 const filterCount = () => S.domains.size+S.plats.size+S.flairs.size+(S.price!=="any"?1:0)+(S.verified?1:0)+(S.when!=="upcoming"?1:0);
@@ -2381,7 +2396,7 @@ const emptyState = msg => `<div class="empty">${msg}</div>`;
 
 /* ---------- views ---------- */
 function render(){
-  const app=$("#app"); REG.clear();
+  const app=$("#app"); REG.clear(); if(wantsArchive()) loadArchive();
   if(S.view==="search"){ if(!app.querySelector("#dsRoot")){ app.innerHTML=viewSearch(); wireSearch(); } return; }
   if(S.view==="discover"){ if(!app.querySelector("#disc")){ app.innerHTML=discShell(); $("#q").value=S.q; } renderPanel(); renderStage(); return; }
   app.innerHTML = S.view==="calendar"?viewCalendar():S.view==="mine"?viewMine():S.view==="settings"?viewSettings():viewSaved();
@@ -2444,6 +2459,7 @@ function activeChips(){
   return c;
 }
 function renderStage(){
+  if(wantsArchive()) loadArchive();
   const st=$("#stage");
   if(!isFiltering()){ st.innerHTML=quickChips()+(SKIN()==="minimal"?minimalStage():homeStage()); return; }
   const list=filtered();
@@ -2457,7 +2473,7 @@ function renderStage(){
   }
   h=quickChips()+h;
   h+=`<div class="resultbar"><div class="chips"><b style="margin-right:6px">${list.length} event${list.length===1?"":"s"}</b>${activeChips().map(([f,v,l,c])=>`<button class="chip" data-unset="${f}" data-v="${esc(v)}">${c?`<span class="dot" style="--dc:${c}"></span>`:""}${esc(l)} <span class="x">✕</span></button>`).join("")}<button class="linkbtn" data-clear>Clear all</button></div></div>`;
-  h+= list.length? results(list) : emptyState("No events match these filters. Remove a filter, or switch <b>When</b> to Include past.");
+  h+= list.length? results(list) : emptyState(wantsArchive()&&ARCH_STATE==="loading"?"Loading past events…":wantsArchive()&&ARCH_STATE==="failed"?"Couldn't load past events. Check your connection and try again.":"No events match these filters. Remove a filter, or switch <b>When</b> to Include past.");
   st.innerHTML=h;
 }
 function homeStage(){
@@ -2479,12 +2495,14 @@ function homeStage(){
   h+=shelf(MODE.spot[0],hands,`data-pick-flair="${MODE.spot[2]}"`);
   const doms=APP&&MINE.prefs.domains.length?[...DOMAINS].sort((a,b)=>MINE.prefs.domains.includes(b.k)-MINE.prefs.domains.includes(a.k)):DOMAINS;
   for(const d of doms) h+=shelf(d.k,list.filter(e=>e.domain===d.k),`data-pick-domain="${esc(d.k)}"`,d.c);
+  if(!HOSTED) h+=`<button class="pastlink" data-pick-when="past"><span>Past events</span><span class="sub">What happened in the last 12 months</span><span aria-hidden="true">→</span></button>`;
   if(MODE_ON) h+=`<a class="betalive" href="${LIVE_HREF}"><span class="bl-tag">Beta</span><span><b>Namma Live</b> · big concerts, DJ nights &amp; festivals, with seat prices and a hype meter</span><span aria-hidden="true">→</span></a>`;
   return h;
 }
 
 /* Calendar */
 function viewCalendar(){
+  if(wantsArchive()) loadArchive();
   const m=S.calMonth, y=m.getFullYear(), mo=m.getMonth();
   const evs=allEvents().filter(e=>passes(e,{when:true}));
   const start=new Date(y,mo,1); const lead=(start.getDay()+6)%7; const first=new Date(y,mo,1-lead);
@@ -2626,7 +2644,7 @@ function openDetail(k,fromRoute=false){
       ${APP?appActions(e):""}
       ${e._src==="saved"&&S.db?`<div><button class="btn ghost" data-unsave="${esc(e._id)}">Remove from library</button></div>`:""}
     </div></div>
-    <div class="tkd-cta">${u?`${regBtn(e,"Register")}<button class="ibtn" data-copy="${esc(u)}" aria-label="Copy link" title="Copy link">${I.copy}</button>${APP||navigator.share?`<button class="ibtn" data-share="${esc(u)}" data-share-title="${esc(e.title)}" data-share-when="${esc(e.date)}" aria-label="Share" title="Share">${I.share}</button>`:""}${cal&&!APP?`<a class="ibtn" href="${esc(cal)}" target="_blank" rel="noopener" aria-label="Add to Google Calendar" title="Add to Google Calendar">${I.calAdd}</a>`:""}`:`<div class="note">No registration link yet.</div>`}</div>
+    <div class="tkd-cta">${u?`${regBtn(e,isPast(e)?"Event page":"Register")}<button class="ibtn" data-copy="${esc(u)}" aria-label="Copy link" title="Copy link">${I.copy}</button>${APP||navigator.share?`<button class="ibtn" data-share="${esc(u)}" data-share-title="${esc(e.title)}" data-share-when="${esc(e.date)}" aria-label="Share" title="Share">${I.share}</button>`:""}${cal&&!APP?`<a class="ibtn" href="${esc(cal)}" target="_blank" rel="noopener" aria-label="Add to Google Calendar" title="Add to Google Calendar">${I.calAdd}</a>`:""}`:`<div class="note">No registration link yet.</div>`}</div>
     </aside>`;
   $("#overlay .d-close").focus();
 }
@@ -2835,7 +2853,7 @@ function resultCard(e,verdict){
       ${flairRow(e,6)}
       ${e.why?`<p class="why">${esc(e.why)}</p>`:""}
       ${e.url?`<span class="url">${esc(e.url)}</span>`:""}
-      <div class="actions">${e.url?`${regBtn(e,"Register")}<button class="ibtn" data-copy="${esc(e.url)}" aria-label="Copy link" title="Copy link">${I.copy}</button>`:""}<button class="btn ghost" data-open="${esc(e._id)}">Details</button>${S.db?`<button class="btn ghost" data-save="${esc(e._id)}">Save to library</button>`:""}</div>
+      <div class="actions">${e.url?`${regBtn(e,isPast(e)?"Event page":"Register")}<button class="ibtn" data-copy="${esc(e.url)}" aria-label="Copy link" title="Copy link">${I.copy}</button>`:""}<button class="btn ghost" data-open="${esc(e._id)}">Details</button>${S.db?`<button class="btn ghost" data-save="${esc(e._id)}">Save to library</button>`:""}</div>
     </div></article>`;
 }
 function renderResult(r,p,raw){

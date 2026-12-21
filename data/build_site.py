@@ -199,6 +199,12 @@ def write_ics(events, fname, calname):
 write_ics(events, "events.ics", "Bengaluru tech events")
 if fit: write_ics(fevents, "events-fitness.ics", "Bengaluru runs and races")
 
+# archives of past events (data/archive/*.json, written by the merge scripts), loaded by the "Past events" views
+for _m in ("tech", "fitness", "live"):
+    _p = os.path.join(ROOT, "data", "archive", f"{_m}.json")
+    if os.path.exists(_p):
+        json.dump({"updated": date.today().isoformat(), "events": json.load(open(_p, encoding="utf-8"))},
+                  open(os.path.join(OUT, f"archive-{_m}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
 open(os.path.join(OUT, "sitemap.xml"), "w").write(
     f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

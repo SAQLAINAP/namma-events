@@ -8,6 +8,7 @@ import glob as _g
 files += sorted(os.path.relpath(f, D) for f in _g.glob(os.path.join(D, "daily", "*.json")) if not f.endswith(("_corrections.json", "_sources.json")))
 from datetime import date as _d, timedelta as _td
 TODAY = _d.today().isoformat(); UNTIL = (_d.today() + _td(days=150)).isoformat()
+ARCHIVE_FROM = (_d.today() - _td(days=365)).isoformat()   # past events kept for the archive
 PLATS = {"Bengaluru2Go","Techsnap","Jamao","Kure-Cal","Luma","Meetup","Eventbrite","Konfhub","Townscript","Allevents","Devfolio","Unstop","HasGeek","Commudle","GDG Community","Official site","Other"}
 DOMS = {"AI & ML","Cloud & DevOps","Data","Dev & Web","Security","Web3","Product & Design","Startups","Hardware & IoT","Enterprise"}
 
@@ -46,6 +47,7 @@ def is_listing(u):
     return h.endswith("allevents.in") and not re.search(r"-tickets/\d+/?$", s.path)
 dropped = []
 out, seen = [], {}
+arch, aseen = [], {}
 for f in files:
     p = os.path.join(D, f)
     if not os.path.exists(p):
@@ -68,21 +70,29 @@ for f in files:
             continue
         e["platform"] = plat_from_url(u, e.get("platform"))
         if e.get("domain") not in DOMS: e["domain"] = "Dev & Web"
-        if (e.get("endDate") or e["date"]) < TODAY or e["date"] > UNTIL: continue
+        past = (e.get("endDate") or e["date"]) < TODAY
+        if (past and e["date"] < ARCHIVE_FROM) or e["date"] > UNTIL: continue
         e = {k: e.get(k) for k in ["title","date","endDate","time","venue","area","organizer","platform","url","domain","tags","price","perks","audience","description","confidence","seenOn"]}
         e["tags"] = [str(t) for t in (e["tags"] or [])][:8]
         e["perks"] = [str(t) for t in (e["perks"] or [])][:6]
         k1 = urlsplit(u).netloc.lower().removeprefix("www.") + unquote(urlsplit(u).path).rstrip("/").lower()
         k2 = norm_title(e["title"]) + e["date"]
-        prev = seen.get(k1) or seen.get(k2)
+        L, SEEN = (arch, aseen) if past else (out, seen)
+        prev = SEEN.get(k1) or SEEN.get(k2)
         if prev is not None:
-            o = out[prev]
+            o = L[prev]
             for k, v in e.items():
                 if not o.get(k) and v: o[k] = v
             if e.get("confidence") == "high": o["confidence"] = "high"
             continue
-        seen[k1] = seen[k2] = len(out); out.append(e)
+        SEEN[k1] = SEEN[k2] = len(L); L.append(e)
 out.sort(key=lambda e: e["date"])
+
+# archive: events that ended in the last 365 days, newest first (the site's "Past events" view loads it on demand)
+os.makedirs(os.path.join(os.path.dirname(os.path.abspath(__file__)), "archive"), exist_ok=True)
+arch.sort(key=lambda e: (e.get("endDate") or e["date"], e["title"]), reverse=True)
+json.dump(arch, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "archive", "tech.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+print("archive", len(arch))
 for d in sorted(set(dropped)): print("dropped listing link (needs a direct page):", *d)
 print("total", len(out))
 from collections import Counter
