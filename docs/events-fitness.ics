@@ -1803,6 +1803,21 @@ DESCRIPTION:A non-competitive Republic Day community run from Decathlon Ind
 URL:https://in.bookmyshow.com/sports/pride-run-2027/etno8xh8d5
 END:VEVENT
 BEGIN:VEVENT
+UID:111ef582be9e7b5d-2027-01-26@nammatechevents
+DTSTAMP:20261222T000000Z
+DTSTART:20270126T023000Z
+DTEND:20270126T043000Z
+SUMMARY:Rally Bengaluru – Pickleball & Padel (Republic Day)
+LOCATION:YSL Sports Soho & Sky\, Jakkur and Hive Club\, Thanisandra\, Jakku
+ r / Thanisandra\, Bengaluru
+DESCRIPTION:Republic Day pickleball and padel tournament with a ₹3.5 lakh
+  prize pool. Group stage then knockouts\, at least 2–3 matches per team\
+ ; pickleball at Hive Club Thanisandra and padel at YSL Soho & Sky\, Jakkur
+ . DUPR cutoff 10 Jan 2027.\nRegister: https://hudle.in/events/rally-bengal
+ uru-pickleball-padel/115196
+URL:https://hudle.in/events/rally-bengaluru-pickleball-padel/115196
+END:VEVENT
+BEGIN:VEVENT
 UID:4f8a841f1852bd7f-2027-01-26@nammatechevents
 DTSTAMP:20261222T000000Z
 DTSTART:20270125T233000Z

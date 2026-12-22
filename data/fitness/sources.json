@@ -497,7 +497,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "tournaments",
-   "lastFetched": "2026-12-21",
+   "lastFetched": "2026-12-22",
    "note": "About 3,400 event pages from every Indian city, oldest first: read from the end, keep Bengaluru venues only, stop after a long run of past events. Pages /events/<slug>/<id> give date, sport, price, organiser and venue. No robots.txt; one page a second."
   },
   {
