@@ -1,5 +1,80 @@
 [
 {
+"title": "The Startup Stories by Bengaluru Founders",
+"date": "2026-12-21",
+"endDate": null,
+"time": "6:00 PM - 8:00 PM",
+"venue": "Institute of Product Leadership | Executive MBA, Product Management Certification, 3rd Floor",
+"area": "Indi",
+"organizer": "Akash Akku - Nexin of Startups, Communities & Ecosystems",
+"platform": "Meetup",
+"url": "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317352227/",
+"domain": "Startups",
+"tags": [
+"Founder stories"
+],
+"price": "Free",
+"perks": [],
+"audience": "Founders",
+"description": "Get ready for an exciting evening with Startup Stories by Bengaluru Founders. An event where ideas, inspiration and meaningful connections come together in a supportive community ​​This isn’t just another gathering.",
+"confidence": "high",
+"seenOn": "meetup.com event page (via meetup.com/find Bangalore Tech or group events page)"
+},
+{
+"title": "So, You Want to Be a Founder? | Entrepreneurship 101",
+"date": "2026-12-21",
+"endDate": null,
+"time": "11:00-13:00",
+"venue": "Quad AI School of Technology and Business, 27th Main Rd, beside RBIH, 1st Sector, HSR Layout, Bengaluru 560102",
+"area": "HSR Layout",
+"organizer": "QUAD AI (QuadX) with The StartUp",
+"platform": "Luma",
+"url": "https://luma.com/bvsfw7r4",
+"domain": "Startups",
+"tags": [
+"entrepreneurship",
+"founders",
+"masterclass"
+],
+"price": "Free",
+"perks": [],
+"audience": "Students, working professionals with a startup idea and early founders",
+"description": "QuadX masterclass in which Sandip Goswami, founder and CEO of The StartUp, covers what it takes to start a company.",
+"confidence": "high",
+"seenOn": [
+"Luma Bengaluru"
+]
+},
+{
+"title": "All Agents Festive: Christmas party for AI People",
+"date": "2026-12-21",
+"endDate": null,
+"time": "17:00-21:00",
+"venue": "HSR Layout, Bengaluru (exact address shared on approval)",
+"area": "HSR Layout",
+"organizer": "Failproof AI",
+"platform": "Luma",
+"url": "https://luma.com/k7kwpwbb",
+"domain": "AI & ML",
+"tags": [
+"ai-agents",
+"networking",
+"party",
+"engineering"
+],
+"price": "Free (approval required)",
+"perks": [
+"Cake"
+],
+"audience": "Engineers building with coding agents, founders and teams running agents in production, PMs and leadership building AI systems",
+"description": "Failproof AI's Christmas party for people who build with AI agents: cake and small-table engineering conversations about what agents broke this year, with no talks or slides.",
+"confidence": "medium",
+"seenOn": [
+"Luma Bengaluru",
+"Techsnap"
+]
+},
+{
 "title": "eChai's Startup Open House in Bengaluru",
 "date": "2026-12-20",
 "endDate": null,
