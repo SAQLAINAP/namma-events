@@ -292,6 +292,8 @@ Three Bengaluru events were sent in by hand:
 - **A source that returns 403 is a gap, not a quiet source.** Replace it or read it in the browser; don't just mark it checked.
 
 - **What fixing them took.** Of 11 dead sources, five had a working page nearby (the parent page, the home page or the sitemap), two only needed the browser, one moved to a different site, and three were dropped. Try the parent path, `/sitemap.xml` and the country page before giving up.
+- **Second pass, six more.** Solana moved to Superteam's Luma calendar and MongoDB to its .local page plus the Bengaluru user group. Target Multiplai (July) went to the yearly check: its site answers 503 with "see you in 2027" until the next edition, so BLOCKED 503 there is expected. Dropped: bi0s (domain gone), Ola Sankalp (address gone, and Ola held no physical event in 2026), and Live Nation India (its domain is a blank page, and Live Nation Asia lists no India shows).
+- If `hunt.py health` says URLError, look the domain up (`dig NS <domain>`) and try once more before dropping it: trailrunning.in failed once and answered a minute later.
 - ET Edge's home page holds the roundtable "The AI-Powered Enterprise", marked "not found" in the November recall check.
 
 ## Event pictures (19 Dec 2026)

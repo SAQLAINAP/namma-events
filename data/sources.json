@@ -240,14 +240,6 @@
    "lastFetched": "2026-12-23"
   },
   {
-   "name": "bi0s",
-   "url": "https://www.bi0sblr.in/",
-   "cadence": "fortnightly",
-   "group": "Communities",
-   "slice": "communities",
-   "lastFetched": "2026-12-09"
-  },
-  {
    "name": "Dine With DevOps",
    "url": "https://www.dinewithdevops.com/",
    "cadence": "fortnightly",
@@ -436,11 +428,21 @@
   },
   {
    "name": "MongoDB",
-   "url": "https://www.mongodb.com/events",
+   "url": "https://www.mongodb.com/events/mongodb-local",
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-23",
+   "note": "The /events page returned 503 to everyone on 23 Dec 2026. This page lists the MongoDB.local cities; the Bengaluru one is also on the yearly check in series.json."
+  },
+  {
+   "name": "MongoDB User Group Bengaluru",
+   "url": "https://www.meetup.com/mongodb-usergroup-bengaluru/",
+   "cadence": "weekly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-23",
+   "note": "Meets every few months (May, Sep and Dec in 2026)."
   },
   {
    "name": "Datadog",
@@ -613,22 +615,6 @@
    "lastFetched": "2026-12-18"
   },
   {
-   "name": "Multiplai by Target",
-   "url": "https://multiplai.target.com/",
-   "cadence": "fortnightly",
-   "group": "Company event pages",
-   "slice": "conferences",
-   "lastFetched": "2026-12-18"
-  },
-  {
-   "name": "Ola Sankalp",
-   "url": "https://www.olasankalp.com/",
-   "cadence": "fortnightly",
-   "group": "Company event pages",
-   "slice": "conferences",
-   "lastFetched": "2026-12-18"
-  },
-  {
    "name": "ABLE India",
    "url": "https://ableindia.in/events",
    "cadence": "fortnightly",
@@ -637,12 +623,13 @@
    "lastFetched": "2026-12-18"
   },
   {
-   "name": "Solana",
-   "url": "https://solana.com/events",
-   "cadence": "fortnightly",
-   "group": "Company event pages",
-   "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "name": "Superteam (Solana community)",
+   "url": "https://luma.com/superteam",
+   "cadence": "weekly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-23",
+   "note": "Replaces solana.com/events, which answers 429 to scripts and lists the same community events. Mostly online calls; Bengaluru meetups appear here first."
   },
   {
    "name": "Snowflake User Groups - Bengaluru chapter",

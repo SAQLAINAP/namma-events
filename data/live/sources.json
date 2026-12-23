@@ -59,15 +59,6 @@
    "slice": "promoters"
   },
   {
-   "name": "Live Nation India",
-   "url": "https://www.livenation.in/",
-   "cadence": "fortnightly",
-   "group": "promoter",
-   "lastFetched": "2026-12-19",
-   "note": "International tours in India.",
-   "slice": "promoters"
-  },
-  {
    "name": "BookMyShow Live / Lollapalooza India",
    "url": "https://www.lollapaloozaindia.com/",
    "cadence": "fortnightly",

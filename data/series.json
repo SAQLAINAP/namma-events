@@ -108,6 +108,11 @@
    "name": "Razorpay FTX",
    "url": "https://razorpay.com/ftx/",
    "match": "razorpay.*ftx|\\bftx ?2\\d"
+  },
+  {
+   "name": "Target Multiplai",
+   "url": "https://multiplai.target.com/",
+   "match": "multiplai"
   }
  ]
 }
