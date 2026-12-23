@@ -115,6 +115,11 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .acc summary{list-style:none;display:flex;justify-content:space-between;align-items:center;padding:11px 0;cursor:pointer;font-size:13.5px;font-weight:650}
 .acc summary::-webkit-details-marker{display:none}
 .acc summary:hover{color:var(--accent)}
+/* keyboard outline: the panel scrolls, so it needs room at its sides or the outline is cut off */
+@media (min-width:861px){.panel{margin-inline:-6px;padding-inline:6px 10px}}
+.acc summary{position:relative}.acc summary:focus-visible{outline:none}
+.acc summary:focus-visible::after{content:"";position:absolute;inset:4px -5px;border:2px solid var(--accent);border-radius:6px;pointer-events:none}
+html[data-mode="fitness"] .acc summary::after{border-radius:0}
 .acc-r{display:inline-flex;align-items:center;gap:8px}
 .badge{font-family:var(--f-mono);font-size:10.5px;min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:var(--ink);color:var(--bg);display:inline-grid;place-items:center}
 .chev{width:7px;height:7px;border-right:1.5px solid var(--ink-3);border-bottom:1.5px solid var(--ink-3);transform:rotate(45deg) translate(-2px,-2px);transition:transform .15s}
@@ -1442,7 +1447,7 @@ async function afterData(){ await checkNewEvents(); await scheduleDigests(); awa
    started up fine; one that fails is skipped and the app stays on the copy that worked.
    The APK itself (icon, name, native features): app-update.json names the newest release; an older APK shows a bar
    that downloads it. Installing a new APK goes back to the pages built into it (Capacitor resets on a new binary). */
-const WEB_VER = /*WEBVER*/"cda53f3782d1"/*ENDWEBVER*/;
+const WEB_VER = /*WEBVER*/"04cd875228e1"/*ENDWEBVER*/;
 const UPD_URL = "https://saqlainap.github.io/namma-events/app-update.json";
 const WEBVIEW = () => PLUG.WebView;
 function updBar(html,label,act){
