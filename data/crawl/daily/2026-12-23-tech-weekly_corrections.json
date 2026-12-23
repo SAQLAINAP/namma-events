@@ -1,0 +1,24 @@
+{
+ "https://hasgeek.com/fifthelephant/ai-and-safety-workshop/": {
+  "date": "2027-01-16",
+  "time": "14:00-17:00"
+ },
+ "https://konfhub.com/tech-innovation-summit-2027": {
+  "cancelled": true,
+  "why": "Duplicate: same two-day summit as entrepreneurindia.com/techshow (16-17 Mar 2027, Sheraton Grand); KonfHub's 16 Feb start looks like a typo (checked 2026-12-23)"
+ },
+ "https://luma.com/HiringMela2026": {
+  "url": "https://luma.com/sde-fde-internship",
+  "title": "SDE to FDE: 60-Day GenAI Internship Program | Paytm x AI House",
+  "description": "60-day proof-of-work GenAI program from Paytm and AI House that trains software engineers as forward deployed engineers, with internship opportunities at AI companies. Luma lists an in-person event in Bengaluru on 20 Feb 2027; the address is shown after registration.",
+  "area": null
+ },
+ "https://www.entrepreneurindia.com/techshow/packages.php": {
+  "venue": "Sheraton Grand Bengaluru Whitefield Hotel & Convention Center, Hoodi, Whitefield, Bengaluru",
+  "area": "Whitefield"
+ },
+ "https://luma.com/w58ae0ni": {
+  "cancelled": true,
+  "why": "Event page is gone (404) while other Luma pages load (checked 2026-12-23)"
+ }
+}

@@ -74,6 +74,11 @@
 "img": null,
 "why": "no share image"
 },
+"https://aws.amazon.com/events/summits/bengaluru/": {
+"checked": "2026-12-23",
+"img": "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/homepage/start-free-with-aws.6f7f5df3619748c020646dfcfce7425fea8a90b6.png",
+"why": "og:image"
+},
 "https://beathlit.bibevents.com/beathlit-lake-run-feb-2027": {
 "checked": "2026-12-21",
 "img": "https://res.cloudinary.com/dkes8zeid/image/upload/c_fill,w_1200,h_630,f_auto,q_auto/v1795068131/bibevents/banner-slides/ejauiwtv6cwz0hy6ktoo.jpg",
@@ -274,6 +279,11 @@
 "img": "https://og-images.growthx.club/api/events/og?title=Vision%20Hack&imageUrl=https%3A%2F%2Fpublic-cdn.growthx.club%2FMEDIA%2F9c492655f0-Vision%2520Hack%2520poster%2520%25C2%25B7%2520yellow%2520%25C2%25B7%2520918x1226.png",
 "why": "og:image"
 },
+"https://growthx.club/events/built-for-bharat-param-patram-live-ee453d": {
+"checked": "2026-12-23",
+"img": "https://og-images.growthx.club/api/events/og?title=Built%20for%20Bharat%3A%20Patram%2C%20Live&imageUrl=https%3A%2F%2Fpublic-cdn.growthx.club%2Fproduct_images%2Fproduction%2Fevents%2F6b2378bfbb90ec598dc0a876%2Fthumbnail%2Fee2b4f4877-built-for-bharat-patram-poster.jpg",
+"why": "og:image"
+},
 "https://hackculture.io/hackathons/tech4bharat-gavs-hackathon": {
 "checked": "2026-12-19",
 "img": "https://hackcultureplatform.blob.core.windows.net/event-assets/hackathons/6abe7b377df522bb370647b4/upload_1792062147181_ecvea9.webp",
@@ -292,6 +302,16 @@
 "https://hasgeek.com/fifthelephant/winter-2027/": {
 "checked": "2026-12-19",
 "img": "https://images.hasgeek.com/embed/file/c391fcfa5bf2436392afcd83672baaf1",
+"why": "og:image"
+},
+"https://hasgeek.com/rootconf/platform-engineering-meet-up-jan-9/": {
+"checked": "2026-12-23",
+"img": "https://images.hasgeek.com/embed/file/d76b42552a1f466e8b6b348e9ef1dc71",
+"why": "og:image"
+},
+"https://hasgeek.com/rustbangalore/january-2027-rustacean-meetup/": {
+"checked": "2026-12-23",
+"img": "https://images.hasgeek.com/embed/file/e55cc014a496419faf29dbe5f9b8d312",
 "why": "og:image"
 },
 "https://hclcyclothon.com/bengaluru-race-info/": {
@@ -660,6 +680,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pw/6674775c-1d13-413d-9313-fca97fe44d11.png",
 "why": "og:image"
 },
+"https://luma.com/5gpfz78w": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/qr/7ec5e53d-8499-4890-8154-d5dbcf41bf61.png",
+"why": "og:image"
+},
 "https://luma.com/5msj9ijs": {
 "checked": "2026-12-22",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/tb/ecb77a29-6ebe-4aa2-b72d-64dd3e027a35.png",
@@ -700,6 +725,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/bt/28ed989b-bf45-4219-bb98-e9b5a75bb156.png",
 "why": "og:image"
 },
+"https://luma.com/9105gsct": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/30/99a05d35-7c6a-48b1-9a1d-7c96860b4e86.png",
+"why": "og:image"
+},
 "https://luma.com/9yqqenri": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/b3/eab5aa67-49f8-480f-ad4d-65c183670f14.png",
@@ -729,6 +759,11 @@
 "checked": "2026-12-19",
 "img": null,
 "why": "page 404"
+},
+"https://luma.com/aigtmongrok_jan27": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/1p/332dd7a7-02b5-4c49-8663-fd2763a02afb.png",
+"why": "og:image"
 },
 "https://luma.com/aiovercoffeejan2027": {
 "checked": "2026-12-19",
@@ -940,6 +975,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/vt/e3f6e253-1fe0-4a4e-9717-c6ce457555e1.png",
 "why": "og:image"
 },
+"https://luma.com/kq6e0ny6": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/g0/08e172ca-f4c5-472c-924f-2dfec8db41fe.png",
+"why": "og:image"
+},
 "https://luma.com/kvrtd0ha": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/01/b3d42da2-840b-42ca-aaa0-616cd9a88e63.png",
@@ -1128,6 +1168,11 @@
 "https://luma.com/s396wnq7": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ug/5b7aba24-8b7d-4eca-a020-8a4d0dcf004b.png",
+"why": "og:image"
+},
+"https://luma.com/sde-fde-internship": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/qx/f6b78d65-5b93-47b6-a823-aa02102f82a0.png",
 "why": "og:image"
 },
 "https://luma.com/search-blr": {
@@ -2122,6 +2167,11 @@
 },
 "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317820366/": {
 "checked": "2026-12-19",
+"img": null,
+"why": "image host's robots.txt says no"
+},
+"https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317905603/": {
+"checked": "2026-12-23",
 "img": null,
 "why": "image host's robots.txt says no"
 },

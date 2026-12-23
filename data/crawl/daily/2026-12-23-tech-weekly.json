@@ -1,0 +1,264 @@
+[
+ {
+  "title": "Built for Bharat: Patram, Live",
+  "date": "2026-12-23",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Koramangala, Bengaluru (exact address shared after registration is confirmed)",
+  "area": "Koramangala",
+  "organizer": "BharatGen, GrowthX",
+  "platform": "Official site",
+  "url": "https://growthx.club/events/built-for-bharat-param-patram-live-ee453d",
+  "domain": "AI & ML",
+  "tags": [
+   "Indic AI",
+   "vision models",
+   "hands-on",
+   "BharatGen"
+  ],
+  "price": null,
+  "perks": [
+   "Food and drinks",
+   "Model access",
+   "Guidebook"
+  ],
+  "audience": "AI builders, founders, product managers, growth engineers and public-sector technologists; applications reviewed",
+  "description": "BharatGen demos its Patram vision model, then attendees try a real use case on their own laptops, followed by networking with the team.",
+  "confidence": "high",
+  "seenOn": [
+   "GrowthX events"
+  ]
+ },
+ {
+  "title": "AI House 1-Year Anniversary & Virtual AI House Launch Day",
+  "date": "2026-12-26",
+  "endDate": null,
+  "time": "18:30-22:30",
+  "venue": "AI House, HSR Layout, Bengaluru",
+  "area": "HSR Layout",
+  "organizer": "AI House, HiDevs",
+  "platform": "Luma",
+  "url": "https://luma.com/kq6e0ny6",
+  "domain": "AI & ML",
+  "tags": [
+   "community",
+   "AI builders",
+   "networking",
+   "launch"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "AI engineers, student builders, founders and open-source contributors",
+  "description": "AI House marks its first year with an in-person mixer at its HSR Layout space, a tour of its new 3D virtual community and a look at 2027 plans. A virtual pass is also offered.",
+  "confidence": "medium",
+  "seenOn": [
+   "AI House (Luma)"
+  ]
+ },
+ {
+  "title": "Platform Engineering meet-up - January 9",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "14:30-17:30",
+  "venue": "Roku India, Training Room, Ground Floor, Signature Block, Embassy Golf Links Business Park, Challaghatta, Bengaluru 560071",
+  "area": "Embassy Golf Links",
+  "organizer": "Rootconf (Hasgeek), Roku",
+  "platform": "HasGeek",
+  "url": "https://hasgeek.com/rootconf/platform-engineering-meet-up-jan-9/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "platform engineering",
+   "observability",
+   "SRE",
+   "meetup"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Platform, SRE and infrastructure engineers",
+  "description": "Practitioners share how they build and run platforms, with this edition focused on observability stacks for scale and reliability.",
+  "confidence": "high",
+  "seenOn": [
+   "Hasgeek"
+  ]
+ },
+ {
+  "title": "AI GTM with Grok Bot: Build a Live Lead Gen Bot",
+  "date": "2027-01-19",
+  "endDate": null,
+  "time": "16:00-19:00",
+  "venue": "Bengaluru (exact location shared on approval)",
+  "area": null,
+  "organizer": "AIBoomi",
+  "platform": "Luma",
+  "url": "https://luma.com/aigtmongrok_jan27",
+  "domain": "AI & ML",
+  "tags": [
+   "GTM",
+   "lead generation",
+   "AI agents",
+   "workshop"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "12-15 founders actively selling a subscription product",
+  "description": "Small boardroom workshop where founders set up a lead generation bot that connects Meta Ads, WhatsApp follow-ups and calendar booking for their own business.",
+  "confidence": "high",
+  "seenOn": [
+   "AIBoomi (Luma)"
+  ]
+ },
+ {
+  "title": "The AI Agent Era in Academia: A Private Dinner for Professors & Institution Builders",
+  "date": "2027-01-20",
+  "endDate": null,
+  "time": "18:00-22:00",
+  "venue": "Bengaluru (exact location shared on approval)",
+  "area": null,
+  "organizer": "HiDevs, AI House, The CareerTrek Company",
+  "platform": "Luma",
+  "url": "https://luma.com/ai-rjbs",
+  "domain": "AI & ML",
+  "tags": [
+   "higher education",
+   "AI skills",
+   "dinner",
+   "roundtable"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Dinner"
+  ],
+  "audience": "Engineering professors, HODs, deans and placement leaders; by invitation or approved request",
+  "description": "Closed-door discussion and dinner on how AI is changing engineering work and how colleges can prepare students for it.",
+  "confidence": "high",
+  "seenOn": [
+   "AI House (Luma)"
+  ]
+ },
+ {
+  "title": "South Bengaluru Startups Meetup by CEDAT",
+  "date": "2027-01-22",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Bangalore Bioinnovation Centre (BBC), Helix Biotech Park, Electronic City Phase I, Bengaluru 560100",
+  "area": "Electronic City",
+  "organizer": "CEDAT",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317905603/",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking",
+   "MSME"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Startup founders, co-founders, entrepreneurs and business owners",
+  "description": "Informal evening for founders in south Bengaluru to share what they are building, get feedback and meet possible collaborators.",
+  "confidence": "high",
+  "seenOn": [
+   "CEDAT SENEX (Meetup)"
+  ]
+ },
+ {
+  "title": "January 2027 Rustacean meetup",
+  "date": "2027-01-23",
+  "endDate": null,
+  "time": "10:30-13:30",
+  "venue": "To be announced, Bengaluru",
+  "area": null,
+  "organizer": "Rust Bangalore",
+  "platform": "HasGeek",
+  "url": "https://hasgeek.com/rustbangalore/january-2027-rustacean-meetup/",
+  "domain": "Dev & Web",
+  "tags": [
+   "Rust",
+   "systems programming",
+   "meetup"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Anyone interested in Rust",
+  "description": "In-person Rust Bangalore meetup with community talks on projects, libraries and language topics; talk proposals are open.",
+  "confidence": "medium",
+  "seenOn": [
+   "Hasgeek"
+  ]
+ },
+ {
+  "title": "GenAI Demo Day 3.0",
+  "date": "2027-03-05",
+  "endDate": "2027-03-06",
+  "time": "11:00-20:00",
+  "venue": "To be announced, Bengaluru",
+  "area": null,
+  "organizer": "AI House, HiDevs, House Of Manthan",
+  "platform": "Luma",
+  "url": "https://luma.com/9105gsct",
+  "domain": "AI & ML",
+  "tags": [
+   "demo day",
+   "AI agents",
+   "LLM",
+   "buildathon"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "AI builders, engineers, founders and investors; general attendees welcome",
+  "description": "Two days of live demos of working AI agents and LLM products, with a pitch track for existing products and the finale of a virtual buildathon.",
+  "confidence": "medium",
+  "seenOn": [
+   "AI House (Luma)"
+  ]
+ },
+ {
+  "title": "Consumer Behaviour in the AI Era for PMs",
+  "date": "2027-03-13",
+  "endDate": null,
+  "time": "18:00-19:30",
+  "venue": "Bengaluru (exact location shared on approval)",
+  "area": null,
+  "organizer": "Product Reactor",
+  "platform": "Luma",
+  "url": "https://luma.com/5gpfz78w",
+  "domain": "Product & Design",
+  "tags": [
+   "product management",
+   "behavioural design",
+   "ethics",
+   "workshop"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Product managers, founders and CEOs",
+  "description": "Hands-on workshop on behavioural frameworks, choice architecture and avoiding dark patterns when designing AI-era products.",
+  "confidence": "high",
+  "seenOn": [
+   "Product Reactor (Luma)"
+  ]
+ },
+ {
+  "title": "AWS Summit Bengaluru 2027",
+  "date": "2027-04-28",
+  "endDate": "2027-04-29",
+  "time": null,
+  "venue": "To be announced, Bengaluru",
+  "area": null,
+  "organizer": "Amazon Web Services",
+  "platform": "Official site",
+  "url": "https://aws.amazon.com/events/summits/bengaluru/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "AWS",
+   "cloud",
+   "AI",
+   "summit"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Cloud builders, developers, architects and technology leaders",
+  "description": "AWS's free annual Bengaluru summit on cloud and AI returns for two days. The page announces the dates; registration and venue are not up yet.",
+  "confidence": "medium",
+  "seenOn": []
+ }
+]

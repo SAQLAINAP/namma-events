@@ -11135,6 +11135,30 @@
 "seenOn": "luma.com event page (found via luma.com/bengaluru, Luma calendars, techsnap.in or web search)"
 },
 {
+"title": "SDE to FDE: 60-Day GenAI Internship Program | Paytm x AI House",
+"date": "2026-11-22",
+"endDate": null,
+"time": "11:00 AM – 7:00 PM IST",
+"venue": "LRDE Layout, Bengaluru (exact address shared after registration)",
+"area": null,
+"organizer": "AI House",
+"platform": "Luma",
+"url": "https://luma.com/sde-fde-internship",
+"domain": "AI & ML",
+"tags": [
+"hiring",
+"internships",
+"GenAI",
+"AI House"
+],
+"price": "Free",
+"perks": [],
+"audience": null,
+"description": "60-day proof-of-work GenAI program from Paytm and AI House that trains software engineers as forward deployed engineers, with internship opportunities at AI companies. Luma lists an in-person event in Bengaluru on 20 Feb 2027; the address is shown after registration.",
+"confidence": "high",
+"seenOn": "hiddenevents"
+},
+{
 "title": "Product (Un)Conference '26 | Where India's Tech Leaders Meet",
 "date": "2026-11-21",
 "endDate": "2026-11-22",
@@ -11363,30 +11387,6 @@
 "description": "About this hackathon 💡 Most hackathon projects die on Sunday night. This one is designed so yours doesn't. The AI Tools that Earn Hackathon is a one-day event hosted by Apify at a Zostel Plus hacker house in Whitefield, Bangalore.",
 "confidence": "high",
 "seenOn": "luma.com event page (found via luma.com/bengaluru, Luma calendars, techsnap.in or web search)"
-},
-{
-"title": "AI House 2026: The Biggest GenAI Internship & Hiring Mela",
-"date": "2026-11-22",
-"endDate": null,
-"time": "11:00 AM – 7:00 PM IST",
-"venue": "LRDE Layout, Bengaluru (exact address shared after registration)",
-"area": "LRDE Layout",
-"organizer": "AI House",
-"platform": "Luma",
-"url": "https://luma.com/HiringMela2026",
-"domain": "AI & ML",
-"tags": [
-"hiring",
-"internships",
-"GenAI",
-"AI House"
-],
-"price": "Free",
-"perks": [],
-"audience": null,
-"description": "GenAI internship and hiring mela by AI House where candidates are assessed on technical signal rather than resumes.",
-"confidence": "high",
-"seenOn": "hiddenevents"
 },
 {
 "title": "🚀 Space Tech Mixer | Bengaluru – Edition 01",

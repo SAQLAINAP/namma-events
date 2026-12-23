@@ -85,7 +85,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "GDG Cloud Bengaluru",
@@ -93,7 +93,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "B2Bangalore",
@@ -101,7 +101,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "dev.events",
@@ -109,7 +109,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "blr.today",
@@ -117,7 +117,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "AllEvents Bangalore",
@@ -141,7 +141,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "Eventbrite Bengaluru",
@@ -149,7 +149,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "HasGeek",
@@ -157,7 +157,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "Devfolio",
@@ -165,7 +165,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "Commudle",
@@ -173,7 +173,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "Google Developer Groups",
@@ -181,7 +181,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "ticketing",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "GDSC",
@@ -189,7 +189,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "FOSS United",
@@ -197,7 +197,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "CNCF Community",
@@ -205,7 +205,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "null Community",
@@ -213,7 +213,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "OWASP Bangalore",
@@ -229,7 +229,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "AI & ML Events",
@@ -237,7 +237,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "communities",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "bi0s",
@@ -293,7 +293,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "Zoho User Group BLR",
@@ -919,7 +919,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-23"
   },
   {
    "name": "Pega events (PegaFest)",
@@ -1172,7 +1172,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: AIBoomi Demo Room BLR (20 Jan), AI Over Coffee (24 Jan), AIBoomi ONE '27 (27 Feb)"
   },
   {
@@ -1181,7 +1181,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Partner With Us grants session (20 Dec), AI House 1-Year Anniversary (24 Dec), Buildathon #01 (9 Jan); some virtual, mostly Bengaluru"
   },
   {
@@ -1190,7 +1190,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Evening with StartupFounders HSR Ed. 02 (19 Dec) / Ed. 03 (26 Dec), HR Leaders Mixer HSR (30 Dec), Bengaluru Pitch Circuit 10 (8 Jan)"
   },
   {
@@ -1199,7 +1199,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Creators & Influencers Mixer (19 Dec), Bengaluru Pitch Circuit 10 (8 Jan), Startup Day @ BHIVE (16 Jan)"
   },
   {
@@ -1208,7 +1208,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Ship Day: Build a Company in a Day, Bengaluru (19 Dec); multi-city calendar, keep only Bengaluru editions"
   },
   {
@@ -1217,7 +1217,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Bangalore Product Mixer #4 (6 Feb), #5 (17 Apr)"
   },
   {
@@ -1226,7 +1226,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Omega Launch: Insider Updates (7 Jan), Build Agents with Omega (8 Jan), Bengaluru"
   },
   {
@@ -1235,7 +1235,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: AI, SaaS & Deeptech Founders Meetup (19 Dec); 7 Bengaluru events seen in our crawls"
   },
   {
@@ -1244,7 +1244,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: No date up right now, but 9 Bengaluru events seen in our crawls (monthly-or-better track record)"
   },
   {
@@ -1253,7 +1253,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Python Meetup 16 Jan, 20 Feb, 20 Mar (monthly)"
   },
   {
@@ -1262,7 +1262,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Meetups 16 Jan, 20 Feb (Building AI-Powered Apps, LLM Agents)"
   },
   {
@@ -1271,7 +1271,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: KSUG.AI India #13 @ HPE (16 Jan), 30 Jan; long-running monthly series"
   },
   {
@@ -1280,7 +1280,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Quarterly LSPE meetups 13 Mar, 12 Jun, 11 Sep, 11 Dec 2027"
   },
   {
@@ -1289,7 +1289,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Java In Production Part 1 (19 Dec); JAVAFEST, monthly Java meetups"
   },
   {
@@ -1298,7 +1298,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: React Meetup #111 (30 Jan); #110, #109 before it"
   },
   {
@@ -1307,7 +1307,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Hands On Workshop on Evaluating LLM Apps, RAG and Agents (9 Jan); 3 events in our crawls"
   },
   {
@@ -1316,7 +1316,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Inflight Continuum 1.0 (19 Dec); Kafka and AI agent sessions before it"
   },
   {
@@ -1325,7 +1325,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: In-person Apache Kafka meetups Sep, Nov, Dec 2026 (near-monthly)"
   },
   {
@@ -1334,7 +1334,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: lululemon AI open house, CartTalk 4.0, trAIbe; 6 events in our crawls"
   },
   {
@@ -1343,7 +1343,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Agent Builders Community Day Bengaluru, Women in Automation meet; 6 events in our crawls"
   },
   {
@@ -1352,7 +1352,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Open Lakehouse & AI, LLMOps in Production; 5 events in our crawls"
   },
   {
@@ -1361,7 +1361,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Future of Data & AI, AI Analyst Agent with MCP; 5 events in our crawls"
   },
   {
@@ -1370,7 +1370,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: AI Security workshop, On-device AI with Gemma 4, Forge the Future Hackathon; 4 events in our crawls"
   },
   {
@@ -1379,7 +1379,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Enterprise AI Meetup December Edition (19 Dec); mixes in webinars, keep in-person only"
   },
   {
@@ -1388,7 +1388,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: Agentic Commerce, Post-Framework Frontends talks; 3 events in our crawls"
   },
   {
@@ -1397,8 +1397,16 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-01",
+   "lastFetched": "2026-12-23",
    "note": "Added by source discovery 18 Dec 2026: 19 dates in past crawls (founder talks and startup meetups in Jayanagar and S.G. Palya), e.g. 12 and 13 Jan 2027."
+  },
+  {
+   "name": "Rust Bangalore (Hasgeek)",
+   "url": "https://hasgeek.com/rustbangalore",
+   "cadence": "fortnightly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-23"
   }
  ]
 }

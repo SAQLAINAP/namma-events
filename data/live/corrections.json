@@ -201,12 +201,12 @@
     "status": "available"
    },
    {
-    "name": "EB DIAMOND",
+    "name": "EB VIP FAN PIT",
     "price": 1499,
     "status": "available"
    },
    {
-    "name": "EB VIP FAN PIT",
+    "name": "EB DIAMOND",
     "price": 1499,
     "status": "available"
    },
@@ -246,12 +246,12 @@
     "status": "unknown"
    },
    {
-    "name": "EB VVIP B",
+    "name": "EB VVIP A",
     "price": 6499,
     "status": "available"
    },
    {
-    "name": "EB VVIP A",
+    "name": "EB VVIP B",
     "price": 6499,
     "status": "available"
    },
@@ -287,12 +287,12 @@
    }
   ],
   "priceFrom": 999,
-  "priceNote": "From the official BookMyShow page on 2026-12-16: ₹999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
   "signals": {
    "headliner": "regional",
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://in.bookmyshow.com/events/sunburn-arena-ft-the-chainsmokers/ET00498933": {
   "tiers": [
@@ -440,12 +440,12 @@
  "https://in.bookmyshow.com/events/sunburn-arena-ft-martin-garrix-bengaluru/et384d3032": {
   "tiers": [
    {
-    "name": "GA Phase 1",
+    "name": "Family Zone Child P1",
     "price": 1750,
     "status": "available"
    },
    {
-    "name": "Family Zone Child P1",
+    "name": "GA Phase 1",
     "price": 1750,
     "status": "available"
    },
@@ -460,13 +460,18 @@
     "status": "available"
    },
    {
+    "name": "VIP Phase 1",
+    "price": 3500,
+    "status": "not on sale"
+   },
+   {
     "name": "Family Zone Adult P1",
     "price": 3500,
     "status": "available"
    },
    {
-    "name": "VIP Phase 1",
-    "price": 3500,
+    "name": "VIP Phase 2",
+    "price": 4000,
     "status": "not on sale"
    },
    {
@@ -491,12 +496,12 @@
    }
   ],
   "priceFrom": 1750,
-  "priceNote": "From the official BookMyShow page on 2026-12-16: ₹1,750 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹1,750 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
   "signals": {
    "headliner": "international",
    "fastFilling": true
   },
-  "pricesChecked": "2026-12-16",
+  "pricesChecked": "2026-12-23",
   "resale": {
    "level": "some",
    "where": [
@@ -650,12 +655,12 @@
    }
   ],
   "priceFrom": null,
-  "priceNote": "Sold out on BookMyShow as of 2026-12-16. The festival's own booking page (rasafestival.com/booking) still lists the show with seats to choose; seat availability there wasn't checked.",
+  "priceNote": "Sold out on BookMyShow as of 2026-12-23. The festival's own booking page (rasafestival.com/booking) still lists the show with seats to choose; seat availability there wasn't checked.",
   "signals": {
    "headliner": "national",
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://in.bookmyshow.com/events/foo-fighters-india-tour-2027-bengaluru/ET00502948": {
   "tiers": [
@@ -701,12 +706,12 @@
    }
   ],
   "priceFrom": 4500,
-  "priceNote": "From the official BookMyShow page on 2026-12-16: ₹4,500 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹4,500 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
   "signals": {
    "headliner": "international",
    "fastFilling": true
   },
-  "pricesChecked": "2026-12-16",
+  "pricesChecked": "2026-12-23",
   "resale": {
    "level": "high",
    "where": [
@@ -769,7 +774,7 @@
    }
   ],
   "priceFrom": 799,
-  "priceNote": "From the official BookMyShow page on 2026-12-16: ₹799 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹799 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
   "time": "5:30 PM",
   "venue": "Chowdiah Memorial Hall",
   "signals": {
@@ -782,7 +787,7 @@
    "https://allevents.in/bangalore/kaushiki-chakraborty-music-raag-and-rhythm-blr/3900031046063129",
    "https://www.passly.in/events/kaushikichakraborty-bengaluru"
   ],
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://allevents.in/bangalore/dharohar-ustad-shujaat-husain-khan-live-in-concert/3900031180798744": {
   "tiers": [
@@ -818,7 +823,7 @@
    }
   ],
   "priceFrom": 999,
-  "priceNote": "From the official BookMyShow page on 2026-12-16: ₹999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
   "time": "7:00 PM",
   "venue": "Chowdiah Memorial Hall",
   "signals": {
@@ -830,7 +835,7 @@
    "https://in.bookmyshow.com/events/dharohar-ustad-shujaat-husain-khan-live-in-concert/eten53kn53",
    "https://allevents.in/bangalore/dharohar-ustad-shujaat-husain-khan-live-in-concert/3900031180798744"
   ],
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://allevents.in/bangalore/tcs-ruhaniyat-bengaluru/3900031106497432": {
   "tiers": [
@@ -856,7 +861,7 @@
    }
   ],
   "priceFrom": 885,
-  "priceNote": "From the official BookMyShow page on 2026-12-16: ₹885 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹885 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
   "time": "6:00 PM",
   "venue": "Chowdiah Memorial Hall",
   "signals": {
@@ -870,7 +875,7 @@
    "https://bangalore.explocity.com/events-in-bangalore/tcs-ruhaniyat-bengaluru/",
    "https://discography.in/articles/concerts-in-bangalore-2026"
   ],
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://allevents.in/bangalore/new-year-unlimited-31/3900031131565722": {
   "tiers": [
@@ -890,6 +895,11 @@
     "status": "available"
    },
    {
+    "name": "Silver Individual",
+    "price": 3499,
+    "status": "available"
+   },
+   {
     "name": "Early Bird VIP",
     "price": 4499,
     "status": "available"
@@ -902,6 +912,11 @@
    {
     "name": "EB VIP Couple",
     "price": 7499,
+    "status": "unknown"
+   },
+   {
+    "name": "VIP Couple",
+    "price": 7749,
     "status": "unknown"
    },
    {
@@ -925,25 +940,25 @@
     "status": "unknown"
    },
    {
-    "name": "Table for 5 VIP",
-    "price": 50000,
+    "name": "Table for 5 VVIP",
+    "price": 65000,
     "status": "unknown"
    }
   ],
   "priceFrom": 699,
-  "priceNote": "From the official BookMyShow page on 2026-12-16: ₹699 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price. ₹699 is the child ticket; adult seats are listed from ₹3,249.",
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹699 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price. ₹699 is the child ticket; adult seats are listed from ₹3,249.",
   "time": "7:00 PM",
   "venue": "Nandi Link Grounds",
   "signals": {
    "headliner": "regional",
-   "fastFilling": false
+   "fastFilling": true
   },
   "url": "https://in.bookmyshow.com/events/unlimited-31/et4q03apd7",
   "sourceUrls": [
    "https://in.bookmyshow.com/events/unlimited-31/et4q03apd7",
    "https://allevents.in/bangalore/new-year-unlimited-31/3900031131565722"
   ],
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://allevents.in/bangalore/khan-saab-roohdari-india-tour/3900031263287842": {
   "tiers": [
@@ -964,7 +979,7 @@
    }
   ],
   "priceFrom": 999,
-  "priceNote": "From the official BookMyShow page on 2026-12-16: ₹999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
   "signals": {
    "headliner": "national",
    "fastFilling": false
@@ -974,7 +989,9 @@
    "https://in.bookmyshow.com/events/khan-saab-roohdari-india-tour/et5x4p5tze",
    "https://allevents.in/bangalore/khan-saab-roohdari-india-tour/3900031263287842"
   ],
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23",
+  "date": "2027-02-27",
+  "why": "BookMyShow page now shows the Bengaluru stop on 27 Feb 2027, 7 PM (was 6 Mar); venue still to be announced (checked 2026-12-23)"
  },
  "https://thumpn.com/event/5BQNKL/arijit-singh-india-tour-bengaluru": {
   "tiers": [
@@ -1015,12 +1032,12 @@
    }
   ],
   "priceFrom": 14999,
-  "priceNote": "From the official thumpN page on 2026-12-16: ₹14,999 for the cheapest seat on sale now. The ₹2.36L–₹7.08L options are premium boxes or tables.",
+  "priceNote": "From the official thumpN page on 2026-12-23: ₹14,999 for the cheapest seat on sale now. The ₹2.36L–₹7.08L options are premium boxes or tables.",
   "signals": {
    "headliner": "national",
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16",
+  "pricesChecked": "2026-12-23",
   "resale": {
    "level": "some",
    "where": [
@@ -1079,12 +1096,12 @@
    }
   ],
   "priceFrom": 2499,
-  "priceNote": "From the official thumpN page on 2026-12-16: ₹2,499 for the cheapest seat on sale now. Phase 2 is sold out; the T-shirt bundle is no longer listed.",
+  "priceNote": "From the official thumpN page on 2026-12-23: ₹2,499 for the cheapest seat on sale now. Phase 2 is sold out; the T-shirt bundle is no longer listed.",
   "signals": {
    "headliner": "national",
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://www.skillboxes.com/events/business/jeremy-zucker-live-debut-india-tour-2026": {
   "priceFrom": 2499,
@@ -1118,6 +1135,16 @@
    },
    {
     "name": "EB VIP Female | Standing",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird – Couple",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird – VIP Female",
     "price": 1499,
     "status": "available"
    },
@@ -1168,13 +1195,13 @@
    }
   ],
   "priceFrom": 799,
-  "priceNote": "From the official District page on 2026-12-16: ₹799 for the cheapest seat on sale now.",
+  "priceNote": "From the official District page on 2026-12-23: ₹799 for the cheapest seat on sale now.",
   "signals": {
    "headliner": "international",
    "capacity": 25000,
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://www.district.in/events/novaland-2027-bangalores-biggest-new-year-party-dec31-2026-buy-tickets": {
   "tiers": [
@@ -1191,7 +1218,7 @@
    {
     "name": "GA Early Bird - Couple",
     "price": 1499,
-    "status": "available"
+    "status": "sold out"
    },
    {
     "name": "Fanpit Early Bird - Single",
@@ -1230,12 +1257,12 @@
    }
   ],
   "priceFrom": 799,
-  "priceNote": "From the official District page on 2026-12-16: ₹799 for the cheapest seat on sale now. ₹799 is the child (5–12) ticket; adult entry starts at ₹999.",
+  "priceNote": "From the official District page on 2026-12-23: ₹799 for the cheapest seat on sale now.",
   "signals": {
    "capacity": 10000,
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://www.district.in/events/nye-after-zero-2027-dec31-2026-buy-tickets": {
   "tiers": [
@@ -1321,67 +1348,60 @@
    }
   ],
   "priceFrom": 299,
-  "priceNote": "From the official District page on 2026-12-16: ₹299 for the cheapest seat on sale now. ₹299 is the kids' ticket; adult entry starts at ₹599.",
+  "priceNote": "From the official District page on 2026-12-23: ₹299 for the cheapest seat on sale now.",
   "signals": {
    "capacity": 15000,
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://www.district.in/events/gorillaz-the-mountain-tour-bengaluru-2027-buy-tickets": {
   "tiers": [
    {
     "name": "Early Bird | General Access",
     "price": 4000,
-    "status": "sold out",
-    "pkg": false
+    "status": "sold out"
    },
    {
     "name": "Phase 1 | General Access",
     "price": 4500,
-    "status": "sold out",
-    "pkg": false
+    "status": "sold out"
    },
    {
     "name": "Phase 2 | General Access",
     "price": 5000,
-    "status": "available",
-    "pkg": false
+    "status": "available"
    },
    {
     "name": "Early Bird | Airtel Postpaid Advantage",
     "price": 8500,
-    "status": "sold out",
-    "pkg": false
+    "status": "sold out"
    },
    {
     "name": "Phase 1 | Airtel Postpaid Advantage",
     "price": 9500,
-    "status": "available",
-    "pkg": false
+    "status": "available"
    },
    {
-    "name": "Phase 1 | Jameson Ginger Ale | Group of 4",
+    "name": "Phase 1 | Jameson Ginger Ale | Group of ",
     "price": 18000,
-    "status": "available",
-    "pkg": true
+    "status": "available"
    },
    {
     "name": "Early Bird | Lounge",
     "price": 26500,
-    "status": "available",
-    "pkg": false
+    "status": "available"
    }
   ],
   "priceFrom": 5000,
-  "priceNote": "From the official District page on 2026-12-16: ₹5,000 for the cheapest seat on sale now.",
+  "priceNote": "From the official District page on 2026-12-23: ₹5,000 for the cheapest seat on sale now.",
   "signals": {
    "headliner": "international",
    "capacity": 17000,
    "soldOutTiers": 3,
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16",
+  "pricesChecked": "2026-12-23",
   "venue": "Airtel Arena (District Arena @ Terraform)",
   "why": "District page now lists a new Phase 1 Jameson Ginger Ale Group of 4 pass (₹18,000, 4 people); earlier EB/Phase 1 GA and EB Airtel tiers no longer shown (kept as sold out). District and Passly now name the venue Airtel Arena (same Terraform address, Yelahanka). Passly resale added.",
   "priceTo": 26500,
@@ -1431,12 +1451,12 @@
    }
   ],
   "priceFrom": 999,
-  "priceNote": "From the official District page on 2026-12-16: ₹999 for the cheapest seat on sale now.",
+  "priceNote": "From the official District page on 2026-12-23: ₹999 for the cheapest seat on sale now.",
   "signals": {
    "headliner": "national",
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16",
+  "pricesChecked": "2026-12-23",
   "venue": "Phoenix Mall Of Asia",
   "area": "Byatarayanapura, Bellary Road (Yelahanka)",
   "checked": "2026-12-19",
@@ -1447,90 +1467,82 @@
    {
     "name": "Phase 1 | General Access",
     "price": 1299,
-    "status": "sold out",
-    "pkg": false
+    "status": "sold out"
    },
    {
     "name": "Phase 2 | General Access",
     "price": 1799,
-    "status": "available",
-    "pkg": false
+    "status": "available"
    },
    {
     "name": "Phase 1 | Mastercard First",
     "price": 2999,
-    "status": "sold out",
-    "pkg": false
+    "status": "sold out"
    },
    {
     "name": "Phase 1 | Family Zone",
     "price": 2999,
-    "status": "sold out",
-    "pkg": false
+    "status": "sold out"
    },
    {
     "name": "Phase 2 | Mastercard First",
     "price": 3499,
-    "status": "available",
-    "pkg": false
+    "status": "available"
    },
    {
     "name": "Phase 2 | Family Zone",
     "price": 3499,
-    "status": "available",
-    "pkg": false
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 3 | Family Zone",
+    "price": 3999,
+    "status": "available"
    },
    {
     "name": "Phase 1 | Fan Pit",
     "price": 5499,
-    "status": "sold out",
-    "pkg": false
+    "status": "sold out"
    },
    {
     "name": "Phase 2 | Fan Pit",
     "price": 6799,
-    "status": "available",
-    "pkg": false
+    "status": "available"
    },
    {
     "name": "Phase 1 | Lounge",
     "price": 9999,
-    "status": "available",
-    "pkg": false
+    "status": "available"
    },
    {
     "name": "Silver Table (5 people)",
     "price": 75000,
-    "status": "available",
-    "pkg": true
+    "status": "available"
    },
    {
     "name": "Gold Table",
     "price": 200000,
-    "status": "available",
-    "pkg": true
+    "status": "available"
    },
    {
     "name": "Diamond Table",
     "price": 350000,
-    "status": "available",
-    "pkg": true
+    "status": "available"
    },
    {
     "name": "Platinum",
     "price": 500000,
-    "status": "available",
-    "pkg": true
+    "status": "available"
    }
   ],
   "priceFrom": 1799,
-  "priceNote": "From the official District page on 2026-12-16: ₹1,799 for the cheapest seat on sale now.",
+  "priceNote": "From the official District page on 2026-12-23: ₹1,799 for the cheapest seat on sale now.",
   "signals": {
    "headliner": "international",
    "soldOutTiers": 4,
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16",
+  "pricesChecked": "2026-12-23",
   "venue": "Airtel Arena (District Arena @ Terraform)",
   "why": "District page adds Silver (₹75,000, 5 people), Gold (₹2L) and Diamond (₹3.5L) table packages; Phase 1 GA/Mastercard/Family/Fan Pit still sold out, Phase 2 on sale. Venue now named Airtel Arena (same Terraform address). Passly listing added.",
   "priceTo": 9999,
@@ -1625,7 +1637,7 @@
    }
   ],
   "priceFrom": 2500,
-  "priceNote": "From the official BookMyShow page on 2026-12-16: ₹2,500 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹2,500 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
   "signals": {
    "headliner": "national",
    "capacity": null,
@@ -1634,7 +1646,7 @@
    "redditThreads": 0,
    "redditUrls": []
   },
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://nadasindhura.shrutisindhura.com/": {
   "tiers": [
@@ -1694,19 +1706,19 @@
     "status": "available"
    },
    {
-    "name": "Season pass – Mishra (premium, eye level)",
+    "name": "Season pass – Mishra (premium, eye level",
     "price": 3999,
     "status": "available"
    }
   ],
   "priceFrom": 1999,
-  "priceNote": "From the official page on 2026-12-16: ₹1,999 for the cheapest seat on sale now. Most single-session tickets (from ₹499) are marked opening soon. The season pass covers Sat evening and both Sunday sessions; Saturday morning is free.",
+  "priceNote": "From the official official page on 2026-12-23: ₹1,999 for the cheapest seat on sale now. Most single-session tickets (from ₹499) are marked opening soon. The season pass covers Sat evening and both Sunday sessions; Saturday morning is free.",
   "signals": {
    "headliner": "national",
    "capacity": 1000,
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://bloomingreenfestival.com/tickets/": {
   "tiers": [
@@ -1727,12 +1739,12 @@
    }
   ],
   "priceFrom": 6499,
-  "priceNote": "From the official page on 2026-12-16: ₹6,499 for the cheapest seat on sale now. Prices exclude GST. Stays are booked separately: camping from ₹3,499, Terrea rooms from ₹16,000, The Isle from ₹40,000.",
+  "priceNote": "From the official official page on 2026-12-23: ₹6,499 for the cheapest seat on sale now. Prices exclude GST. Stays are booked separately: camping from ₹3,499, Terrea rooms from ₹16,000, The Isle from ₹40,000.",
   "signals": {
    "capacity": 8000,
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://www.ramanavamitickets.com/": {
   "tiers": [
@@ -1753,11 +1765,11 @@
    }
   ],
   "priceFrom": 2500,
-  "priceNote": "From the official page on 2026-12-16: ₹2,500 for the cheapest seat on sale now. The portal says GST doesn't apply. Daily tickets are also sold, but their 2027 prices aren't listed.",
+  "priceNote": "From the official official page on 2026-12-23: ₹2,500 for the cheapest seat on sale now. The portal says GST doesn't apply. Daily tickets are also sold, but their 2027 prices aren't listed.",
   "signals": {
    "fastFilling": false
   },
-  "pricesChecked": "2026-12-16"
+  "pricesChecked": "2026-12-23"
  },
  "https://blrhubba.in/": {
   "artists": [
@@ -1809,5 +1821,321 @@
  },
  "https://www.saregama.com/live/un40": {
   "elsewhere": []
+ },
+ "https://www.district.in/events/francis-mercier-live-cavore-dec23-2026-buy-tickets": {
+  "tiers": [
+   {
+    "name": "Female Pass ",
+    "price": 2000,
+    "status": "available"
+   },
+   {
+    "name": "Couple | Phase 1",
+    "price": 2500,
+    "status": "sold out"
+   },
+   {
+    "name": "Couple | Phase 2",
+    "price": 3500,
+    "status": "available"
+   },
+   {
+    "name": "Stag | Phase 1",
+    "price": 4000,
+    "status": "sold out"
+   },
+   {
+    "name": "Stag | Phase 2",
+    "price": 5000,
+    "status": "available"
+   },
+   {
+    "name": "VIP Pass",
+    "price": 5000,
+    "status": "available"
+   },
+   {
+    "name": "Backstage Access",
+    "price": 10000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 2000,
+  "priceNote": "From the official District page on 2026-12-23: ₹2,000 for the cheapest seat on sale now.",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "pricesChecked": "2026-12-23"
+ },
+ "https://www.district.in/events/blondish-live-cavore-dec25-2026-buy-tickets": {
+  "tiers": [
+   {
+    "name": "Female Pass ",
+    "price": 2000,
+    "status": "available"
+   },
+   {
+    "name": "Phase 1 - COUPLES ",
+    "price": 2500,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 2 - COUPLES ",
+    "price": 3500,
+    "status": "available"
+   },
+   {
+    "name": "Phase 1 – STAGS ",
+    "price": 4000,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 2 – STAGS ",
+    "price": 5000,
+    "status": "available"
+   },
+   {
+    "name": "VIP Pass",
+    "price": 5000,
+    "status": "available"
+   },
+   {
+    "name": "Backstage Access",
+    "price": 10000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 2000,
+  "priceNote": "From the official District page on 2026-12-23: ₹2,000 for the cheapest seat on sale now.",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "pricesChecked": "2026-12-23"
+ },
+ "https://www.district.in/events/yohani-live-in-concert-jan16-2027-buy-tickets": {
+  "tiers": [
+   {
+    "name": "Silver",
+    "price": 699,
+    "status": "available"
+   },
+   {
+    "name": "Regular",
+    "price": 1179,
+    "status": "available"
+   },
+   {
+    "name": "VIP",
+    "price": 2948,
+    "status": "available"
+   },
+   {
+    "name": "MIP",
+    "price": 4129,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 699,
+  "priceNote": "From the official District page on 2026-12-23: ₹699 for the cheapest seat on sale now.",
+  "signals": {
+   "headliner": "international",
+   "fastFilling": false
+  },
+  "pricesChecked": "2026-12-23"
+ },
+ "https://in.bookmyshow.com/activities/raghu-dixit-live-in-concert/et908p2c6h": {
+  "tiers": [
+   {
+    "name": "Phase 2",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "Fan Pit Phase 2",
+    "price": 2999,
+    "status": "available"
+   },
+   {
+    "name": "Group of 5 General Pass",
+    "price": 8999,
+    "status": "unknown"
+   },
+   {
+    "name": "Group of 5 Fanpit",
+    "price": 13499,
+    "status": "unknown"
+   },
+   {
+    "name": "Group of 10 General",
+    "price": 16999,
+    "status": "unknown"
+   },
+   {
+    "name": "Group of 10 Fanpit",
+    "price": 25499,
+    "status": "unknown"
+   }
+  ],
+  "priceFrom": 1999,
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹1,999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "pricesChecked": "2026-12-23"
+ },
+ "https://in.bookmyshow.com/events/arjun-janya-live-in-concerts/et963e2m6q": {
+  "tiers": [
+   {
+    "name": "Early Bird Silver",
+    "price": 799,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird Gold",
+    "price": 1199,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird Fanpit",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird Meet and Greet",
+    "price": 1999,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 799,
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹799 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "regional",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "pricesChecked": "2026-12-23"
+ },
+ "https://in.bookmyshow.com/events/dhvani-bhanushali-live-in-bengaluru/ET00511501": {
+  "tiers": [
+   {
+    "name": "Early Bird",
+    "price": 599,
+    "status": "sold out"
+   },
+   {
+    "name": "Early Bird GA",
+    "price": 999,
+    "status": "sold out"
+   },
+   {
+    "name": "Phase 1",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "Gold Ticket",
+    "price": 1999,
+    "status": "available"
+   },
+   {
+    "name": "Diamond Entry",
+    "price": 2499,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 1499,
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹1,499 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": true,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "pricesChecked": "2026-12-23"
+ },
+ "https://in.bookmyshow.com/events/sajna-ve-sajna-gurdas-maan-tour-bengaluru/et892g5z27": {
+  "tiers": [
+   {
+    "name": "Standing",
+    "price": 699,
+    "status": "available"
+   },
+   {
+    "name": "Floated Seating",
+    "price": 1299,
+    "status": "available"
+   },
+   {
+    "name": "Row M to N",
+    "price": 3999,
+    "status": "available"
+   },
+   {
+    "name": "Row J to L",
+    "price": 4999,
+    "status": "available"
+   },
+   {
+    "name": "Row G to I",
+    "price": 7999,
+    "status": "available"
+   },
+   {
+    "name": "Row D to F",
+    "price": 9999,
+    "status": "available"
+   },
+   {
+    "name": "Row B",
+    "price": 11999,
+    "status": "available"
+   },
+   {
+    "name": "Row C",
+    "price": 11999,
+    "status": "available"
+   },
+   {
+    "name": "Row A",
+    "price": 15999,
+    "status": "available"
+   },
+   {
+    "name": "Table for 5",
+    "price": 50000,
+    "status": "unknown"
+   }
+  ],
+  "priceFrom": 699,
+  "priceNote": "From the official BookMyShow page on 2026-12-23: ₹699 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "national",
+   "capacity": 3000,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "pricesChecked": "2026-12-23"
  }
 }
