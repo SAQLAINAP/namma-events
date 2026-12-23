@@ -275,6 +275,21 @@ Good sources are organisers who keep hosting: a Luma calendar, a Meetup group, o
   - Out of scope: District's workshops, Collabnix.
 - The fortnightly refresh runs this every time.
 
+### Company sign-up sites (23 Dec 2026)
+
+Three Bengaluru events were sent in by hand:
+
+| Event | Where it lived | Why it was missed | Now covered by |
+|---|---|---|---|
+| ServiceNow Summit (23 Feb) | `rsvp.servicenow.com/servicenowsummitbengaluru2027/` | Our source, `servicenow.com/events.html`, refuses the crawler, so it never showed anything | The sign-up site's own index, weekly |
+| Admin Unleashed: Jira (6 Feb) | `ace.atlassian.com`, Bangalore chapter | A source already, but the event went up on 22 Dec, after the last fortnightly check on 18 Dec | The chapter page, now weekly |
+| CIONow Retreat 3.0 (7-8 May) | `cionow.in/retreat/bengaluru/` | ObserveNow wasn't a source, and the site refuses scripts | CIONow home page, in the browser |
+
+- **A company's sign-up host often lists every event it runs.** `rsvp.servicenow.com/sitemap.xml` names all 1,142 of ServiceNow's event sites, with the city and year in the address. Try `rsvp.<company>.com` and `events.<company>.com` for any vendor whose main events page is blocked or drawn by JavaScript.
+- `hunt.py sitemap` now reads these indexes directly, and skips addresses that name only a past year.
+- Of 52 companies probed on 23 Dec, only ServiceNow and Databricks named Bengaluru events this way. HubSpot, Veeam, Palo Alto and Rubrik have an index with no Bengaluru entries yet.
+- **A source that returns 403 is a gap, not a quiet source.** Replace it or read it in the browser; don't just mark it checked.
+
 ## Event pictures (19 Dec 2026)
 
 `python3 -I data/images.py` (run before `build_site.py` in every refresh) looks up the share picture

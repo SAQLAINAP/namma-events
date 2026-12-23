@@ -51,7 +51,8 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-23",
+   "note": "404 on 23 Dec 2026: find the new address or replace it."
   },
   {
    "name": "Jamao",
@@ -331,7 +332,8 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-18",
+   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
   },
   {
    "name": "All Conference Alert",
@@ -355,7 +357,8 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-18",
+   "note": "404 on 23 Dec 2026: find the new address or replace it."
   },
   {
    "name": "NVIDIA",
@@ -411,15 +414,17 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-18",
+   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
   },
   {
-   "name": "ServiceNow",
-   "url": "https://www.servicenow.com/events.html",
-   "cadence": "fortnightly",
+   "name": "ServiceNow sign-up site",
+   "url": "https://rsvp.servicenow.com/sitemap.xml",
+   "cadence": "weekly",
    "group": "Company event pages",
-   "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "slice": "vendors",
+   "lastFetched": "2026-12-23",
+   "note": "Index of every ServiceNow event site. Run `hunt.py sitemap rsvp.servicenow.com`. servicenow.com/events.html refuses our crawler, which is why the 2027 summit was missed."
   },
   {
    "name": "Red Hat",
@@ -459,7 +464,8 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-18",
+   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
   },
   {
    "name": "Qualcomm",
@@ -475,7 +481,8 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-18",
+   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
   },
   {
    "name": "Dassault Systèmes",
@@ -507,7 +514,8 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-18",
+   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
   },
   {
    "name": "LTTS",
@@ -603,7 +611,8 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-18",
+   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
   },
   {
    "name": "DVCon India",
@@ -668,6 +677,15 @@
    "group": "Company event pages",
    "slice": "vendors",
    "lastFetched": "2026-12-18"
+  },
+  {
+   "name": "Databricks sign-up site",
+   "url": "https://events.databricks.com/sitemap.xml",
+   "cadence": "fortnightly",
+   "group": "Company event pages",
+   "slice": "vendors",
+   "lastFetched": "2026-12-23",
+   "note": "Index of every Databricks event site. Run `hunt.py sitemap events.databricks.com`. DevConnect Bangalore (Oct 2026) was here."
   },
   {
    "name": "UiPath Community - Bengaluru chapter",
@@ -755,7 +773,8 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-18",
+   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
   },
   {
    "name": "Confluent Data Streaming World Tour (city list)",
@@ -763,7 +782,8 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-18",
+   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
   },
   {
    "name": "Cloudflare field marketing events (India roadshows)",
@@ -771,7 +791,8 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-18",
+   "note": "404 on 23 Dec 2026: find the new address or replace it."
   },
   {
    "name": "Infoblox Exchange APJ",
@@ -848,10 +869,11 @@
   {
    "name": "Atlassian Community Bangalore (Bevy)",
    "url": "https://ace.atlassian.com/bangalore/",
-   "cadence": "fortnightly",
+   "cadence": "weekly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-23",
+   "note": "Chapter page lists past and upcoming events; each event page has structured data. robots.txt bars /api/ and asks for 2 s between requests, so read the pages, not the Bevy API."
   },
   {
    "name": "Salesforce Trailblazer groups Bengaluru (Bevy)",
@@ -948,6 +970,15 @@
    "group": "Conference & industry",
    "slice": "conferences",
    "lastFetched": "2026-12-18"
+  },
+  {
+   "name": "CIONow / ObserveNow retreats",
+   "url": "https://cionow.in/",
+   "cadence": "fortnightly",
+   "group": "Conference & industry",
+   "slice": "conferences",
+   "lastFetched": "2026-12-23",
+   "note": "Browser only: the site refuses scripts. Retreat pages are /retreat/<city>/, and the home page links the current ones, plus the CISO retreat on observenowevents.in."
   },
   {
    "name": "ETCISO events (Economic Times B2B)",

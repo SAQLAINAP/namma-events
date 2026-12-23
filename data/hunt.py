@@ -196,6 +196,13 @@ def sitemap_urls(domain, cap=60):
         except Exception:
             continue
         is_index = bool(re.search(r"<sitemapindex", x[:3000], re.I))
+        if is_index:
+            # company sign-up hosts (rsvp.servicenow.com, events.databricks.com) give every event its own small site:
+            # the index is a list of <host>/<event>/sitemap.xml, so the event's address is right there. Don't crawl them all.
+            sites = re.findall(r"<loc>\s*(https?://[^/\s]+/[^/\s]+/)sitemap\.xml\s*</loc", x)
+            if len(sites) >= 20:
+                out += [(html.unescape(u), None) for u in sites]
+                continue
         for block in re.split(r"(?i)<(?:url|sitemap)\s*>", x)[1:]:
             mod = re.search(r"<lastmod>\s*(.*?)\s*</lastmod\s*>", block, re.S)
             for loc in re.findall(r"<loc>\s*(.*?)\s*</loc\s*>", block, re.S):
@@ -209,11 +216,17 @@ def sitemap_urls(domain, cap=60):
     return out
 
 
+def past_year(u):
+    """A slug that names only earlier years (AISummitBengaluru2025) is an old edition."""
+    ys = [int(y) for y in re.findall(r"(?<!\d)20[2-3]\d(?!\d)", urlsplit(u).path)]
+    return bool(ys) and max(ys) < TODAY.year
+
+
 def cmd_sitemap(domains):
     for d in domains:
         urls = sitemap_urls(d)
         cands = sorted({u for u, _ in urls if not RX_NOT_EVENT_PATH.search(urlsplit(u).path)
-                        and (url_score(u) >= 3 or (RX_EVENT.search(urlsplit(u).path + "/") and RX_REGION.search(u)))})
+                        and not past_year(u) and (url_score(u) >= 3 or (RX_EVENT.search(urlsplit(u).path + "/") and RX_REGION.search(u)))})
         print(f"\n## {d}: {len(urls)} sitemap URLs, {len(cands)} look like Bengaluru/India event pages")
         for u in cands[:40]:
             try:

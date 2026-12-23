@@ -1,0 +1,85 @@
+[
+ {
+  "title": "Admin Unleashed: Tune, Scale & Connect Jira",
+  "date": "2027-02-06",
+  "endDate": null,
+  "time": "09:00-16:00",
+  "venue": "Courtyard by Marriott Bengaluru Outer Ring Road, Marathahalli - Sarjapur Outer Ring Road, Bengaluru 560103",
+  "area": "Bellandur",
+  "organizer": "Atlassian Community Bangalore",
+  "platform": "Official site",
+  "url": "https://ace.atlassian.com/events/details/atlassian-bangalore-presents-admin-unleashed-tune-scale-amp-connect-jira/",
+  "domain": "Enterprise",
+  "tags": [
+   "Atlassian",
+   "Jira",
+   "Administration",
+   "Integrations",
+   "Cloud migration"
+  ],
+  "price": "Free (RSVP)",
+  "perks": [],
+  "audience": "Jira and Confluence admins, IT and operations leads, project managers and integration specialists",
+  "description": "An Atlassian community day on running Jira well: performance tuning, a demo of the Jira Admin Agent, syncing Jira with other tools, migrations and Marketplace apps. Six sessions, some still to be announced.",
+  "confidence": "high",
+  "seenOn": [
+   "Atlassian Community Bangalore (Bevy)"
+  ]
+ },
+ {
+  "title": "ServiceNow Summit Bengaluru",
+  "date": "2027-02-23",
+  "endDate": null,
+  "time": "12:30-18:30",
+  "venue": "Conrad Bengaluru, 25/3 Kensington Road, Ulsoor, Bengaluru",
+  "area": "Ulsoor",
+  "organizer": "ServiceNow",
+  "platform": "Official site",
+  "url": "https://rsvp.servicenow.com/servicenowsummitbengaluru2027/",
+  "domain": "Enterprise",
+  "tags": [
+   "ServiceNow",
+   "AI agents",
+   "Workflow automation",
+   "Enterprise AI"
+  ],
+  "price": "Free (registration needs confirmation)",
+  "perks": [],
+  "audience": "IT, security and business leaders and practitioners who use or are evaluating ServiceNow",
+  "description": "ServiceNow's Bengaluru stop: a keynote on autonomous work, live product demos, breakout sessions and roundtables with customers already using AI agents.",
+  "confidence": "high",
+  "seenOn": [
+   "ServiceNow sign-up site"
+  ]
+ },
+ {
+  "title": "CIONow Retreat 3.0",
+  "date": "2027-05-07",
+  "endDate": "2027-05-08",
+  "time": "13:00",
+  "venue": "Nandi Hills, near Bengaluru (venue to be announced)",
+  "area": "Nandi Hills",
+  "organizer": "ObserveNow Media (CIONow)",
+  "platform": "Official site",
+  "url": "https://cionow.in/retreat/bengaluru/",
+  "domain": "Enterprise",
+  "tags": [
+   "CIO",
+   "Leadership",
+   "Enterprise AI",
+   "Retreat"
+  ],
+  "price": null,
+  "perks": [
+   "Lunch",
+   "High tea",
+   "Gala dinner"
+  ],
+  "audience": "CIOs, CTOs and senior technology leaders",
+  "description": "A two-day residential retreat for technology leaders, themed 'The New Rules of Technology Leadership': panels on measuring technology value and the future CIO, with plenty of time for networking.",
+  "confidence": "high",
+  "seenOn": [
+   "CIONow"
+  ]
+ }
+]

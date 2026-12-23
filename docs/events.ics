@@ -2030,6 +2030,22 @@ URL:https://www.district.in/events/iotroboticsros-at-iiit-bangalore-feb6-20
  27-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
+UID:4ade8569a9c2d05e-2027-02-06@nammatechevents
+DTSTAMP:20261223T000000Z
+DTSTART:20270206T033000Z
+DTEND:20270206T053000Z
+SUMMARY:Admin Unleashed: Tune\, Scale & Connect Jira
+LOCATION:Courtyard by Marriott Bengaluru Outer Ring Road\, Marathahalli - S
+ arjapur Outer Ring Road\, Bengaluru 560103\, Bellandur\, Bengaluru
+DESCRIPTION:An Atlassian community day on running Jira well: performance tu
+ ning\, a demo of the Jira Admin Agent\, syncing Jira with other tools\, mi
+ grations and Marketplace apps. Six sessions\, some still to be announced.\
+ nRegister: https://ace.atlassian.com/events/details/atlassian-bangalore-pr
+ esents-admin-unleashed-tune-scale-amp-connect-jira/
+URL:https://ace.atlassian.com/events/details/atlassian-bangalore-presents-a
+ dmin-unleashed-tune-scale-amp-connect-jira/
+END:VEVENT
+BEGIN:VEVENT
 UID:e97239569868aa6b-2027-02-08@nammatechevents
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270208
@@ -2333,6 +2349,20 @@ DESCRIPTION:One-week module on mechanical prototyping run by IISc's Centre
  of Excellence in Design\; an online option is also sold.\nRegister: https:
  //konfhub.com/mechanical-prototyping-module-361dcfff-cohort-5
 URL:https://konfhub.com/mechanical-prototyping-module-361dcfff-cohort-5
+END:VEVENT
+BEGIN:VEVENT
+UID:ba16005be9bf1f69-2027-02-23@nammatechevents
+DTSTAMP:20261223T000000Z
+DTSTART:20270223T070000Z
+DTEND:20270223T090000Z
+SUMMARY:ServiceNow Summit Bengaluru
+LOCATION:Conrad Bengaluru\, 25/3 Kensington Road\, Ulsoor\, Bengaluru\, Uls
+ oor\, Bengaluru
+DESCRIPTION:ServiceNow's Bengaluru stop: a keynote on autonomous work\, liv
+ e product demos\, breakout sessions and roundtables with customers already
+  using AI agents.\nRegister: https://rsvp.servicenow.com/servicenowsummitb
+ engaluru2027/
+URL:https://rsvp.servicenow.com/servicenowsummitbengaluru2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:d8fc74737d342822-2027-02-24@nammatechevents
@@ -2811,6 +2841,20 @@ DESCRIPTION:STeP-IN's automotive technology conference bringing together ex
  perts and innovators from the automotive industry.\nRegister: https://konf
  hub.com/automotive-tech-conference-2027
 URL:https://konfhub.com/automotive-tech-conference-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:8c62b32d2513e255-2027-05-07@nammatechevents
+DTSTAMP:20261223T000000Z
+DTSTART:20270507T073000Z
+DTEND:20270507T093000Z
+SUMMARY:CIONow Retreat 3.0
+LOCATION:Nandi Hills\, near Bengaluru (venue to be announced)\, Nandi Hills
+ \, Bengaluru
+DESCRIPTION:A two-day residential retreat for technology leaders\, themed '
+ The New Rules of Technology Leadership': panels on measuring technology va
+ lue and the future CIO\, with plenty of time for networking.\nRegister: ht
+ tps://cionow.in/retreat/bengaluru/
+URL:https://cionow.in/retreat/bengaluru/
 END:VEVENT
 BEGIN:VEVENT
 UID:00ad313985878dc5-2027-05-13@nammatechevents

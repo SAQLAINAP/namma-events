@@ -4,6 +4,11 @@
 "img": null,
 "why": "no share image"
 },
+"https://ace.atlassian.com/events/details/atlassian-bangalore-presents-admin-unleashed-tune-scale-amp-connect-jira/": {
+"checked": "2026-12-23",
+"img": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,h_1080,q_100,w_1080/v1/gcs/platform-data-atlassian/event_banners/CommunityThumb_2Au4Lnj.png",
+"why": "og:image:secure_url"
+},
 "https://adrigames.in/events": {
 "checked": "2026-12-21",
 "img": null,
@@ -183,6 +188,11 @@
 "checked": "2026-12-19",
 "img": null,
 "why": "image 404"
+},
+"https://cionow.in/retreat/bengaluru/": {
+"checked": "2026-12-23",
+"img": null,
+"why": "page 403"
 },
 "https://cubbon.run/": {
 "checked": "2026-12-19",
@@ -1389,6 +1399,11 @@
 "checked": "2026-12-19",
 "img": null,
 "why": "image 404"
+},
+"https://rsvp.servicenow.com/servicenowsummitbengaluru2027/": {
+"checked": "2026-12-23",
+"img": null,
+"why": "no share image"
 },
 "https://rsvp.withgoogle.com/events/gemini-voiceforbharat-blr": {
 "checked": "2026-12-19",
