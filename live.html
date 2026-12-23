@@ -393,14 +393,14 @@ const hash=t=>[...String(t||"")].reduce((n,ch)=>(n*31+ch.charCodeAt(0))%100003,7
 const ink=e=>INKS[hash(e.title)%INKS.length];
 const MON=["JAN","FEB","MAR","APR","MAY","JUN","JUL","AUG","SEP","OCT","NOV","DEC"], DOW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
 const PRICES=[[0,"Free","free entry"],[1,"₹","up to ₹500"],[2,"₹₹","₹500–1,500"],[3,"₹₹₹","₹1,500–3,000"],[4,"₹₹₹₹","₹3,000–5,000"],[5,"Gold ₹₹₹₹","₹5,000–10,000"],[6,"Gold ₹₹₹₹ + diamond","above ₹10,000"]];
-const WHEN=[["all","Any time"],["month","Next 30 days"],["q","Next 90 days"],["past","Past shows"]], WSHORT={month:"30 days",q:"90 days",past:"Past"};
+const WHEN=[["all","All upcoming"],["weekend","This weekend"],["week","Next 7 days"],["month","Next 30 days"],["q","Next 90 days"],["past","Past shows"]], WSHORT={weekend:"This weekend",week:"7 days",month:"30 days",q:"90 days",past:"Past"}, WDAYS={week:7,month:30,q:90};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"";
 const inr=n=>n?"₹"+Number(n).toLocaleString("en-IN"):"";
 const pd=s=>{const[y,m,d]=String(s||"").split("-").map(Number);return y?new Date(y,m-1,d):null};
 const today=new Date();today.setHours(0,0,0,0);
 let EVENTS=EVENTS_INLINE, UPDATED="";
-const S={q:"",sort:"date",type:new Set(),lang:new Set(),genre:new Set(),price:new Set(),when:"all"};
+const S={q:"",sort:"date",type:new Set(),lang:new Set(),genre:new Set(),price:new Set(),when:new Set()};   // when: any number of WHEN keys, a show matches if one does; empty = all upcoming
 const $=id=>document.getElementById(id);
 
 function live(){ return EVENTS.filter(e=>(pd(e.endDate||e.date)||today)>=today); }
@@ -409,17 +409,21 @@ let ARCHIVE=[], ARCH_STATE="";
 const ARCH_URL=/^(localhost|127\.)/.test(location.hostname)?"/archive-live.json":new URL("archive-live.json",FEED).href;
 function loadArchive(){ if(ARCH_STATE) return; ARCH_STATE="loading";
   fetch(ARCH_URL,{cache:"no-store"}).then(r=>r.ok?r.json():null).then(j=>{ ARCHIVE=(j&&j.events)||[]; ARCH_STATE="ok"; render(); }).catch(()=>{ ARCH_STATE="failed"; render(); }); }
+const thisWeekend=(()=>{const sat=new Date(today);sat.setDate(sat.getDate()+(today.getDay()===0?-1:6-today.getDay()));const sun=new Date(sat);sun.setDate(sun.getDate()+1);return [sat,sun]})();
+const ended=e=>(pd(e.endDate||e.date)||today)<today;
+function inWhen(k,e){ const d=pd(e.date); if(k==="past") return ended(e); if(ended(e)||!d) return false;
+  return k==="weekend"?d<=thisWeekend[1]&&(pd(e.endDate)||d)>=thisWeekend[0]:(d-today)/864e5<=WDAYS[k]; }
 function match(e,skip){
   if(S.q){const h=[e.title,e.venue,e.area,e.promoter,...(e.artists||[]),...(e.genres||[]),...(e.languages||[])].join(" ").toLowerCase(); if(!S.q.toLowerCase().split(/\s+/).every(w=>h.includes(w))) return false;}
   if(skip!=="type"&&S.type.size&&!S.type.has(e.type)) return false;
   if(skip!=="lang"&&S.lang.size&&!(e.languages||[]).some(l=>S.lang.has(l))) return false;
   if(skip!=="genre"&&S.genre.size&&!(e.genres||[]).some(g=>S.genre.has(g))) return false;
   if(skip!=="price"&&S.price.size&&!S.price.has(e.tier)) return false;
-  if(skip!=="when"&&S.when!=="all"&&S.when!=="past"){const d=pd(e.date),n=S.when==="month"?30:90; if(!d||(d-today)/864e5>n) return false;}
+  if(skip!=="when"&&!(S.when.size?[...S.when].some(k=>inWhen(k,e)):!ended(e))) return false;
   return true;
 }
 function chipHTML(items,set,key){
-  return items.map(([v,label,n])=>`<button class="chip" data-f="${key}" data-v="${esc(v)}" aria-pressed="${key==="when"?S.when===v:set.has(v)}">${label}${n!=null?` <span class="n">${n}</span>`:""}</button>`).join("");
+  return items.map(([v,label,n])=>`<button class="chip" data-f="${key}" data-v="${esc(v)}" aria-pressed="${key==="when"&&v==="all"?!S.when.size:set.has(v)}">${label}${n!=null?` <span class="n">${n}</span>`:""}</button>`).join("");
 }
 function counts(skip,get){ const m=new Map(); for(const e of live().filter(e=>match(e,skip))) for(const v of [].concat(get(e)??[])) if(v!=null) m.set(v,(m.get(v)||0)+1); return m; }
 let OPEN=null;
@@ -429,13 +433,13 @@ function popItems(k){
   if(k==="lang"){const c=counts("lang",e=>e.languages); return chipHTML([...c].sort((a,b)=>b[1]-a[1]).map(([t,n])=>[t,esc(t),n]),S.lang,"lang");}
   if(k==="genre"){const c=counts("genre",e=>e.genres); return chipHTML([...c].sort((a,b)=>b[1]-a[1]).map(([t,n])=>[t,esc(t),n]),S.genre,"genre");}
   if(k==="price"){const c=counts("price",e=>e.tier); return chipHTML(PRICES.filter(([t])=>c.get(t)).map(([t,m,d])=>[t,t?`${rsMark(t)} <small>${d}</small>`:m,c.get(t)]),S.price,"price");}
-  return chipHTML(WHEN.map(([t,l])=>[t,l,null]),null,"when");
+  return chipHTML(WHEN.map(([t,l])=>[t,l,null]),S.when,"when");
 }
 function renderFilters(){
   document.querySelectorAll(".ddb").forEach(b=>{ const k=b.dataset.dd;
-    const n=k==="when"?0:S[k].size, on=k==="when"?S.when!=="all":n>0;
+    const n=S[k].size, on=n>0;
     b.classList.toggle("on",on); b.setAttribute("aria-expanded",OPEN===k);
-    b.innerHTML=k==="when"&&on?WSHORT[S.when]:`${DDN[k]}${n?` <span class="k">${n}</span>`:""}`; });
+    b.innerHTML=k==="when"&&n===1?WSHORT[[...S.when][0]]:`${DDN[k]}${n?` <span class="k">${n}</span>`:""}`; });
   $("pop").hidden=!OPEN; if(OPEN){ $("popChips").innerHTML=popItems(OPEN); $("pop").setAttribute("aria-label",DDN[OPEN]+" filter"); }
 }
 function rsMark(t){
@@ -465,13 +469,13 @@ for(const t of ["error","load"]) document.addEventListener(t,ev=>{ const i=ev.ta
 let VIEW=[];
 function render(){
   renderFilters();
-  const past=S.when==="past"; if(past) loadArchive();
-  let L=(past?ARCHIVE:live()).filter(e=>match(e));
+  const past=S.when.has("past"), only=past&&S.when.size===1; if(past) loadArchive();
+  let L=(past?[...live(),...ARCHIVE]:live()).filter(e=>match(e));
   if(S.sort==="hype") L.sort((a,b)=>(b.hype?.score||0)-(a.hype?.score||0)||a.date.localeCompare(b.date));
   else if(S.sort==="price") L.sort((a,b)=>(a.free?0:a.priceFrom||1e9)-(b.free?0:b.priceFrom||1e9)||a.date.localeCompare(b.date));
-  else L.sort((a,b)=>past?b.date.localeCompare(a.date):a.date.localeCompare(b.date));
-  VIEW=L; const all=live().length, on=S.q||S.type.size||S.lang.size||S.genre.size||S.price.size||S.when!=="all";
-  $("count").textContent=past?`${L.length} past show${L.length===1?"":"s"} · last 12 months`:on?`${L.length} of ${all} shows`:`${all} big shows coming up`;
+  else L.sort((a,b)=>ended(a)-ended(b)||(ended(a)?b.date.localeCompare(a.date):a.date.localeCompare(b.date)));   // coming up first, then past shows, most recent first
+  VIEW=L; const all=live().length, on=S.q||S.type.size||S.lang.size||S.genre.size||S.price.size||S.when.size;
+  $("count").textContent=past&&!only?`${L.length} show${L.length===1?"":"s"}, past ones included`:past?`${L.length} past show${L.length===1?"":"s"} · last 12 months`:on?`${L.length} of ${all} shows`:`${all} big shows coming up`;
   $("clear").hidden=!on;
   $("grid").innerHTML=L.length?L.map(card).join(""):`<p class="empty">${past&&ARCH_STATE==="loading"?"Loading past shows…":past&&ARCH_STATE==="failed"?"Couldn't load past shows. Try again later.":"No shows match these filters."}</p>`;
 }
@@ -560,10 +564,10 @@ document.addEventListener("click",ev=>{
   if(t.dataset.about!==undefined){ openAbout(); return; }
   if(t.dataset.dd){ OPEN=OPEN===t.dataset.dd?null:t.dataset.dd; renderFilters(); return; }
   if(t.dataset.done!==undefined){ OPEN=null; renderFilters(); return; }
-  if(t.id==="clear"){ S.q="";$("q").value="";["type","lang","genre","price"].forEach(k=>S[k].clear());S.when="all";render();return; }
+  if(t.id==="clear"){ S.q="";$("q").value="";["type","lang","genre","price","when"].forEach(k=>S[k].clear());render();return; }
   if(t.dataset.i!==undefined){ open(VIEW[+t.dataset.i],INKS[+t.dataset.i%INKS.length]); return; }
   const f=t.dataset.f, v=f==="price"?+t.dataset.v:t.dataset.v;
-  if(f==="when"){ S.when=v; OPEN=null; } else S[f].has(v)?S[f].delete(v):S[f].add(v);
+  if(f==="when"&&v==="all") S.when.clear(); else S[f].has(v)?S[f].delete(v):S[f].add(v);
   render();
 });
 for(const d of ["dlg","about"]) $(d).addEventListener("click",ev=>{ if(ev.target===$(d)) $(d).close(); });

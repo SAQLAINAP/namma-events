@@ -91,6 +91,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .acc-body{padding:0 0 12px;display:flex;flex-direction:column;gap:0}
 .wgrid{display:grid;grid-template-columns:1fr 1fr;gap:5px}
 .wbtn{all:unset;cursor:pointer;text-align:center;padding:6px 4px;border-radius:7px;border:1px solid var(--line);background:var(--sheet);font-size:12.5px;font-weight:600;color:var(--ink-2)}
+.wbtn[data-when="past"]{grid-column:1/-1}
 .wbtn:hover{color:var(--ink);border-color:var(--line-2)}
 .wbtn[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chip.sm{padding:3px 9px;font-size:12px}
@@ -1046,9 +1047,9 @@ function applyTheme(mode){
 applyTheme(store.get("nte:theme","auto"));
 
 /* ---------- state ---------- */
-const S = { view:"discover", q:"", when:store.get("nte:when","upcoming"), domains:new Set(), plats:new Set(), flairs:new Set(), price:"any", verified:false, sub:null, sort:store.get("nte:sort","date"), layout:store.get("nte:layout","grid"), showAllPlats:false, showAllDoms:false, open:new Set(JSON.parse(store.get("nte:open",'["when","domain"]'))), calMonth:new Date(today.getFullYear(),today.getMonth(),1), calDay:iso(today), saved:[], db:null, sheet:false };
+const S = { view:"discover", q:"", when:new Set(store.get("nte:when","").split(",")), domains:new Set(), plats:new Set(), flairs:new Set(), price:"any", verified:false, sub:null, sort:store.get("nte:sort","date"), layout:store.get("nte:layout","grid"), showAllPlats:false, showAllDoms:false, open:new Set(JSON.parse(store.get("nte:open",'["when","domain"]'))), calMonth:new Date(today.getFullYear(),today.getMonth(),1), calDay:iso(today), saved:[], db:null, sheet:false };
 /* archive: events that ended in the last 12 months (docs/archive-<mode>.json), fetched only when someone asks for
-   the past: the "Past events" or "Include past" filters, or an earlier month in the calendar */
+   the past: the "Past events" filter, or an earlier month in the calendar */
 let ARCHIVE = [], ARCH_STATE = "";   // "" | "loading" | "ok" | "failed"
 const ARCH_URL = /^(localhost|127\.)/.test(location.hostname) ? `/archive-${MODE.id}.json` : new URL(`archive-${MODE.id}.json`, MODE.feed).href;
 function loadArchive(){
@@ -1058,26 +1059,31 @@ function loadArchive(){
     ARCHIVE=(d?.events||[]).filter(e=>!have.has((e.url||"")+"|"+e.date)); ARCH_STATE="ok"; render();
   }).catch(()=>{ ARCH_STATE="failed"; render(); });
 }
-const wantsArchive = () => S.when==="past"||S.when==="all"||(S.view==="calendar"&&S.calMonth<=new Date(today.getFullYear(),today.getMonth(),1)&&today.getDate()>1);
+const wantsArchive = () => S.when.has("past")||(S.view==="calendar"&&S.calMonth<=new Date(today.getFullYear(),today.getMonth(),1)&&today.getDate()>1);
 const allEvents = () => [...EVENTS.map(e=>({...e,_src:"library"})), ...S.saved.map(e=>({...e,_src:"saved"})), ...ARCHIVE.map(e=>({...e,_src:"archive"}))];
-const WHEN = [["today","Today"],["tomorrow","Tomorrow"],["week","Next 7 days"],["month","Next 30 days"],["upcoming","All upcoming"],["all","Include past"],["past","Past events"]].filter(w=>w[0]!=="past"||!window.claude?.use);
-if(!WHEN.some(w=>w[0]===S.when)) S.when="upcoming";
+/* When: pick any number, an event shows if it matches one of them. Nothing picked = "All upcoming", which also clears the rest. */
+const WHEN = [["today","Today"],["tomorrow","Tomorrow"],["weekend","This weekend"],["week","Next 7 days"],["month","Next 30 days"],["upcoming","All upcoming"],["past","Past events"]].filter(w=>w[0]!=="past"||!window.claude?.use);
+const cleanWhen = ks => new Set(ks.filter(k=>k!=="upcoming"&&WHEN.some(w=>w[0]===k)));
+const saveWhen = () => store.set("nte:when",[...S.when].join(","));
+S.when=cleanWhen([...S.when]);
 // Entry: "free" when the listed price says free, "paid" when it names a fee; null when the page gives no price
 // (those still show under "All", never guessed into either side).
 const priceKind = e => { const p=(e.price||"").trim(); if(!p) return null; if(/^free/i.test(p)) return "free";
   return /₹|\brs\.?\s*\d|\binr\b|\d|\bpaid\b|\bfee\b|ticket/i.test(p)&&!/not stated|see (registration|eventbrite)|price not/i.test(p)?"paid":null; };
 const PRICES = [["any","All"],["free","Free"],["paid","Paid"]];
 const tomorrowISO = (()=>{const d=new Date(today);d.setDate(d.getDate()+1);return iso(d)})();
+const thisWeekend = (()=>{const sat=new Date(today);sat.setDate(sat.getDate()+(today.getDay()===0?-1:6-today.getDay()));const sun=new Date(sat);sun.setDate(sun.getDate()+1);return [iso(sat),iso(sun)]})();
+function inWhen(k,e,dd,ended){
+  if(k==="past") return ended;
+  if(k==="today") return onDay(e,iso(today));
+  if(k==="tomorrow") return onDay(e,tomorrowISO);
+  if(ended) return false;
+  if(k==="weekend") return thisWeekend.some(d=>onDay(e,d));
+  return dd<=(k==="week"?7:30);
+}
 function passes(e,skip={}){
   const d=parseISO(e.date), dd=d?dayDiff(d,today):999, ended=isPast(e);
-  if(!skip.when){
-    if(S.when==="today"&&!onDay(e,iso(today))) return false;
-    if(S.when==="tomorrow"&&!onDay(e,tomorrowISO)) return false;
-    if(S.when==="upcoming"&&ended) return false;
-    if(S.when==="past"&&!ended) return false;
-    if(S.when==="week"&&(ended||dd>7)) return false;
-    if(S.when==="month"&&(ended||dd>30)) return false;
-  }
+  if(!skip.when&&!(S.when.size?[...S.when].some(k=>inWhen(k,e,dd,ended)):!ended)) return false;
   if(!skip.domain&&S.domains.size&&!S.domains.has(e.domain)) return false;
   if(!skip.plat&&S.plats.size&&!S.plats.has(e.platform||"Other")) return false;
   if(!skip.price&&S.price!=="any"&&priceKind(e)!==S.price) return false;
@@ -1103,10 +1109,10 @@ const SORTS = [
 if(!SORTS.some(s=>s[0]===S.sort)) S.sort="date";
 function filtered(list=allEvents(),skip){
   const L=list.filter(e=>passes(e,skip)).sort(SORTS.find(s=>s[0]===S.sort)[2]);
-  return S.when==="past"&&S.sort==="date"?L.reverse():L;   // past events: most recent first
+  return S.when.has("past")&&S.sort==="date"?[...L.filter(e=>!isPast(e)),...L.filter(isPast).reverse()]:L;   // coming up first, then past events, most recent first
 }
-const isFiltering = () => !!(S.q.trim()||S.domains.size||S.plats.size||S.flairs.size||S.price!=="any"||S.verified||S.weekend||S.near||S.when!=="upcoming");
-const filterCount = () => S.domains.size+S.plats.size+S.flairs.size+(S.price!=="any"?1:0)+(S.verified?1:0)+(S.when!=="upcoming"?1:0);
+const isFiltering = () => !!(S.q.trim()||S.domains.size||S.plats.size||S.flairs.size||S.price!=="any"||S.verified||S.weekend||S.near||S.when.size);
+const filterCount = () => S.domains.size+S.plats.size+S.flairs.size+(S.price!=="any"?1:0)+(S.verified?1:0)+S.when.size;
 
 /* ---------- icons ---------- */
 const I = {
@@ -1326,7 +1332,7 @@ async function appSetup(){
   ln.addListener?.("localNotificationActionPerformed",a=>{
     const x=a?.notification?.extra||{};
     if(x.key){ const e=findEv(x.key); if(e){ REG.set(keyOf(e),e); openDetail(keyOf(e)); } if(x.maps) PLUG.Browser?.open({url:x.maps}); }
-    else if(x.when){ S.when=x.when; S.view="discover"; go(); }
+    else if(x.when){ S.when=cleanWhen([x.when]); S.view="discover"; go(); }
   });
 }
 async function afterData(){ await checkNewEvents(); await scheduleDigests(); await writeWidget(); }
@@ -2066,7 +2072,7 @@ S.weekend=false; S.near=false;
 const isWeekend = e => { const d=parseISO(e.date), d2=parseISO(e.endDate)||d; if(!d) return false; for(let x=new Date(d);x<=d2;x.setDate(x.getDate()+1)) if(x.getDay()===0||x.getDay()===6) return true; return false; };
 function quickChips(){
   if(!APP) return "";
-  const q=[...(MODE.quick||[["price","free","Free entry"],["flair","Food","Food"],["flair","Swag","Swag"],["flair","Certificate","Certificate"]]),["weekend","","Weekend"],...(MINE.prefs.home?[["near","",`Near ${MINE.prefs.home.name}`]]:[])];
+  const q=[...(MODE.quick||[["price","free","Free entry"],["flair","Food","Food"],["flair","Swag","Swag"],["flair","Certificate","Certificate"]]),["weekend","","Any weekend"],...(MINE.prefs.home?[["near","",`Near ${MINE.prefs.home.name}`]]:[])];
   return `<div class="quick" role="group" aria-label="Quick filters">${q.map(([k,v,l])=>`<button class="chip" data-quick="${k}" data-v="${esc(v)}" aria-pressed="${k==="flair"?S.flairs.has(v):k==="price"?S.price===v:!!S[k]}">${esc(l)}</button>`).join("")}</div>`;
 }
 /* calendar file (.ics) */
@@ -2445,7 +2451,7 @@ function renderPanel(){
   $("#panel").innerHTML=`
     <div class="panel-head"><h3>Filters</h3><button class="linkbtn" data-close-sheet aria-label="Close filters" style="font-size:20px">✕</button></div>
     <div class="ptop"><span class="lbl">Filters</span>${filterCount()?`<button class="linkbtn" data-clear>Clear all</button>`:""}</div>
-    ${acc("when","When",S.when!=="upcoming"?1:0,`<div class="wgrid">${WHEN.map(([k,l])=>`<button class="wbtn" data-when="${k}" aria-pressed="${S.when===k}">${l}</button>`).join("")}</div>`)}
+    ${acc("when","When",S.when.size,`<div class="wgrid" role="group" aria-label="When, pick one or more">${WHEN.map(([k,l])=>`<button class="wbtn" data-when="${k}" aria-pressed="${k==="upcoming"?!S.when.size:S.when.has(k)}">${l}</button>`).join("")}</div>`)}
     <div class="entry-row"><span>Entry</span><div class="seg mini" role="group" aria-label="Entry price">${PRICES.map(([k,l])=>{const c=k==="any"?null:filtered(allEvents(),{price:true}).filter(e=>priceKind(e)===k).length;return `<button data-price="${k}" aria-pressed="${S.price===k}">${l}${c!=null?` <span class="pn">${c}</span>`:""}</button>`}).join("")}</div></div>
     ${acc("domain",MODE.dom,S.domains.size,top(doms,S.showAllDoms,([d])=>S.domains.has(d.k)).map(([d,c])=>`<label class="opt" style="--dc:${d.c}"><input type="checkbox" data-f="domains" value="${esc(d.k)}" ${S.domains.has(d.k)?"checked":""}><span class="sq"></span><span>${esc(d.k)}</span><span class="n">${c}</span></label>`).join("")+moreBtn(doms,S.showAllDoms,"more-doms"))}
     ${acc("plat","Registered on",S.plats.size,top(plats,S.showAllPlats,([p])=>S.plats.has(p)).map(([p,c])=>`<label class="opt" style="--dc:${platColor(p)}"><input type="checkbox" data-f="plats" value="${esc(p)}" ${S.plats.has(p)?"checked":""}>${logoForPlatform(p)?`<img class="pl-logo" src="${logoForPlatform(p)}" alt="" style="width:14px;height:14px">`:`<span class="sq" style="border-radius:2px"></span>`}<span>${esc(p)}</span><span class="n">${c}</span></label>`).join("")+moreBtn(plats,S.showAllPlats,"more-plats"))}
@@ -2458,13 +2464,13 @@ function renderPanel(){
 }
 function activeChips(){
   const c=[];
-  if(S.when!=="upcoming") c.push(["when","",WHEN.find(w=>w[0]===S.when)[1]]);
+  WHEN.forEach(([k,l])=>{ if(S.when.has(k)) c.push(["when",k,l]); });
   S.domains.forEach(d=>c.push(["domains",d,d,domOf(d).c]));
   S.plats.forEach(p=>c.push(["plats",p,p,platColor(p)]));
   S.flairs.forEach(f=>c.push(["flairs",f,f]));
   if(S.price!=="any") c.push(["price","",S.price==="free"?"Free entry":"Paid entry"]);
   if(S.verified) c.push(["verified","","Verified only"]);
-  if(S.weekend) c.push(["weekend","","Weekend"]);
+  if(S.weekend) c.push(["weekend","","Any weekend"]);
   if(S.near) c.push(["near","",`Near ${MINE.prefs.home?.name||"me"}`]);
   if(S.q.trim()) c.push(["q","",`“${S.q.trim()}”`]);
   return c;
@@ -2484,7 +2490,7 @@ function renderStage(){
   }
   h=quickChips()+h;
   h+=`<div class="resultbar"><div class="chips"><b style="margin-right:6px">${list.length} event${list.length===1?"":"s"}</b>${activeChips().map(([f,v,l,c])=>`<button class="chip" data-unset="${f}" data-v="${esc(v)}">${c?`<span class="dot" style="--dc:${c}"></span>`:""}${esc(l)} <span class="x">✕</span></button>`).join("")}<button class="linkbtn" data-clear>Clear all</button></div></div>`;
-  h+= list.length? results(list) : emptyState(wantsArchive()&&ARCH_STATE==="loading"?"Loading past events…":wantsArchive()&&ARCH_STATE==="failed"?"Couldn't load past events. Check your connection and try again.":"No events match these filters. Remove a filter, or switch <b>When</b> to Include past.");
+  h+= list.length? results(list) : emptyState(wantsArchive()&&ARCH_STATE==="loading"?"Loading past events…":wantsArchive()&&ARCH_STATE==="failed"?"Couldn't load past events. Check your connection and try again.":"No events match these filters. Remove a filter, or pick another <b>When</b> option.");
   st.innerHTML=h;
 }
 function homeStage(){
@@ -2570,16 +2576,16 @@ document.addEventListener("click",ev=>{
   else if(d.open) openDetail(d.open);
   else if(d.sub!==undefined){ S.sub=d.sub||null; renderStage(); }
   else if(d.layout){ S.layout=d.layout; store.set("nte:layout",S.layout); renderPanel(); renderStage(); }
-  else if(d.when){ S.when=d.when; store.set("nte:when",S.when); refreshDisc(); }
+  else if(d.when){ const k=d.when; if(k==="upcoming") S.when.clear(); else S.when.has(k)?S.when.delete(k):S.when.add(k); saveWhen(); refreshDisc(); }
   else if(d.flairT){ const k=d.flairT; S.flairs.has(k)?S.flairs.delete(k):S.flairs.add(k); refreshDisc(); }
   else if("moreDoms" in d){ S.showAllDoms=!S.showAllDoms; renderPanel(); }
   else if("fresh" in d) openFresh();
-  else if(d.unset){ const f=d.unset; if(f==="when") S.when="upcoming"; else if(f==="price") S.price="any"; else if(f==="verified"||f==="weekend"||f==="near") S[f]=false; else if(f==="q"){S.q="";$("#q").value="";} else { S[f].delete(d.v); if(f==="domains") S.sub=null; } refreshDisc(); }
+  else if(d.unset){ const f=d.unset; if(f==="price") S.price="any"; else if(f==="verified"||f==="weekend"||f==="near") S[f]=false; else if(f==="q"){S.q="";$("#q").value="";} else { S[f].delete(d.v); if(f==="domains") S.sub=null; if(f==="when") saveWhen(); } refreshDisc(); }
   else if("clear" in d){ resetFilters(); $("#q")&&($("#q").value=""); refreshDisc(); }
   else if("morePlats" in d){ S.showAllPlats=!S.showAllPlats; renderPanel(); }
   else if(d.pickDomain){ S.domains=new Set([d.pickDomain]); S.sub=null; refreshDisc(); window.scrollTo(0,0); }
   else if(d.pickFlair){ S.flairs=new Set([d.pickFlair]); refreshDisc(); window.scrollTo(0,0); }
-  else if(d.pickWhen){ S.when=d.pickWhen; refreshDisc(); window.scrollTo(0,0); }
+  else if(d.pickWhen){ S.when=cleanWhen([d.pickWhen]); refreshDisc(); window.scrollTo(0,0); }
   else if(d.day){ S.calDay=d.day; const x=parseISO(d.day); if(x.getMonth()!==S.calMonth.getMonth()) S.calMonth=new Date(x.getFullYear(),x.getMonth(),1); render(); }
   else if(d.cal!==undefined){ const n=+d.cal; if(n===0){S.calMonth=new Date(today.getFullYear(),today.getMonth(),1);S.calDay=iso(today);} else S.calMonth=new Date(S.calMonth.getFullYear(),S.calMonth.getMonth()+n,1); render(); }
   else if("calMore" in d){ S.calMore=!S.calMore; render(); }
@@ -2614,7 +2620,7 @@ function openFresh(){
       ${groups.map(([k,l,sub])=>{const list=SOURCES.filter(s=>s.cadence===k);return list.length?`<details class="acc" ${k==="daily"?"open":""}><summary><span>${l} <span class="mono" style="color:var(--ink-3);font-size:12px">${list.length}</span></span><span class="acc-r"><span class="chev"></span></span></summary><div class="acc-body"><p class="lbl" style="text-transform:none;letter-spacing:0;margin-bottom:6px">${sub}</p>${list.map(row).join("")}</div></details>`:""}).join("")}
     </div></aside>`;
 }
-function resetFilters(){ S.q=""; S.when="upcoming"; S.domains.clear(); S.plats.clear(); S.flairs.clear(); S.price="any"; S.verified=false; S.weekend=false; S.near=false; S.sub=null; store.set("nte:when","upcoming"); }
+function resetFilters(){ S.q=""; S.when.clear(); S.domains.clear(); S.plats.clear(); S.flairs.clear(); S.price="any"; S.verified=false; S.weekend=false; S.near=false; S.sub=null; saveWhen(); }
 function refreshDisc(){ if(S.view!=="discover"){S.view="discover";go();return;} renderPanel(); renderStage(); }
 
 /* ---------- detail drawer ---------- */
