@@ -340,6 +340,21 @@ URL:https://www.endorfin.run/clubs/chalyaaar/events/92ca1b1e-bf6f-4065-b536
  -02edf3aab831
 END:VEVENT
 BEGIN:VEVENT
+UID:b16768dd63f4a634-2026-12-26@nammatechevents
+DTSTAMP:20261223T000000Z
+DTSTART:20261226T010000Z
+DTEND:20261226T030000Z
+SUMMARY:SuprMiles x Decathlon – Christmas 5K Fun Run
+LOCATION:Decathlon Brigade Road\, EVA Mall\, Brigade Rd\, Ashok Nagar\, Bri
+ gade Road\, Bengaluru
+DESCRIPTION:Christmas 5K starting and finishing at Decathlon Brigade Road\,
+  with a Christmas-tree finisher medal\, water on the route and a community
+  meet-up after. Arrive by 6:15 AM. The Luma RSVP alone doesn't confirm a p
+ lace: fill the Google Form linked on the page and pay ₹499.\nRegister: h
+ ttps://luma.com/4zpe068r
+URL:https://luma.com/4zpe068r
+END:VEVENT
+BEGIN:VEVENT
 UID:625d9f9d69503158-2026-12-26@nammatechevents
 DTSTAMP:20261223T000000Z
 DTSTART:20261226T003000Z
