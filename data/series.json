@@ -103,6 +103,11 @@
    "name": "MongoDB.local Bengaluru",
    "url": "https://www.mongodb.com/events/mongodb-local/bengaluru",
    "match": "mongodb\\.local"
+  },
+  {
+   "name": "Razorpay FTX",
+   "url": "https://razorpay.com/ftx/",
+   "match": "razorpay.*ftx|\\bftx ?2\\d"
   }
  ]
 }

@@ -209,7 +209,7 @@ A hand-made list of 16 Bengaluru events from November was checked against every 
 | Event | Where it lived | Why missed | Now covered by |
 |---|---|---|---|
 | ET GCC Annual Conclave (25 Nov, Sheraton Whitefield) | `gcc.economictimes.indiatimes.com` | Only the ETCIO and ETCISO portals were sources | ETGCCWorld and ET EnterpriseAI calendars. ET's vertical portals share one template with an embedded JSON listing. |
-| SAP Integration Day (24 Nov, SAP Labs Devanahalli) | `events.sap.com/in-…-bangalore/…` | events.sap.com refuses scripts. B2Bangalore had it, but our crawl of B2Bangalore didn't pick it up. | SAP India finder (browser only; its feed `sap.com/bin/sapdx/solrsearch` reads with a plain fetch) |
+| SAP Integration Day (24 Nov, SAP Labs Devanahalli) | `events.sap.com/in-…-bangalore/…` | events.sap.com refuses scripts. B2Bangalore had it, but our crawl of B2Bangalore didn't pick it up. | SAP India finder (browser only; SAP's robots.txt forbids its `/bin/sapdx/` feed) |
 | Altera Innovators Day (17 Nov) | `go.altera.com/innovators-day-bangalore-registration` | Altera wasn't a source (only Intel was) | Series page plus a series seed |
 | embedded world India (17–19 Nov, BIEC) | `embedded-world-india.com` | A trade show; the organiser's calendar wasn't a source | NürnbergMesse India calendar |
 | ManageEngine GSI Enablement Day (11 Nov) | Partner-only, LinkedIn | Not public | ManageEngine's JSON feed catches the public days (Full-Stack Observability Day, Bengaluru, 12 Nov) |
@@ -222,7 +222,7 @@ A hand-made list of 16 Bengaluru events from November was checked against every 
 Lessons:
 
 - **Media groups run one calendar per vertical.** If ETCIO lists events, ETGCC, ETCISO and ET EnterpriseAI do too. Add the whole family.
-- **"Needs JavaScript" usually means "has a JSON feed".** ManageEngine's events page loads `…catalystserverless.in/…/getupcomingevents`, and SAP's finder loads `solrsearch`. Open the browser's network tab once and save the feed URL as the source.
+- **"Needs JavaScript" usually means "has a JSON feed".** ManageEngine's events page loads `…catalystserverless.in/…/getupcomingevents`. Open the browser's network tab once and save the feed URL as the source, but check robots.txt first: SAP's finder has a feed too, and it is off limits.
 - **Trade shows belong to their organisers.** NürnbergMesse, Messe Frankfurt, Informa and similar companies keep calendars of every show they run in India.
 - **Some sites refuse scripts outright** (events.sap.com, hpe.com, rsvp.hpe.com). Keep the honest user agent and read them in the browser. Never pose as a browser or as curl.
 - **Partner-only and invite-only events can't be found from public pages.** About a quarter of the list was like this. Accept the gap.
@@ -240,8 +240,9 @@ Lessons:
 1. **Fortnightly:** run `hunt.py sitemap` across the company list (`data/sources.json`, the vendor slice), plus `hunt.py hub` for companies without a sitemap. Run `hunt.py series` for the city series.
 2. **Weekly:** run `hunt.py listing` on the agency and community calendars (StrategINK, GrowthX and the others in `data/sources.json`).
 3. **Monthly:** run `hunt.py dorks` with the current month through web search, and add any new company or programme name to the tables above.
-4. **When a new event series appears anywhere in APAC:** run `hunt.py siblings` on it and add it to `data/series.json`.
-5. **Every hit:** add the company's events page to `data/sources.json` so the regular refresh covers it.
+4. **Fortnightly:** run `hunt.py health` and fix whatever it prints. A blocked or moved source looks exactly like a quiet one.
+5. **When a new event series appears anywhere in APAC:** run `hunt.py siblings` on it and add it to `data/series.json`.
+6. **Every hit:** add the company's events page to `data/sources.json` so the regular refresh covers it.
 
 ### Links go straight to the event (14 Dec 2026)
 
@@ -289,6 +290,9 @@ Three Bengaluru events were sent in by hand:
 - `hunt.py sitemap` now reads these indexes directly, and skips addresses that name only a past year.
 - Of 52 companies probed on 23 Dec, only ServiceNow and Databricks named Bengaluru events this way. HubSpot, Veeam, Palo Alto and Rubrik have an index with no Bengaluru entries yet.
 - **A source that returns 403 is a gap, not a quiet source.** Replace it or read it in the browser; don't just mark it checked.
+
+- **What fixing them took.** Of 11 dead sources, five had a working page nearby (the parent page, the home page or the sitemap), two only needed the browser, one moved to a different site, and three were dropped. Try the parent path, `/sitemap.xml` and the country page before giving up.
+- ET Edge's home page holds the roundtable "The AI-Powered Enterprise", marked "not found" in the November recall check.
 
 ## Event pictures (19 Dec 2026)
 

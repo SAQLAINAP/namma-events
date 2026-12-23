@@ -14,6 +14,15 @@
    "lastFetched": "2026-12-23"
   },
   {
+   "name": "Women in Product India",
+   "url": "https://luma.com/Wipindia",
+   "cadence": "weekly",
+   "group": "Registration platforms",
+   "slice": "luma_meetup",
+   "lastFetched": "2026-12-23",
+   "note": "Events across India: keep Bengaluru ones."
+  },
+  {
    "name": "Meetup Bangalore tech",
    "url": "https://www.meetup.com/find/?location=in--Bangalore&source=EVENTS&categoryId=546",
    "cadence": "daily",
@@ -47,12 +56,12 @@
   },
   {
    "name": "TechMeetups",
-   "url": "https://techmeetups.io/bangalore/events",
-   "cadence": "daily",
+   "url": "https://techmeetups.io/bangalore",
+   "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
    "lastFetched": "2026-12-23",
-   "note": "404 on 23 Dec 2026: find the new address or replace it."
+   "note": "City page linking about 140 Meetup groups and 20 Luma pages. Compare its Luma links with our list; new groups are source leads."
   },
   {
    "name": "Jamao",
@@ -328,12 +337,12 @@
   },
   {
    "name": "ET Edge",
-   "url": "https://et-edge.com/conferences/",
+   "url": "https://et-edge.com/",
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18",
-   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
+   "lastFetched": "2026-12-23",
+   "note": "The home page carries the whole calendar as structured data (conferences and roundtables, with city). /conferences/ is blocked. Watch for Bengaluru roundtables."
   },
   {
    "name": "All Conference Alert",
@@ -352,13 +361,13 @@
    "lastFetched": "2026-12-18"
   },
   {
-   "name": "Microsoft",
-   "url": "https://events.microsoft.com/en-us/allevents/",
+   "name": "Microsoft events (India)",
+   "url": "https://www.microsoft.com/en-in/events",
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18",
-   "note": "404 on 23 Dec 2026: find the new address or replace it."
+   "lastFetched": "2026-12-23",
+   "note": "Flagships and webinars only. Bengaluru workshops are on Microsoft Reactor, a separate source."
   },
   {
    "name": "NVIDIA",
@@ -409,15 +418,6 @@
    "lastFetched": "2026-12-18"
   },
   {
-   "name": "SAP",
-   "url": "https://www.sap.com/events.html",
-   "cadence": "fortnightly",
-   "group": "Company event pages",
-   "slice": "conferences",
-   "lastFetched": "2026-12-18",
-   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
-  },
-  {
    "name": "ServiceNow sign-up site",
    "url": "https://rsvp.servicenow.com/sitemap.xml",
    "cadence": "weekly",
@@ -459,13 +459,13 @@
    "lastFetched": "2026-12-18"
   },
   {
-   "name": "Dell",
-   "url": "https://www.dell.com/en-us/dt/events/index.htm",
+   "name": "Dell events (India)",
+   "url": "https://www.dell.com/en-in/events",
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18",
-   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
+   "lastFetched": "2026-12-23",
+   "note": "Browser only: refuses scripts."
   },
   {
    "name": "Qualcomm",
@@ -474,15 +474,6 @@
    "group": "Company event pages",
    "slice": "conferences",
    "lastFetched": "2026-12-18"
-  },
-  {
-   "name": "Autodesk",
-   "url": "https://www.autodesk.com/events",
-   "cadence": "fortnightly",
-   "group": "Company event pages",
-   "slice": "conferences",
-   "lastFetched": "2026-12-18",
-   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
   },
   {
    "name": "Dassault Systèmes",
@@ -509,13 +500,13 @@
    "lastFetched": "2026-12-18"
   },
   {
-   "name": "EPAM India",
-   "url": "https://welcome.epam.in/about-us/events",
+   "name": "EPAM community events",
+   "url": "https://wearecommunity.io/sitemaps/events.xml",
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18",
-   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
+   "lastFetched": "2026-12-23",
+   "note": "welcome.epam.in is behind a bot check, so use EPAM's community site: search the list for bengaluru|bangalore, then open the page in the browser for its date."
   },
   {
    "name": "LTTS",
@@ -604,15 +595,6 @@
    "group": "Company event pages",
    "slice": "conferences",
    "lastFetched": "2026-12-18"
-  },
-  {
-   "name": "Future Fintech Forum",
-   "url": "https://f3ex.in/",
-   "cadence": "fortnightly",
-   "group": "Company event pages",
-   "slice": "conferences",
-   "lastFetched": "2026-12-18",
-   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
   },
   {
    "name": "DVCon India",
@@ -773,26 +755,26 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18",
-   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
+   "lastFetched": "2026-12-23",
+   "note": "Browser only: refuses scripts. No huddles listed on 23 Dec 2026."
   },
   {
-   "name": "Confluent Data Streaming World Tour (city list)",
-   "url": "https://events.confluent.io/dswt2026",
+   "name": "Confluent events",
+   "url": "https://www.confluent.io/events/",
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18",
-   "note": "Refuses scripts (403 on 23 Dec 2026): read it in the browser."
+   "lastFetched": "2026-12-23",
+   "note": "The 2026 Data Streaming World Tour is over (Bengaluru was 16 Apr). The 2027 tour should appear at events.confluent.io/dswt2027, which is browser only."
   },
   {
-   "name": "Cloudflare field marketing events (India roadshows)",
-   "url": "https://fieldmarketing.www.cloudflare.com/",
+   "name": "Cloudflare sign-up site",
+   "url": "https://fieldmarketing.www.cloudflare.com/sitemap.xml",
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18",
-   "note": "404 on 23 Dec 2026: find the new address or replace it."
+   "lastFetched": "2026-12-23",
+   "note": "Index of every Cloudflare field event. Run `hunt.py sitemap fieldmarketing.www.cloudflare.com`."
   },
   {
    "name": "Infoblox Exchange APJ",
@@ -1101,12 +1083,13 @@
    "lastFetched": "2026-12-18"
   },
   {
-   "name": "SAP India event finder (browser only; feed at sap.com/bin/sapdx/solrsearch)",
+   "name": "SAP India event finder",
    "url": "https://www.sap.com/india/events/finder.html",
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-23",
+   "note": "Browser only: open the In-person tab and page through it. Don't use its /bin/sapdx/ data feed; SAP's robots.txt forbids it."
   },
   {
    "name": "NürnbergMesse India calendar (embedded world India and other trade shows)",

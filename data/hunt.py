@@ -15,6 +15,7 @@ Usage:
   python3 -I data/hunt.py series                              # run `siblings` on every seed in data/series.json
   python3 -I data/hunt.py annual                              # yearly flagships at a fixed address (data/series.json): any new date?
   python3 -I data/hunt.py organisers [tech|fitness]            # organisers who keep hosting events but have no source of their own
+  python3 -I data/hunt.py health                              # sources that block us or are gone, which otherwise look like "nothing new"
   python3 -I data/hunt.py listing <url> [<url>...]            # calendars that list title/date/city as text (agencies, communities)
   python3 -I data/hunt.py dorks [Company ...]                 # print web-search queries
   python3 -I data/hunt.py social [tech|fitness|all]           # web-search queries for public X / Reddit / Instagram posts
@@ -29,8 +30,8 @@ from urllib.request import Request, urlopen
 from urllib.parse import urlsplit
 
 # An honest, self-identifying agent: never pose as a browser or another tool to get past a block.
-# events.sap.com answers 403 to scripts (only real browsers/curl get through): use SAP's India finder feed
-# (sap.com/bin/sapdx/solrsearch) or the browser for it instead.
+# events.sap.com answers 403 to scripts: read SAP's India event finder in the browser instead. Its data feed under
+# /bin/sapdx/ is off limits in sap.com's robots.txt.
 UA = {"User-Agent": "namma-tech-events-hunter/1.1 (+https://saqlainap.github.io/namma-events/)"}
 TODAY = date.today()
 
@@ -398,6 +399,26 @@ def cmd_organisers(args):
 # Event agencies (StrategINK runs MongoDB/Google Cloud/IBM roundtables) and communities (GrowthX hosts
 # Lenskart's hiring hackathon) list events as plain text blocks: title, date, city. The vendor's own site
 # often has no page. Find every block that names Bengaluru next to a date, and print it with its link.
+def cmd_health():
+    """One request per source (tech, fitness, live): print those that don't answer. Skips ones noted as browser only."""
+    import os
+    from concurrent.futures import ThreadPoolExecutor
+    D = os.path.dirname(os.path.abspath(__file__)); todo = []
+    for mode, f in (("tech", "sources.json"), ("fitness", "fitness/sources.json"), ("live", "live/sources.json")):
+        for s in json.load(open(os.path.join(D, f)))["sources"]:
+            if "browser only" not in (s["name"] + " " + (s.get("note") or "")).lower(): todo.append((mode, s))
+
+    def probe(x):
+        try:
+            with urlopen(Request(x[1]["url"], headers=UA), timeout=12) as r: return x, r.status
+        except Exception as e:
+            return x, getattr(e, "code", None) or e.__class__.__name__
+    bad = [r for r in ThreadPoolExecutor(16).map(probe, todo) if r[1] != 200]
+    for (mode, s), why in bad: print(f"  {why!s:12} {mode:8} {s['name'][:50]:50} {s['url']}")
+    print(f"{len(todo)} sources asked, {len(bad)} didn't answer. 403 = blocks us (read it in the browser and add 'Browser only' to its note), "
+          "404 = moved (find the new page), 429/timeout = try again later.")
+
+
 def cmd_listing(urls):
     for u in urls:
         try:
@@ -591,6 +612,7 @@ if __name__ == "__main__":
     elif cmd == "annual": cmd_annual()
     elif cmd == "organisers": cmd_organisers(args)
     elif cmd == "listing": cmd_listing(args)
+    elif cmd == "health": cmd_health()
     elif cmd == "dorks": print("\n".join(dorks(args)))
     elif cmd == "social": print("\n".join(social_queries(args[0] if args else "all")))
     elif cmd == "social-score": cmd_social_score(args)

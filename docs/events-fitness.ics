@@ -1735,6 +1735,19 @@ DESCRIPTION:ACP-sanctioned 1200 km brevet (BGB 1200) starting 06:00 from FK
 URL:https://www.audaxindia.in/event-e-10783
 END:VEVENT
 BEGIN:VEVENT
+UID:29657ba0aaa57ebd-2027-01-23@nammatechevents
+DTSTAMP:20261223T000000Z
+DTSTART:20270123T013000Z
+DTEND:20270123T033000Z
+SUMMARY:Endurance Community Meetup: Goals\, Races & Collaboration
+LOCATION:BHIVE Platinum Church Street Campus\, Bengaluru\, Church Street\, 
+ Bengaluru
+DESCRIPTION:A morning meetup\, not a run: share your 2027 fitness goal\, fi
+ nd training partners for the same races and build a shared race calendar f
+ or the year.\nRegister: https://luma.com/endurance-meetup01
+URL:https://luma.com/endurance-meetup01
+END:VEVENT
+BEGIN:VEVENT
 UID:9132f40c37df146d-2027-01-24@nammatechevents
 DTSTAMP:20261223T000000Z
 DTSTART;VALUE=DATE:20270124
