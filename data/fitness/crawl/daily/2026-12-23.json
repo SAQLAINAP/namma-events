@@ -1,0 +1,98 @@
+[
+ {
+  "title": "Christmas Night Run – Stride Run Club",
+  "date": "2026-12-24",
+  "endDate": null,
+  "time": "18:00-21:30",
+  "venue": "Tribal Brew Daily, Church Street",
+  "area": "Church Street",
+  "organizer": "Stride Run Club",
+  "platform": "Stride Run Club",
+  "url": "https://www.strideclub.in/events/christmas-night-run",
+  "domain": "Run clubs & Group runs",
+  "tags": [
+   "christmas",
+   "night run",
+   "3K",
+   "social run",
+   "beginner-friendly"
+  ],
+  "price": "₹899",
+  "perks": [
+   "Gym socks",
+   "Gym towel",
+   "Protein bars",
+   "Finisher patch",
+   "Sipper bottle",
+   "Snacks and beverages",
+   "LED fairy lights",
+   "Christmas props"
+  ],
+  "audience": "Beginner-friendly; all runners",
+  "description": "A festive 3 km evening run along Church Street, Brigade Road and MG Road with fairy lights and props, ending with a get-together at Tribal Brew Daily.",
+  "confidence": "high",
+  "seenOn": [
+   "Stride Run Club – events (strideclub.in)"
+  ]
+ },
+ {
+  "title": "Slay Run Club: Christmas Coffee Hop (Women-only)",
+  "date": "2026-12-25",
+  "endDate": null,
+  "time": "06:30-11:30",
+  "venue": "Cubbon Park (Bal Bhavan parking)",
+  "area": "Cubbon Park",
+  "organizer": "Slay Run Club (Stride Run Club)",
+  "platform": "Stride Run Club",
+  "url": "https://www.strideclub.in/events/slay-run-club-christmas-coffe-hop-women-only",
+  "domain": "Run clubs & Group runs",
+  "tags": [
+   "christmas",
+   "women-only",
+   "3K",
+   "coffee",
+   "beginner-friendly"
+  ],
+  "price": "₹1,199",
+  "perks": [
+   "South Indian breakfast",
+   "Pour-over demo and tasting",
+   "Coffee dessert",
+   "Slay band",
+   "Photos and videos"
+  ],
+  "audience": "Women only; beginner-friendly, group of 10",
+  "description": "An easy 3K in Cubbon Park followed by a roughly 2 km guided walk between coffee stops around Lavelle Road, with stories of old Bengaluru on the way.",
+  "confidence": "high",
+  "seenOn": [
+   "Stride Run Club – events (strideclub.in)"
+  ]
+ },
+ {
+  "title": "Strangers on Court IV",
+  "date": "2026-12-26",
+  "endDate": null,
+  "time": "19:00-21:00",
+  "venue": "Electronic City (exact court not stated)",
+  "area": "Electronic City",
+  "organizer": "Chal Yaaar Run Club",
+  "platform": "Endorfin",
+  "url": "https://www.endorfin.run/clubs/chalyaaar/events/92ca1b1e-bf6f-4065-b536-02edf3aab831",
+  "domain": "Racquet & Team tournaments",
+  "tags": [
+   "badminton",
+   "doubles",
+   "social"
+  ],
+  "price": "Free to RSVP",
+  "perks": [
+   "Random buddy matching"
+  ],
+  "audience": "All skill levels",
+  "description": "Two-hour badminton mixer with rotating doubles, randomly matched partners and friendly competition.",
+  "confidence": "medium",
+  "seenOn": [
+   "Endorfin – Bengaluru run clubs"
+  ]
+ }
+]

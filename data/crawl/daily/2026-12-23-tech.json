@@ -1,0 +1,639 @@
+[
+ {
+  "title": "Manus Makerspace | Manus Community Event - Bengaluru",
+  "date": "2026-12-24",
+  "endDate": null,
+  "time": "16:00-20:00",
+  "venue": "STEAM Varsity Makerspace Bengaluru, 1st Floor, 778, N Damodaran Rd, A Block, Sahakar Nagar, Bengaluru 560092",
+  "area": "Sahakar Nagar",
+  "organizer": "Yash Mukesh, Manus Community",
+  "platform": "Luma",
+  "url": "https://luma.com/mi9eyt7q",
+  "domain": "AI & ML",
+  "tags": [
+   "AI agents",
+   "robotics",
+   "VR",
+   "3D printing",
+   "buildathon"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "10,000 Manus credits",
+   "Dinner",
+   "Tea, coffee and cookies",
+   "Prize for the winning team"
+  ],
+  "audience": "Makers and curious builders, technical or not; about 50 participants",
+  "description": "Try VR, drones, 3D printing and robotics, then build a prototype in teams of two or three with Manus AI and pitch it.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "eChai Koramangala Startup Demo Day",
+  "date": "2026-12-26",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Founder Startup House Koramangala, No. 384, 1st A Main Rd, 7th Block, Koramangala, Bengaluru 560095",
+  "area": "Koramangala",
+  "organizer": "eChai Ventures",
+  "platform": "eChai",
+  "url": "https://echai.ventures/events/echai-startup-demo-day-in-bengaluru-koramangala-edition-dec-26-2026",
+  "domain": "Startups",
+  "tags": [
+   "demo day",
+   "founders",
+   "feedback",
+   "networking"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Early-stage founders and people who want to see what they are building",
+  "description": "A few founders walk the room through their live product or website and take questions and feedback. Runs in parallel with a separate HSR Layout edition.",
+  "confidence": "high",
+  "seenOn": [
+   "eChai Ventures",
+   "HeapHeapHurray",
+   "Techsnap",
+   "Jamao",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Sandbox #12: Nights & Weekends",
+  "date": "2026-12-27",
+  "endDate": null,
+  "time": "20:00-22:30",
+  "venue": "Tapas Reading Cafe, 2nd Floor, 2628, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Aretaxia (RB Bharath)",
+  "platform": "Luma",
+  "url": "https://luma.com/4nay4zk2",
+  "domain": "Startups",
+  "tags": [
+   "co-working",
+   "side projects",
+   "demos",
+   "builders"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Anyone working on a project or wanting to see what others are building",
+  "description": "Weekly co-working and demo session where people work on their own projects, show progress and swap feedback.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "CloudCraft: Hands-On with AWS",
+  "date": "2026-12-28",
+  "endDate": null,
+  "time": "11:25-13:25",
+  "venue": "Computer Lab, Sri Sairam College of Engineering, Bengaluru",
+  "area": null,
+  "organizer": "AWS SBG at Sri Sairam College of Engineering",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/aws-sbg-at-sri-sairam-college-of-engineering/events/317875251/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "AWS",
+   "EC2",
+   "Lambda",
+   "Docker",
+   "ECS",
+   "students"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Students and beginners; no advanced AWS experience needed",
+  "description": "Student-run workshop introducing EC2, Lambda, containers, ECS and S3 through guided practice.",
+  "confidence": "medium",
+  "seenOn": [
+   "Meetup Bangalore tech"
+  ]
+ },
+ {
+  "title": "Funda Meetup BLR",
+  "date": "2026-12-28",
+  "endDate": null,
+  "time": "18:00-21:00",
+  "venue": null,
+  "area": "HSR Layout",
+  "organizer": "Inkle, Anand Krishna, Kartik from Springworks, Ranvir Singh",
+  "platform": "Luma",
+  "url": "https://luma.com/avhxlwpu",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Dinner and drinks"
+  ],
+  "audience": null,
+  "description": "Small get-together for Funda.club and friends in HSR Layout; the address is shared after RSVP.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Life Skills with Gen AI by GenAIForYoungMinds (Malleswaram)",
+  "date": "2026-12-28",
+  "endDate": null,
+  "time": "10:00-13:00",
+  "venue": "KIDZEE - Malleswaram, 2, 12th Cross, 6th Main, Malleshwaram, Bengaluru 560003",
+  "area": "Malleshwaram",
+  "organizer": "GenAIForYoungMinds (Harsha P)",
+  "platform": "District",
+  "url": "https://www.district.in/events/life-skills-with-gen-ai-by-genaiforyoungminds-dec28-2026-buy-tickets",
+  "domain": "AI & ML",
+  "tags": [
+   "generative AI",
+   "kids",
+   "workshop"
+  ],
+  "price": "₹999",
+  "perks": [
+   "Certificate",
+   "Take-home goodies",
+   "Snacks"
+  ],
+  "audience": "Children aged 8-14",
+  "description": "Three-hour camp where children use generative AI for art, games, planning and problem solving.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Robotics & AI Winter Camp",
+  "date": "2026-12-28",
+  "endDate": "2027-01-10",
+  "time": null,
+  "venue": "STEAM Varsity Makerspace Bengaluru, 1st Floor, 778, N Damodaran Rd, A Block, Sahakar Nagar, Bengaluru 560092",
+  "area": "Sahakar Nagar",
+  "organizer": "STEAM Varsity Private Limited",
+  "platform": "District",
+  "url": "https://www.district.in/events/robotics-ai-winter-camp-dec28-2026-buy-tickets",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "robotics",
+   "AI",
+   "coding",
+   "students",
+   "workshop"
+  ],
+  "price": "₹999",
+  "perks": [],
+  "audience": "School-age students; bring a laptop",
+  "description": "Hands-on camp covering robot components, AI basics, coding and design thinking, run in multiple slots through 10 January.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "SHERLOCKED",
+  "date": "2026-12-31",
+  "endDate": null,
+  "time": "10:00-15:00",
+  "venue": "A-001, Don Bosco Institute of Technology (DBIT), Bengaluru",
+  "area": null,
+  "organizer": "AWS SBG at Don Bosco Institute of Technology",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/aws-sbg-at-don-bosco-institute-of-technology/events/317916007/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "AWS",
+   "cybersecurity",
+   "quiz",
+   "students"
+  ],
+  "price": "₹90 per team",
+  "perks": [],
+  "audience": "5th-semester DBIT students only, in teams of three",
+  "description": "Mystery-themed technical contest with a quiz, a digital investigation round and a solution pitch built around AWS services.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup Bangalore tech"
+  ]
+ },
+ {
+  "title": "Panasonic IGNITION Connect - In person meeting with Panasonic team | Bengaluru",
+  "date": "2027-01-07",
+  "endDate": null,
+  "time": "15:30-18:00",
+  "venue": null,
+  "area": null,
+  "organizer": "IvyCap Ventures, Panasonic, Karnataka Digital Economy Mission",
+  "platform": "Luma",
+  "url": "https://luma.com/ealp27if",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "hyperspectral imaging",
+   "deep tech",
+   "startups",
+   "corporate venture"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Startups, deep-tech companies, researchers and system integrators",
+  "description": "Panasonic presents its hyperspectral camera technology and discusses how startups can build on it through the IGNITION Challenge 2.0.",
+  "confidence": "medium",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Build Agents with Omega",
+  "date": "2027-01-08",
+  "endDate": null,
+  "time": "17:00-19:00",
+  "venue": null,
+  "area": null,
+  "organizer": "Future AGI (Salil Kolhe)",
+  "platform": "Luma",
+  "url": "https://luma.com/future-bzpc",
+  "domain": "AI & ML",
+  "tags": [
+   "AI agents"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": null,
+  "description": "In-person session on building agents with Omega, listed by Future AGI. The page gives no further details yet.",
+  "confidence": "medium",
+  "seenOn": [
+   "Jamao"
+  ]
+ },
+ {
+  "title": "The Changing DNA of Software Engineering!",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "11:00-13:45",
+  "venue": "43 Workspace, Kalyan Nagar, Bengaluru",
+  "area": "Kalyan Nagar",
+  "organizer": "Data and AI Forum, Platformatory",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/data-ai-forum/events/317918098/",
+  "domain": "AI & ML",
+  "tags": [
+   "forward deployed engineering",
+   "AI agents",
+   "context engineering",
+   "enterprise AI"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Software, data, AI and platform engineers, architects, product managers and technology leaders",
+  "description": "First Bengaluru meetup on forward deployed engineering: taking enterprise AI from prototype to production and linking agents to legacy systems.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup Bangalore tech"
+  ]
+ },
+ {
+  "title": "Evening with StartupFounders in HSR - Edition 04",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "18:00-19:00",
+  "venue": null,
+  "area": "HSR Layout",
+  "organizer": "The Ecosystem Community (Rishav Agarwal)",
+  "platform": "Luma",
+  "url": "https://luma.com/ev3r95iy",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "roundtable",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Startup founders (10-15 approved)",
+  "description": "Curated one-hour circle in which 10-15 approved founders talk through their goals, problems and the help they need.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Startup Showcase & Networking by OJone × Sthaapith",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "OJone Building, 72, Service Rd, LRDE Layout, Doddanekundi, Marathahalli, Bengaluru 560037",
+  "area": "Marathahalli",
+  "organizer": "Sthaapith, OJone",
+  "platform": "Luma",
+  "url": "https://luma.com/j4qjb4bd",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "pitching",
+   "networking"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, co-founders and aspiring entrepreneurs",
+  "description": "Second edition of an evening with elevator pitches from everyone and longer slots for four featured founders.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Evening with StartupFounders in HSR - Edition 05",
+  "date": "2027-01-16",
+  "endDate": null,
+  "time": "18:00-19:00",
+  "venue": null,
+  "area": "HSR Layout",
+  "organizer": "The Ecosystem Community (Rishav Agarwal)",
+  "platform": "Luma",
+  "url": "https://luma.com/lgfk6g60",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "roundtable",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Startup founders (10-15 approved)",
+  "description": "Curated one-hour circle in which 10-15 approved founders talk through their goals, problems and the help they need.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Founder Pitches by CEDAT",
+  "date": "2027-01-19",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Cortis Medtech Pvt. Ltd, 36, 14th Main Rd, E-block extension, Sahakar Nagar, Hebbal, Bengaluru 560092",
+  "area": "Sahakar Nagar",
+  "organizer": "CEDAT",
+  "platform": "Luma",
+  "url": "https://luma.com/z1ewv53x",
+  "domain": "Startups",
+  "tags": [
+   "pitching",
+   "founders",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Startup founders, professionals and ecosystem enablers",
+  "description": "Pitch evening where startups present, get feedback and meet others in the ecosystem.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "AGENTIC FRONTIER - Founder's & VC",
+  "date": "2027-01-21",
+  "endDate": null,
+  "time": "18:00-22:00",
+  "venue": null,
+  "area": "Koramangala",
+  "organizer": "HighTable VC",
+  "platform": "Luma",
+  "url": "https://luma.com/u6u51eyc",
+  "domain": "Startups",
+  "tags": [
+   "agentic AI",
+   "venture capital",
+   "founders"
+  ],
+  "price": "Free (approval required; invite-only)",
+  "perks": [],
+  "audience": "AI and deep-tech founders, VCs, angel investors and enterprise innovation teams",
+  "description": "Invite-only gathering of founders and investors on agentic AI, funding and expansion, with some pitch slots.",
+  "confidence": "medium",
+  "seenOn": [
+   "Jamao"
+  ]
+ },
+ {
+  "title": "Future Workforce Summit 2027",
+  "date": "2027-01-22",
+  "endDate": null,
+  "time": "15:30-19:00",
+  "venue": "Sheraton Grand Bangalore Hotel at Brigade Gateway, 26/1 Dr. Rajkumar Road, Malleswaram, Rajajinagar, Bengaluru 560055",
+  "area": "Rajajinagar",
+  "organizer": "Elev AI Technology and Services",
+  "platform": "District",
+  "url": "https://www.district.in/events/future-workforce-summit-2027-jan22-2027-buy-tickets",
+  "domain": "Enterprise",
+  "tags": [
+   "AI",
+   "future of work",
+   "HR",
+   "leadership"
+  ],
+  "price": "₹1,500",
+  "perks": [
+   "Food and drinks"
+  ],
+  "audience": "CXOs, HR and L&D leaders, founders, academics and student representatives",
+  "description": "Summit on how companies should hire, train and organise people as AI changes work, with talks and interactive workshops.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Hackyard House Demo Day · Cohort 01",
+  "date": "2027-01-23",
+  "endDate": null,
+  "time": "16:00-20:00",
+  "venue": null,
+  "area": "BTM Layout",
+  "organizer": "Hackyard",
+  "platform": "Luma",
+  "url": "https://luma.com/1w7gycla",
+  "domain": "Startups",
+  "tags": [
+   "demo day",
+   "investors",
+   "founders"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Investors, founders and operators",
+  "description": "Up to 20 founders demo working products to investors after a four-week residency in Bengaluru; an online option is also offered.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "Evening with StartupFounders in HSR - Edition 06",
+  "date": "2027-02-13",
+  "endDate": null,
+  "time": "18:00-19:00",
+  "venue": null,
+  "area": "HSR Layout",
+  "organizer": "The Ecosystem Community (Rishav Agarwal)",
+  "platform": "Luma",
+  "url": "https://luma.com/2gj8s32e",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "roundtable",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Startup founders (10-15 approved)",
+  "description": "Curated one-hour circle in which 10-15 approved founders talk through their goals, problems and the help they need.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "AIBoomi ONE '27 · Developer Day",
+  "date": "2027-03-01",
+  "endDate": null,
+  "time": "09:00-21:00",
+  "venue": null,
+  "area": null,
+  "organizer": "AIBoomi",
+  "platform": "Luma",
+  "url": "https://luma.com/one27-developer-day",
+  "domain": "AI & ML",
+  "tags": [
+   "AI infrastructure",
+   "system design",
+   "AI-native products",
+   "engineering leaders"
+  ],
+  "price": "₹7,000 early bird; ₹10,000 regular (approval required)",
+  "perks": [
+   "ONE app access",
+   "ONE Social on 5 March"
+  ],
+  "audience": "Technical cofounders, CTOs, engineering heads and senior engineers",
+  "description": "One day of technical deep dives and workshops on AI infrastructure and architecture, part of the AIBoomi ONE week.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Founders-only Networking Mixer",
+  "date": "2027-04-03",
+  "endDate": null,
+  "time": "17:30-19:00",
+  "venue": null,
+  "area": null,
+  "organizer": "Coffee with Founders (Prabhakaran)",
+  "platform": "Luma",
+  "url": "https://luma.com/3n342jgp",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Founders; investors and operators case by case",
+  "description": "Informal mixer for founders to swap ideas and find collaborators.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Secure Nation Expo 2027",
+  "date": "2027-04-16",
+  "endDate": "2027-04-17",
+  "time": null,
+  "venue": "Bangalore International Exhibition Centre (BIEC), Bengaluru",
+  "area": "Madavara",
+  "organizer": "Services International",
+  "platform": "Organiser site",
+  "url": "https://securenationexpo.com/",
+  "domain": "Security",
+  "tags": [
+   "security technology",
+   "surveillance",
+   "expo"
+  ],
+  "price": "Paid registration (fee not stated)",
+  "perks": [],
+  "audience": "Security industry buyers, suppliers and professionals",
+  "description": "Two-day trade expo for the security industry.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "India Electric Motor Expo & Powertrain & Traction Expo 2027",
+  "date": "2027-04-22",
+  "endDate": "2027-04-24",
+  "time": null,
+  "venue": "Bangalore International Exhibition Centre (BIEC), Bengaluru",
+  "area": "Madavara",
+  "organizer": "India Electric Motor Expo",
+  "platform": "Organiser site",
+  "url": "https://tradeshows.tradeindia.com/iemexpo/",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "electric motors",
+   "EV powertrain",
+   "automation",
+   "expo"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Motor, EV and powertrain manufacturers and suppliers",
+  "description": "Co-located trade shows on electric motors, drive systems and EV powertrain and traction technology.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "DEF-TECH Bharat 2027",
+  "date": "2027-05-19",
+  "endDate": "2027-05-21",
+  "time": null,
+  "venue": "Bangalore International Exhibition Centre (BIEC), Bengaluru",
+  "area": "Madavara",
+  "organizer": "DEF-TECH Bharat",
+  "platform": "Organiser site",
+  "url": "https://www.deftechbharat.com/",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "defence",
+   "aerospace",
+   "space tech",
+   "expo"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Defence, aerospace and space technology companies and professionals",
+  "description": "Three-day expo on aerospace, defence and space technology.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ }
+]

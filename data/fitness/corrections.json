@@ -157,5 +157,11 @@
  "https://www.indiarunning.com/events/theglampieslakerunfebruary2027edition-49763": {
   "url": "https://beathlit.bibevents.com/beathlit-lake-run-feb-2027",
   "platform": "BibEvents"
+ },
+ "https://www.playmatches.com/bengaluru/tournaments/6s-championship/31f2543b-cff0-4258-b31f-078652ecbcc5": {
+  "date": "2027-01-24",
+  "description": "Knockout junior badminton singles tournament with trophies and cash prizes for winners and runners-up.",
+  "confidence": "high",
+  "why": "the Playmatches page now shows Sunday 24 January 2027 in both the header and the tournament details; was 27 Dec (checked 2026-12-23)"
  }
 }

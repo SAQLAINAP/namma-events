@@ -224,6 +224,11 @@
 "img": "https://echai.ventures/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTQ2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--60e2a56ec671b642ce955620e80574473d869e6f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxNjAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--6b478a64ee1d1eed50be1bdd66ac4a33b42e886f/eChai%20at%20Urban%20Vault.jpg",
 "why": "og:image"
 },
+"https://echai.ventures/events/echai-startup-demo-day-in-bengaluru-koramangala-edition-dec-26-2026": {
+"checked": "2026-12-23",
+"img": "https://echai.ventures/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTQ2OCwicHVyIjoiYmxvYl9pZCJ9fQ==--fd9560feaa8b7e80ba964319f3e939dd06169c89/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxNjAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--6b478a64ee1d1eed50be1bdd66ac4a33b42e886f/eChai%20Social.jpg",
+"why": "og:image"
+},
 "https://event.foundryco.com/cio-100-leadership-live-in/": {
 "checked": "2026-12-19",
 "img": "https://event.foundryco.com/wp-content/uploads/sites/10/2025/11/CIO-100-Leadership.png",
@@ -335,12 +340,12 @@
 "why": "no share image"
 },
 "https://in.bookmyshow.com/activities/raghu-dixit-live-in-concert/et908p2c6h": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/agam-band-three-forces-one-stage/et3qly3iit": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
@@ -355,12 +360,12 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/deva-s-musical-tribute-gaana-habba/etin71nr27": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/dharohar-ustad-shujaat-husain-khan-live-in-concert/eten53kn53": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
@@ -370,7 +375,7 @@
 "why": "og:image"
 },
 "https://in.bookmyshow.com/events/foo-fighters-india-tour-2027-bengaluru/ET00502948": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
@@ -380,7 +385,7 @@
 "why": "og:image"
 },
 "https://in.bookmyshow.com/events/gotilo-india-tour-ft-aditya-gadhvi-bengaluru/etp2yee752": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
@@ -392,12 +397,12 @@
 "why": "og:image of www.passly.in (same event; own page: page 403)"
 },
 "https://in.bookmyshow.com/events/khan-saab-roohdari-india-tour/et5x4p5tze": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/sajna-ve-sajna-gurdas-maan-tour-bengaluru/et892g5z27": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
@@ -414,12 +419,12 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/tcs-ruhaniyat-bengaluru/et6ny4hv4r": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/unlimited-31/et4q03apd7": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
@@ -429,17 +434,17 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/sports/11-59-run/et0ha8q9t2": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
 "https://in.bookmyshow.com/sports/bangalore-5k-challenge-2026/ET00525588": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
 "https://in.bookmyshow.com/sports/burn-x-fit-marathon-2027/ET00525511": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
@@ -449,7 +454,7 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/sports/pride-run-2027/etno8xh8d5": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
@@ -575,6 +580,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/sr/312832f9-d88e-4f42-adb2-140f45cdbfb7.png",
 "why": "og:image"
 },
+"https://luma.com/1w7gycla": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/jm/b6efbf31-9803-4e1f-902d-99979964ad8e.png",
+"why": "og:image"
+},
 "https://luma.com/1zocvrjd": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/mk/6b137b3c-69a5-44cb-a4f0-4cf2dbd3d3e5.png",
@@ -588,6 +598,11 @@
 "https://luma.com/24mtsc4u": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/el/87b0479b-ad7b-4451-b337-a931ef6a0077.png",
+"why": "og:image"
+},
+"https://luma.com/2gj8s32e": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/b3/5e12274a-2678-4900-8b90-07b02dc36105.png",
 "why": "og:image"
 },
 "https://luma.com/2m9thjxu": {
@@ -608,6 +623,16 @@
 "https://luma.com/395hxi1s": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/0z/5c7d7baf-7111-4316-8fbd-9d037c96fedb.png",
+"why": "og:image"
+},
+"https://luma.com/3n342jgp": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/90/97982de2-5395-402b-83a9-7eddecd65c70.png",
+"why": "og:image"
+},
+"https://luma.com/4nay4zk2": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/k4/3215e11b-bf65-4baf-96d2-9b4dfc775933.png",
 "why": "og:image"
 },
 "https://luma.com/4w6tmg2y": {
@@ -695,6 +720,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/o4/b44f49db-7e1d-4e98-a7f7-71c2acab1dde.png",
 "why": "og:image"
 },
+"https://luma.com/avhxlwpu": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gr/c44c45c3-eb06-48e2-aefd-3645636aafb6.png",
+"why": "og:image"
+},
 "https://luma.com/browse-alx5": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/5v/a07b5b91-d8dc-4b4d-a46a-d7598b33ed22.png",
@@ -780,6 +810,16 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/6s/8ac94ef4-b5bf-41fa-906f-f1d475f3c380.png",
 "why": "og:image"
 },
+"https://luma.com/ealp27if": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/8w/47232638-ca77-4470-b6f1-78a6ed024de8.png",
+"why": "og:image"
+},
+"https://luma.com/ev3r95iy": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/h2/fdb08761-3c42-4843-91a6-8268e465c12e.png",
+"why": "og:image"
+},
 "https://luma.com/exx7cd47": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hp/07750b56-755a-45e8-a2c5-aa6c60e7a362.png",
@@ -793,6 +833,11 @@
 "https://luma.com/fedvfkyn": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hx/3d1bbb6c-7179-48a5-aee2-cf12fef010a5.png",
+"why": "og:image"
+},
+"https://luma.com/future-bzpc": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/fb/8c1f3495-a4eb-47d5-b6ab-e607a8fca0bb.png",
 "why": "og:image"
 },
 "https://luma.com/fwxra365": {
@@ -833,6 +878,11 @@
 "https://luma.com/j0x621e7": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/au/d8d80684-f3a4-4fd0-9c8f-137d7942efac.png",
+"why": "og:image"
+},
+"https://luma.com/j4qjb4bd": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/av/2cdb44d6-9f43-4982-9379-b7407ba06bfb.png",
 "why": "og:image"
 },
 "https://luma.com/jud5uevc": {
@@ -890,6 +940,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/t5/2bc7a7ff-eafa-4e8e-9614-e72eb11c09d6.png",
 "why": "og:image"
 },
+"https://luma.com/lgfk6g60": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ta/132dc49a-99fa-40ba-af07-24f24b660cd2.png",
+"why": "og:image"
+},
 "https://luma.com/lptuxeux": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/nb/248b5f1b-c28a-4f9a-a661-94b6b9085991.png",
@@ -915,6 +970,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/w6/3caf906f-d8aa-4418-a21a-f2a1c0fe5df5.png",
 "why": "og:image"
 },
+"https://luma.com/mi9eyt7q": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/nx/67a904da-b59b-4f69-9e7b-8cf3fb761324.png",
+"why": "og:image"
+},
 "https://luma.com/mj2my4e8": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/6s/bf638dc2-2539-42f9-9106-ad4dc76b3672.png",
@@ -938,6 +998,11 @@
 "https://luma.com/o2t75i0w": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/md/0caf3292-2b7c-4302-9076-bd5d1d256a45.png",
+"why": "og:image"
+},
+"https://luma.com/one27-developer-day": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wi/793ae9bb-1d49-4aa6-95ae-adc934e9c8a0.png",
 "why": "og:image"
 },
 "https://luma.com/one27-early-stage-bootcamp": {
@@ -988,6 +1053,11 @@
 "https://luma.com/p6twbphi": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/t4/034ea5a6-6874-466d-a658-5546917cbfab.png",
+"why": "og:image"
+},
+"https://luma.com/pskw9lpz": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/p9/5158684b-fd63-49cd-8c99-371e16347537.png",
 "why": "og:image"
 },
 "https://luma.com/q23smtb2": {
@@ -1073,6 +1143,11 @@
 "https://luma.com/tpvbpmjx": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/13/1e06296e-de37-4791-99b4-f1aa5578ab9e.png",
+"why": "og:image"
+},
+"https://luma.com/u6u51eyc": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/jr/d9b4690c-d43b-4d3c-888f-30d8b423dacc.png",
 "why": "og:image"
 },
 "https://luma.com/up3e10g7": {
@@ -1163,6 +1238,11 @@
 "https://luma.com/ywzs3j4p": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/p9/6399f907-7b33-476b-aa02-a9c0dff31bef.png",
+"why": "og:image"
+},
+"https://luma.com/z1ewv53x": {
+"checked": "2026-12-23",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/kd/0b06df35-3717-42e1-a0cc-83cbd1cd6174.png",
 "why": "og:image"
 },
 "https://luma.com/zojyqlj3": {
@@ -1315,8 +1395,13 @@
 "img": null,
 "why": "no share image"
 },
+"https://securenationexpo.com/": {
+"checked": "2026-12-23",
+"img": null,
+"why": "no share image"
+},
 "https://swe.org/calendar/we-local-bengaluru-india/": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
@@ -1338,6 +1423,11 @@
 "https://thumpn.com/event/WZ2U98/circus-bengaluru-2026": {
 "checked": "2026-12-19",
 "img": "https://media.thumpn.com/event/evt-WZ2U98/cover-image/evt-wz2u98-b0b88a69.webp",
+"why": "og:image"
+},
+"https://tradeshows.tradeindia.com/iemexpo/": {
+"checked": "2026-12-23",
+"img": "https://iemexpo.com/assets/img/about.webp",
 "why": "og:image"
 },
 "https://tuffmanindia.com/races/bengaluru-half-marathon.html": {
@@ -1450,6 +1540,11 @@
 "img": "https://www.dccindiaexpo.com/assets/images/banner-dcc.jpg",
 "why": "og:image"
 },
+"https://www.deftechbharat.com/": {
+"checked": "2026-12-23",
+"img": null,
+"why": "no share image"
+},
 "https://www.dicyfor.com/bangalore-2027": {
 "checked": "2026-12-19",
 "img": null,
@@ -1488,6 +1583,11 @@
 "https://www.district.in/events/francis-mercier-live-cavore-dec23-2026-buy-tickets": {
 "checked": "2026-12-19",
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M9AW1K87KFR33RHXKGJ4AR9D.png",
+"why": "og:image"
+},
+"https://www.district.in/events/future-workforce-summit-2027-jan22-2027-buy-tickets": {
+"checked": "2026-12-23",
+"img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01MAE6VAMH7F3CNE0CCJS8PGXV.jpg",
 "why": "og:image"
 },
 "https://www.district.in/events/generative-agentic-ai-workshop-at-iiit-bangalore-feb6-2027-buy-tickets": {
@@ -1545,6 +1645,11 @@
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M97XSC6DSY86NC45XR003M6G.png",
 "why": "og:image"
 },
+"https://www.district.in/events/life-skills-with-gen-ai-by-genaiforyoungminds-dec28-2026-buy-tickets": {
+"checked": "2026-12-23",
+"img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M9JH77MQEN5PN95JC3RP41A0.jpg",
+"why": "og:image"
+},
 "https://www.district.in/events/mercedesbenz-indian-padel-tour-city-open-bengaluru-30-jan21-2027-buy-tickets": {
 "checked": "2026-12-19",
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M9T854W92T34BR1GBWHC2MWG.png",
@@ -1563,6 +1668,11 @@
 "https://www.district.in/events/nye-after-zero-2027-dec31-2026-buy-tickets": {
 "checked": "2026-12-19",
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M8EPJQWKQT7PKRKJDKQF7B5R.png",
+"why": "og:image"
+},
+"https://www.district.in/events/robotics-ai-winter-camp-dec28-2026-buy-tickets": {
+"checked": "2026-12-23",
+"img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01MACSAY29RZHWBX2ZMR250HBJ.jpg",
 "why": "og:image"
 },
 "https://www.district.in/events/rugged-rush-bengaluru-buy-tickets": {
@@ -1607,6 +1717,11 @@
 },
 "https://www.endorfin.run/clubs/bengalurufrontrunners": {
 "checked": "2026-12-21",
+"img": null,
+"why": "image host's robots.txt says no"
+},
+"https://www.endorfin.run/clubs/chalyaaar/events/92ca1b1e-bf6f-4065-b536-02edf3aab831": {
+"checked": "2026-12-23",
 "img": null,
 "why": "image host's robots.txt says no"
 },
@@ -1701,7 +1816,7 @@
 "why": "og:image"
 },
 "https://www.imtex.in/": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
@@ -1800,6 +1915,16 @@
 "img": null,
 "why": "image host's robots.txt says no"
 },
+"https://www.meetup.com/aws-sbg-at-don-bosco-institute-of-technology/events/317916007/": {
+"checked": "2026-12-23",
+"img": null,
+"why": "image host's robots.txt says no"
+},
+"https://www.meetup.com/aws-sbg-at-sri-sairam-college-of-engineering/events/317875251/": {
+"checked": "2026-12-23",
+"img": null,
+"why": "image host's robots.txt says no"
+},
 "https://www.meetup.com/azure-sql-bangalore-user-group-meetup/events/317510607/": {
 "checked": "2026-12-19",
 "img": null,
@@ -1832,6 +1957,11 @@
 },
 "https://www.meetup.com/data-ai-forum/events/317669016/": {
 "checked": "2026-12-19",
+"img": null,
+"why": "image host's robots.txt says no"
+},
+"https://www.meetup.com/data-ai-forum/events/317918098/": {
+"checked": "2026-12-23",
 "img": null,
 "why": "image host's robots.txt says no"
 },
@@ -2131,7 +2261,7 @@
 "why": "og:image"
 },
 "https://www.racesindia.com/races/bengaluru-mountain-festival": {
-"checked": "2026-12-19",
+"checked": "2026-12-23",
 "img": null,
 "why": "page 403"
 },
@@ -2165,9 +2295,19 @@
 "img": null,
 "why": "no share image"
 },
+"https://www.strideclub.in/events/christmas-night-run": {
+"checked": "2026-12-23",
+"img": "https://ienotcjldormdxrzukpk.supabase.co/storage/v1/object/public/stride-assets/images/events/christmas-night-run-mxzncxd8.webp",
+"why": "og:image"
+},
 "https://www.strideclub.in/events/oppo-reno-run": {
 "checked": "2026-12-19",
 "img": "https://ienotcjldormdxrzukpk.supabase.co/storage/v1/object/public/stride-assets/images/events/oppo-reno-run-mxoprrhf.webp",
+"why": "og:image"
+},
+"https://www.strideclub.in/events/slay-run-club-christmas-coffe-hop-women-only": {
+"checked": "2026-12-23",
+"img": "https://ienotcjldormdxrzukpk.supabase.co/storage/v1/object/public/stride-assets/images/events/slay-run-club-christmas-coffee-hop-women-only-mxyeupmb.webp",
 "why": "og:image"
 },
 "https://www.strideclub.in/events/slay-run-club-secret-santa-run-women-only": {

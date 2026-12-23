@@ -1,11 +1,11 @@
 {
  "web": {
-  "version": "b237a7f24097",
+  "version": "0f4ab9c8451a",
   "minBuild": 2,
   "files": [
    {
     "path": "index.html",
-    "sha256": "8467f24ec9f31366b5862c02a725fe5b3ce4cb36cacf5894c9603b8c16f10258"
+    "sha256": "8f24f00c89b5aa9b782b83da3ee967450daa333aef85ebf3c8419c8596c72537"
    },
    {
     "path": "live.html",
@@ -21,7 +21,7 @@
    },
    {
     "path": "manifest.webmanifest",
-    "sha256": "cd6c1eb12e65fbb096ad0109909a6daad22f6478b9af13e39650277351cd7c9c"
+    "sha256": "b2dbda73e7bba409907b7aca2b0e9a942114d2beae0c5373732e3158d341ab70"
    }
   ]
  },

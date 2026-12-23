@@ -1,5 +1,140 @@
 [
 {
+"title": "Why Can't We Manufacture Chips at Home?",
+"date": "2026-12-22",
+"endDate": null,
+"time": "15:30-17:00",
+"venue": "Autonomize AI, HM Eleganza, 31 & 31/1, Museum Rd, near Church Street, Ashok Nagar, Bengaluru 560001",
+"area": "Ashok Nagar",
+"organizer": "Autonomize AI",
+"platform": "Luma",
+"url": "https://luma.com/os3j9dl0",
+"domain": "Hardware & IoT",
+"tags": [
+"semiconductors",
+"chip fabrication",
+"AI",
+"physics",
+"deep tech"
+],
+"price": "Free (approval required; waitlist)",
+"perks": [],
+"audience": "Engineers, founders and anyone curious about hardware and semiconductor manufacturing",
+"description": "Talk by Aishwarya Das, COO and co-founder of Dirac Labs, on how far affordable hardware and AI can go toward microscopic fabrication and why chip manufacturing is still out of reach for individuals.",
+"confidence": "high",
+"seenOn": [
+"Luma Bengaluru",
+"HeapHeapHurray",
+"Hidden Events",
+"Bengaluru2Go",
+"Techsnap"
+]
+},
+{
+"title": "The Next Consumer Breakout",
+"date": "2026-12-22",
+"endDate": null,
+"time": "19:00-23:00",
+"venue": "HAL 2nd Stage, Indiranagar, Bengaluru (exact venue shared after registration approval)",
+"area": "Indiranagar",
+"organizer": "Anushka Chib and Vaishak P (Nexus Venture Partners)",
+"platform": "Luma",
+"url": "https://luma.com/1zocvrjd",
+"domain": "Startups",
+"tags": [
+"consumer",
+"founders",
+"investors",
+"ai"
+],
+"price": "Free (approval required)",
+"perks": [],
+"audience": null,
+"description": "Evening hosted by two Nexus Venture Partners investors on where consumer products are opening up as AI changes what small teams can ship and user habits shift.",
+"confidence": "medium",
+"seenOn": [
+"AllEvents Bangalore"
+]
+},
+{
+"title": "Namma Bengaluru Startups Meetup by CEDAT",
+"date": "2026-12-22",
+"endDate": null,
+"time": "6:00 PM - 8:00 PM",
+"venue": "Kaarya Shared Workspaces, 2nd Floor",
+"area": "J. P. Nagar",
+"organizer": "Akash Akku - Nexin of Startups, Communities & Ecosystems",
+"platform": "Meetup",
+"url": "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317352674/",
+"domain": "Startups",
+"tags": [
+"Networking"
+],
+"price": "Free",
+"perks": [],
+"audience": "Founders",
+"description": "Building a startup? Or already running one?",
+"confidence": "high",
+"seenOn": "meetup.com event page (via meetup.com/find Bangalore Tech or group events page)"
+},
+{
+"title": "Mappls World Builder Night: Build real world apps, games, experiences, solutions",
+"date": "2026-12-22",
+"endDate": null,
+"time": "18:30-21:30",
+"venue": "MapmyIndia, 4th Floor, 1134, 100 Feet Rd, HAL 2nd Stage, Indiranagar, Bengaluru 560008",
+"area": "Indiranagar",
+"organizer": "Mappls (MapmyIndia)",
+"platform": "Luma",
+"url": "https://luma.com/hs1ahssl",
+"domain": "Dev & Web",
+"tags": [
+"maps",
+"3d",
+"build-night",
+"prompt-building",
+"hackathon"
+],
+"price": "Free",
+"perks": [
+"Refreshments"
+],
+"audience": "Builders, founders, developers, product teams and marketers; no coding required (30 in-person seats, also online)",
+"description": "Hands-on evening at the Mappls Indiranagar office building apps, games and experiences on Mappls World, a realistic 3D world model of Earth, with a demo and quickstart; teams form on the day.",
+"confidence": "high",
+"seenOn": [
+"Bengaluru2Go"
+]
+},
+{
+"title": "GRID TO CLOUD",
+"date": "2026-12-21",
+"endDate": "2026-12-22",
+"time": "10:00-15:00",
+"venue": "EEE Lab, Don Bosco Institute of Technology, Kumbalgodu, Mysore Road, Bengaluru 560074",
+"area": "Kumbalgodu",
+"organizer": "AWS SBG at Don Bosco Institute of Technology",
+"platform": "Meetup",
+"url": "https://www.meetup.com/aws-sbg-at-don-bosco-institute-of-technology/events/317800465/",
+"domain": "Cloud & DevOps",
+"tags": [
+"aws",
+"iot-core",
+"lambda",
+"workshop",
+"students",
+"smart-grid"
+],
+"price": null,
+"perks": [],
+"audience": "Current EEE students of Don Bosco Institute of Technology only",
+"description": "Two-day AWS workshop covering IAM, IoT Core, Lambda, SQS and SNS, ending with a hands-on grid-monitoring and alerting mini-project.",
+"confidence": "high",
+"seenOn": [
+"Meetup Bangalore tech"
+]
+},
+{
 "title": "The Startup Stories by Bengaluru Founders",
 "date": "2026-12-21",
 "endDate": null,
