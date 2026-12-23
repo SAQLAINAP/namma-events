@@ -276,7 +276,13 @@ dd .rs{margin-right:6px;vertical-align:1px}
 .cmore .chev{width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .15s}
 .cmore[aria-expanded="true"] .chev{transform:translateY(1px) rotate(-135deg)}
 .cal-head{flex-wrap:wrap;gap:10px}
-.ch-l{display:flex;flex-direction:column;gap:2px;min-width:0}.ch-r{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ch-l{display:flex;flex-direction:column;gap:8px;min-width:0}
+.mnav{display:flex;align-items:center;gap:4px}
+.mnav h2{min-width:8.4em;text-align:center;white-space:nowrap}
+.mnav button,.gotoday{all:unset;box-sizing:border-box;cursor:pointer;height:36px;border:1px solid var(--line-2);border-radius:var(--r-s);background:var(--sheet);color:var(--ink);display:inline-flex;align-items:center;justify-content:center}
+.mnav button{width:36px;flex:none}.gotoday{padding:0 12px;font-size:13px;font-weight:600;white-space:nowrap}
+.mnav button:hover,.gotoday:hover{background:var(--sunk)}.mnav button:focus-visible,.gotoday:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+html[data-mode="fitness"] :is(.mnav button,.gotoday){border:2px solid var(--frame);border-radius:0}.ch-r{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .calsum{font-size:12.5px;color:var(--ink-2);display:flex;flex-wrap:wrap;align-items:baseline;gap:0 6px}
 .calsum b{color:var(--ink);font-size:13px}
 .calsum .sep{color:var(--line-2)}
@@ -2572,6 +2578,13 @@ function homeStage(){
 }
 
 /* Calendar */
+// the day to open when the month changes: today in this month, otherwise the first day with events
+function monthDay(m){
+  const y=m.getFullYear(), mo=m.getMonth(); if(y===today.getFullYear()&&mo===today.getMonth()) return iso(today);
+  const evs=allEvents().filter(e=>passes(e,{when:true}));
+  for(let i=1,n=new Date(y,mo+1,0).getDate();i<=n;i++){ const s=iso(new Date(y,mo,i)); if(evs.some(e=>onDay(e,s))) return s; }
+  return iso(new Date(y,mo,1));
+}
 function viewCalendar(){
   if(wantsArchive()) loadArchive();
   const m=S.calMonth, y=m.getFullYear(), mo=m.getMonth();
@@ -2599,11 +2612,14 @@ function viewCalendar(){
   const nFree=forPrice.filter(e=>priceKind(e)==="free").length, nPaid=forPrice.filter(e=>priceKind(e)==="paid").length, nShown=forPrice.filter(e=>S.price==="any"||priceKind(e)===S.price).length;
   const tools=`<div class="calsum" aria-live="polite"><b>${nShown}</b> ${MODE.noun}${nShown===1?"":"s"} in ${MONTHS_FULL[mo]}${S.domains.size?` · ${S.domains.size} ${S.domains.size===1?MODE.dom.toLowerCase():MODE.doms}`:""}<span class="sep">/</span>${nFree} free<span class="sep">/</span>${nPaid} paid${forPrice.length-nFree-nPaid?`<span class="sep">/</span>${forPrice.length-nFree-nPaid} price not listed`:""}</div>`;
   const entrySeg=`<div class="seg mini entry" role="group" aria-label="Entry price">${PRICES.map(([k,l])=>`<button data-price="${k}" aria-pressed="${S.price===k}">${l}</button>`).join("")}</div>`;
+  // the arrows sit around the month they change and name the month they lead to; "Go to today" shows only when you've moved away
+  const step=n=>{ const x=new Date(y,mo+n,1), l=`${n<0?"Previous":"Next"} month, ${MONTHS_FULL[x.getMonth()]} ${x.getFullYear()}`; return `<button data-cal="${n}" aria-label="${l}" title="${MONTHS_FULL[x.getMonth()]} ${x.getFullYear()}"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${n<0?"M15 5l-7 7 7 7":"M9 5l7 7-7 7"}"/></svg></button>`; };
+  const atToday=S.calDay===iso(today)&&y===today.getFullYear()&&mo===today.getMonth();
   return `<div class="calwrap">
     <div class="calmain">
       <div style="display:flex;flex-direction:column;gap:6px"><span class="lbl">Plan ahead</span><h1>Calendar</h1></div>
       <div class="cfilters"><div class="cf-head"><span class="lbl">${esc(MODE.doms[0].toUpperCase()+MODE.doms.slice(1))}</span>${S.domains.size?`<button class="linkbtn" data-clear-domains>Clear ${S.domains.size}</button>`:""}</div>${domChips}</div>
-      <div class="cal"><div class="cal-head"><div class="ch-l"><h2>${MONTHS_FULL[mo]} ${y}</h2>${tools}</div><div class="ch-r">${entrySeg}<div class="seg"><button data-cal="-1" aria-label="Previous month">‹</button><button data-cal="0">Today</button><button data-cal="1" aria-label="Next month">›</button></div></div></div>
+      <div class="cal"><div class="cal-head"><div class="ch-l"><div class="mnav" role="group" aria-label="Month">${step(-1)}<h2 aria-live="polite">${MONTHS_FULL[mo]} ${y}</h2>${step(1)}</div>${tools}</div><div class="ch-r">${atToday?"":`<button class="gotoday" data-cal="0">Go to today</button>`}${entrySeg}</div></div>
         <div class="cal-grid">${["Mon","Tue","Wed","Thu","Fri","Sat","Sun"].map(d=>`<div class="cal-dow">${d}</div>`).join("")}${grid}</div></div>
     </div>
     <div class="daypanel"><div class="sec-head" style="margin:0"><div class="left"><h2>${sd?`${DOW[sd.getDay()]}, ${sd.getDate()} ${MON[sd.getMonth()]}`:""}</h2><span class="n">${sel.length}</span></div></div>
@@ -2641,7 +2657,7 @@ document.addEventListener("click",ev=>{
   else if(d.pickFlair){ S.flairs=new Set([d.pickFlair]); refreshDisc(); window.scrollTo(0,0); }
   else if(d.pickWhen){ S.when=cleanWhen([d.pickWhen]); refreshDisc(); window.scrollTo(0,0); }
   else if(d.day){ S.calDay=d.day; const x=parseISO(d.day); if(x.getMonth()!==S.calMonth.getMonth()) S.calMonth=new Date(x.getFullYear(),x.getMonth(),1); render(); }
-  else if(d.cal!==undefined){ const n=+d.cal; if(n===0){S.calMonth=new Date(today.getFullYear(),today.getMonth(),1);S.calDay=iso(today);} else S.calMonth=new Date(S.calMonth.getFullYear(),S.calMonth.getMonth()+n,1); render(); }
+  else if(d.cal!==undefined){ const n=+d.cal; if(n===0){S.calMonth=new Date(today.getFullYear(),today.getMonth(),1);S.calDay=iso(today);} else { S.calMonth=new Date(S.calMonth.getFullYear(),S.calMonth.getMonth()+n,1); S.calDay=monthDay(S.calMonth); } render(); (n?document.querySelector(`[data-cal="${n}"]`):document.querySelector(".day.today"))?.focus({preventScroll:true}); }
   else if("calMore" in d){ S.calMore=!S.calMore; render(); }
   else if(d.price){ S.price=d.price; S.view==="calendar"?render():refreshDisc(); }
   else if(d.toggleDomain){ S.domains.has(d.toggleDomain)?S.domains.delete(d.toggleDomain):S.domains.add(d.toggleDomain); render(); }
