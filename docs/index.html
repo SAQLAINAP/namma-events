@@ -181,17 +181,27 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(224px,1fr));gap:14px}
 .card{all:unset;cursor:pointer;box-sizing:border-box;display:flex;flex-direction:column;background:var(--sheet);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;scroll-snap-align:start;min-width:0;transition:transform .15s ease,box-shadow .15s ease,border-color .15s}
 .card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:var(--shadow);border-color:var(--line-2)}
-.c-art{position:relative;background:color-mix(in srgb,var(--dc) var(--tint),var(--sheet));padding:12px 14px 14px;display:flex;flex-direction:column;gap:18px;overflow:hidden}
+.c-art{position:relative;background:color-mix(in srgb,var(--dc) var(--tint),var(--sheet));padding:10px 12px;height:132px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;gap:8px;overflow:hidden}
 .c-art .wm{position:absolute;right:10px;bottom:-14px;font-weight:800;font-stretch:75%;font-size:76px;line-height:1;color:var(--dc);opacity:.16;letter-spacing:-.03em;pointer-events:none}
 .c-row{display:flex;justify-content:space-between;align-items:center;gap:8px;position:relative}
-.c-dom{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.when{font-family:var(--f-mono);font-size:10.5px;padding:2px 7px;border-radius:999px;background:var(--sheet);color:var(--ink);white-space:nowrap;border:1px solid var(--line)}
+.c-dom{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:var(--ink-2);white-space:nowrap;min-width:0}
+.c-dom>.t{overflow:hidden;text-overflow:ellipsis;min-width:0}
+.when{font-size:11px;font-weight:650;line-height:1.45;flex:none;padding:2px 8px;border-radius:999px;background:var(--sheet);color:var(--ink);white-space:nowrap;border:1px solid var(--line)}
 .when.now{background:var(--accent);color:var(--accent-ink);border-color:transparent}
-.c-date{display:flex;align-items:baseline;gap:8px;position:relative}
-.c-date b{font-weight:700;font-stretch:80%;font-size:46px;line-height:.9;letter-spacing:-.03em}
-.c-date span:not(.rs){font-family:var(--f-mono);font-size:11px;color:var(--ink-2);text-transform:uppercase}
+/* every card and the hero carry the same three dark chips over the art: category, date (day, then month over weekday or end date), price */
+.c-bot{display:flex;justify-content:space-between;align-items:flex-end;gap:6px;position:relative}
+.c-date{display:inline-flex;align-items:center;gap:8px;position:relative;align-self:flex-start;background:rgba(14,13,11,.86);color:#fff;padding:5px 10px 5px 9px;border-radius:9px}
+.c-date b{font-weight:750;font-stretch:80%;font-size:30px;line-height:1;letter-spacing:-.02em}
+.c-date>span{display:flex;flex-direction:column;font-size:11.5px;font-weight:600;line-height:1.25;color:rgba(255,255,255,.78);white-space:nowrap}
+.c-date>span>i{font-style:normal}.c-date>span>i:first-child{color:#fff;font-weight:750}
+:is(.c-art,.hero-l) .c-dom{background:rgba(14,13,11,.86);color:#fff;padding:3px 9px 3px 7px;border-radius:999px}
+:is(.c-art,.hero-l) .c-dom .dot{outline-color:rgba(255,255,255,.5)}
+.c-bot .rs{min-height:24px;box-sizing:border-box;padding:2px 8px;border-radius:7px}
+.c-bot .rs.tbc{background:rgba(14,13,11,.86);color:rgba(255,255,255,.85);font-size:11px;font-weight:700;letter-spacing:0}
+.d-top .lbl.d-mon{font-family:var(--f-sans);font-size:15px;font-weight:650;letter-spacing:0;text-transform:none;color:var(--ink-2)}
+.hero-l .c-date{gap:12px;padding:9px 16px 9px 13px;border-radius:12px}.hero-l .c-date b{font-size:52px}.hero-l .c-date>span{font-size:15px}
 .c-body{padding:12px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
-.c-title{font-weight:650;font-size:15px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.c-title{font-weight:650;font-size:15px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.6em}
 .c-meta{font-size:12.5px;color:var(--ink-2);display:flex;flex-direction:column;gap:1px;min-width:0}
 .c-meta span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .c-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 14px;border-top:1px solid var(--line);margin-top:auto}
@@ -203,6 +213,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .flairs{display:flex;flex-wrap:wrap;gap:5px}
 .fl{display:inline-flex;align-items:center;gap:5px;font-size:11.5px;font-weight:600;padding:2px 8px 2px 6px;border-radius:999px;background:color-mix(in srgb,var(--fb) 18%,transparent);color:var(--ink);white-space:nowrap}
 .fl::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--fb)}
+.card .flairs{flex-wrap:wrap;height:22px;overflow:hidden;align-content:flex-start;margin-top:auto}
+.card .fl{box-sizing:border-box;height:22px;max-width:100%;overflow:hidden}
+.fl.plain::before{display:none}.fl.plain{padding-left:8px}
 .fl.emo::before{display:none}.fl.emo{padding-left:7px}.emo{font-size:1.05em;line-height:1}
 /* price marks, the same as Namma Live: cheapest ticket on four ₹ (unfilled ones faded), gold past ₹5,000, diamond past ₹10,000 */
 .rs{display:inline-flex;align-items:center;font-size:13px;font-weight:900;color:inherit;letter-spacing:-.04em;white-space:nowrap;cursor:default;line-height:1.2}
@@ -212,8 +225,9 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 :root{--rs1:#15803d;--rs2:#0e7490;--rs3:#b45309;--rs4:#b91c1c}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--rs1:#4ade80;--rs2:#22d3ee;--rs3:#fbbf24;--rs4:#f87171}}
 :root[data-theme="dark"]{--rs1:#4ade80;--rs2:#22d3ee;--rs3:#fbbf24;--rs4:#f87171}
-.c-date .rs:not(.free):not(.gold),.li-date .rs:not(.free):not(.gold){--rs1:#4ade80;--rs2:#22d3ee;--rs3:#fbbf24;--rs4:#f87171;color:#fff;background:rgba(14,13,11,.78);padding:2px 6px 1px;border-radius:6px}
-.c-date .rs:not(.free):not(.gold) i,.li-date .rs:not(.free):not(.gold) i{opacity:.32}
+.c-bot .rs:not(.free):not(.gold):not(.tbc),.li-date .rs:not(.free):not(.gold){--rs1:#4ade80;--rs2:#22d3ee;--rs3:#fbbf24;--rs4:#f87171;color:#fff;background:rgba(14,13,11,.86);padding:2px 6px 1px;border-radius:6px}
+.c-bot .rs:not(.free):not(.gold):not(.tbc){padding:2px 8px;border-radius:7px}
+.c-bot .rs:not(.free):not(.gold) i,.li-date .rs:not(.free):not(.gold) i{opacity:.32}
 .rs b{font-weight:900}.rs.t1 b{color:var(--rs1)}.rs.t2 b{color:var(--rs2)}.rs.t3 b{color:var(--rs3)}.rs.t4 b{color:var(--rs4)}
 .rs.free{background:#0d7a52;color:#fff;font-size:10px;font-weight:800;letter-spacing:.08em;padding:2px 6px;line-height:1.3}
 .rs.gold{padding:1px 6px 0;border:1.5px solid #6b4a00;color:#4a3200;letter-spacing:-.02em;
@@ -232,10 +246,9 @@ dd .rs{margin-right:6px;vertical-align:1px}
 .li .bar{align-self:stretch;background:var(--dc);margin-block:-12px}
 .li-date{text-align:center;line-height:1;display:flex;flex-direction:column;align-items:center;gap:2px}
 .li-date .rs{margin-top:5px;font-size:12px}.li-date .rs.free{font-size:9px;padding:1px 4px}
-.c-date .rs{margin-left:6px;align-self:flex-end;margin-bottom:2px}
 .fl-more{font-size:11px;color:var(--ink-3);align-self:center;padding-left:1px}
 .li-date b{font-weight:700;font-stretch:80%;font-size:26px;display:block}
-.li-date span:not(.rs){font-family:var(--f-mono);font-size:10px;text-transform:uppercase;color:var(--ink-3)}
+.li-date span:not(.rs){font-size:11px;font-weight:650;color:var(--ink-2)}
 .li-main{min-width:0;display:flex;flex-direction:column;gap:4px}
 .li-main b{font-weight:650;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .li-main .li-l{font-size:12.5px;color:var(--ink-2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -318,20 +331,16 @@ img.pic{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointe
 .shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.78),rgba(0,0,0,.18) 58%,rgba(0,0,0,.42));pointer-events:none}
 :is(.c-art,.hero-l,.d-top,.li-date):has(>img.pic){color:#fff!important;background:#222!important}
 :is(.c-art,.hero-l,.d-top):has(>img.pic) .wm{display:none}
-:is(.c-art,.hero-l,.d-top):has(>img.pic) :is(.c-dom,.lbl,.c-date span:not(.rs)){color:rgba(255,255,255,.88)!important}
+:is(.c-art,.hero-l,.d-top):has(>img.pic) .lbl{color:rgba(255,255,255,.88)!important}
 :is(.c-art,.hero-l,.d-top):has(>img.pic) .dot{outline-color:#fff}
-.card .c-art:has(>img.pic){min-height:126px;justify-content:space-between;gap:8px}
 .card .c-art:has(>img.pic) .shade{background:linear-gradient(to top,rgba(0,0,0,.45),transparent 45%)}
-:is(.c-art,.hero-l,.d-top):has(>img.pic) .c-dom{background:rgba(0,0,0,.58);padding:2px 8px 2px 6px;border-radius:999px;max-width:62%;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.card .c-art:has(>img.pic) .c-date{align-self:flex-start;background:rgba(0,0,0,.62);padding:5px 9px 6px;border-radius:9px;gap:6px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.card .c-art:has(>img.pic) .c-date b{font-size:26px}
-.card .c-art:has(>img.pic) .c-date span:not(.rs){font-size:10px}
-:is(.hero-l,.d-top):has(>img.pic)>div:last-child{align-self:flex-start;background:rgba(0,0,0,.6);padding:6px 12px 8px;border-radius:12px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-:is(.hero-l,.d-top):has(>img.pic)>div:last-child b{font-size:46px}
+.d-top:has(>img.pic)>div:last-child{align-self:flex-start;background:rgba(0,0,0,.6);padding:6px 12px 8px;border-radius:12px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.d-top:has(>img.pic)>div:last-child b{font-size:46px}
 .d-top:has(>img.pic){min-height:200px;justify-content:space-between}
 :is(.hero-l,.d-top):has(>img.pic) .shade{background:linear-gradient(to top,rgba(0,0,0,.5),transparent 50%,rgba(0,0,0,.35))}
 html[data-mode="fitness"] .cov{color:var(--blk);opacity:.13}
 .li-date{position:relative;overflow:hidden;border-radius:8px;align-self:stretch;justify-content:center;padding:6px 0}
+.li-date:has(>img.pic) .shade{background:rgba(14,13,11,.66)}
 .li-date:has(>img.pic) span:not(.rs){color:rgba(255,255,255,.9)!important}
 .li-date>:not(.pic):not(.shade){position:relative}
 /* event details = a ticket (same idea as Live): poster on top, a perforated tear, the stub (date, time, venue, entry),
@@ -503,11 +512,15 @@ details summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-2)
 @media (max-width:560px){
   .shelf{grid-auto-columns:minmax(196px,68vw)}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-  .grid .c-art{padding:10px 11px 11px;gap:12px}
-  .grid .c-date b{font-size:36px}
+  .grid .c-art{padding:8px;height:120px}
+  .grid .c-date{gap:6px;padding:4px 7px}.grid .c-date b{font-size:24px}.grid .c-date>span{font-size:10.5px}
+  .grid .c-bot .rs{padding-inline:5px!important;font-size:11px}
   .grid .c-body{padding:10px 11px}
   .grid .c-title{font-size:14px}
-  .grid .c-meta span:nth-child(2),.grid .ver,.grid .when{display:none}
+  .grid .ver,.grid .when{display:none}
+  .li-date .rs{font-size:10.5px;padding-inline:4px!important}
+  .shelf .c-art{padding:9px}.shelf .c-dom{padding:3px 7px 3px 6px;gap:4px;font-size:11.5px}.shelf .c-row{gap:5px}.shelf .when{padding:2px 6px}
+  html .grid .fl,html[data-mode] .grid .fl{font-size:9.5px;padding:0 5px;gap:3px;letter-spacing:.01em}
   .grid .c-foot{padding:8px 11px}
   .grid .wm{font-size:56px}
   .toolbar .search{flex-basis:100%}
@@ -881,7 +894,8 @@ function whenLabel(e){
   if(e2<today) return ["Ended",""]; if(d<=today) return ["Today","now"]; const n=dayDiff(d,today);
   return n===1?["Tomorrow","now"]:n<=7?[`In ${n} days`,""]:null;
 }
-const whenHTML = e => { const w=whenLabel(e); return w?`<span class="when ${w[1]}">${w[0]}</span>`:""; };
+const farLabel = e => { const d=parseISO(e.date); if(!d) return null; const n=dayDiff(d,today); return [n<14?`In ${n} days`:n<60?`In ${Math.round(n/7)} weeks`:`In ${Math.round(n/30.4)} months`,""]; };
+const whenHTML = e => { const w=whenLabel(e)||farLabel(e); return w?`<span class="when ${w[1]}">${w[0]}</span>`:""; };
 const safeUrl = u => /^https?:\/\//i.test(u||"") ? u : null;
 function hashStr(s){let h=0;for(const c of String(s))h=(h*31+c.charCodeAt(0))|0;return Math.abs(h)}
 /* listed = stated as a perk or price; outlined = only mentioned in the description */
@@ -910,8 +924,38 @@ const rsHTML = p => p.t===0 ? `<span class="rs free" title="Free entry">FREE</sp
 // paid entry only (free events carry the Free flair where flairs are shown)
 const priceMark = e => { const p=priceTier(e); return p&&p.t!==0?rsHTML(p):""; };
 // under the date in cards and list rows: FREE, ₹…₹₹₹₹, gold or ₹?
+// cards always show a price chip, so one without a price says so
+const priceChip = e => priceUnder(e)||`<span class="rs tbc" title="Price not listed yet">₹ TBC</span>`;
 const priceUnder = e => { const p=priceTier(e); return p?rsHTML(p):""; };
 const flairRow = (e,max,noPrice) => { const f=flairsOf(e).length?flairHTML(e,max):"", m=noPrice?"":priceMark(e); return f||m?`<div class="flairs">${f}${m}</div>`:""; };
+/* one way to write times: "7 pm", "6:30–9 pm", "From 10 am". Listings with several start times show the first */
+function parseTimes(raw){
+  const t=String(raw||""), m=[...t.matchAll(/(\d{1,2}):(\d{2})\s*([ap])?\.?m?\b|(\d{1,2})\s*([ap])\.?m\b/gi)]; if(!m.length) return null;
+  const at=m.map(x=>({h:+(x[1]??x[4]),mi:+(x[2]||0),ap:(x[3]||x[5]||"").toLowerCase()}));
+  if(at[1]&&!at[0].ap&&at[1].ap&&at[0].h<=12) at[0].ap=at[0].h<=at[1].h%12||at[0].h===12?at[1].ap:"a";
+  const h24=x=>x.ap?x.h%12+(x.ap==="p"?12:0):x.h; if(at.some(x=>h24(x)>24||x.mi>59)) return null;
+  const f=x=>{ const h=h24(x)%24; return [`${h%12||12}${x.mi?":"+pad(x.mi):""}`,h<12?"am":"pm"]; };
+  const a=f(at[0]), gap=m[1]&&t.slice(m[0].index+m[0][0].length,m[1].index), range=m[1]&&/^\s*(ist)?\s*(\([^)]*\))?\s*(–|-|—|to)\s*$/i.test(gap);
+  const rest=t.replace(/ist|\([^)]*\)/gi,"").replace(/[\d:\s.–—-]|[ap]m|to/gi,"");
+  if(range){ const b=f(at[1]); return {s:a[1]===b[1]?`${a[0]}–${b[0]} ${b[1]}`:`${a.join(" ")} – ${b.join(" ")}`,plain:m.length===2&&!rest&&!/\(/.test(t)}; }
+  return {s:(m.length>1&&/[;/]/.test(gap)||/onwards/i.test(t)?"From ":"")+a.join(" "),plain:m.length===1&&(!rest||/^onwards$/i.test(rest))&&!/\(/.test(t)};
+}
+const timeShort = e => parseTimes(e.time)?.s||"Time TBC";
+const timeFull = e => { const p=parseTimes(e.time); return p?.plain?p.s:p?e.time:""; };   // keep the listing's words when there's more to say
+/* tags on cards: the event's flairs, topped up to two with its own topic tags, so every card has some */
+const tagText = s => { s=String(s).replace(/-/g," ").trim(); s=s.replace(/\b(ai|ml|llms?|aws|iot|apis?|gcp|vlsi|ui|ux|ev|b2b|saas|hr|vc)\b/gi,m=>m.toLowerCase()==="saas"?"SaaS":m.toUpperCase().replace(/S$/,x=>/^(aws)$/i.test(m)?x:"s")); return s.length<=3?s.toUpperCase():s[0].toUpperCase()+s.slice(1); };
+function cardTags(e,max=3){
+  const fl=flairsOf(e).filter(f=>f.k!=="Free"), out=flairHTML(e,max,"Free"), need=2-fl.length; if(need<=0) return out;
+  const key=s=>s.toLowerCase().replace(/[^a-z0-9]/g,"").replace(/s$/,""), seen=new Set(["free",key(e.domain||""),...fl.map(f=>key(f.k))]), more=[];
+  for(const x of [...(e.tags||[]),e.area,"In person"]){ if(more.length>=need) break; if(!x||x.length>22) continue; const k=key(tagText(x)); if(!k||seen.has(k)||[...seen].some(s=>s.length>4&&k.includes(s))) continue; seen.add(k); more.push(`<span class="fl inf plain">${esc(tagText(x))}</span>`); }
+  return out+more.join("");
+}
+// category names on cards: short enough to sit beside "Tomorrow" without being cut
+const DOM_SHORT = {"Run clubs & Group runs":"Group run","5K/10K & Fun runs":"5K / 10K","Marathon & Half":"Marathon","HYROX & Functional":"HYROX","Obstacle races":"Obstacle","Walks & Walkathons":"Walk","Swim & Open water":"Swim","Strength & CrossFit":"Strength","Racquet & Team tournaments":"Tournament","Product & Design":"Product","Cloud & DevOps":"Cloud","Hardware & IoT":"Hardware"};
+const domShort = k => DOM_SHORT[k]||k;
+/* day number, then month over weekday; a run of days shows its end date instead of the weekday */
+const dateMark = e => { const d=parseISO(e.date), e2=parseISO(e.endDate); if(!d) return `<div class="c-date"><b>TBC</b></div>`;
+  return `<div class="c-date"><b>${d.getDate()}</b><span><i>${MON[d.getMonth()]}</i><i>${e2&&e.endDate!==e.date?`to ${e2.getDate()} ${MON[e2.getMonth()]}`:DOW[d.getDay()]}</i></span></div>`; };
 const realOrg = o => o && !/^(not stated|not listed|tbc|unknown)/i.test(o) ? o : "";
 const flairHTML = (e,max=4,skip) => flairsOf(e).filter(f=>f.k!==skip).slice(0,max).map(f=>`<span class="fl ${f.special||(f.listed?"":"inf")}${f.e?" emo":""}" style="--fb:${f.b}" title="${f.listed?"Stated in the listing":"Mentioned in the description"}">${f.e?`<span aria-hidden="true">${f.e}</span>`:""}${esc(f.k)}</span>`).join("");
 function toast(msg){document.querySelectorAll(".toast").forEach(x=>x.remove());const t=document.createElement("div");t.className="toast";t.setAttribute("role","status");t.textContent=msg;document.body.append(t);setTimeout(()=>t.remove(),2400)}
@@ -1376,7 +1420,7 @@ async function afterData(){ await checkNewEvents(); await scheduleDigests(); awa
    started up fine; one that fails is skipped and the app stays on the copy that worked.
    The APK itself (icon, name, native features): app-update.json names the newest release; an older APK shows a bar
    that downloads it. Installing a new APK goes back to the pages built into it (Capacitor resets on a new binary). */
-const WEB_VER = /*WEBVER*/"16b714ff86ba"/*ENDWEBVER*/;
+const WEB_VER = /*WEBVER*/"82266028b2df"/*ENDWEBVER*/;
 const UPD_URL = "https://saqlainap.github.io/namma-events/app-update.json";
 const WEBVIEW = () => PLUG.WebView;
 function updBar(html,label,act){
@@ -1699,8 +1743,9 @@ html[data-mode="fitness"] .card:hover,html[data-mode="fitness"] .card:focus-visi
 html[data-mode="fitness"] .shelf{padding:2px 8px 16px 2px;gap:16px}
 html[data-mode="fitness"] .grid{gap:18px}
 html[data-mode="fitness"] .c-art,html[data-mode="fitness"] .hero-l,html[data-mode="fitness"] .banner{background:var(--dc)!important;color:var(--blk);border-bottom:2px solid var(--frame)}
-html[data-mode="fitness"] .c-art .c-dom,html[data-mode="fitness"] .c-art .c-date span:not(.rs),html[data-mode="fitness"] .hero-l .c-dom,html[data-mode="fitness"] .hero-l .lbl,html[data-mode="fitness"] .banner .lbl,html[data-mode="fitness"] .banner .sub{color:#121212!important}
-html[data-mode="fitness"] .c-art .dot,html[data-mode="fitness"] .hero-l .dot{background:var(--blk);outline:0}
+html[data-mode="fitness"] .banner .lbl,html[data-mode="fitness"] .banner .sub{color:#121212!important}
+html[data-mode="fitness"] :is(.c-art,.hero-l) :is(.c-dom,.c-date,.rs){border-radius:0!important}
+html[data-mode="fitness"] .li-date .rs{border-radius:0}
 html[data-mode="fitness"] .c-art .wm,html[data-mode="fitness"] .hero-l .wm,html[data-mode="fitness"] .banner .wm{color:var(--blk);opacity:.13}
 html[data-mode="fitness"] .c-date b{font-weight:800;font-stretch:75%}
 html[data-mode="fitness"] .c-title{font-weight:750;font-stretch:90%;text-transform:none}
@@ -2415,25 +2460,25 @@ const keyOf = e => e._id || ("lib-"+hashStr(e.title+e.date));
 const REG = new Map();
 function card(e){
   const k=keyOf(e); REG.set(k,e);
-  const d=parseISO(e.date), dom=domOf(e.domain), e2=parseISO(e.endDate);
+  const dom=domOf(e.domain);
   return `<button class="card ${isPast(e)?"past":""} ${isPremium(e)?"prem":""}" style="${dv(e)}" data-open="${esc(k)}" aria-label="${esc(e.title)}, ${esc(fmtDate(e))}, registration on ${esc(e.platform)}">
     <div class="c-art">${art(e)}<span class="wm">${dom.code}</span>
-      <div class="c-row"><span class="c-dom">${dMark(dom)}${esc(dom.k)}</span>${whenHTML(e)}</div>
-      <div class="c-date"><b>${d?d.getDate():"TBC"}</b><span>${d?MON[d.getMonth()]+" · "+DOW[d.getDay()]:""}${e2&&e.endDate!==e.date?` → ${e2.getDate()} ${MON[e2.getMonth()]}`:""}</span>${priceUnder(e)}</div></div>
+      <div class="c-row"><span class="c-dom">${dMark(dom)}<span class="t">${esc(domShort(dom.k))}</span></span>${whenHTML(e)}</div>
+      <div class="c-bot">${dateMark(e)}${priceChip(e)}</div></div>
     <div class="c-body"><div class="c-title">${esc(e.title)}</div>
-      <div class="c-meta"><span>${esc(e.venue||"Venue TBC")}${distLabel(e)?` · ${distLabel(e)}`:""}</span><span>${esc(e.time||e.organizer||"")}</span></div>
-      ${flairsOf(e).filter(f=>f.k!=="Free").length?`<div class="flairs">${flairHTML(e,3,"Free")}</div>`:""}</div>
+      <div class="c-meta"><span>${esc(e.venue||"Venue TBC")}${distLabel(e)?` · ${distLabel(e)}`:""}</span><span>${esc(timeShort(e))}</span></div>
+      <div class="flairs">${cardTags(e)}</div></div>
     <div class="c-foot"><span class="plat">${platIcon(e)}${esc(platLabel(e))}</span><span class="ver ${e.confidence==="high"?"hi":"md"}">${e.confidence==="high"?"✓ Verified":"To confirm"}</span></div>
   </button>`;
 }
 function li(e){
   const k=keyOf(e); REG.set(k,e); const d=parseISO(e.date), e2=parseISO(e.endDate);
   const fl=flairsOf(e).filter(f=>f.k!=="Free"), more=fl.length>3?`<span class="fl-more">+${fl.length-3}</span>`:"";
-  const when=[e.time, e2&&e.endDate!==e.date?`until ${e2.getDate()} ${MON[e2.getMonth()]}`:"", distLabel(e)].filter(Boolean).join(" · ");
+  const when=[timeShort(e), e2&&e.endDate!==e.date?`until ${e2.getDate()} ${MON[e2.getMonth()]}`:"", distLabel(e)].filter(Boolean).join(" · ");
   const where=[e.venue, realOrg(e.organizer)].filter(Boolean).join(" · ");
   const wl=whenLabel(e), soon=wl&&wl[1]==="now"?(wl[0]==="Today"?"Today":"Tmrw"):"";
   return `<button class="li ${isPast(e)?"past":""}" style="${dv(e)}" data-open="${esc(k)}"><span class="bar"></span><div class="li-date">${pic(e)}<b>${d?d.getDate():"–"}</b>${soon?`<span class="li-soon">${soon}</span>`:`<span>${d?MON[d.getMonth()]:""}</span>`}${priceUnder(e)}</div>
-    <div class="li-main"><b>${esc(e.title)}</b>${when?`<span class="li-l t1">${esc(when)}</span>`:""}${where?`<span class="li-l t2">${esc(where)}</span>`:""}${fl.length?`<div class="flairs">${flairHTML(e,3,"Free")}${more}</div>`:""}</div>
+    <div class="li-main"><b>${esc(e.title)}</b>${when?`<span class="li-l t1">${esc(when)}</span>`:""}${where?`<span class="li-l t2">${esc(where)}</span>`:""}<div class="flairs">${cardTags(e)}${more}</div></div>
     <div class="li-side"><span class="plat">${platIcon(e)}${esc(platLabel(e))}</span><span class="ver ${e.confidence==="high"?"hi":"md"}">${e.confidence==="high"?"✓ Verified":"To confirm"}</span></div></button>`;
 }
 const secHead = (title,color,more,count) => `<div class="sec-head"><div class="left">${color?`<span class="dot" style="--dc:${color};width:10px;height:10px"></span>`:""}<h2>${esc(title)}</h2>${count!=null?`<span class="n">${count}</span>`:""}</div>${more?`<button ${more}>See all</button>`:""}</div>`;
@@ -2532,9 +2577,9 @@ function homeStage(){
   const hands = list.filter(e=>flairsOf(e).some(f=>MODE.spot[1].includes(f.k)));
   const k=keyOf(next); REG.set(k,next); const nd=parseISO(next.date), dom=domOf(next.domain);
   let h=`<div style="display:flex;flex-direction:column;gap:6px"><span class="lbl">${APP&&firstName()?`Hi ${esc(firstName())} · `:""}Bengaluru · ${MONTHS_FULL[today.getMonth()]} ${today.getFullYear()}</span><h1>${MODE.hero}</h1>${!APP&&!HOSTED?`<a class="getapp" href="${APP_RELEASES}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>Get the Android app</a>`:""}</div>
-  <article class="hero" style="${dv(next)}"><div class="hero-l">${art(next)}<span class="wm">${dom.code}</span><div class="c-row"><span class="c-dom">${dMark(dom)}Up next · ${esc(dom.k)}</span>${whenHTML(next)}</div><div style="position:relative"><b>${nd?nd.getDate():""}</b><div class="lbl" style="margin-top:6px;color:var(--ink-2)">${nd?MONTHS_FULL[nd.getMonth()]+" · "+DOW[nd.getDay()]:""}</div></div></div>
+  <article class="hero" style="${dv(next)}"><div class="hero-l">${art(next)}<span class="wm">${dom.code}</span><div class="c-row"><span class="c-dom">${dMark(dom)}<span class="t">Up next · ${esc(dom.k)}</span></span>${whenHTML(next)}</div>${dateMark(next)}</div>
     <div class="hero-r"><h2>${esc(next.title)}</h2>${next.description?`<p class="sub" style="font-size:14.5px">${esc(next.description)}</p>`:""}
-      <div class="facts"><div><span class="lbl">When</span><span>${esc(fmtDate(next))}${next.time?` · ${esc(next.time)}`:""}</span></div><div><span class="lbl">Where</span><span>${esc(next.venue||"TBC")}</span></div><div><span class="lbl">Register on</span><span class="plat">${platIcon(next)}${esc(platLabel(next))}</span></div></div>
+      <div class="facts"><div><span class="lbl">When</span><span>${esc(fmtDate(next))}${timeFull(next)?` · ${esc(timeFull(next))}`:""}</span></div><div><span class="lbl">Where</span><span>${esc(next.venue||"TBC")}</span></div><div><span class="lbl">Register on</span><span class="plat">${platIcon(next)}${esc(platLabel(next))}</span></div></div>
       ${flairRow(next,6)}
       <div class="actions">${safeUrl(next.url)?regBtn(next,"Register"):""}<button class="btn ghost" data-open="${esc(k)}">Details</button></div></div></article>`;
   h+=`<section>${secHead("Browse by "+MODE.dom.toLowerCase())}<div class="chips scroll">${DOMAINS.map(d=>{const n=list.filter(e=>e.domain===d.k).length;return n?`<button class="chip" data-pick-domain="${esc(d.k)}">${dMark(d)}${esc(d.k)} <span class="mono" style="color:var(--ink-2);font-size:11px">${n}</span></button>`:""}).join("")}</div></section>`;
@@ -2673,14 +2718,14 @@ function openDetail(k,fromRoute=false){
     <div class="tkd-scroll">
     <div class="d-top">${art(e)}<span class="wm">${dom.code}</span>${APP?noteBtn(e):""}<button class="d-close" data-dclose aria-label="Close">✕</button>
       ${stamp?`<span class="tkd-stamp ${stamp[1]}">${esc(stamp[0])}</span>`:""}
-      <div style="display:flex;align-items:baseline;gap:12px;position:relative"><b>${d?d.getDate():"TBC"}</b><span class="lbl" style="color:var(--ink-2)">${d?MONTHS_FULL[d.getMonth()]+" "+d.getFullYear()+" · "+DOW[d.getDay()]:""}</span></div></div>
+      <div style="display:flex;align-items:baseline;gap:12px;position:relative"><b>${d?d.getDate():"TBC"}</b><span class="lbl d-mon">${d?`${MONTHS_FULL[d.getMonth()]} ${d.getFullYear()}, ${DOW[d.getDay()]}`:""}</span></div></div>
     <div class="tkd-stub">
-      <div class="tkd-kind"><span class="k">${dMark(dom)}${esc(dom.k)}</span>${e.organizer?`<span>by ${esc(e.organizer)}</span>`:""}<span class="ver ${e.confidence==="high"?"hi":"md"}">${e.confidence==="high"?"✓ Verified":"Details to confirm"}</span></div>
+      <div class="tkd-kind"><span class="k">${dMark(dom)}${esc(dom.k)}</span>${realOrg(e.organizer)?`<span>by ${esc(e.organizer)}</span>`:""}<span class="ver ${e.confidence==="high"?"hi":"md"}">${e.confidence==="high"?"✓ Verified":"Details to confirm"}</span></div>
       <h2>${esc(e.title)}</h2>
       ${flairRow(e,8,true)}
       <dl class="tkd-f">
         <div><dt>Date</dt><dd>${esc(dateTxt)}</dd></div>
-        <div><dt>Time</dt><dd>${esc(e.time||"To be confirmed")}</dd></div>
+        <div><dt>Time</dt><dd>${esc(timeFull(e)||"To be confirmed")}</dd></div>
         <div class="w"><dt>Venue</dt><dd><span>${esc(e.venue||"To be confirmed")}${e.area?`, ${esc(e.area)}`:""}</span>${maps?`<a href="${esc(maps)}" target="_blank" rel="noopener">Map</a>`:""}</dd></div>
         <div><dt>Entry</dt><dd>${pt?.t===0?"Free":e.price?`${priceMark(e)}${esc(e.price)}`:"Check the page"}</dd></div>
         <div><dt>Register on</dt><dd><span class="plat">${platIcon(e)}${esc(platLabel(e))}</span></dd></div>
