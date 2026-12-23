@@ -609,6 +609,15 @@
    "note": "Ticketing for marathons and walkathons (Thump, MAHETHON, Feed India Run, Bengaluru Runners community runs). Listings load with JavaScript, so a plain page read may come back empty; use a browser or Deep fetch."
   },
   {
+   "name": "Eventzalley – physical events",
+   "url": "https://www.eventzalley.com/more-events?event_category=PHYSICAL",
+   "cadence": "weekly",
+   "group": "Registration platforms",
+   "slice": "road",
+   "lastFetched": "2026-12-23",
+   "note": "In-person events including cycling, from all over Karnataka: keep Bengaluru venues only. Overlaps the running page. Listings load with JavaScript, so use a browser or Deep fetch."
+  },
+  {
    "name": "Bhaago India – events",
    "url": "https://www.bhaagoindia.com/events/",
    "cadence": "weekly",
