@@ -535,12 +535,15 @@ details summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--ink-2)
 .fl.loaded{background:linear-gradient(100deg,#d9c3ff,#f6c1e3);color:#2b0f45}.fl.loaded::before{content:"✦";width:auto;height:auto;background:none;font-size:10px;line-height:1}
 html .fl.prem,html[data-mode] .fl.prem{background:linear-gradient(100deg,#f8dc7a,#f3b04f);color:#3a2700}
 html .fl.loaded,html[data-mode] .fl.loaded{background:linear-gradient(100deg,#e4d4ff,#f8cfe8);color:#2b0f45}
-.getapp{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;margin-top:4px;font-size:13px;font-weight:650;color:var(--ink);text-decoration:none;padding:6px 12px;border-radius:999px;background:var(--sheet);box-shadow:inset 0 0 0 1px var(--line-2)}
-.getapp:hover{background:var(--sunk)}
+.getapp{flex:none;display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 12px 0 10px;font-size:13px;font-weight:600;white-space:nowrap;color:var(--ink-2);text-decoration:none;border-radius:999px;border:1px solid var(--line);background:var(--sheet)}
+a.getapp-row{display:none;text-decoration:none}
+@media (max-width:1020px){.getapp{width:32px;padding:0;justify-content:center}.getapp span{display:none}}
+@media (max-width:960px){.getapp{display:none}a.getapp-row{display:flex}}
+.getapp:hover{color:var(--ink);background:var(--sunk)}
 .betalive{display:flex;align-items:center;gap:10px;margin:28px 0 8px;padding:12px 14px;border:1px dashed var(--line-2);border-radius:var(--r);color:var(--ink-2);text-decoration:none;font-size:13.5px}
 .betalive:hover{color:var(--ink);border-style:solid}.betalive b{color:var(--ink)}.betalive span:nth-child(2){flex:1}
 .bl-tag{font-family:var(--f-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:2px 7px;border-radius:999px;background:linear-gradient(90deg,#ff3d8b,#ffb23d);color:#16060d;font-weight:700}
-html[data-mode="fitness"] .betalive{border-radius:0;border:2px dashed var(--frame)}html[data-mode="fitness"] .getapp{border-radius:0;box-shadow:inset 0 0 0 1.5px var(--frame);text-transform:uppercase;font-size:11.5px;letter-spacing:.04em}
+html[data-mode="fitness"] .betalive{border-radius:0;border:2px dashed var(--frame)}html[data-mode="fitness"] .getapp{border-radius:0;border:2px solid var(--frame)}
 .card.prem{box-shadow:0 0 0 1.5px #e3b341,var(--shadow);border-color:transparent}
 @media (max-width:720px){
   /* toolbar: search on its own row, then Filters · sort · view on one row, whatever the font width */
@@ -2410,6 +2413,7 @@ if(APP){
         location.reload(); }catch{ toast("That isn't a Namma Tech backup"); } }
   });
 }
+if(!APP&&!HOSTED) $("#nav").insertAdjacentHTML("afterend",`<a class="getapp" href="${APP_RELEASES}" target="_blank" rel="noopener" aria-label="Get the Android app" title="Get the Android app"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg><span>Get the app</span></a>`);
 const VIEWS = [["discover","Discover",I.disc],["calendar","Calendar",I.cal],["search",HOSTED?"Deep Search":"Find event",I.radar],["settings","Settings",I.gear],["saved","Saved",I.star],["mine","My events",I.star]]
   .filter(v=>v[0]==="saved"?HOSTED:(v[0]==="mine"||v[0]==="settings")?APP:true);
 
@@ -2563,7 +2567,7 @@ function homeStage(){
   const week = list.filter(e=>{const d=parseISO(e.date);return d&&dayDiff(d,today)>=0&&dayDiff(d,today)<=7});
   const hands = list.filter(e=>flairsOf(e).some(f=>MODE.spot[1].includes(f.k)));
   const k=keyOf(next); REG.set(k,next); const nd=parseISO(next.date), dom=domOf(next.domain);
-  let h=`<div style="display:flex;flex-direction:column;gap:6px"><span class="lbl">${APP&&firstName()?`Hi ${esc(firstName())} · `:""}Bengaluru · ${MONTHS_FULL[today.getMonth()]} ${today.getFullYear()}</span><h1>${MODE.hero}</h1>${!APP&&!HOSTED?`<a class="getapp" href="${APP_RELEASES}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>Get the Android app</a>`:""}</div>
+  let h=`<div style="display:flex;flex-direction:column;gap:6px"><span class="lbl">${APP&&firstName()?`Hi ${esc(firstName())} · `:""}Bengaluru · ${MONTHS_FULL[today.getMonth()]} ${today.getFullYear()}</span><h1>${MODE.hero}</h1></div>
   <article class="hero" style="${dv(next)}"><div class="hero-l">${art(next)}<span class="wm">${dom.code}</span><div class="c-row"><span class="c-dom">${dMark(dom)}<span class="t">Up next · ${esc(dom.k)}</span></span>${whenHTML(next)}</div>${dateMark(next)}</div>
     <div class="hero-r"><h2>${esc(next.title)}</h2>${next.description?`<p class="sub" style="font-size:14.5px">${esc(next.description)}</p>`:""}
       <div class="facts"><div><span class="lbl">When</span><span>${esc(fmtDate(next))}${timeFull(next)?` · ${esc(timeFull(next))}`:""}</span></div><div><span class="lbl">Where</span><span>${esc(next.venue||"TBC")}</span></div><div><span class="lbl">Register on</span><span class="plat">${platIcon(next)}${esc(platLabel(next))}</span></div></div>
@@ -2577,6 +2581,7 @@ function homeStage(){
   const doms=APP&&MINE.prefs.domains.length?[...DOMAINS].sort((a,b)=>MINE.prefs.domains.includes(b.k)-MINE.prefs.domains.includes(a.k)):DOMAINS;
   for(const d of doms) h+=shelf(d.k,list.filter(e=>e.domain===d.k),`data-pick-domain="${esc(d.k)}"`,d.c);
   if(!HOSTED) h+=`<button class="pastlink" data-pick-when="past"><span>Past events</span><span class="sub">What happened in the last 12 months</span><span aria-hidden="true">→</span></button>`;
+  if(!APP&&!HOSTED) h+=`<a class="pastlink getapp-row" href="${APP_RELEASES}" target="_blank" rel="noopener"><span>Get the Android app</span><span class="sub">Reminders and saved events on your phone</span><span aria-hidden="true">→</span></a>`;   // the navbar has it on wider screens
   if(MODE_ON) h+=`<a class="betalive" href="${LIVE_HREF}"><span class="bl-tag">Beta</span><span><b>Namma Live</b> · big concerts, DJ nights &amp; festivals, with seat prices and a hype meter</span><span aria-hidden="true">→</span></a>`;
   return h;
 }
