@@ -29,6 +29,9 @@ body{background:var(--bg);color:var(--ink);font-family:var(--f-sans);font-size:1
 button,input,textarea,select{font:inherit;color:inherit}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px}
+/* every control resets itself with all:unset, which also drops the outline; this puts it back for keyboard users. List rows and filter headings draw their own */
+:root :is(button,a,select,[role="button"],[tabindex="0"]):not(.li):focus-visible:focus-visible{outline:2px solid var(--accent);outline-offset:var(--fo,2px)}
+.day,.shelf .card,.tabbar button,.chips.scroll .chip,.tpl,.quick>*{--fo:-2px}
 p{margin:0}
 h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.02em;text-wrap:balance;line-height:1.08}
 h1{font-size:clamp(28px,3.6vw,40px);font-stretch:92%}
@@ -2648,6 +2651,23 @@ function viewSaved(){
   return `<div class="stage" style="padding-block:24px 80px"><div style="display:flex;flex-direction:column;gap:6px"><span class="lbl">Your library</span><h1>Saved finds</h1><p class="sub">Events you found with Deep Search and saved. They also appear in Discover and Calendar.</p></div>${note}
   ${list.length?`<div class="grid">${list.map(card).join("")}</div>`:emptyState("Nothing saved yet. Run a Deep Search and choose <b>Save to library</b> on a result.")}</div>`;
 }
+
+/* ---------- keyboard focus ----------
+   Picking a filter redraws the list the button sits in, which drops focus. For keyboard users, put it back on the
+   same control, or on the first one there if that control is gone. Mouse and touch are left alone. */
+function keepFocus(){
+  const a=document.activeElement; if(!a||a===document.body||!a.matches(":focus-visible")) return;
+  const box=a.parentElement?.closest("[id]"); if(!box) return;
+  const id=box.id, sel=a.tagName.toLowerCase()+(a.id?"#"+CSS.escape(a.id):"")+[...a.attributes].filter(x=>x.name==="value"||x.name.startsWith("data-")).map(x=>`[${x.name}="${CSS.escape(x.value)}"]`).join("");
+  const n=[...box.querySelectorAll(sel)].indexOf(a);
+  setTimeout(()=>{
+    if(a.isConnected||(document.activeElement&&document.activeElement!==document.body)) return;
+    const now=document.getElementById(id); if(!now) return;
+    const same=now.querySelectorAll(sel);
+    (same[n]||same[0]||[...now.querySelectorAll("button,summary,a[href],input")].find(x=>x.getClientRects().length))?.focus({preventScroll:true});
+  },0);
+}
+addEventListener("click",keepFocus,true); addEventListener("change",keepFocus,true);
 
 /* ---------- events ---------- */
 document.addEventListener("click",ev=>{
