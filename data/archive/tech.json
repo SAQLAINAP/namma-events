@@ -1,5 +1,87 @@
 [
 {
+"title": "Startup Ecosystem Meetup by CEDAT",
+"date": "2026-12-23",
+"endDate": null,
+"time": "6:00 PM - 8:00 PM",
+"venue": "Zieers Systems Pvt Ltd, KLP Arcade",
+"area": "Hennur Gardens",
+"organizer": "Akash Akku - Nexin of Startups, Communities & Ecosystems",
+"platform": "Meetup",
+"url": "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317352787/",
+"domain": "Startups",
+"tags": [
+"Networking"
+],
+"price": "Free",
+"perks": [],
+"audience": "Founders",
+"description": "Join us for an exciting Startup Ecosystem Meetup by CEDAT, where innovation, collaboration and entrepreneurship come together.",
+"confidence": "high",
+"seenOn": "meetup.com event page (via meetup.com/find Bangalore Tech or group events page)"
+},
+{
+"title": "Deloitte Tohmatsu Morning Pitch India - December 2026 Edition - Infrastructure and Environment impact Deep tech",
+"date": "2026-12-23",
+"endDate": null,
+"time": "10:30-13:00",
+"venue": "High Grounds, Bengaluru (exact venue shared after registration approval)",
+"area": "High Grounds",
+"organizer": "Morning Pitch Asia (Deloitte Tohmatsu)",
+"platform": "Luma",
+"url": "https://luma.com/ywzs3j4p",
+"domain": "Startups",
+"tags": [
+"pitch",
+"deep-tech",
+"infrastructure",
+"climate",
+"corporates",
+"investors"
+],
+"price": "Free (approval required)",
+"perks": [
+"Networking lunch"
+],
+"audience": "Corporates, investors and startup founders",
+"description": "Seven startups working on infrastructure and environment-impact deep tech pitch to corporates and investors, followed by a networking lunch; a Zoom webinar runs alongside for online viewers.",
+"confidence": "medium",
+"seenOn": [
+"Techsnap",
+"Bengaluru2Go"
+]
+},
+{
+"title": "Built for Bharat: Patram, Live",
+"date": "2026-12-23",
+"endDate": null,
+"time": "18:00-20:00",
+"venue": "Koramangala, Bengaluru (exact address shared after registration is confirmed)",
+"area": "Koramangala",
+"organizer": "BharatGen, GrowthX",
+"platform": "Official site",
+"url": "https://growthx.club/events/built-for-bharat-param-patram-live-ee453d",
+"domain": "AI & ML",
+"tags": [
+"Indic AI",
+"vision models",
+"hands-on",
+"BharatGen"
+],
+"price": null,
+"perks": [
+"Food and drinks",
+"Model access",
+"Guidebook"
+],
+"audience": "AI builders, founders, product managers, growth engineers and public-sector technologists; applications reviewed",
+"description": "BharatGen demos its Patram vision model, then attendees try a real use case on their own laptops, followed by networking with the team.",
+"confidence": "high",
+"seenOn": [
+"GrowthX events"
+]
+},
+{
 "title": "Why Can't We Manufacture Chips at Home?",
 "date": "2026-12-22",
 "endDate": null,

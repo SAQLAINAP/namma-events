@@ -105,7 +105,7 @@ DESCRIPTION:Christmas morning 5 km run with games\, challenges and a rave i
 URL:https://www.offlyn.life/e/Xmasrunrave
 END:VEVENT
 BEGIN:VEVENT
-UID:8b0856eaa5bebfb3-2026-12-26@nammatechevents
+UID:06f80024992a0460-2026-12-26@nammatechevents
 DTSTAMP:20261224T000000Z
 DTSTART:20261226T004500Z
 DTEND:20261226T024500Z
@@ -115,8 +115,8 @@ DESCRIPTION:Morning group ride from Hosakerehalli to Lalbagh (6:15–8:30 A
  M)\, part of a Meetup series repeating every Saturday and Sunday until 26 
  Dec 2026. This date comes from the series listing\; the linked page is the
   12 Dec instance.\nRegister: https://www.meetup.com/banashankari-cycling/e
- vents/317805892/
-URL:https://www.meetup.com/banashankari-cycling/events/317805892/
+ vents/317893063/
+URL:https://www.meetup.com/banashankari-cycling/events/317893063/
 END:VEVENT
 BEGIN:VEVENT
 UID:f1e0e987d494cf21-2026-12-26@nammatechevents
@@ -470,6 +470,18 @@ DESCRIPTION:Free HSR Layout club blending running with strength work\; Sund
  ay morning run.\nRegister: https://bengalururunners.in/clubs/hybrid-miles-
  club
 URL:https://bengalururunners.in/clubs/hybrid-miles-club
+END:VEVENT
+BEGIN:VEVENT
+UID:d38024903edb02f7-2026-12-27@nammatechevents
+DTSTAMP:20261224T000000Z
+DTSTART:20261227T013000Z
+DTEND:20261227T033000Z
+SUMMARY:Hyprel Running – Cubbon Park 7K
+LOCATION:Cubbon Park (meet near Cubbon Park Metro Station)\, Cubbon Park\, 
+ Bengaluru
+DESCRIPTION:A 7 km group run through Cubbon Park at any pace\, followed by 
+ a chat over coffee.\nRegister: https://luma.com/ee6vs2sp
+URL:https://luma.com/ee6vs2sp
 END:VEVENT
 BEGIN:VEVENT
 UID:8f182f0bfdbbf86f-2026-12-27@nammatechevents
@@ -1974,6 +1986,20 @@ DESCRIPTION:Timed 5K and 10K road race (reporting 5:30 AM) by dermatologist
  s' bodies to raise awareness of skin health\, with age-category awards and
   on-route photos.\nRegister: https://raceiq.in/skinathon
 URL:https://raceiq.in/skinathon
+END:VEVENT
+BEGIN:VEVENT
+UID:efa0a3216575e5ad-2027-01-31@nammatechevents
+DTSTAMP:20261224T000000Z
+DTSTART:20270131T023000Z
+DTEND:20270131T043000Z
+SUMMARY:Terry Fox Run 2027
+LOCATION:Canadian International School\, BSF Campus\, Yelahanka\, Yelahanka
+ \, Bengaluru
+DESCRIPTION:A non-competitive charity run and walk of under 5 km supporting
+  cancer research\, held at the school for the 16th year and started in ste
+ p with the Mumbai edition.\nRegister: https://www.indiarunning.com/events/
+ terry_fox_run_2027_35188
+URL:https://www.indiarunning.com/events/terry_fox_run_2027_35188
 END:VEVENT
 BEGIN:VEVENT
 UID:ea614ef94ace6fa5-2027-01-31@nammatechevents

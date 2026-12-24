@@ -1,5 +1,32 @@
 [
 {
+"title": "Football Americano Round II",
+"date": "2026-12-23",
+"endDate": null,
+"time": "7:00 PM",
+"venue": "Depot18 – Sports, Jayamahal Main Road (opp. Jayamahal Palace)",
+"area": "Jayamahal",
+"organizer": "67",
+"platform": "Official site",
+"url": "https://offlyn.life/e/67footballamericano",
+"domain": "Racquet & Team tournaments",
+"tags": [
+"football",
+"tournament",
+"round robin",
+"team",
+"evening"
+],
+"price": "₹2,499",
+"perks": [],
+"audience": "Teams of amateur footballers; register as a squad",
+"description": "Round-robin evening football tournament of 8-minute matches where every registered team plays every other team and a leaderboard decides the winner.",
+"confidence": "high",
+"seenOn": [
+"https://offlyn.life/sitemaps/events-bengaluru.xml"
+]
+},
+{
 "title": "m1le Run Club – Mission: Christmas Scavenger Hunt Run",
 "date": "2026-12-20",
 "endDate": null,
@@ -806,7 +833,7 @@
 "area": "Hosakerehalli",
 "organizer": "Banashankari Cycling Club (BCC)",
 "platform": "Meetup",
-"url": "https://www.meetup.com/banashankari-cycling/events/317805892/",
+"url": "https://www.meetup.com/banashankari-cycling/events/317893063/",
 "domain": "Cycling",
 "tags": [
 "cycling",
@@ -1290,7 +1317,7 @@
 "area": "Hosakerehalli",
 "organizer": "Banashankari Cycling Club (BCC)",
 "platform": "Meetup",
-"url": "https://www.meetup.com/banashankari-cycling/events/317805892/",
+"url": "https://www.meetup.com/banashankari-cycling/events/317893063/",
 "domain": "Cycling",
 "tags": [
 "cycling",
@@ -2138,7 +2165,7 @@
 "area": "Hosakerehalli",
 "organizer": "Banashankari Cycling Club (BCC)",
 "platform": "Meetup",
-"url": "https://www.meetup.com/banashankari-cycling/events/317805892/",
+"url": "https://www.meetup.com/banashankari-cycling/events/317893063/",
 "domain": "Cycling",
 "tags": [
 "cycling",
@@ -2612,7 +2639,7 @@
 "area": "Hosakerehalli",
 "organizer": "Banashankari Cycling Club (BCC)",
 "platform": "Meetup",
-"url": "https://www.meetup.com/banashankari-cycling/events/317805892/",
+"url": "https://www.meetup.com/banashankari-cycling/events/317893063/",
 "domain": "Cycling",
 "tags": [
 "cycling",
