@@ -622,6 +622,19 @@ DESCRIPTION:Weekly Sunday instance of the Run For Change series\, which the
 URL:https://www.meetup.com/dazflo/events/sdzhcvyjcqbkc/
 END:VEVENT
 BEGIN:VEVENT
+UID:6f6f015741bcdcbe-2026-12-27@nammatechevents
+DTSTAMP:20261225T000000Z
+DTSTART:20261227T013000Z
+DTEND:20261227T033000Z
+SUMMARY:Run with ODU – Free 3K/5K Community Run
+LOCATION:Pu Thi Narasimhachar Park\, Aurobindo Marg\, 5th Block\, Jayanagar
+ \, Jayanagar\, Bengaluru
+DESCRIPTION:A free post-Christmas 3K or 5K community run with ODU Club\, st
+ arting at Pu Thi Narasimhachar Park in Jayanagar. Register on the event pa
+ ge.\nRegister: https://www.offlyn.life/e/X6CILLp
+URL:https://www.offlyn.life/e/X6CILLp
+END:VEVENT
+BEGIN:VEVENT
 UID:474904f65dabb3e3-2026-12-27@nammatechevents
 DTSTAMP:20261225T000000Z
 DTSTART:20261227T000000Z
