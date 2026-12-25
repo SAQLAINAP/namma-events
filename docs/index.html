@@ -71,7 +71,8 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .top{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--top);color:var(--top-ink)}
 .top-in{display:flex;align-items:center;gap:24px;height:64px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));max-width:1328px;margin:0 auto}
 .brand{all:unset;cursor:pointer;display:flex;align-items:center;gap:10px;flex:none}
-.mark{width:34px;height:34px;border-radius:9px;background:#0d2325;display:grid;place-items:center;overflow:hidden;flex:none}
+.mark{width:40px;height:37px;flex:none;margin-block:-2px}
+html[data-mode="fitness"] .k-tech,html:not([data-mode="fitness"]) .k-fit{display:none}
 .mark svg{width:100%;height:100%;display:block}
 .brand b{font-weight:700;font-size:20px;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-top:3px}
 .nav{display:flex;gap:6px;flex:1;min-width:0}
@@ -264,7 +265,7 @@ dd .rs{margin-right:6px}
 .calmain{position:sticky;top:calc(var(--th,64px) + 20px);display:flex;flex-direction:column;gap:20px;min-width:0}
 .daypanel{position:sticky;top:calc(var(--th,64px) + 20px);display:flex;flex-direction:column;gap:14px;max-height:calc(100dvh - var(--th,64px) - 40px);min-height:0}
 .daypanel .sec-head h2{font-size:27px}
-.daypanel>.list{overflow-y:auto;min-height:0;overscroll-behavior:contain;scrollbar-width:thin}
+.daypanel>.list{overflow-y:auto;min-height:0;scrollbar-width:thin}
 .empty{border-radius:14px;background:var(--sunk);padding:36px 28px;text-align:center;color:var(--ink-2);text-wrap:balance}
 .empty:has(>.ill,>span,>button){display:flex;flex-direction:column;gap:14px;align-items:center}
 
@@ -376,7 +377,7 @@ details summary{cursor:pointer;font-size:15px;font-weight:600;color:var(--ink-2)
 @media (max-width:1100px){
   .ds,.calwrap{grid-template-columns:minmax(0,1fr)}
   .calmain,.daypanel,.ds-in{position:static;max-height:none}
-  .daypanel>.list{overflow:hidden}
+  .daypanel>.list{overflow:visible}
 }
 @media (max-width:900px){
 }
@@ -836,7 +837,7 @@ details.custom .set-row{padding:10px 0}.swatches{gap:8px}.swatches .swatch{width
 <body>
 <header class="top" id="top">
   <div class="top-in">
-    <button class="brand" data-view="discover" data-reset aria-label="Namma Tech Events, discover"><span class="mark"><svg viewBox="6 8 88 88" width="30" height="30" aria-hidden="true"><path d="M12 46H21M9 54H20M13 62H21" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".45"/><path d="M44 66L38 75L31 78" fill="none" stroke="#4d6bff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M56 66L63 73L66 81" fill="none" stroke="#4d6bff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><path d="M25 76h8a3 3 0 0 1 0 6h-8a3 3 0 0 1 0-6z" fill="#fff"/><path d="M63 80h9a3 3 0 0 1 0 6h-9a3 3 0 0 1 0-6z" fill="#fff"/><rect x="26" y="53" width="5" height="3.5" rx="1" fill="#e04a2f"/><rect x="26" y="60" width="5" height="3.5" rx="1" fill="#e04a2f"/><rect x="69" y="53" width="5" height="3.5" rx="1" fill="#e04a2f"/><rect x="69" y="60" width="5" height="3.5" rx="1" fill="#e04a2f"/><rect x="30" y="30" width="40" height="38" rx="9" fill="#e04a2f"/><path d="M29 40Q50 10 71 40" fill="none" stroke="#e8ff3a" stroke-width="5" stroke-linecap="round"/><rect x="23" y="34" width="9" height="15" rx="4" fill="#e8ff3a"/><rect x="68" y="34" width="9" height="15" rx="4" fill="#e8ff3a"/><circle cx="43" cy="46" r="5.5" fill="#fff"/><circle cx="57" cy="46" r="5.5" fill="#fff"/><circle cx="44.5" cy="45" r="2.6" fill="#111"/><circle cx="58.5" cy="45" r="2.6" fill="#111"/><path d="M44 56Q50 61 56 56" fill="none" stroke="#111" stroke-width="2.5" stroke-linecap="round"/></svg></span><b>Namma Tech<span class="bx"> Events</span></b></button>
+    <button class="brand" data-view="discover" data-reset aria-label="Namma Tech Events, discover"><span class="mark"><svg viewBox="4 16 192 178" aria-hidden="true"><path d="M37 98L22 84M163 98L178 84" stroke="#343a46" stroke-width="7" stroke-linecap="round"/><rect x="6" y="56" width="22" height="33" rx="9" fill="#ffc31f"/><rect x="172" y="56" width="22" height="33" rx="9" fill="#ffc31f"/><rect x="36" y="146" width="25" height="35" rx="9" fill="#343a46"/><rect x="139" y="146" width="25" height="35" rx="9" fill="#343a46"/><path d="M32 92H168L172 134Q173 164 146 165H54Q27 164 28 134Z" fill="#0c8a4d"/><path d="M31 106C26 48 53 22 100 22S174 48 169 106Z" fill="#ffc31f"/><path d="M45 101C43 62 61 43 100 43S157 62 155 101Q154.5 109 147 109H53Q45.5 109 45 101Z" fill="#17202b"/><g class="k-fit"><path d="M36.5 72C41 58 48 47 58 39Q79 26 100 26T142 39C152 47 159 58 163.5 72L153 78C146 58 128 46 100 46S54 58 47 78Z" fill="#ef3b2d"/><path d="M41.5 75C52 48 74 36.5 100 36.5S148 48 158.5 75" fill="none" stroke="#fff" stroke-width="6"/></g><circle cx="76" cy="81" r="21" fill="#fff"/><circle cx="78" cy="80" r="13" fill="#15130f"/><circle cx="82.7" cy="74.8" r="4.4" fill="#fff"/><circle cx="124" cy="81" r="21" fill="#fff"/><circle cx="126" cy="80" r="13" fill="#15130f"/><circle cx="130.7" cy="74.8" r="4.4" fill="#fff"/><g class="k-tech"><g fill="none" stroke="#38b6ff" stroke-width="8"><circle cx="76" cy="81" r="22"/><circle cx="124" cy="81" r="22"/></g></g><circle cx="49" cy="130" r="9" fill="#ff8a1f"/><circle cx="151" cy="130" r="9" fill="#ff8a1f"/><path d="M70 121H130Q128 150 100 150T70 121Z" fill="#fff"/><path d="M80 166Q80 153 100 153T120 166V172H80Z" fill="#086b3a"/><rect x="87" y="160" width="26" height="31" rx="10" fill="#343a46"/></svg></span><b>Namma Tech<span class="bx"> Events</span></b></button>
     <nav class="nav" id="nav" aria-label="Sections"></nav>
     <div class="theme" id="theme" role="group" aria-label="Theme"></div>
   </div>
@@ -1561,7 +1562,7 @@ async function afterData(){ await checkNewEvents(); await scheduleDigests(); awa
    started up fine; one that fails is skipped and the app stays on the copy that worked.
    The APK itself (icon, name, native features): app-update.json names the newest release; an older APK shows a bar
    that downloads it. Installing a new APK goes back to the pages built into it (Capacitor resets on a new binary). */
-const WEB_VER = /*WEBVER*/"766f025e29b9"/*ENDWEBVER*/;
+const WEB_VER = /*WEBVER*/"51c3cd3efcbd"/*ENDWEBVER*/;
 const UPD_URL = "https://saqlainap.github.io/namma-events/app-update.json";
 const WEBVIEW = () => PLUG.WebView;
 function updBar(html,label,act){

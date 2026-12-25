@@ -1,15 +1,15 @@
 {
  "web": {
-  "version": "766f025e29b9",
+  "version": "51c3cd3efcbd",
   "minBuild": 2,
   "files": [
    {
     "path": "index.html",
-    "sha256": "3f079e3f3c330b84eb480564e68d02bfb2c5eab5df883be7cc343dce811045dd"
+    "sha256": "cd756d00a6c67e778075a56a38d383f7f137530c509b37d21fc0296f20acb768"
    },
    {
     "path": "live.html",
-    "sha256": "0ef3c79814e646c692eb862142c7b7325ed0f2d1cefa26bc32cc44c5a9c31b81"
+    "sha256": "211e8cbb4b484a2c71ab83d7fdf33ec629cef68e4d791ddbc5fc8b844c6865ca"
    },
    {
     "path": "vendor/qrcode.js",
@@ -17,7 +17,7 @@
    },
    {
     "path": "favicon.svg",
-    "sha256": "952461720e8e80a76bc3004d0b49c764c34ca1bd773f7818d720f6185c7adec3"
+    "sha256": "294f22b0e6d5267aab15af8729659c2464ebbe7d823493f1eb393356b6c65819"
    },
    {
     "path": "manifest.webmanifest",
