@@ -11,7 +11,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "luma_meetup",
-   "lastFetched": "2026-12-24"
+   "lastFetched": "2026-12-25"
   },
   {
    "name": "Women in Product India",
@@ -28,7 +28,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "luma_meetup",
-   "lastFetched": "2026-12-24"
+   "lastFetched": "2026-12-25"
   },
   {
    "name": "Bengaluru2Go",
@@ -36,7 +36,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-24"
+   "lastFetched": "2026-12-25"
   },
   {
    "name": "Hidden Events",
@@ -44,7 +44,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-24"
+   "lastFetched": "2026-12-25"
   },
   {
    "name": "HeapHeapHurray",
@@ -52,7 +52,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-24"
+   "lastFetched": "2026-12-25"
   },
   {
    "name": "TechMeetups",
@@ -69,7 +69,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-24"
+   "lastFetched": "2026-12-25"
   },
   {
    "name": "Techsnap",
@@ -77,7 +77,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-24"
+   "lastFetched": "2026-12-25"
   },
   {
    "name": "Kure-Cal",
@@ -125,7 +125,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-24"
+   "lastFetched": "2026-12-25"
   },
   {
    "name": "Unstop",
@@ -133,7 +133,7 @@
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-24"
+   "lastFetched": "2026-12-25"
   },
   {
    "name": "Konfhub",
@@ -1108,7 +1108,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-24",
+   "lastFetched": "2026-12-25",
    "note": "Social events and run clubs; plain HTML, more pages at ?page=N; event pages /e/<id>"
   },
   {
@@ -1117,7 +1117,7 @@
    "cadence": "daily",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-24",
+   "lastFetched": "2026-12-25",
    "note": "Social plans, mixers, run-club and sports meetups; plain HTML; also /explore (no city filter)"
   },
   {
@@ -1150,7 +1150,7 @@
    "cadence": "daily",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-24",
+   "lastFetched": "2026-12-25",
    "note": "Added by source discovery 18 Dec 2026: Bengaluru Startup Meetup HSR + Koramangala editions (19 Dec), Startup Open House (20 Dec), Demo Day Koramangala/HSR (26 Dec); registration on eChai's own pages"
   },
   {

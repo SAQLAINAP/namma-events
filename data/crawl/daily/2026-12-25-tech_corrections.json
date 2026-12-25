@@ -1,0 +1,12 @@
+{
+ "https://luma.com/search-blr": {
+  "date": "2027-01-24",
+  "time": "10:00-16:00",
+  "_why": "Luma page now shows 24 Jan 2027, 10:00-16:00 IST (was 23 Jan); address still hidden until registration. (checked 2026-12-25)"
+ },
+ "https://luma.com/one27-startup-weekend": {
+  "url": "https://luma.com/one27-GTMHacks",
+  "title": "AIBoomi ONE '27 · Startup Weekend: GTM Hacks",
+  "_why": "Old address redirects to Luma's home page; AIBoomi's own Luma calendar lists the event at the new address, same dates 27-28 Feb 2027. (checked 2026-12-25)"
+ }
+}

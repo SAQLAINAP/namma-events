@@ -163,5 +163,9 @@
   "description": "Knockout junior badminton singles tournament with trophies and cash prizes for winners and runners-up.",
   "confidence": "high",
   "why": "the Playmatches page now shows Sunday 24 January 2027 in both the header and the tournament details; was 27 Dec (checked 2026-12-23)"
+ },
+ "https://hudle.in/events/team-takeover-rivalhouse-at-ysl-soho-sky/541896": {
+  "date": "2027-02-14",
+  "why": "the Hudle page now shows Sunday 14 February 2027, 8:30 AM-5:00 PM, in both the date field and the description; was 3 Jan; venue unchanged (checked 2026-12-25)"
  }
 }

@@ -1,5 +1,126 @@
 [
 {
+"title": "The Robotic Colloquium",
+"date": "2026-12-24",
+"endDate": null,
+"time": "18:30-20:00",
+"venue": "XP Robotics, Room no. 2, Ground Floor, NGR Layout, Roopena Agrahara, Bommanahalli, Bengaluru 560068",
+"area": "Bommanahalli",
+"organizer": "Armature AI Labs, XP Robotics, XP Skills, IEEE RAS",
+"platform": "Luma",
+"url": "https://luma.com/5msj9ijs",
+"domain": "AI & ML",
+"tags": [
+"robotics",
+"physical AI",
+"embodied intelligence",
+"paper reading",
+"research"
+],
+"price": "Free",
+"perks": [],
+"audience": "Researchers, faculty, students, founders, robotics enthusiasts and industry professionals",
+"description": "Weekly hybrid research exchange on robotics, physical AI and embodied intelligence where a presenter walks through one paper (this week: WRAP, wrench-aware multi-robot assembly planning) followed by open discussion.",
+"confidence": "high",
+"seenOn": [
+"HeapHeapHurray",
+"Bengaluru2Go"
+]
+},
+{
+"title": "Manus Makerspace | Manus Community Event - Bengaluru",
+"date": "2026-12-24",
+"endDate": null,
+"time": "16:00-20:00",
+"venue": "STEAM Varsity Makerspace Bengaluru, 1st Floor, 778, N Damodaran Rd, A Block, Sahakar Nagar, Bengaluru 560092",
+"area": "Sahakar Nagar",
+"organizer": "Yash Mukesh, Manus Community",
+"platform": "Luma",
+"url": "https://luma.com/mi9eyt7q",
+"domain": "AI & ML",
+"tags": [
+"AI agents",
+"robotics",
+"VR",
+"3D printing",
+"buildathon"
+],
+"price": "Free (approval required)",
+"perks": [
+"10,000 Manus credits",
+"Dinner",
+"Tea, coffee and cookies",
+"Prize for the winning team"
+],
+"audience": "Makers and curious builders, technical or not; about 50 participants",
+"description": "Try VR, drones, 3D printing and robotics, then build a prototype in teams of two or three with Manus AI and pitch it.",
+"confidence": "high",
+"seenOn": [
+"HeapHeapHurray",
+"Techsnap",
+"Bengaluru2Go"
+]
+},
+{
+"title": "Curiosity Build: A LaserCube Build Jam",
+"date": "2026-12-24",
+"endDate": null,
+"time": "15:30-17:30",
+"venue": "Param Innovation, 4, 31st Cross, 16th Main Rd, 4th Block, Jayanagar, Bengaluru 560011",
+"area": "Jayanagar",
+"organizer": "Param Innovation",
+"platform": "Luma",
+"url": "https://luma.com/zojyqlj3",
+"domain": "Hardware & IoT",
+"tags": [
+"LaserCube",
+"creative coding",
+"maker",
+"build jam"
+],
+"price": "Free (approval required)",
+"perks": [
+"LaserCubes provided",
+"Best builds displayed at PARSEC Science Gallery"
+],
+"audience": "Creative coders, vibe coders, makers and experimenters; no prior laser experience needed",
+"description": "Afternoon build jam where participants pick a mystery question and build a programmable laser-projector experience answering it, alone or in small teams.",
+"confidence": "high",
+"seenOn": [
+"Bengaluru2Go",
+"HeapHeapHurray",
+"Luma Bengaluru"
+]
+},
+{
+"title": "Bangalore Founders Raising in San Francisco",
+"date": "2026-12-24",
+"endDate": null,
+"time": "18:00-20:00",
+"venue": "Sherlock.sh India HQ, 2628, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+"area": "HSR Layout",
+"organizer": "Metal.so and Sherlock.sh",
+"platform": "Luma",
+"url": "https://luma.com/luzk43ru",
+"domain": "Startups",
+"tags": [
+"founders",
+"fundraising",
+"venture-capital",
+"networking"
+],
+"price": "Free (approval required)",
+"perks": [
+"Food and drinks"
+],
+"audience": "Founders raising, or planning to raise, from US investors",
+"description": "Informal evening for 40-50 founders to compare notes on raising venture capital in San Francisco, from finding investors to shaping the pitch.",
+"confidence": "high",
+"seenOn": [
+"Bengaluru2Go"
+]
+},
+{
 "title": "Startup Ecosystem Meetup by CEDAT",
 "date": "2026-12-23",
 "endDate": null,

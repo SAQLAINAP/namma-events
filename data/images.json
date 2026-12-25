@@ -29,6 +29,11 @@
 "img": null,
 "why": "share image is only a logo"
 },
+"https://aisecday.aiandweekends.com/": {
+"checked": "2026-12-25",
+"img": "https://aisecday.aiandweekends.com/og-tape.jpg",
+"why": "og:image"
+},
 "https://allevents.in/bangalore/she-stride-season-1-womens-day-run-tickets/80003450419672": {
 "checked": "2026-12-19",
 "img": "https://cdn2.allevents.in/thumbs/thumb6b1d63b963cf7.jpg",
@@ -72,6 +77,11 @@
 "https://aroundu.in/plan/6b295c922b4ee5448336d3c7": {
 "checked": "2026-12-24",
 "img": "https://aroundu.in/share/plan/6b295c922b4ee5448336d3c7/card.jpg",
+"why": "og:image"
+},
+"https://aroundu.in/plan/blr-36k-long-run-72DA2": {
+"checked": "2026-12-25",
+"img": "https://aroundu.in/share/plan/6b2cd2912b4ee54483372da2/card.jpg",
 "why": "og:image"
 },
 "https://autoaiexpo.com/": {
@@ -805,6 +815,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gr/c44c45c3-eb06-48e2-aefd-3645636aafb6.png",
 "why": "og:image"
 },
+"https://luma.com/bhive-lrft": {
+"checked": "2026-12-25",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/3b/2b20f6a8-73c5-4637-8a53-470b07621075.png",
+"why": "og:image"
+},
 "https://luma.com/browse-alx5": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/5v/a07b5b91-d8dc-4b4d-a46a-d7598b33ed22.png",
@@ -885,6 +900,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/qa/37f1ef6c-d4f4-46cc-ba3a-17929685450d.png",
 "why": "og:image"
 },
+"https://luma.com/e1b6784v": {
+"checked": "2026-12-25",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/gk/10ff16da-6bd9-43cd-b2e6-07277b67ac3e.png",
+"why": "og:image"
+},
 "https://luma.com/e3rcmofr": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/6s/8ac94ef4-b5bf-41fa-906f-f1d475f3c380.png",
@@ -930,6 +950,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hx/3d1bbb6c-7179-48a5-aee2-cf12fef010a5.png",
 "why": "og:image"
 },
+"https://luma.com/fhd46qhy": {
+"checked": "2026-12-25",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/4d/3db0269f-08ed-4b87-8d8a-4a5bdf8ce98e.png",
+"why": "og:image"
+},
 "https://luma.com/future-bzpc": {
 "checked": "2026-12-23",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/fb/8c1f3495-a4eb-47d5-b6ab-e607a8fca0bb.png",
@@ -943,6 +968,11 @@
 "https://luma.com/g5bu7n6l": {
 "checked": "2026-12-20",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/46/b266a7a6-ca98-44d9-9852-710ca30b0725.png",
+"why": "og:image"
+},
+"https://luma.com/g95x09fh": {
+"checked": "2026-12-25",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ix/452dd0cf-ec55-421d-8181-c7cc6500cb86.png",
 "why": "og:image"
 },
 "https://luma.com/gi3bqj24": {
@@ -1110,6 +1140,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/md/0caf3292-2b7c-4302-9076-bd5d1d256a45.png",
 "why": "og:image"
 },
+"https://luma.com/one27-GTMHacks": {
+"checked": "2026-12-25",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/fv/5d1d3dcf-f425-4184-a59c-9a97f41f5bb3.png",
+"why": "og:image"
+},
 "https://luma.com/one27-developer-day": {
 "checked": "2026-12-23",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wi/793ae9bb-1d49-4aa6-95ae-adc934e9c8a0.png",
@@ -1198,6 +1233,11 @@
 "https://luma.com/r0fvd5xq": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/0i/913aca3c-9704-4c2d-93b0-76f6ccdbf2c7.png",
+"why": "og:image"
+},
+"https://luma.com/r26m6tjg": {
+"checked": "2026-12-25",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/s9/dbdf820f-6feb-47bd-b3da-a50bbc35d5a1.png",
 "why": "og:image"
 },
 "https://luma.com/r30ljhvc": {
@@ -1335,6 +1375,11 @@
 "img": null,
 "why": "page 404"
 },
+"https://luma.com/w6gokf0w": {
+"checked": "2026-12-25",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2a/80c2084c-b0c1-4ae9-8ef3-168e3e625fd5.png",
+"why": "og:image"
+},
 "https://luma.com/wkfpjbpy": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/vd/11c9e8a8-da7f-4aed-b638-a2e0e71aed12.png",
@@ -1453,6 +1498,11 @@
 "https://offlyn.life/e/67footballamericano": {
 "checked": "2026-12-21",
 "img": "https://offlyn.life/e/67footballamericano/card/0a692e2ae493",
+"why": "og:image"
+},
+"https://offlyn.life/e/8RFQahM": {
+"checked": "2026-12-25",
+"img": "https://offlyn.life/e/8RFQahM/card/0182351c5f87",
 "why": "og:image"
 },
 "https://pgconf.in/": {
@@ -1900,6 +1950,11 @@
 "img": null,
 "why": "image host's robots.txt says no"
 },
+"https://www.endorfin.run/clubs/sistersinsweat-in/events/34702e8d-f6d9-4640-b447-6799ad702500": {
+"checked": "2026-12-25",
+"img": "https://www.endorfin.run/clubs/sistersinsweat-in/events/34702e8d-f6d9-4640-b447-6799ad702500/opengraph-image?6f7644bb090512f3",
+"why": "og:image"
+},
 "https://www.endorfin.run/clubs/sistersinsweat-in/events/7bcd7c65-f3f6-4e2a-acbe-8e566a4a196f": {
 "checked": "2026-12-19",
 "img": null,
@@ -2293,6 +2348,11 @@
 "https://www.odoo.com/event/odoo-community-days-india-2027-12816": {
 "checked": "2026-12-19",
 "img": "https://www.odoo.com/web/image/website/1/social_default_image?unique=dd95875",
+"why": "og:image"
+},
+"https://www.offlyn.life/e/6wuDRds": {
+"checked": "2026-12-25",
+"img": "https://offlyn.life/e/6wuDRds/card/9f2c2538c665",
 "why": "og:image"
 },
 "https://www.offlyn.life/e/NFqNmKA": {
