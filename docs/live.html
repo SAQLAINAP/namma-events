@@ -352,6 +352,17 @@ footer .lnk{display:inline-block;padding:4px 0}
   .tk h2{font-size:25px}
   .tk-cta{padding-left:20px}.tk-go{padding:0 16px;font-size:14.5px}}
 @media (prefers-reduced-motion:reduce){.tk-stamp{animation:none}.tk-go{transition:none}}
+/* same frame as Tech and Fitness (header height, page edges, control sizes), so nothing jumps when you switch mode */
+.wrap{max-width:1328px;padding:0 24px}
+.top-in{max-width:1328px;margin:0 auto;height:62px;gap:24px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+@media (min-width:861px){.mark{width:34px;height:34px}.nav button{font-size:15.5px}
+  .getapp{height:36px;box-sizing:border-box;font-size:14.5px}.modesw a,.modesw .on{height:30px;box-sizing:border-box;padding:0 10px 0 8px;font-size:14px;gap:5px}.theme button{width:30px;height:30px}}
+@media (min-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+/* the show page's picture now reaches both edges */
+.tk-art:has(>img.pic){width:100%}
+@media (max-width:860px){.top-in{height:54px}}
+@media (max-width:640px){.wrap{padding:0 16px}.top-in{gap:10px;padding-left:14px;padding-right:14px}}
+@media (max-width:380px){.top-in{gap:8px}}
 </style>
 </head>
 <body>
@@ -640,13 +651,13 @@ fetch(FEED+"?v="+Date.now(),{cache:"no-store"}).then(r=>r.ok?r.json():null).then
   st.textContent=`.modefx{position:fixed;inset:0;z-index:9999;pointer-events:none;overflow:hidden}
 .modefx.in{animation:fxIn .28s cubic-bezier(.7,0,.3,1) both}.modefx.out{animation:fxOut .3s cubic-bezier(.7,0,.3,1) .04s both}
 @keyframes fxIn{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}@keyframes fxOut{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(0 0 0 100%)}}
-.modefx.live{background:#e8ff3a}.modefx.tech{background:#101010}.modefx.fitness{background:#d4ff3a}
+.modefx.live{background:#e8ff3a}.modefx.tech{background:#ffc4d3}.modefx.fitness{background:#ff8a4c}
 .modefx .eq{position:absolute;left:6vw;right:6vw;top:16vh;height:40vh;display:flex;align-items:flex-end;gap:1.6vw}
 .modefx .eq b{flex:1;background:#1c1a17;transform-origin:bottom;animation:eq .22s ease-in-out infinite alternate}
 @keyframes eq{from{transform:scaleY(.18)}to{transform:scaleY(1)}}
 .modefx .word{position:absolute;left:6vw;bottom:9vh;font:900 clamp(44px,15vw,120px)/.85 var(--f-disp);text-transform:uppercase;color:#1c1a17;letter-spacing:-.02em}
 .modefx.live .word{text-shadow:5px 5px 0 #ff3d7f}
-.modefx.tech .word{color:#f1f0e8;font-family:ui-monospace,Menlo,monospace;font-size:clamp(26px,8vw,64px);text-transform:none}
+.modefx.tech .word{color:#33000f}.modefx.fitness .word{color:#2b0f00}
 @media (prefers-reduced-motion:reduce){.modefx{display:none}}`;
   document.head.append(st);
   const fx=(id,phase)=>{ if(RM) return null; const el=document.createElement("div"); el.className=`modefx ${id} ${phase}`; el.setAttribute("aria-hidden","true");

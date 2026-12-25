@@ -56,8 +56,8 @@ head = f"""<!doctype html>
 <title>Namma Tech Events</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{BASE}">
-<meta name="theme-color" content="#f5f5f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17181b" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
@@ -102,7 +102,7 @@ shutil.copy(os.path.join(ASSETS, "runners", "namma-check.js"), os.path.join(OUT,
 json.dump({
     "name": "Namma Tech Events", "short_name": "Tech Events BLR",
     "description": desc, "start_url": "./", "scope": "./", "display": "standalone",
-    "background_color": "#111111", "theme_color": "#e04a2f",
+    "background_color": "#ffffff", "theme_color": "#ffffff",
     "icons": [
         {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
         {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
@@ -212,17 +212,17 @@ open(os.path.join(OUT, "sitemap.xml"), "w").write(
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
 open(os.path.join(OUT, "404.html"), "w", encoding="utf-8").write(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">{REDIRECT}<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Page not found · Namma Tech Events</title><link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
-<style>:root{{--bg:#f5f5f2;--ink:#171717;--ink-2:#5b5b58;--accent:#e04a2f}}
-@media (prefers-color-scheme:dark){{:root{{--bg:#111;--ink:#ececE8;--ink-2:#a9a9a4;--accent:#ff6b4f;color-scheme:dark}}}}
+<title>Page not found, Namma Tech Events</title><link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
+<style>:root{{--bg:#fff;--ink:#000;--ink-2:#50545c;--accent:#000;--on:#fff}}
+@media (prefers-color-scheme:dark){{:root{{--bg:#17181b;--ink:#fff;--ink-2:#bcc0c8;--accent:#fff;--on:#17181b;color-scheme:dark}}}}
 body{{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,sans-serif;padding:24px}}
 main{{max-width:420px;text-align:center}} h1{{font-size:28px;margin:16px 0 6px}} p{{color:var(--ink-2);margin:0 0 20px}}
-a{{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:6px}}</style></head>
+a{{display:inline-block;background:var(--accent);color:var(--on);text-decoration:none;font-weight:600;padding:10px 18px;border-radius:10px}}</style></head>
 <body><main><img src="{BASE}favicon.svg" width="56" height="56" alt=""><h1>Page not found</h1><p>That link doesn't lead anywhere. The full event library is on the home page.</p><a href="{BASE}">Browse events</a></main></body></html>
 """)
 # small real pages for the three main paths: a 200 with a proper share preview, then on into the app
 for seg, title, sub in (("tech", "Namma Tech Events", desc),
-                        ("fitness", "Namma Miles · fitness events", "Runs, rides, treks and races in Bengaluru, with registration links."),
+                        ("fitness", "Namma Miles, fitness events", "Runs, rides, treks and races in Bengaluru, with registration links."),
                         ("live", "Namma Live · beta", "Big concerts, DJ nights and music festivals in Bengaluru, with seat prices and a hype meter.")):
     os.makedirs(os.path.join(OUT, seg), exist_ok=True)
     open(os.path.join(OUT, seg, "index.html"), "w", encoding="utf-8").write(f"""<!doctype html>
