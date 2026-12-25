@@ -678,6 +678,21 @@ URL:https://www.playmatches.com/bengaluru/tournaments/shuttle-stars-all-ind
  ia-open-junior-badminton-tournament/90e6fc27-b81b-4769-b516-0717a0cb9f47
 END:VEVENT
 BEGIN:VEVENT
+UID:271a05d5debf66db-2026-12-27@nammatechevents
+DTSTAMP:20261225T000000Z
+DTSTART:20261227T011500Z
+DTEND:20261227T031500Z
+SUMMARY:Sisters In Sweat – Run with the Sisters (Women-only)
+LOCATION:Cubbon Park\, Sri Chamarajendra Park\, Ambedkar Veedhi\, Cubbon Pa
+ rk\, Bengaluru
+DESCRIPTION:Women-only Sunday run of 3–5 km at your own pace in Cubbon Pa
+ rk\, with a warm-up and cool-down. Held every Sunday\; spots are limited\,
+  so book on the page.\nRegister: https://sistersinsweat.com/bengaluru/prod
+ ucts/Women-Bangalore-Run-Session
+URL:https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Run-Sessi
+ on
+END:VEVENT
+BEGIN:VEVENT
 UID:c95aaadc3468320a-2026-12-27@nammatechevents
 DTSTAMP:20261225T000000Z
 DTSTART:20261227T020000Z
@@ -1088,6 +1103,19 @@ DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
 URL:https://bengalururunners.in/clubs/runners-bengaluru
 END:VEVENT
 BEGIN:VEVENT
+UID:c673bec6c92b906b-2027-01-03@nammatechevents
+DTSTAMP:20261225T000000Z
+DTSTART:20270103T011500Z
+DTEND:20270103T031500Z
+SUMMARY:SIS x Friyo Run (Women-only)
+LOCATION:Friyo\, Indiranagar\, Indiranagar\, Bengaluru
+DESCRIPTION:An easy morning run from Friyo in Indiranagar\, ending with a f
+ ree frozen yogurt. Check the date before booking: the page is scheduled fo
+ r 3 January but its text says 10 January.\nRegister: https://sistersinswea
+ t.com/bengaluru/products/sis-friyo-run-bengaluru
+URL:https://sistersinsweat.com/bengaluru/products/sis-friyo-run-bengaluru
+END:VEVENT
+BEGIN:VEVENT
 UID:d748e7234bd742ac-2027-01-03@nammatechevents
 DTSTAMP:20261225T000000Z
 DTSTART:20270103T023000Z
@@ -1099,6 +1127,21 @@ DESCRIPTION:A New Year community walk in Cubbon Park where participants set
  ersinsweat-in/events/34702e8d-f6d9-4640-b447-6799ad702500
 URL:https://www.endorfin.run/clubs/sistersinsweat-in/events/34702e8d-f6d9-4
  640-b447-6799ad702500
+END:VEVENT
+BEGIN:VEVENT
+UID:271a05d5debf66db-2027-01-03@nammatechevents
+DTSTAMP:20261225T000000Z
+DTSTART:20270103T011500Z
+DTEND:20270103T031500Z
+SUMMARY:Sisters In Sweat – Run with the Sisters (Women-only)
+LOCATION:Cubbon Park\, Sri Chamarajendra Park\, Ambedkar Veedhi\, Cubbon Pa
+ rk\, Bengaluru
+DESCRIPTION:Women-only Sunday run of 3–5 km at your own pace in Cubbon Pa
+ rk\, with a warm-up and cool-down. Held every Sunday\; spots are limited\,
+  so book on the page.\nRegister: https://sistersinsweat.com/bengaluru/prod
+ ucts/Women-Bangalore-Run-Session
+URL:https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Run-Sessi
+ on
 END:VEVENT
 BEGIN:VEVENT
 UID:c95aaadc3468320a-2027-01-03@nammatechevents
@@ -1367,6 +1410,18 @@ DESCRIPTION:Free neighbourhood running group in Vidyaranyapura that meets o
 URL:https://bengalururunners.in/clubs/zone97-runners
 END:VEVENT
 BEGIN:VEVENT
+UID:24f87b13c1374e6c-2027-01-10@nammatechevents
+DTSTAMP:20261225T000000Z
+DTSTART:20270110T023000Z
+DTEND:20270110T043000Z
+SUMMARY:4° x Viraja – Run and Breakfast
+LOCATION:Sree Kanteerava Stadium\, Kasturba Road\, Bengaluru
+DESCRIPTION:A coached session on walking and running technique\, with postu
+ re\, balance and coordination drills\, followed by breakfast at 4°. Arriv
+ e 15 minutes early.\nRegister: https://puttingscene.com/events/RCCT5V
+URL:https://puttingscene.com/events/RCCT5V
+END:VEVENT
+BEGIN:VEVENT
 UID:b80d07aaee5af2b8-2027-01-10@nammatechevents
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270110
@@ -1571,6 +1626,20 @@ DESCRIPTION:Free\, inclusive community run by Bengaluru Sports Foundation's
 URL:https://bengalururunners.in/clubs/odona-banni
 END:VEVENT
 BEGIN:VEVENT
+UID:aecebf1796f9579e-2027-01-10@nammatechevents
+DTSTAMP:20261225T000000Z
+DTSTART:20270110T004500Z
+DTEND:20270110T024500Z
+SUMMARY:Pedal In Tandem – Hennur Countryside Ride
+LOCATION:Snoopy Paws Cafe\, Hennur\, Hennur\, Bengaluru
+DESCRIPTION:Guided 3–4 hour morning ride past villages\, the Hennur bambo
+ o forest\, a lake and an old quarry\, with a picnic breakfast. Bring your 
+ own bike or rent one.\nRegister: https://www.pedalintandem.com/experiences
+ /cycle-rides-blr/hennur-countryside
+URL:https://www.pedalintandem.com/experiences/cycle-rides-blr/hennur-countr
+ yside
+END:VEVENT
+BEGIN:VEVENT
 UID:96295770891ec0c0-2027-01-10@nammatechevents
 DTSTAMP:20261225T000000Z
 DTSTART:20270110T050000Z
@@ -1625,6 +1694,21 @@ DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
  lub in Dollars Colony.\nRegister: https://bengalururunners.in/clubs/runner
  s-bengaluru
 URL:https://bengalururunners.in/clubs/runners-bengaluru
+END:VEVENT
+BEGIN:VEVENT
+UID:271a05d5debf66db-2027-01-10@nammatechevents
+DTSTAMP:20261225T000000Z
+DTSTART:20270110T011500Z
+DTEND:20270110T031500Z
+SUMMARY:Sisters In Sweat – Run with the Sisters (Women-only)
+LOCATION:Cubbon Park\, Sri Chamarajendra Park\, Ambedkar Veedhi\, Cubbon Pa
+ rk\, Bengaluru
+DESCRIPTION:Women-only Sunday run of 3–5 km at your own pace in Cubbon Pa
+ rk\, with a warm-up and cool-down. Held every Sunday\; spots are limited\,
+  so book on the page.\nRegister: https://sistersinsweat.com/bengaluru/prod
+ ucts/Women-Bangalore-Run-Session
+URL:https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Run-Sessi
+ on
 END:VEVENT
 BEGIN:VEVENT
 UID:c95aaadc3468320a-2027-01-10@nammatechevents

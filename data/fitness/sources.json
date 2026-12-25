@@ -817,6 +817,15 @@
    "group": "Organisers",
    "slice": "swim_strength",
    "lastFetched": "2026-12-21"
+  },
+  {
+   "name": "blr.today – fitness calendar",
+   "url": "https://blr.today/cal/fitness/",
+   "cadence": "weekly",
+   "group": "Race calendars",
+   "slice": "clubs",
+   "lastFetched": "2026-12-25",
+   "note": "Easiest to read as /cal/fitness/cal.ics (also /cal/indiarunning, /cal/pedalintandem, /cal/adidas, /cal/sistersinsweat). Each entry's URL is the organiser or ticket page; for allevents.in links find the official page. Skip yoga, coaching and sports screenings; confirm date and price on the organiser's page."
   }
  ]
 }

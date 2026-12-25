@@ -1570,6 +1570,11 @@
 "img": null,
 "why": "no share image"
 },
+"https://puttingscene.com/events/RCCT5V": {
+"checked": "2026-12-25",
+"img": "https://cdn.puttingscene.com/base/image/tt7VWT3lTMaReL83YVw69w.jpg",
+"why": "og:image"
+},
 "https://raceiq.in/skinathon": {
 "checked": "2026-12-19",
 "img": "https://storage.googleapis.com/raceiq-assets/events/44a540c9-38c2-4c57-bfc6-8b6c960a1d76.jpeg",
@@ -1599,6 +1604,16 @@
 "checked": "2026-12-23",
 "img": null,
 "why": "no share image"
+},
+"https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Run-Session": {
+"checked": "2026-12-25",
+"img": null,
+"why": "image 404"
+},
+"https://sistersinsweat.com/bengaluru/products/sis-friyo-run-bengaluru": {
+"checked": "2026-12-25",
+"img": null,
+"why": "image 404"
 },
 "https://swe.org/calendar/we-local-bengaluru-india/": {
 "checked": "2026-12-23",
@@ -2394,6 +2409,11 @@
 "checked": "2026-12-19",
 "img": "https://offlyn.life/e/theblrcup/card/8f82b2efbef9",
 "why": "og:image"
+},
+"https://www.pedalintandem.com/experiences/cycle-rides-blr/hennur-countryside": {
+"checked": "2026-12-25",
+"img": null,
+"why": "no share image"
 },
 "https://www.playmatches.com/bengaluru/tournaments/6s-championship/31f2543b-cff0-4258-b31f-078652ecbcc5": {
 "checked": "2026-12-21",
