@@ -36,6 +36,18 @@
   {
    "name": "Zscaler Zenith Live Encore",
    "url": "https://info.zscaler.com/zenith-live-encore-gurugram"
+  },
+  {
+   "name": "Rohde & Schwarz EMC Insights",
+   "url": "https://www.rohde-schwarz.com/in/knowledge-center/events/emc-insights-2027-hyderabad_258696-1737730.html"
+  },
+  {
+   "name": "Dynatrace Innovate Roadshow",
+   "url": "https://www.dynatrace.com/innovate/roadshow/mumbai/"
+  },
+  {
+   "name": "Databricks AI Days",
+   "url": "https://events.databricks.com/FY27-AI-Days-Mumbai/"
   }
  ],
  "about_annual": "Yearly Bengaluru flagships that reuse one address. `hunt.py annual` re-reads each page and reports new dates. `match` is a regex for the title in our library; `tour` means the page lists several cities, so only dates next to Bengaluru count.",
@@ -71,9 +83,9 @@
    "match": "vlsi design|vlsid"
   },
   {
-   "name": "Microsoft AI Tour",
-   "url": "https://aitour.microsoft.com/",
-   "match": "microsoft ai tour",
+   "name": "Microsoft Frontier Tour",
+   "url": "https://frontiertour.microsoft.com/flow/microsoft/tour/citydirectory",
+   "match": "frontier tour|ai tour",
    "tour": true
   },
   {
@@ -113,6 +125,21 @@
    "name": "Target Multiplai",
    "url": "https://multiplai.target.com/",
    "match": "multiplai"
+  },
+  {
+   "name": "Snowflake Data for Breakfast",
+   "url": "https://www.snowflake.com/events/data-for-breakfast/bangalore/",
+   "match": "data for breakfast"
+  },
+  {
+   "name": "Bengaluru GAFX",
+   "url": "https://gafx.in/",
+   "match": "gafx"
+  },
+  {
+   "name": "SPM Summit India",
+   "url": "https://spmsummit.org/india",
+   "match": "spm summit"
   }
  ]
 }

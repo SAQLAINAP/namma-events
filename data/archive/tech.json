@@ -351,6 +351,29 @@
 ]
 },
 {
+"title": "The Next Beat: Music in the Age of AI (Futures Thinking Workshop)",
+"date": "2026-12-26",
+"endDate": null,
+"time": "18:00-20:30",
+"venue": "Bengaluru",
+"area": "HSR Layout",
+"organizer": "Deepshikha Yadav",
+"platform": "Luma",
+"url": "https://luma.com/kx3rf7y6",
+"domain": "Product & Design",
+"tags": [
+"futures thinking",
+"design",
+"AI"
+],
+"price": "Free",
+"perks": [],
+"audience": "General / creative tech",
+"description": "Speculative/futures-thinking design workshop on music and AI.",
+"confidence": "high",
+"seenOn": "bengaluru2go.in"
+},
+{
 "title": "The Curator: Design #2",
 "date": "2026-12-26",
 "endDate": null,
@@ -7167,7 +7190,7 @@
 "founders",
 "VC"
 ],
-"price": null,
+"price": "Free (approval required)",
 "perks": [],
 "audience": "Space-tech founders",
 "description": "Evening for founders building India's space economy, hosted by Peak XV and IN-SPACe.",
@@ -7789,7 +7812,7 @@
 "date": "2026-12-05",
 "endDate": null,
 "time": "10:00",
-"venue": "Lossfunk",
+"venue": "Online (Google Meet)",
 "area": "Indiranagar",
 "organizer": null,
 "platform": "Luma",
@@ -7827,29 +7850,6 @@
 "perks": [],
 "audience": "Platform and security engineers",
 "description": "Session on securing clusters and workloads with zero-trust approaches at Red Hat's Bengaluru office.",
-"confidence": "high",
-"seenOn": "bengaluru2go.in"
-},
-{
-"title": "The Next Beat: Music in the Age of AI (Futures Thinking Workshop)",
-"date": "2026-12-05",
-"endDate": null,
-"time": "15:00",
-"venue": "Bengaluru",
-"area": "HSR Layout",
-"organizer": "Deepshikha Yadav",
-"platform": "Luma",
-"url": "https://luma.com/kx3rf7y6",
-"domain": "Product & Design",
-"tags": [
-"futures thinking",
-"design",
-"AI"
-],
-"price": "Free",
-"perks": [],
-"audience": "General / creative tech",
-"description": "Speculative/futures-thinking design workshop on music and AI.",
 "confidence": "high",
 "seenOn": "bengaluru2go.in"
 },
@@ -12054,30 +12054,6 @@
 "description": "The Agentic Room by KNOTiC 🤖 Anyone can build a demo. Few build what survives real users. Spend one day building an AI agent that a total stranger can use.",
 "confidence": "high",
 "seenOn": "luma.com event page (found via luma.com/bengaluru, Luma calendars, techsnap.in or web search)"
-},
-{
-"title": "SDE to FDE: 60-Day GenAI Internship Program | Paytm x AI House",
-"date": "2026-11-22",
-"endDate": null,
-"time": "11:00 AM – 7:00 PM IST",
-"venue": "LRDE Layout, Bengaluru (exact address shared after registration)",
-"area": null,
-"organizer": "AI House",
-"platform": "Luma",
-"url": "https://luma.com/sde-fde-internship",
-"domain": "AI & ML",
-"tags": [
-"hiring",
-"internships",
-"GenAI",
-"AI House"
-],
-"price": "Free",
-"perks": [],
-"audience": null,
-"description": "60-day proof-of-work GenAI program from Paytm and AI House that trains software engineers as forward deployed engineers, with internship opportunities at AI companies. Luma lists an in-person event in Bengaluru on 20 Feb 2027; the address is shown after registration.",
-"confidence": "high",
-"seenOn": "hiddenevents"
 },
 {
 "title": "Product (Un)Conference '26 | Where India's Tech Leaders Meet",

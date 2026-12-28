@@ -19,16 +19,17 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "luma_meetup",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Events across India: keep Bengaluru ones."
   },
   {
    "name": "Meetup Bangalore tech",
-   "url": "https://www.meetup.com/find/?location=in--Bangalore&source=EVENTS&categoryId=546",
+   "url": "https://www.meetup.com/find/in--bangalore/technology/",
    "cadence": "daily",
    "group": "Registration platforms",
    "slice": "luma_meetup",
-   "lastFetched": "2026-12-28"
+   "lastFetched": "2026-12-28",
+   "note": "Same path with /ai/, /data-science/, /python/, /javascript/, /ethical-hacker/, /robotics/, /ux-design/, /technology-startups/. The old search address used parameters robots.txt disallows."
   },
   {
    "name": "Bengaluru2Go",
@@ -60,7 +61,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "City page linking about 140 Meetup groups and 20 Luma pages. Compare its Luma links with our list; new groups are source leads."
   },
   {
@@ -85,7 +86,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "GDG Cloud Bengaluru",
@@ -93,7 +94,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "B2Bangalore",
@@ -101,7 +102,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "dev.events",
@@ -109,7 +110,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "blr.today",
@@ -117,7 +118,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "aggregators",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "AllEvents Bangalore",
@@ -141,7 +142,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Eventbrite Bengaluru",
@@ -149,7 +150,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "HasGeek",
@@ -157,7 +158,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Devfolio",
@@ -165,7 +166,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Commudle",
@@ -173,7 +174,7 @@
    "cadence": "weekly",
    "group": "Registration platforms",
    "slice": "ticketing",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Google Developer Groups",
@@ -181,7 +182,8 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "ticketing",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-23",
+   "note": "Chapter pages refused our reader (406) on 28 Dec 2026: treat as unread, not as quiet."
   },
   {
    "name": "GDSC",
@@ -197,7 +199,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "CNCF Community",
@@ -205,7 +207,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "null Community",
@@ -213,7 +215,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Bengaluru meets are posted on Luma: see Null Bangalore (Luma)"
   },
   {
@@ -231,7 +233,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "AI & ML Events",
@@ -239,7 +241,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "communities",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Dine With DevOps",
@@ -287,7 +289,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Zoho User Group BLR",
@@ -315,11 +317,12 @@
   },
   {
    "name": "Developer Conferences",
-   "url": "https://developers.events/",
+   "url": "https://developers.events/all-events.json",
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28",
+   "note": "The page is empty to scripts; this feed holds every event. Filter on Bangalore/Bengaluru."
   },
   {
    "name": "YourStory Events",
@@ -327,7 +330,7 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "ET Edge",
@@ -335,7 +338,7 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "The home page carries the whole calendar as structured data (conferences and roundtables, with city). /conferences/ is blocked. Watch for Bengaluru roundtables."
   },
   {
@@ -352,7 +355,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Microsoft events (India)",
@@ -360,7 +363,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Flagships and webinars only. Bengaluru workshops are on Microsoft Reactor, a separate source."
   },
   {
@@ -369,7 +372,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Google Cloud",
@@ -377,7 +380,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Adobe",
@@ -385,7 +388,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "IBM",
@@ -393,7 +396,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Intel",
@@ -401,7 +404,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Oracle",
@@ -409,7 +412,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "ServiceNow sign-up site",
@@ -417,7 +420,7 @@
    "cadence": "weekly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Index of every ServiceNow event site. Run `hunt.py sitemap rsvp.servicenow.com`. servicenow.com/events.html refuses our crawler, which is why the 2027 summit was missed."
   },
   {
@@ -426,7 +429,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "MongoDB",
@@ -434,7 +437,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "The /events page returned 503 to everyone on 23 Dec 2026. This page lists the MongoDB.local cities; the Bengaluru one is also on the yearly check in series.json."
   },
   {
@@ -443,7 +446,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Meets every few months (May, Sep and Dec in 2026)."
   },
   {
@@ -452,7 +455,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "New Relic",
@@ -460,7 +463,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Dell events (India)",
@@ -468,7 +471,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Browser only: refuses scripts."
   },
   {
@@ -477,7 +480,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Dassault Systèmes",
@@ -485,7 +488,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Capgemini",
@@ -493,7 +496,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Deloitte",
@@ -501,7 +504,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "EPAM community events",
@@ -509,7 +512,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "welcome.epam.in is behind a bot check, so use EPAM's community site: search the list for bengaluru|bangalore, then open the page in the browser for its date."
   },
   {
@@ -518,7 +521,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Freshworks",
@@ -526,7 +529,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Zoho",
@@ -534,7 +537,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Slack",
@@ -542,7 +545,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Amplitude",
@@ -550,7 +553,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "PingCAP",
@@ -558,7 +561,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Phenom",
@@ -566,7 +569,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "CrowdStrike",
@@ -574,7 +577,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "ISMG",
@@ -582,7 +585,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "IDC Asia/Pacific",
@@ -590,7 +593,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "CXOCYWAYZ",
@@ -598,7 +601,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "DVCon India",
@@ -606,7 +609,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "India Game Dev Conf",
@@ -614,7 +617,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "ABLE India",
@@ -622,7 +625,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Superteam (Solana community)",
@@ -630,7 +633,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Replaces solana.com/events, which answers 429 to scripts and lists the same community events. Mostly online calls; Bengaluru meetups appear here first."
   },
   {
@@ -639,7 +642,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Databricks User Groups - Bengaluru chapter",
@@ -647,7 +650,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Databricks sign-up site",
@@ -655,7 +658,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Index of every Databricks event site. Run `hunt.py sitemap events.databricks.com`. DevConnect Bangalore (Oct 2026) was here."
   },
   {
@@ -664,7 +667,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Cockroach Labs events (lists city per event)",
@@ -672,7 +675,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Grafana ObservabilityCON on the Road (city pages)",
@@ -680,7 +683,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "BrowserStack events (StackConnect city tour)",
@@ -688,7 +691,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Microsoft Reactor (search=bengaluru, in-person)",
@@ -696,7 +699,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "AIM discover events (vendor-organised summits)",
@@ -704,7 +707,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "YugabyteDB events (data-location per event)",
@@ -712,7 +715,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Temporal events (city per event)",
@@ -720,7 +723,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Redis events sitemap (city in slug)",
@@ -728,7 +731,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "ClickHouse events (city in slug)",
@@ -736,7 +739,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Rubrik Huddle for Resilience events",
@@ -744,7 +747,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Browser only: refuses scripts. No huddles listed on 23 Dec 2026."
   },
   {
@@ -753,7 +756,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "The 2026 Data Streaming World Tour is over (Bengaluru was 16 Apr). The 2027 tour should appear at events.confluent.io/dswt2027, which is browser only."
   },
   {
@@ -762,7 +765,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Index of every Cloudflare field event. Run `hunt.py sitemap fieldmarketing.www.cloudflare.com`."
   },
   {
@@ -771,7 +774,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Sonar events",
@@ -779,7 +782,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Atlassian events (Team on Tour)",
@@ -787,7 +790,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "CISO6 Bengaluru",
@@ -795,7 +798,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Wiz events (sitemap has city slugs)",
@@ -803,7 +806,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "ClickHouse events (sitemap, APJ-Bengaluru slugs)",
@@ -811,7 +814,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Redis events",
@@ -819,7 +822,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Splunk User Group Bengaluru (Bevy)",
@@ -827,7 +830,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Google Cloud Security User Group Bangalore (Bevy)",
@@ -835,7 +838,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Atlassian Community Bangalore (Bevy)",
@@ -843,7 +846,7 @@
    "cadence": "weekly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Chapter page lists past and upcoming events; each event page has structured data. robots.txt bars /api/ and asks for 2 s between requests, so read the pages, not the Bevy API."
   },
   {
@@ -852,7 +855,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Tableau User Group Bengaluru (Bevy)",
@@ -860,7 +863,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Adobe User Groups India (Bevy)",
@@ -868,7 +871,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Palo Alto Networks Ignite on Tour (Swoogo)",
@@ -876,7 +879,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Commvault SHIFT India registrations",
@@ -884,7 +887,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Zscaler India event pages",
@@ -892,7 +895,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "StrategINK upcoming events",
@@ -908,7 +911,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Pega events (PegaFest)",
@@ -916,7 +919,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Splunk .conf Unpacked (Bangalore page)",
@@ -924,7 +927,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Quantic India - upcoming events",
@@ -932,7 +935,7 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "ETCIO events (Economic Times B2B)",
@@ -948,7 +951,7 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Browser only: the site refuses scripts. Retreat pages are /retreat/<city>/, and the home page links the current ones, plus the CISO retreat on observenowevents.in."
   },
   {
@@ -965,7 +968,7 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "IAMAI events",
@@ -973,7 +976,7 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Express Computer events",
@@ -981,7 +984,7 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Trescon events",
@@ -989,7 +992,7 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Foundry global events calendar",
@@ -997,7 +1000,7 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Inventicon Business Intelligence - upcoming events",
@@ -1005,7 +1008,7 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "nasscom events",
@@ -1045,7 +1048,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Altera Innovators Day series",
@@ -1053,7 +1056,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Zscaler Zenith Live Encore (city tour)",
@@ -1061,7 +1064,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "HPE Networking Days (browser only: blocks scripts)",
@@ -1069,7 +1072,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "SAP India event finder",
@@ -1077,7 +1080,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Browser only: open the In-person tab and page through it. Don't use its /bin/sapdx/ data feed; SAP's robots.txt forbids it."
   },
   {
@@ -1086,7 +1089,7 @@
    "cadence": "fortnightly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Open Community Groups (CNCF, Valkey, CDF) – Bengaluru",
@@ -1094,7 +1097,7 @@
    "cadence": "fortnightly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "CEDAT startup community (Meetup)",
@@ -1102,7 +1105,7 @@
    "cadence": "fortnightly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Offlyn – Bengaluru",
@@ -1128,7 +1131,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Red Hat events feed (JSON, page=0,1,2…)",
@@ -1136,7 +1139,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "vendors",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Data Engineering Summit (AIM)",
@@ -1144,7 +1147,7 @@
    "cadence": "fortnightly",
    "group": "Company event pages",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "eChai Ventures – Bengaluru events",
@@ -1161,7 +1164,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: AIBoomi Demo Room BLR (20 Jan), AI Over Coffee (24 Jan), AIBoomi ONE '27 (27 Feb)"
   },
   {
@@ -1170,7 +1173,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Partner With Us grants session (20 Dec), AI House 1-Year Anniversary (24 Dec), Buildathon #01 (9 Jan); some virtual, mostly Bengaluru"
   },
   {
@@ -1179,7 +1182,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Evening with StartupFounders HSR Ed. 02 (19 Dec) / Ed. 03 (26 Dec), HR Leaders Mixer HSR (30 Dec), Bengaluru Pitch Circuit 10 (8 Jan)"
   },
   {
@@ -1188,7 +1191,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Creators & Influencers Mixer (19 Dec), Bengaluru Pitch Circuit 10 (8 Jan), Startup Day @ BHIVE (16 Jan)"
   },
   {
@@ -1197,7 +1200,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Ship Day: Build a Company in a Day, Bengaluru (19 Dec); multi-city calendar, keep only Bengaluru editions"
   },
   {
@@ -1206,7 +1209,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Bangalore Product Mixer #4 (6 Feb), #5 (17 Apr)"
   },
   {
@@ -1215,7 +1218,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Omega Launch: Insider Updates (7 Jan), Build Agents with Omega (8 Jan), Bengaluru"
   },
   {
@@ -1224,7 +1227,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: AI, SaaS & Deeptech Founders Meetup (19 Dec); 7 Bengaluru events seen in our crawls"
   },
   {
@@ -1233,7 +1236,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: No date up right now, but 9 Bengaluru events seen in our crawls (monthly-or-better track record)"
   },
   {
@@ -1242,7 +1245,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Python Meetup 16 Jan, 20 Feb, 20 Mar (monthly)"
   },
   {
@@ -1251,7 +1254,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Meetups 16 Jan, 20 Feb (Building AI-Powered Apps, LLM Agents)"
   },
   {
@@ -1260,7 +1263,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: KSUG.AI India #13 @ HPE (16 Jan), 30 Jan; long-running monthly series"
   },
   {
@@ -1269,7 +1272,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Quarterly LSPE meetups 13 Mar, 12 Jun, 11 Sep, 11 Dec 2027"
   },
   {
@@ -1278,7 +1281,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Java In Production Part 1 (19 Dec); JAVAFEST, monthly Java meetups"
   },
   {
@@ -1287,7 +1290,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: React Meetup #111 (30 Jan); #110, #109 before it"
   },
   {
@@ -1296,7 +1299,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Hands On Workshop on Evaluating LLM Apps, RAG and Agents (9 Jan); 3 events in our crawls"
   },
   {
@@ -1305,7 +1308,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Inflight Continuum 1.0 (19 Dec); Kafka and AI agent sessions before it"
   },
   {
@@ -1314,7 +1317,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: In-person Apache Kafka meetups Sep, Nov, Dec 2026 (near-monthly)"
   },
   {
@@ -1323,7 +1326,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: lululemon AI open house, CartTalk 4.0, trAIbe; 6 events in our crawls"
   },
   {
@@ -1332,7 +1335,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Agent Builders Community Day Bengaluru, Women in Automation meet; 6 events in our crawls"
   },
   {
@@ -1341,7 +1344,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Open Lakehouse & AI, LLMOps in Production; 5 events in our crawls"
   },
   {
@@ -1350,7 +1353,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Future of Data & AI, AI Analyst Agent with MCP; 5 events in our crawls"
   },
   {
@@ -1359,7 +1362,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: AI Security workshop, On-device AI with Gemma 4, Forge the Future Hackathon; 4 events in our crawls"
   },
   {
@@ -1368,7 +1371,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Enterprise AI Meetup December Edition (19 Dec); mixes in webinars, keep in-person only"
   },
   {
@@ -1377,7 +1380,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: Agentic Commerce, Post-Framework Frontends talks; 3 events in our crawls"
   },
   {
@@ -1386,7 +1389,7 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23",
+   "lastFetched": "2026-12-28",
    "note": "Added by source discovery 18 Dec 2026: 19 dates in past crawls (founder talks and startup meetups in Jayanagar and S.G. Palya), e.g. 12 and 13 Jan 2027."
   },
   {
@@ -1395,7 +1398,7 @@
    "cadence": "fortnightly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Null Bangalore (Luma)",
@@ -1405,6 +1408,173 @@
    "slice": "communities",
    "lastFetched": "2026-12-28",
    "note": "Monthly Saturday meet with OWASP Bangalore, every month from May to Nov 2026 (added 28 Dec 2026)"
+  },
+  {
+   "name": "Hackyard (Luma)",
+   "url": "https://luma.com/hackyard",
+   "cadence": "weekly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "AI Garage (Luma)",
+   "url": "https://luma.com/aigarage",
+   "cadence": "weekly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "OpenAI Student Collective, REVA (Luma)",
+   "url": "https://luma.com/openai-student-collective-reva-university",
+   "cadence": "weekly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "Nasscom DeepTech (Luma)",
+   "url": "https://luma.com/nasscom-deeptech",
+   "cadence": "weekly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "GitHub Community Bengaluru (Luma)",
+   "url": "https://luma.com/github_blr",
+   "cadence": "weekly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "AAIF Bengaluru (Luma)",
+   "url": "https://luma.com/aaif-bengaluru",
+   "cadence": "weekly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "Sherlock.sh (Luma)",
+   "url": "https://luma.com/sherlock.sh",
+   "cadence": "weekly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "Postman Developer Events (Luma)",
+   "url": "https://luma.com/postman-dev-events",
+   "cadence": "weekly",
+   "group": "Company event pages",
+   "slice": "vendors",
+   "lastFetched": "2026-12-28",
+   "note": "World calendar; keep Bengaluru stops."
+  },
+  {
+   "name": "The Hardware Club (Luma)",
+   "url": "https://luma.com/knowshubhangi-cal",
+   "cadence": "fortnightly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "Builders & Brews (Luma)",
+   "url": "https://luma.com/builderandbrews",
+   "cadence": "fortnightly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "RevOps Chronicles (Luma)",
+   "url": "https://luma.com/calendar/cal-xYebfBIehsiQShG",
+   "cadence": "fortnightly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-28",
+   "note": "Monthly Saturdays from 30 Jan 2027, but no city or venue on the pages yet. Add only once a page names Bengaluru."
+  },
+  {
+   "name": "The Founders (AllEvents organiser)",
+   "url": "https://allevents.in/org/the-founders/25499127",
+   "cadence": "fortnightly",
+   "group": "Registration platforms",
+   "slice": "ticketing",
+   "lastFetched": "2026-12-28",
+   "note": "Founders X Investors Pitch, about twice a month. Use the -tickets/ page."
+  },
+  {
+   "name": "Konfhub sitemap",
+   "url": "https://files.konfhub.com/konfhub-sitemap/81fae46e2653383477759a342e742aa5.xml",
+   "cadence": "fortnightly",
+   "group": "Registration platforms",
+   "slice": "ticketing",
+   "lastFetched": "2026-12-28",
+   "note": "Event pages with last-changed dates; each page's data has date and city."
+  },
+  {
+   "name": "IEEE vTools feed",
+   "url": "https://events.vtools.ieee.org/RST/events/api/public/v7/events/list?limit=5000&sort=+start_time&span=2026-12-28~2027-06-01",
+   "cadence": "fortnightly",
+   "group": "Conference & industry",
+   "slice": "conferences",
+   "lastFetched": "2026-12-28",
+   "note": "Change the span dates to the current window. One request covers everything; 60-second crawl delay."
+  },
+  {
+   "name": "AWS Connected Community (APJ)",
+   "url": "https://aws-experience.com/apj/smb/events",
+   "cadence": "fortnightly",
+   "group": "Company event pages",
+   "slice": "vendors",
+   "lastFetched": "2026-12-28",
+   "note": "Needs the browser; scroll to load all. Not shown on aws.amazon.com/events."
+  },
+  {
+   "name": "IESA events",
+   "url": "https://www.iesaonline.org/events",
+   "cadence": "fortnightly",
+   "group": "Conference & industry",
+   "slice": "conferences",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "UBS Forums",
+   "url": "https://ubsforums.com/",
+   "cadence": "fortnightly",
+   "group": "Conference & industry",
+   "slice": "conferences",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "Odoo India events",
+   "url": "https://www.odoo.com/events?country=101",
+   "cadence": "fortnightly",
+   "group": "Company event pages",
+   "slice": "vendors",
+   "lastFetched": "2026-12-28"
+  },
+  {
+   "name": "Linux Foundation calendar",
+   "url": "https://events.linuxfoundation.org/about/calendar/",
+   "cadence": "fortnightly",
+   "group": "Conference & industry",
+   "slice": "conferences",
+   "lastFetched": "2026-12-28",
+   "note": "OpenSearchCon India, Bengaluru: May 2027, dates to come."
+  },
+  {
+   "name": "DXC events",
+   "url": "https://dxc.com/about-us/events",
+   "cadence": "fortnightly",
+   "group": "Company event pages",
+   "slice": "vendors",
+   "lastFetched": "2026-12-28"
   }
  ]
 }

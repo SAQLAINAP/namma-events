@@ -1,0 +1,924 @@
+[
+ {
+  "title": "ICoRD'27: 11th International Conference on Research into Design",
+  "date": "2027-01-06",
+  "endDate": "2027-01-09",
+  "time": null,
+  "venue": "Indian Institute of Science (IISc), Bengaluru",
+  "area": "IISc",
+  "organizer": "Design Science Society (DeScIn) and IISc",
+  "platform": "Official site",
+  "url": "https://www.descin.in/icord27",
+  "domain": "Product & Design",
+  "tags": [
+   "design",
+   "AI",
+   "research"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Design researchers, students and practitioners",
+  "description": "Four-day design research conference themed \"of, by and with AI\", with keynotes from design researchers and industry.",
+  "confidence": "high",
+  "seenOn": [
+   "web search"
+  ]
+ },
+ {
+  "title": "AI Filmmakers Club: Make Our First Scene Together",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "17:00",
+  "venue": "Church Street, Bengaluru 560001",
+  "area": "Church Street",
+  "organizer": "AI Filmmakers Club",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/ai-filmmakers-club-imagine-write-create/events/317980816/",
+  "domain": "AI & ML",
+  "tags": [
+   "generative video",
+   "filmmaking",
+   "creative AI"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Beginners and creators interested in AI video",
+  "description": "First meetup of the club: small groups make short AI-generated film scenes together. Beginners are welcome; bring a laptop.",
+  "confidence": "medium",
+  "seenOn": [
+   "https://www.meetup.com/ai-filmmakers-club-imagine-write-create/"
+  ]
+ },
+ {
+  "title": "EPC Design Dialogues - Bangalore Edition",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "9:00 AM - 2:00 PM",
+  "venue": "Wolffkraft Design Studio, 1st Floor, 1144, 22nd Cross Rd, Garden Layout, Sector 2, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Extended Pack Collective (EPC)",
+  "platform": "Luma",
+  "url": "https://luma.com/designdialogues_bangalore",
+  "domain": "Product & Design",
+  "tags": [
+   "design",
+   "design leadership",
+   "AI"
+  ],
+  "price": "From US$15",
+  "perks": [],
+  "audience": "Practising designers and design leaders",
+  "description": "Three panels with design leaders from companies such as Salesforce, LinkedIn and Rubrik on how AI and automation are changing what designers do and how their work is valued.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore",
+   "Luma"
+  ]
+ },
+ {
+  "title": "Tech Founders Walk",
+  "date": "2027-01-16",
+  "endDate": null,
+  "time": "08:15",
+  "venue": "Bengaluru (BSNL PGM area; exact meeting point shared after approval)",
+  "area": null,
+  "organizer": "GTM Unbound",
+  "platform": "Luma",
+  "url": "https://luma.com/cfetg8wj",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "SaaS",
+   "GTM",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "B2B SaaS and AI founders, operators, GTM leaders, investors",
+  "description": "Morning walk for tech founders and operators with open conversation on fundraising, product and go-to-market, followed by breakfast and filter coffee.",
+  "confidence": "high",
+  "seenOn": [
+   "https://luma.com/gtmunbound_india"
+  ]
+ },
+ {
+  "title": "Ship Room: Build a Company in a Day",
+  "date": "2027-01-16",
+  "endDate": null,
+  "time": "09:00",
+  "venue": "HSR Layout, 1st Sector, Bengaluru (exact venue shared after approval)",
+  "area": "HSR Layout",
+  "organizer": "Airtribe",
+  "platform": "Luma",
+  "url": "https://luma.com/i2a5wgy7",
+  "domain": "Startups",
+  "tags": [
+   "buildathon",
+   "AI agents",
+   "founders",
+   "GTM"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Founders, developers, product managers, growth marketers",
+  "description": "One-day build sprint where teams of three to four, formed at the venue, ship an AI product and try to win their first paying customers or 20 users. Tracks cover commerce, finance, education, productivity and voice.",
+  "confidence": "high",
+  "seenOn": [
+   "https://luma.com/airtribe-live"
+  ]
+ },
+ {
+  "title": "The Founders X Investors Pitch | 16th January",
+  "date": "2027-01-16",
+  "endDate": null,
+  "time": "15:00",
+  "venue": "Fortius Origin, 7, 80 Feet Rd, Koramangala 1A Block, Bengaluru 560034",
+  "area": "Koramangala",
+  "organizer": "The Founders",
+  "platform": "Allevents",
+  "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-16th-january-bangalore-fortis-origin-tickets/80003099361630",
+  "domain": "Startups",
+  "tags": [
+   "pitch",
+   "investors",
+   "founders"
+  ],
+  "price": "₹699 to ₹14,999",
+  "perks": [],
+  "audience": "Startup founders and investors",
+  "description": "Pitch and networking session that puts startup founders in front of investors.",
+  "confidence": "high",
+  "seenOn": [
+   "https://allevents.in/bangalore"
+  ]
+ },
+ {
+  "title": "REACH 2027: India's National R&D, Testing & Equipment Access Conclave",
+  "date": "2027-01-19",
+  "endDate": "2027-01-20",
+  "time": "From 9:00 AM",
+  "venue": "J N Tata Auditorium, National Science Seminar Complex, CV Raman Rd, Malleshwaram, Bengaluru 560012",
+  "area": "Malleshwaram",
+  "organizer": "I-STEM (Indian Science, Technology and Engineering Facilities Map)",
+  "platform": "Allevents",
+  "url": "https://allevents.in/bangalore/reach-2027-indias-national-randd-testing-and-equipment-access-conclave-tickets/80001915912791",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "R&D",
+   "testing",
+   "lab equipment",
+   "deeptech"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Industry, MSMEs, startups, R&D centres, testing labs and equipment makers",
+  "description": "The South India edition of a government-backed conclave that connects companies needing R&D, testing and validation facilities with the institutions and labs that have them.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore",
+   "istem.gov.in"
+  ]
+ },
+ {
+  "title": "EMC Insights 2027 - Bengaluru",
+  "date": "2027-01-19",
+  "endDate": null,
+  "time": "4:00 PM - 8:15 PM",
+  "venue": "Grand Mercure Bengaluru at Gopalan Mall, Swami Vivekananda Road, CV Raman Nagar, Bengaluru 560093",
+  "area": "CV Raman Nagar",
+  "organizer": "Rohde & Schwarz India",
+  "platform": "Official site",
+  "url": "https://www.rohde-schwarz.com/in/knowledge-center/events/emc-insights-2027-bengaluru_258696-1737729.html",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "EMC",
+   "RF testing",
+   "Test and measurement",
+   "Electronics"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Engineers and technology professionals working on EMC and RF testing",
+  "description": "Evening technical seminar on EMC testing: current measurement challenges, new test methods and discussions with specialists. The Hyderabad stop follows on 21 January.",
+  "confidence": "high",
+  "seenOn": [
+   "rohde-schwarz.com sitemap"
+  ]
+ },
+ {
+  "title": "Redis DevConnect Bengaluru",
+  "date": "2027-01-20",
+  "endDate": null,
+  "time": "10:00 AM - 5:00 PM",
+  "venue": "Bengaluru (exact venue not on the page)",
+  "area": null,
+  "organizer": "Redis",
+  "platform": "Official site",
+  "url": "https://redis.io/events/devconnect-blr/",
+  "domain": "AI & ML",
+  "tags": [
+   "Redis",
+   "AI agents",
+   "Workshop",
+   "Vector search",
+   "Agent memory"
+  ],
+  "price": null,
+  "perks": [
+   "Welcome refreshments",
+   "Networking lunch"
+  ],
+  "audience": "Platform engineers, senior developers and AI architects running agents in production",
+  "description": "Hands-on workshop on running AI agents on Redis Iris: real-time data, intent routing, agent memory and multi-agent messaging. Working Python or TypeScript is enough; bring a laptop. Registration is confirmed after approval.",
+  "confidence": "high",
+  "seenOn": [
+   "redis.io/events"
+  ]
+ },
+ {
+  "title": "DXC Capital Markets Roundtable Bangalore",
+  "date": "2027-01-20",
+  "endDate": null,
+  "time": "4:30 PM - 9:00 PM",
+  "venue": "JW Marriott Hotel, 24/1 Vittal Mallya Road, Bengaluru",
+  "area": "Vittal Mallya Road",
+  "organizer": "DXC Technology",
+  "platform": "Official site",
+  "url": "https://dxc.com/about-us/events/dxc-at-capital-markets-roundtable-bangalore",
+  "domain": "Enterprise",
+  "tags": [
+   "fintech",
+   "capital markets",
+   "AI",
+   "GCC"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Technology and business leaders at banks and GCCs",
+  "description": "Evening roundtable on how digital assets and AI are changing capital markets, covering tokenised markets, AI-powered KYC and software development for banks and GCCs.",
+  "confidence": "high",
+  "seenOn": [
+   "web search"
+  ]
+ },
+ {
+  "title": "ICICF 2027: International Conference on Intelligent Computing Frontiers",
+  "date": "2027-01-21",
+  "endDate": "2027-01-23",
+  "time": null,
+  "venue": "JAIN (Deemed-to-be University), Bengaluru",
+  "area": null,
+  "organizer": "JAIN (Deemed-to-be University)",
+  "platform": "Official site",
+  "url": "https://set.jainuniversity.ac.in/icicf/",
+  "domain": "AI & ML",
+  "tags": [
+   "AI",
+   "research",
+   "IEEE"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Researchers, academics and industry engineers",
+  "description": "IEEE-sponsored academic conference on AI, machine learning, quantum and high-performance computing.",
+  "confidence": "medium",
+  "seenOn": [
+   "web search"
+  ]
+ },
+ {
+  "title": "AIEI 2027: IEEE International Conference on AI Engineering and Innovations",
+  "date": "2027-01-21",
+  "endDate": "2027-01-23",
+  "time": null,
+  "venue": null,
+  "area": null,
+  "organizer": "IEEE TEMS and IEEE Bangalore Section TEMS Chapter",
+  "platform": "Official site",
+  "url": "https://ieeesystemscouncil.org/event/conference/2027-ieee-international-conference-ai-engineering-and-innovations",
+  "domain": "AI & ML",
+  "tags": [
+   "AI",
+   "research",
+   "IEEE"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Researchers, engineers and students",
+  "description": "IEEE conference on AI, intelligent systems and engineering, with keynotes, papers, tutorials and industry forums.",
+  "confidence": "medium",
+  "seenOn": [
+   "web search"
+  ]
+ },
+ {
+  "title": "Designers Coffee + Portfolio Table: Bengaluru",
+  "date": "2027-01-23",
+  "endDate": null,
+  "time": "11:00",
+  "venue": "HSR Layout, Bengaluru (exact venue shared with confirmed RSVPs)",
+  "area": "HSR Layout",
+  "organizer": "UXTroupe",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/uxtroupe/events/317920746/",
+  "domain": "Product & Design",
+  "tags": [
+   "UX",
+   "portfolio",
+   "design community"
+  ],
+  "price": "Free (buy your own coffee)",
+  "perks": [],
+  "audience": "UX and product designers",
+  "description": "Small coffee meetup for designers with a table for portfolio feedback.",
+  "confidence": "high",
+  "seenOn": [
+   "https://www.meetup.com/uxtroupe/",
+   "https://luma.com/7nd9i31h"
+  ]
+ },
+ {
+  "title": "The Hardware Club Bangalore: Robotics & Physical AI Showcase 2.0",
+  "date": "2027-01-23",
+  "endDate": null,
+  "time": "16:00",
+  "venue": "Zo House, Koramangala 1st Block, Bengaluru (exact address shared after approval)",
+  "area": "Koramangala",
+  "organizer": "The Hardware Club Bangalore (KnowShubhangi)",
+  "platform": "Luma",
+  "url": "https://luma.com/m6u8eurk",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "robotics",
+   "drones",
+   "edge AI",
+   "embedded"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Hardware, robotics, firmware and edge AI builders",
+  "description": "Demo-first meetup for people building robots, drones, edge devices and other physical AI. Bring a working or half-working prototype to show and debug.",
+  "confidence": "high",
+  "seenOn": [
+   "https://luma.com/knowshubhangi-cal"
+  ]
+ },
+ {
+  "title": "Founders & Investors Xplore (FIX) by CEDAT (23 Jan)",
+  "date": "2027-01-23",
+  "endDate": null,
+  "time": "3:00 PM - 6:00 PM",
+  "venue": "Kaarya Shared Workspaces, 2nd Floor, Eterna, 788, 15th Cross Rd, 1st Phase, J P Nagar, Bengaluru 560078",
+  "area": "JP Nagar",
+  "organizer": "CEDAT with Startup Foundry India",
+  "platform": "Allevents",
+  "url": "https://allevents.in/bangalore/founders-and-investors-xplore-fix-by-cedat-tickets/80002877602048",
+  "domain": "Startups",
+  "tags": [
+   "startup pitch",
+   "investors",
+   "networking"
+  ],
+  "price": "₹500",
+  "perks": [],
+  "audience": "Founders, investors, mentors, operators and freelancers",
+  "description": "Selected founders pitch live to investors and startup enablers and get feedback, with networking around the pitches.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Namma Bengaluru Startups Meetup",
+  "date": "2027-01-27",
+  "endDate": null,
+  "time": "16:00",
+  "venue": "Karnataka Digital Economy Mission (KDEM), 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "CEDAT",
+  "platform": "Luma",
+  "url": "https://luma.com/5w1ib986",
+  "domain": "Startups",
+  "tags": [
+   "startups",
+   "networking",
+   "community"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Founders, aspiring entrepreneurs, startup ecosystem",
+  "description": "Community meetup where founders and aspiring entrepreneurs swap experiences, meet peers and look for collaborators.",
+  "confidence": "high",
+  "seenOn": [
+   "https://luma.com/Namma_Bengaluru_Startups_Meetups"
+  ]
+ },
+ {
+  "title": "Entrepreneur's Mixer (Bengaluru)",
+  "date": "2027-01-30",
+  "endDate": null,
+  "time": "17:00",
+  "venue": "Bizzhub (Aspire), 2nd Floor, SJR Koramangala, Plot 36, 100 Feet Rd, 6th Block, Koramangala, Bengaluru 560095",
+  "area": "Koramangala",
+  "organizer": "Entrepreneurs Arch",
+  "platform": "Luma",
+  "url": "https://luma.com/ud7hgyd3",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "investors",
+   "networking"
+  ],
+  "price": "₹500 for startup founders, ₹800 for startup enablers (paid after approval)",
+  "perks": [
+   "Light snack",
+   "Access to a private founder community"
+  ],
+  "audience": "Founders, CXOs, angel investors",
+  "description": "Application-based networking evening for founders, CXOs and investors, with every attendee reviewed first and few seats for service providers.",
+  "confidence": "medium",
+  "seenOn": [
+   "https://luma.com/EntrepreneusMixerCalendar"
+  ]
+ },
+ {
+  "title": "The Founders X Investors Pitch | 30 January",
+  "date": "2027-01-30",
+  "endDate": null,
+  "time": "3:00 PM - 6:00 PM",
+  "venue": "Fortius Origin (IDFC FIRST startup lounge), 7, 80 Feet Rd, Koramangala 1A Block, Bengaluru 560034",
+  "area": "Koramangala",
+  "organizer": "The Founders",
+  "platform": "Allevents",
+  "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-30th-january-bangalore-fortis-origin-tickets/80002399287544",
+  "domain": "Startups",
+  "tags": [
+   "startup pitch",
+   "investors",
+   "networking"
+  ],
+  "price": "From ₹699",
+  "perks": [],
+  "audience": "Founders raising pre-seed to Series A, and investors",
+  "description": "A curated pitch session where selected early- and growth-stage startups present to angels, VCs and family offices, followed by Q&A and one-on-one networking.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "Builders & Brews: Hack Edition Bangalore",
+  "date": "2027-01-30",
+  "endDate": null,
+  "time": "10:00 AM - 3:00 PM",
+  "venue": "HSR Layout, Bengaluru (exact venue shared after registration approval)",
+  "area": "HSR Layout",
+  "organizer": "Nebius and Tavily with AI & Weekends",
+  "platform": "Luma",
+  "url": "https://luma.com/builders-5jr3",
+  "domain": "AI & ML",
+  "tags": [
+   "hackathon",
+   "build day",
+   "AI agents"
+  ],
+  "price": "Free",
+  "perks": [
+   "Coffee",
+   "Special merch",
+   "Nebius and Tavily credits"
+  ],
+  "audience": "AI builders of any experience level",
+  "description": "A hands-on build day with team matching and technical support, held as part of a global tour alongside the online Nebius AI Builder Hackathon.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore",
+   "Luma"
+  ]
+ },
+ {
+  "title": "People Matters GCC Talent & Work Summit & Awards 2027",
+  "date": "2027-02-03",
+  "endDate": null,
+  "time": "7:30 AM - 7:00 PM",
+  "venue": "Conrad Bengaluru",
+  "area": "Ulsoor",
+  "organizer": "People Matters",
+  "platform": "Official site",
+  "url": "https://www.peoplematters.in/event/people-matters-gcc-talent-and-work-summit-and-awards-2027",
+  "domain": "Enterprise",
+  "tags": [
+   "GCC",
+   "talent",
+   "HR tech"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "GCC heads, CHROs, CIOs and CTOs",
+  "description": "Summit on how global capability centres are changing talent, work and leadership, with sessions, masterclasses and awards in 20 categories.",
+  "confidence": "high",
+  "seenOn": [
+   "web search"
+  ]
+ },
+ {
+  "title": "Bengaluru GAFX 2027",
+  "date": "2027-02-05",
+  "endDate": "2027-02-06",
+  "time": null,
+  "venue": "Chamara Vajra, Jayamahal, Bengaluru",
+  "area": "Jayamahal",
+  "organizer": "ABAI and Government of Karnataka",
+  "platform": "Official site",
+  "url": "https://gafx.in/",
+  "domain": "Product & Design",
+  "tags": [
+   "gaming",
+   "XR",
+   "animation",
+   "VFX",
+   "AI"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Game developers, animation and VFX studios, creators",
+  "description": "Karnataka's annual animation, VFX, gaming, comics and immersive tech summit, this year widening to esports, AI and robotics.",
+  "confidence": "medium",
+  "seenOn": [
+   "web search"
+  ]
+ },
+ {
+  "title": "The Founders X Investors Pitch | 6th February",
+  "date": "2027-02-06",
+  "endDate": null,
+  "time": "15:00",
+  "venue": "Fortius Origin, 7, 80 Feet Rd, Koramangala 1A Block, Bengaluru 560034",
+  "area": "Koramangala",
+  "organizer": "The Founders",
+  "platform": "Allevents",
+  "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-6th-february-idfc-startup-lounge-tickets/80001680356724",
+  "domain": "Startups",
+  "tags": [
+   "pitch",
+   "investors",
+   "founders"
+  ],
+  "price": "₹699 to ₹14,999",
+  "perks": [],
+  "audience": "Startup founders and investors",
+  "description": "Pitch and networking session that puts startup founders in front of investors.",
+  "confidence": "high",
+  "seenOn": [
+   "https://allevents.in/bangalore"
+  ]
+ },
+ {
+  "title": "GitHub Profile Makeover",
+  "date": "2027-02-08",
+  "endDate": null,
+  "time": "16:00",
+  "venue": "GITAM (Deemed to be University) Bengaluru, NH 207, Nagadenehalli, Doddaballapura 562163",
+  "area": "Doddaballapura",
+  "organizer": "GitHub Community Club GITAM",
+  "platform": "Luma",
+  "url": "https://luma.com/6y0tnxzm",
+  "domain": "Dev & Web",
+  "tags": [
+   "GitHub",
+   "portfolio",
+   "students"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Students and early-career developers",
+  "description": "One-hour session on improving your GitHub profile. Bring a laptop.",
+  "confidence": "high",
+  "seenOn": [
+   "https://luma.com/github_blr"
+  ]
+ },
+ {
+  "title": "AWS for SAP AI Hackathon Bangalore",
+  "date": "2027-02-08",
+  "endDate": null,
+  "time": "09:00",
+  "venue": "AWS Office, Amazon Development Centre India, Aquila Building, Bagmane Constellation Business Park, Marathahalli Ring Road, Mahadevapura, Bengaluru 560048",
+  "area": "Mahadevapura",
+  "organizer": "AWS",
+  "platform": "Official site",
+  "url": "https://aws-experience.com/apj/smb/e/d8f53/aws-for-sap-ai-hackathon-bangalore",
+  "domain": "AI & ML",
+  "tags": [
+   "AWS",
+   "SAP",
+   "S/4HANA",
+   "AI agents",
+   "Kiro",
+   "hackathon"
+  ],
+  "price": null,
+  "perks": [
+   "Lunch",
+   "Swag",
+   "Prizes for the top teams"
+  ],
+  "audience": "SAP developers (ABAP, CAP, BTP), architects, and IT or SAP CoE leads from customers and partners",
+  "description": "A one-day hackathon on live SAP systems: hands-on labs on ABAP modernisation and AI agents in the morning, then teams build a prototype and demo it to an AWS and SAP jury. Seats are limited; bring a laptop and photo ID.",
+  "confidence": "high",
+  "seenOn": [
+   "AWS Connected Community (APJ) events"
+  ]
+ },
+ {
+  "title": "Broadcom DevOps India Summit 2027 - Bangalore",
+  "date": "2027-02-09",
+  "endDate": null,
+  "time": "12:45 PM - 9:00 PM",
+  "venue": "VMware by Broadcom, Kalyani Vista, 3rd Main Rd, J. P. Nagar 4th Phase, Bengaluru 560078",
+  "area": "JP Nagar",
+  "organizer": "Broadcom",
+  "platform": "Official site",
+  "url": "https://engage.broadcom.com/2027-DevOps-India-Summit",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "DevOps",
+   "testing",
+   "service virtualization"
+  ],
+  "price": "Free",
+  "perks": [
+   "Lunch",
+   "Dinner"
+  ],
+  "audience": "Broadcom DevOps users and test engineers",
+  "description": "Half-day workshop on Broadcom DevOps tools: Service Virtualization, Test Data Manager and Agile Requirements Designer, followed by dinner.",
+  "confidence": "high",
+  "seenOn": [
+   "web search"
+  ]
+ },
+ {
+  "title": "Building AI-Native Products: The Data Layer | NetApp and Nasscom DeepTech",
+  "date": "2027-02-10",
+  "endDate": null,
+  "time": "09:30",
+  "venue": "NetApp, Hoodi, Mahadevapura, Bengaluru 560048",
+  "area": "Mahadevapura",
+  "organizer": "Nasscom DeepTech and NetApp",
+  "platform": "Luma",
+  "url": "https://luma.com/nasscom-ww3k",
+  "domain": "Data",
+  "tags": [
+   "data infrastructure",
+   "AI-native products",
+   "governance",
+   "deeptech"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Product leaders, CTOs, data and platform engineering leaders, deeptech founders",
+  "description": "Half-day curated forum on the data layer behind AI products: scaling, governance, and unified context for agents. Includes a keynote, a builder panel and mentor-led architecture clinics.",
+  "confidence": "high",
+  "seenOn": [
+   "https://luma.com/nasscom-deeptech"
+  ]
+ },
+ {
+  "title": "SPM Summit India 2027",
+  "date": "2027-02-11",
+  "endDate": "2027-02-13",
+  "time": null,
+  "venue": "Indian Institute of Management Bangalore (IIMB), Bannerghatta Road, Bengaluru",
+  "area": "Bannerghatta Road",
+  "organizer": "ISPMA and IIM Bangalore (CSITM)",
+  "platform": "Official site",
+  "url": "https://spmsummit.org/india",
+  "domain": "Product & Design",
+  "tags": [
+   "product management",
+   "AI",
+   "software"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Software product managers, product leaders and researchers",
+  "description": "Ninth edition of the software product management summit, themed on product management for the agentic era. The research track is on 11 February and the main summit on 12-13 February.",
+  "confidence": "high",
+  "seenOn": [
+   "web search"
+  ]
+ },
+ {
+  "title": "The Founders X Investors Pitch | 20th February",
+  "date": "2027-02-20",
+  "endDate": null,
+  "time": "16:00",
+  "venue": "Fortius Origin, 7, 80 Feet Rd, Koramangala 1A Block, Bengaluru 560034",
+  "area": "Koramangala",
+  "organizer": "The Founders",
+  "platform": "Allevents",
+  "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-20th-february-bangalore-fortis-origin-tickets/80003065387798",
+  "domain": "Startups",
+  "tags": [
+   "pitch",
+   "investors",
+   "founders"
+  ],
+  "price": "₹699 to ₹14,999",
+  "perks": [],
+  "audience": "Startup founders and investors",
+  "description": "Pitch and networking session that puts startup founders in front of investors.",
+  "confidence": "high",
+  "seenOn": [
+   "https://allevents.in/bangalore"
+  ]
+ },
+ {
+  "title": "IESA Vision Summit 2027",
+  "date": "2027-02-24",
+  "endDate": "2027-02-25",
+  "time": "9:30 AM - 5:30 PM",
+  "venue": "The LaLiT Ashok, Bengaluru",
+  "area": "Kumara Krupa Road",
+  "organizer": "India Electronics and Semiconductor Association (IESA)",
+  "platform": "Official site",
+  "url": "https://www.iesaonline.org/events/iesa-vision-summit-2027",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "Semiconductors",
+   "Electronics",
+   "Manufacturing",
+   "Startups"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Semiconductor and electronics companies, startups, investors and policymakers",
+  "description": "Two-day industry summit on India's chip and electronics sector, themed 'Vision to Value', with keynotes, leadership discussions, expert panels and networking.",
+  "confidence": "high",
+  "seenOn": [
+   "iesaonline.org/events"
+  ]
+ },
+ {
+  "title": "Agents & APIs Hackathon Bangalore - Postman x Claude",
+  "date": "2027-03-13",
+  "endDate": null,
+  "time": "9:30 AM - 7:00 PM",
+  "venue": "Bengaluru (exact venue shared after registration approval)",
+  "area": null,
+  "organizer": "Postman and Anthropic with tokens&",
+  "platform": "Luma",
+  "url": "https://luma.com/anthropic-postman-BLR-hack",
+  "domain": "AI & ML",
+  "tags": [
+   "hackathon",
+   "AI agents",
+   "APIs"
+  ],
+  "price": "Free",
+  "perks": [
+   "Breakfast and lunch",
+   "₹1,72,500 in cash prizes"
+  ],
+  "audience": "AI engineers, technical founders and product teams, in teams of 2-4",
+  "description": "A one-day hackathon to build production-ready AI agents with Postman's developer tools and Claude Code, ending with demos and judging.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore",
+   "Luma"
+  ]
+ },
+ {
+  "title": "JAPAC Oracle APEX AI Summit 2027",
+  "date": "2027-03-13",
+  "endDate": null,
+  "time": null,
+  "venue": null,
+  "area": null,
+  "organizer": "India Oracle APEX User Group (INOAUG)",
+  "platform": "Other",
+  "url": "https://sessionize.com/inoaug-apex-ai-summit2027/",
+  "domain": "Dev & Web",
+  "tags": [
+   "Oracle",
+   "APEX",
+   "low-code",
+   "AI"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Oracle APEX developers, DBAs and architects",
+  "description": "Community conference for Oracle APEX and database developers from the Japan and Asia-Pacific region. The call for speakers is open until 12 January.",
+  "confidence": "high",
+  "seenOn": [
+   "web search"
+  ]
+ },
+ {
+  "title": "GitHub for Careers & Technical Challenge",
+  "date": "2027-03-15",
+  "endDate": null,
+  "time": "16:00",
+  "venue": "GITAM (Deemed to be University) Bengaluru, NH 207, Nagadenehalli, Doddaballapura 562163",
+  "area": "Doddaballapura",
+  "organizer": "GitHub Community Club GITAM",
+  "platform": "Luma",
+  "url": "https://luma.com/a1bfax1o",
+  "domain": "Dev & Web",
+  "tags": [
+   "GitHub",
+   "careers",
+   "challenge",
+   "students"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Students and early-career developers",
+  "description": "One-hour campus session on using GitHub for your career, with a technical challenge.",
+  "confidence": "high",
+  "seenOn": [
+   "https://luma.com/github_blr"
+  ]
+ },
+ {
+  "title": "Platform Engineering & DevOps Leadership Summit & Awards 2027",
+  "date": "2027-03-17",
+  "endDate": null,
+  "time": null,
+  "venue": null,
+  "area": null,
+  "organizer": "UBS Forums",
+  "platform": "Official site",
+  "url": "https://devopsconclave.com/edition14/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "Platform engineering",
+   "DevOps",
+   "DevSecOps",
+   "Kubernetes"
+  ],
+  "price": "₹10,000 + taxes until 15 Jan; ₹12,500 until 15 Feb; ₹15,000 after",
+  "perks": [
+   "Lunch"
+  ],
+  "audience": "CTOs, CIOs and heads of platform engineering, DevOps, cloud and infrastructure",
+  "description": "14th edition of a one-day leadership summit on internal platforms, AI-assisted delivery, DevSecOps and cloud-native architecture, with an awards ceremony. The page names Bengaluru but no venue yet.",
+  "confidence": "high",
+  "seenOn": [
+   "ubsforums.com"
+  ]
+ },
+ {
+  "title": "STEP HackSprint 2027 (Grand Finale)",
+  "date": "2027-03-19",
+  "endDate": "2027-03-20",
+  "time": null,
+  "venue": "JSSATEB-STEP, JSS Academy of Technical Education, Dr. Vishnuvardhan Rd, Srinivaspura, Bengaluru 560060",
+  "area": "Kengeri / Uttarahalli",
+  "organizer": "JSS Academy of Technical Education and JSSATEB-STEP",
+  "platform": "Other",
+  "url": "https://app.cruxion.in/e/hacksprint",
+  "domain": "Dev & Web",
+  "tags": [
+   "hackathon",
+   "24-hour",
+   "students"
+  ],
+  "price": "₹600 per hackathon team",
+  "perks": [
+   "₹1,50,000 prize pool across the hackathon and gaming contest"
+  ],
+  "audience": "Students and working professionals, solo or in teams of up to 4",
+  "description": "The top 80 teams build for 24 hours on campus after an online idea round in January and a pitch round in February. A BGMI gaming contest runs alongside.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ },
+ {
+  "title": "The Founders X Investors Pitch | 20 March",
+  "date": "2027-03-20",
+  "endDate": null,
+  "time": "3:00 PM - 6:00 PM",
+  "venue": "Fortius Origin (IDFC FIRST startup lounge), 7, 80 Feet Rd, Koramangala 1A Block, Bengaluru 560034",
+  "area": "Koramangala",
+  "organizer": "The Founders",
+  "platform": "Allevents",
+  "url": "https://allevents.in/bangalore/the-founders-x-investors-pitch-20th-march-bangalore-fortis-origin-tickets/80001275523542",
+  "domain": "Startups",
+  "tags": [
+   "startup pitch",
+   "investors",
+   "networking"
+  ],
+  "price": "From ₹699",
+  "perks": [],
+  "audience": "Founders raising pre-seed to Series A, and investors",
+  "description": "A curated pitch session where selected early- and growth-stage startups present to angels, VCs and family offices, followed by Q&A and one-on-one networking.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents Bangalore"
+  ]
+ }
+]

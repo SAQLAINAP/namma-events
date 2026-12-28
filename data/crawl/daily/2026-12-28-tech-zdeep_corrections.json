@@ -1,0 +1,53 @@
+{
+ "https://www.meetup.com/lead-with-tech-meetup-group/events/317807090/": {
+  "cancelled": true,
+  "_why": "Not called off, but the Meetup page marks it as an online event, so it is not in person and should come off the list."
+ },
+ "https://luma.com/sde-fde-internship": {
+  "date": "2027-03-15",
+  "time": "12:00 PM - 8:00 PM",
+  "_why": "Luma page now shows start 15 Mar 2027, 12:00-20:00 IST, Bengaluru (LRDE Layout); we list 20 Feb",
+  "description": "In-person start of a 60-day, partly online GenAI programme from Paytm and AI House that trains software engineers as forward deployed engineers, with internship opportunities at AI companies."
+ },
+ "https://luma.com/tke0jatz": {
+  "title": "Bengaluru Fintech Mixer",
+  "_why": "The Luma page title is now 'Bengaluru Fintech Mixer' (was Happy Hour); date unchanged, 15 February 18:00."
+ },
+ "https://indiaaifest.com/": {
+  "venue": "The Lalit Ashok Bengaluru",
+  "_why": "IAMAI (the organiser) lists India AI Fest 2027, 15-18 Feb, 8:00 am - 8:30 pm, at The Lalit Ashok Bengaluru: https://www.iamai.in/events/india-ai-fest-2027 (updated 14 Dec 2026)"
+ },
+ "https://mspoutpost.com/community/events/microsoft-ai-tour-bengaluru": {
+  "title": "Microsoft Frontier Tour: Bengaluru",
+  "url": "https://frontiertour.microsoft.com/flow/microsoft/bengaluru27/citylanding/page/cityhome",
+  "_why": "Microsoft renamed the AI Tour to Microsoft Frontier Tour (aitour.microsoft.com now redirects there). Its Bengaluru page shows 15 February 2027 at BIEC, free, with a 'Request to attend' form.",
+  "venue": "Bangalore International Exhibition Centre (BIEC), 10th Mile, Tumkur Road, Madavara Post, Bengaluru 562123",
+  "platform": "Official site",
+  "confidence": "high",
+  "audience": "IT and business leaders, developers and partners (request to attend)",
+  "description": "Bengaluru stop of the Microsoft Frontier Tour, formerly the Microsoft AI Tour. One day, no cost, with a request-to-attend form.",
+  "img": null
+ },
+ "https://www.tradeindia.com/tradeshows/157630/drone-india.html": {
+  "url": "https://www.droneexpo.in/",
+  "title": "Drone Expo & Conference 2027",
+  "_why": "Listed link is an aggregator. The organiser (Services International, named on both pages) has its own site with visitor registration, showing the same dates, 16-17 April 2027, at BIEC Hall 1."
+ },
+ "https://luma.com/one27-tech": {
+  "cancelled": true,
+  "_why": "Page no longer exists (goes to Luma's home page). Developer Day, 1 Mar, is listed on its own. Duplicate, not called off."
+ },
+ "https://luma.com/one27-founders": {
+  "cancelled": true,
+  "_why": "Page no longer exists (goes to Luma's home page). Early-Stage Bootcamp, 2 Mar, is listed on its own. Duplicate, not called off."
+ },
+ "https://internshala.com/competitions/vlsid-2027-tape-out-contest/": {
+  "cancelled": true,
+  "_why": "Duplicate of the vlsid.org entry (same dates and venue)."
+ },
+ "https://www.iamai.in/events/india-digital-summit": {
+  "confidence": "medium",
+  "description": "IAMAI's flagship two-day conference and exhibition on India's digital economy. The organiser's pages have shown two different dates, 11-12 February and 29-30 January, so check with them before you plan.",
+  "_why": "The linked page now shows 29-30 Jan 2027 (last updated July 2026); our 9 Dec crawl had 11-12 Feb at The Leela Bhartiya City."
+ }
+}

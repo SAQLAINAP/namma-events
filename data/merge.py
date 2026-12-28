@@ -61,10 +61,13 @@ for f in files:
         if not u or "townscript" in u: continue
         if f.startswith("events_") and e.get("confidence") != "high": continue  # older crawl: keep only verified leftovers
         e["url"] = u
-        if u in CORR:
-            if CORR[u].get("cancelled"): continue
+        done, off = set(), False
+        while u in CORR and u not in done:   # a correction can move the link, and the new link can have its own correction
+            done.add(u)
+            if CORR[u].get("cancelled"): off = True; break
             e.update({k: v for k, v in CORR[u].items() if k != "cancelled"})
             u = e["url"] = clean_url(e["url"]) or u
+        if off: continue
         if is_listing(u):
             if (e.get("endDate") or e["date"]) >= TODAY: dropped.append((e["date"], e["title"], u))
             continue
