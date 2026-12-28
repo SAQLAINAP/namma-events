@@ -1,0 +1,49 @@
+[
+ {
+  "title": "Francis Mercier Live – Sunburn India Tour, Bengaluru",
+  "artists": ["Francis Mercier"],
+  "date": "2026-12-23", "endDate": null, "time": "8:00 PM",
+  "venue": "Cavore", "area": "Shanti Nagar",
+  "type": "DJ & EDM",
+  "genres": ["House & Techno"],
+  "languages": ["Instrumental"],
+  "promoter": "Sunburn",
+  "url": "https://in.bookmyshow.com/events/sunburn-arena-ft-francis-mercier/etqbe7m9w3",
+  "tiers": [],
+  "priceFrom": null, "priceTo": null,
+  "priceNote": null,
+  "signals": {"headliner": "international", "capacity": null, "soldOutTiers": 0, "fastFilling": true, "redditThreads": 0, "redditUrls": []},
+  "resale": {"level": "none", "where": []},
+  "elsewhere": [
+   {"city": "Mumbai", "date": "2026-12-24", "venue": null, "url": "https://www.newkerala.com/news/a/dj-francis-mercier-announces-five-city-india-tour-december-873.htm"},
+   {"city": "Delhi NCR", "date": "2026-12-25", "venue": null, "url": "https://www.newkerala.com/news/a/dj-francis-mercier-announces-five-city-india-tour-december-873.htm"},
+   {"city": "Hyderabad", "date": "2026-12-26", "venue": null, "url": "https://www.newkerala.com/news/a/dj-francis-mercier-announces-five-city-india-tour-december-873.htm"},
+   {"city": "Goa", "date": "2026-12-27", "venue": null, "url": "https://www.newkerala.com/news/a/dj-francis-mercier-announces-five-city-india-tour-december-873.htm"}
+  ],
+  "description": "Haitian-American Afro-house DJ Francis Mercier opens his five-city Sunburn-produced India tour in Bengaluru with an 8 PM-1 AM set at Cavore, a large club in Shanti Nagar. Sunburn's page says tickets are limited.",
+  "confidence": "medium",
+  "checked": "2026-12-19",
+  "sourceUrls": ["https://sunburn.in/events/?ical=1", "https://sunburn.in/event/francis-mercier-india-tour/", "https://www.district.in/events/francis-mercier-live-cavore-dec23-2026-buy-tickets", "https://www.newkerala.com/news/a/dj-francis-mercier-announces-five-city-india-tour-december-873.htm"]
+ },
+ {
+  "title": "Yohani Live in Concert – New Year 2027 Celebration",
+  "artists": ["Yohani"],
+  "date": "2027-01-16", "endDate": null, "time": "7:00 PM",
+  "venue": "Orion Mall", "area": "Rajajinagar",
+  "type": "Concert",
+  "genres": ["Pop"],
+  "languages": ["Sinhala", "Multilingual"],
+  "promoter": null,
+  "url": "https://www.district.in/events/yohani-live-in-concert-jan16-2027-buy-tickets",
+  "tiers": [],
+  "priceFrom": null, "priceTo": null,
+  "priceNote": null,
+  "signals": {"headliner": "international", "capacity": null, "soldOutTiers": 0, "fastFilling": false, "redditThreads": 0, "redditUrls": []},
+  "resale": {"level": "none", "where": []},
+  "elsewhere": [],
+  "description": "Ticketed New Year concert by Sri Lankan singer Yohani ('Manike Mage Hithe') at Orion Mall. The District listing pitches it at young people, college students and families. The venue is a mall, so this sits at the small end for this section.",
+  "confidence": "medium",
+  "checked": "2026-12-19",
+  "sourceUrls": ["https://www.district.in/events/yohani-live-in-concert-jan16-2027-buy-tickets"]
+ }
+]

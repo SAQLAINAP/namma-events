@@ -1,4 +1,4 @@
-/* Namma Events background check (Capacitor Background Runner, app 1.2+).
+/* Namma Events background check (Capacitor Background Runner, app 1.3+).
    Android/iOS wake this every few hours while the app is closed. It reads the website's live feeds and posts one
    notification per mode when events appear that the person hasn't seen and that match the categories they follow.
    State lives in CapacitorKV ("namma.bg"): per mode { alerts, domains, seen[] }. The app keeps it in step through

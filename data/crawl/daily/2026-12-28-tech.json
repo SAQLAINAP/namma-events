@@ -1,0 +1,408 @@
+[
+ {
+  "title": "Founders Dinner: The Kora Chapter",
+  "date": "2026-12-28",
+  "endDate": null,
+  "time": "19:00-21:00",
+  "venue": "Zo House Bangalore (Koramangala)",
+  "area": "Koramangala",
+  "organizer": "BLRxZo (Harsha Johny)",
+  "platform": "Luma",
+  "url": "https://luma.com/q4vlj14e",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "dinner",
+   "networking"
+  ],
+  "price": "₹1,299 (₹799 founder ticket); approval required",
+  "perks": [],
+  "audience": "Founders and people actively building; 15 spots",
+  "description": "Small Zo House dinner for founders with food, drinks, music and an open mic instead of panels or pitches.",
+  "confidence": "high",
+  "seenOn": [
+   "Jamao"
+  ]
+ },
+ {
+  "title": "Build With Voqalize 1.0",
+  "date": "2027-01-02",
+  "endDate": null,
+  "time": "10:00-16:00",
+  "venue": "Obeya Gusto",
+  "area": "HSR Layout",
+  "organizer": "Voqalize Technologies, OSCode",
+  "platform": "Luma",
+  "url": "https://luma.com/tfu3yl4j",
+  "domain": "AI & ML",
+  "tags": [
+   "AI agents",
+   "MCP",
+   "SDK",
+   "hands-on",
+   "buildathon"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Goodies and swag"
+  ],
+  "audience": "Developers, students and builders",
+  "description": "In-person build day ahead of the Developers Assemble virtual buildathon: product demos, MCP and SDK walkthroughs, hands-on building with AI coding tools and mentoring from the Voqalize team.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "How Founders Use AI",
+  "date": "2027-01-02",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Urban Vault 477 HSR Layout",
+  "area": "HSR Layout",
+  "organizer": "eChai Ventures",
+  "platform": "eChai Ventures",
+  "url": "https://echai.ventures/events/how-founders-use-ai-jan-02-2027-4",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "AI tools",
+   "meetup"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders and operators",
+  "description": "eChai meetup where founders and operators share the AI tools they actually use in their work.",
+  "confidence": "high",
+  "seenOn": [
+   "eChai Ventures"
+  ]
+ },
+ {
+  "title": "Bengaluru Startup Meetup: Zero to Founder",
+  "date": "2027-01-02",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Founder Startup House Koramangala",
+  "area": "Koramangala",
+  "organizer": "eChai Ventures",
+  "platform": "eChai Ventures",
+  "url": "https://echai.ventures/events/bengaluru-startup-meetup-zero-to-founder-jan-02-2027",
+  "domain": "Startups",
+  "tags": [
+   "first-time founders",
+   "startup basics",
+   "meetup"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Aspiring and first-time founders",
+  "description": "eChai learning session on the fundamentals of starting up.",
+  "confidence": "high",
+  "seenOn": [
+   "eChai Ventures"
+  ]
+ },
+ {
+  "title": "eChai's Startup Open House in Bengaluru",
+  "date": "2027-01-03",
+  "endDate": null,
+  "time": "11:00-13:00",
+  "venue": "Founder Startup House Koramangala",
+  "area": "Koramangala",
+  "organizer": "eChai Ventures",
+  "platform": "eChai Ventures",
+  "url": "https://echai.ventures/events/echai-s-startup-open-house-in-bengaluru-jan-03-2027",
+  "domain": "Startups",
+  "tags": [
+   "open house",
+   "founders",
+   "networking"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders and startup folks",
+  "description": "eChai's Sunday open house for people in the Bengaluru startup community to drop in and meet.",
+  "confidence": "high",
+  "seenOn": [
+   "eChai Ventures"
+  ]
+ },
+ {
+  "title": "Future of Mobility: A Speculative Design Workshop",
+  "date": "2027-01-03",
+  "endDate": null,
+  "time": "15:00-18:00",
+  "venue": null,
+  "area": "HSR Layout",
+  "organizer": "Deepshikha Yadav",
+  "platform": "Luma",
+  "url": "https://luma.com/l2mtrsg5",
+  "domain": "Product & Design",
+  "tags": [
+   "speculative design",
+   "design fiction",
+   "mobility",
+   "workshop"
+  ],
+  "price": "Free (currently sold out)",
+  "perks": [],
+  "audience": "Founders, designers and anyone curious about the future of mobility",
+  "description": "Facilitated design-fiction workshop that uses shifts such as EVs, autonomy, drones and AI-powered transport to imagine speculative mobility inventions. Only the HSR Layout area is published, and registration is marked sold out.",
+  "confidence": "medium",
+  "seenOn": [
+   "Jamao"
+  ]
+ },
+ {
+  "title": "Studio Hour #02 — From Ideas to Action",
+  "date": "2027-01-04",
+  "endDate": null,
+  "time": "12:30-13:30",
+  "venue": "REVA University",
+  "area": "Yelahanka",
+  "organizer": "OpenAI Student Collective at REVA University",
+  "platform": "Luma",
+  "url": "https://luma.com/hlsvvr4s",
+  "domain": "AI & ML",
+  "tags": [
+   "students",
+   "ChatGPT",
+   "Codex",
+   "build session"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Codex credits"
+  ],
+  "audience": "REVA University students only; beginners welcome",
+  "description": "Short campus studio session where students bring an idea or unfinished project and build it with ChatGPT and Codex alongside peers.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Studio Hour #03 — Build Beyond Limits",
+  "date": "2027-01-08",
+  "endDate": null,
+  "time": "12:30-13:00",
+  "venue": "REVA University",
+  "area": "Yelahanka",
+  "organizer": "OpenAI Student Collective at REVA University",
+  "platform": "Luma",
+  "url": "https://luma.com/3mqdvqib",
+  "domain": "AI & ML",
+  "tags": [
+   "students",
+   "ChatGPT",
+   "Codex",
+   "build session"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Codex credits"
+  ],
+  "audience": "REVA University students only; any experience level",
+  "description": "30-minute campus studio session for working on websites, AI agents or startup ideas with ChatGPT and Codex and help from fellow builders.",
+  "confidence": "medium",
+  "seenOn": [
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Happy New Agentic Year!",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "10:00-14:00",
+  "venue": "Google Bangalore - Ananta",
+  "area": "Mahadevapura",
+  "organizer": "Agentic AI Foundation (AAIF Community Bengaluru) × Google",
+  "platform": "Luma",
+  "url": "https://luma.com/r7ju1jge",
+  "domain": "AI & ML",
+  "tags": [
+   "AI agents",
+   "MCP",
+   "ADK",
+   "open source",
+   "hands-on"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Software developers, AI/ML engineers, open-source contributors, founders and students; bring a laptop",
+  "description": "First Agentic AI Foundation Bengaluru meetup, held at Google's office: technical talks, a workshop and a hands-on activity where you build or bring an agent, connect it to tools and deploy it.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "Face Off Automation: Create YouTube Channel Hackathon",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "11:00-20:00",
+  "venue": null,
+  "area": "HAL 2nd Stage",
+  "organizer": "Vaibhav Maheshwari, HIGHON AI",
+  "platform": "Luma",
+  "url": "https://luma.com/my1u7via",
+  "domain": "AI & ML",
+  "tags": [
+   "hackathon",
+   "content automation",
+   "AI video",
+   "creators"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Builders and creators interested in automated content systems",
+  "description": "One-day hackathon to design a repeatable system for a faceless long-form YouTube channel, judged on engagement, repeatability, novelty and whether it reads as AI-made. The exact venue is not published.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Studio Hour #04 — Create What's Next",
+  "date": "2027-01-11",
+  "endDate": null,
+  "time": "12:30-13:00",
+  "venue": "REVA University",
+  "area": "Yelahanka",
+  "organizer": "OpenAI Student Collective at REVA University",
+  "platform": "Luma",
+  "url": "https://luma.com/5d3hd4k3",
+  "domain": "AI & ML",
+  "tags": [
+   "students",
+   "ChatGPT",
+   "Codex",
+   "build session"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Codex credits"
+  ],
+  "audience": "REVA University students only; no prior experience needed",
+  "description": "30-minute campus studio session to build or improve your own project with ChatGPT and Codex and get feedback from other student builders.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Studio Hour #05 — Road to Showcase",
+  "date": "2027-01-13",
+  "endDate": null,
+  "time": "12:30-13:30",
+  "venue": "REVA University",
+  "area": "Yelahanka",
+  "organizer": "OpenAI Student Collective at REVA University",
+  "platform": "Luma",
+  "url": "https://luma.com/yoc7b74t",
+  "domain": "AI & ML",
+  "tags": [
+   "students",
+   "ChatGPT",
+   "Codex",
+   "demo prep"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Students of the collective preparing for its showcase",
+  "description": "Final studio session before the collective's showcase, for reviewing projects, fixing last technical issues and polishing demos.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "The Thursday Table: Board Games with CXOs",
+  "date": "2027-01-21",
+  "endDate": null,
+  "time": "18:30-22:00",
+  "venue": null,
+  "area": "HSR Layout",
+  "organizer": "Vitthal Dhingra, Aditya Agarwal",
+  "platform": "Luma",
+  "url": "https://luma.com/9tuw99vp",
+  "domain": "Startups",
+  "tags": [
+   "CXOs",
+   "board games",
+   "dinner",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Dinner and drinks"
+  ],
+  "audience": "Leaders from India's tech ecosystem; six seats",
+  "description": "Six-seat evening of board games, dinner and open conversation for tech leaders, with no pitches or panels. The venue is shared with approved guests.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "Managing Your Business with Grokbot (with CogniGuru)",
+  "date": "2027-01-30",
+  "endDate": null,
+  "time": "16:00-19:00",
+  "venue": null,
+  "area": "HSR Layout",
+  "organizer": "Bitspace (CogniGuru × Bitshala)",
+  "platform": "Luma",
+  "url": "https://luma.com/d18zw9qv",
+  "domain": "AI & ML",
+  "tags": [
+   "Grok",
+   "AI automation",
+   "no-code",
+   "founders"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "SaaS and solo founders, solopreneurs and non-technical entrepreneurs",
+  "description": "Hands-on session led by CogniGuru co-founder Garvit Jain on using Grok bots to automate repetitive business work and customer interactions without code. The exact venue is not published.",
+  "confidence": "medium",
+  "seenOn": [
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Fireworks on Foundry Hands-on Labs - Bengaluru",
+  "date": "2027-02-16",
+  "endDate": null,
+  "time": "09:30-14:30",
+  "venue": null,
+  "area": "Bellandur",
+  "organizer": "Fireworks, Microsoft",
+  "platform": "Luma",
+  "url": "https://luma.com/FoFHandsOnLabBengaluru",
+  "domain": "AI & ML",
+  "tags": [
+   "open models",
+   "Microsoft Foundry",
+   "fine-tuning",
+   "hands-on labs"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Light breakfast and lunch refreshments",
+   "Azure subscription provided for the labs"
+  ],
+  "audience": "Developers and architects building on Microsoft Foundry; basic Python and GitHub familiarity needed",
+  "description": "Half-day of eight guided labs on running, grounding, caching, orchestrating and fine-tuning Fireworks open models on Microsoft Foundry. The exact venue is not published.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ }
+]

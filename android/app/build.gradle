@@ -7,8 +7,8 @@ android {
         applicationId "io.github.saqlainap.nammatechevents"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 4
-        versionName "1.3"
+        versionCode 5
+        versionName "1.4"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -31,6 +31,15 @@ android {
         }
     }
     buildTypes {
+        // The beta is its own app (own id, name and data), so it installs next to the released one instead of over it.
+        // Bump the number in versionNameSuffix and the versionCode above with each beta.
+        beta {
+            initWith debug
+            applicationIdSuffix ".beta"
+            versionNameSuffix "-beta.1"
+            signingConfig signingConfigs.debug
+            matchingFallbacks = ["debug"]
+        }
         release {
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'

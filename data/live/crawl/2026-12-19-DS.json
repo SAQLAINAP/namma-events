@@ -1,0 +1,99 @@
+[
+ {
+  "title": "Neram 19 – Sooraj Santhosh Live in Bengaluru",
+  "artists": [
+   "Sooraj Santhosh"
+  ],
+  "date": "2026-12-19",
+  "endDate": null,
+  "time": "5:00 PM",
+  "venue": "Forum South Bengaluru",
+  "area": "Konanakunte",
+  "type": "Concert",
+  "genres": [
+   "Film music",
+   "Indie"
+  ],
+  "languages": [
+   "Malayalam"
+  ],
+  "promoter": "Afsal Althaf",
+  "url": "https://www.district.in/events/sooraj-santhosh-live-in-bangalore-neram-19-dec19-2026-buy-tickets",
+  "tiers": [
+   {
+    "name": "GA - Early Bird Phase 1",
+    "price": 499,
+    "status": "sold out"
+   },
+   {
+    "name": "GA - Early Bird Phase 2",
+    "price": 599,
+    "status": "sold out"
+   },
+   {
+    "name": "GA EARLY BIRD PHASE 3",
+    "price": 699,
+    "status": "sold out"
+   },
+   {
+    "name": "GA EARLY BIRD PHASE 4",
+    "price": 799,
+    "status": "sold out"
+   },
+   {
+    "name": "GA FINAL PHASE",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "VIP | Early Bird | Phase 2",
+    "price": 999,
+    "status": "sold out"
+   },
+   {
+    "name": "VIP | Early Bird | Phase 3",
+    "price": 1199,
+    "status": "sold out"
+   },
+   {
+    "name": "VIP FINAL PHASE",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "FAN PIT - Early Bird Phase 4",
+    "price": 2099,
+    "status": "sold out"
+   },
+   {
+    "name": "FANPIT FINAL PHASE",
+    "price": 2499,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 999,
+  "priceTo": 2499,
+  "priceNote": "Early-bird phases sold out; final-phase tiers on sale (District, checked 19 Dec)",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 7,
+   "fastFilling": true,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "Malayalam playback singer Sooraj Santhosh's 'Neram 19' concert at Forum South, with GA, VIP and Fan Pit sections.",
+  "confidence": "high",
+  "checked": "2026-12-19",
+  "sourceUrls": [
+   "https://www.district.in/events/sooraj-santhosh-live-in-bangalore-neram-19-dec19-2026-buy-tickets",
+   "https://allevents.in/bangalore/sooraj-santhosh-live-in-bangalore-neram-19/3900030800670702"
+  ],
+  "free": false
+ }
+]

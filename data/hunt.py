@@ -15,10 +15,13 @@ Usage:
   python3 -I data/hunt.py series                              # run `siblings` on every seed in data/series.json
   python3 -I data/hunt.py annual                              # yearly flagships at a fixed address (data/series.json): any new date?
   python3 -I data/hunt.py organisers [tech|fitness]            # organisers who keep hosting events but have no source of their own
+  python3 -I data/hunt.py health                              # sources that block us or are gone, which otherwise look like "nothing new"
   python3 -I data/hunt.py listing <url> [<url>...]            # calendars that list title/date/city as text (agencies, communities)
   python3 -I data/hunt.py dorks [Company ...]                 # print web-search queries
   python3 -I data/hunt.py social [tech|fitness|all]           # web-search queries for public X / Reddit / Instagram posts
   python3 -I data/hunt.py social-score <results.txt> [...]    # regex-score saved search results; print leads + registration links
+  python3 -I data/hunt.py keywords [fitness] [--json]          # keyword-combination web searches for small fitness events (open web
+                                                              # + search snippets from Instagram / X / Reddit), score with social-score
 See data/HUNTING.md for the reasoning behind each pattern.
 """
 import json, re, sys, gzip, html
@@ -27,8 +30,8 @@ from urllib.request import Request, urlopen
 from urllib.parse import urlsplit
 
 # An honest, self-identifying agent: never pose as a browser or another tool to get past a block.
-# events.sap.com answers 403 to scripts (only real browsers/curl get through): use SAP's India finder feed
-# (sap.com/bin/sapdx/solrsearch) or the browser for it instead.
+# events.sap.com answers 403 to scripts: read SAP's India event finder in the browser instead. Its data feed under
+# /bin/sapdx/ is off limits in sap.com's robots.txt.
 UA = {"User-Agent": "namma-tech-events-hunter/1.1 (+https://saqlainap.github.io/namma-events/)"}
 TODAY = date.today()
 
@@ -194,6 +197,13 @@ def sitemap_urls(domain, cap=60):
         except Exception:
             continue
         is_index = bool(re.search(r"<sitemapindex", x[:3000], re.I))
+        if is_index:
+            # company sign-up hosts (rsvp.servicenow.com, events.databricks.com) give every event its own small site:
+            # the index is a list of <host>/<event>/sitemap.xml, so the event's address is right there. Don't crawl them all.
+            sites = re.findall(r"<loc>\s*(https?://[^/\s]+/[^/\s]+/)sitemap\.xml\s*</loc", x)
+            if len(sites) >= 20:
+                out += [(html.unescape(u), None) for u in sites]
+                continue
         for block in re.split(r"(?i)<(?:url|sitemap)\s*>", x)[1:]:
             mod = re.search(r"<lastmod>\s*(.*?)\s*</lastmod\s*>", block, re.S)
             for loc in re.findall(r"<loc>\s*(.*?)\s*</loc\s*>", block, re.S):
@@ -207,11 +217,17 @@ def sitemap_urls(domain, cap=60):
     return out
 
 
+def past_year(u):
+    """A slug that names only earlier years (AISummitBengaluru2025) is an old edition."""
+    ys = [int(y) for y in re.findall(r"(?<!\d)20[2-3]\d(?!\d)", urlsplit(u).path)]
+    return bool(ys) and max(ys) < TODAY.year
+
+
 def cmd_sitemap(domains):
     for d in domains:
         urls = sitemap_urls(d)
         cands = sorted({u for u, _ in urls if not RX_NOT_EVENT_PATH.search(urlsplit(u).path)
-                        and (url_score(u) >= 3 or (RX_EVENT.search(urlsplit(u).path + "/") and RX_REGION.search(u)))})
+                        and not past_year(u) and (url_score(u) >= 3 or (RX_EVENT.search(urlsplit(u).path + "/") and RX_REGION.search(u)))})
         print(f"\n## {d}: {len(urls)} sitemap URLs, {len(cands)} look like Bengaluru/India event pages")
         for u in cands[:40]:
             try:
@@ -383,6 +399,26 @@ def cmd_organisers(args):
 # Event agencies (StrategINK runs MongoDB/Google Cloud/IBM roundtables) and communities (GrowthX hosts
 # Lenskart's hiring hackathon) list events as plain text blocks: title, date, city. The vendor's own site
 # often has no page. Find every block that names Bengaluru next to a date, and print it with its link.
+def cmd_health():
+    """One request per source (tech, fitness, live): print those that don't answer. Skips ones noted as browser only."""
+    import os
+    from concurrent.futures import ThreadPoolExecutor
+    D = os.path.dirname(os.path.abspath(__file__)); todo = []
+    for mode, f in (("tech", "sources.json"), ("fitness", "fitness/sources.json"), ("live", "live/sources.json")):
+        for s in json.load(open(os.path.join(D, f)))["sources"]:
+            if "browser only" not in (s["name"] + " " + (s.get("note") or "")).lower(): todo.append((mode, s))
+
+    def probe(x):
+        try:
+            with urlopen(Request(x[1]["url"], headers=UA), timeout=12) as r: return x, r.status
+        except Exception as e:
+            return x, getattr(e, "code", None) or e.__class__.__name__
+    bad = [r for r in ThreadPoolExecutor(16).map(probe, todo) if r[1] != 200]
+    for (mode, s), why in bad: print(f"  {why!s:12} {mode:8} {s['name'][:50]:50} {s['url']}")
+    print(f"{len(todo)} sources asked, {len(bad)} didn't answer. 403 = blocks us (read it in the browser and add 'Browser only' to its note), "
+          "404 = moved (find the new page), 429/timeout = try again later.")
+
+
 def cmd_listing(urls):
     for u in urls:
         try:
@@ -474,7 +510,10 @@ SOCIAL_TOPICS = {
 }
 REG_LINK = re.compile(r"https?://(?:www\.)?(?:lu\.ma|luma\.com|meetup\.com|konfhub\.com|district\.in|eventbrite\.[a-z.]+|endorfin\.run|"
                       r"forms\.gle|docs\.google\.com/forms|tally\.so|typeform\.com|commudle\.com|devfolio\.co|unstop\.com|hasgeek\.com|"
-                      r"playo\.co|playmatches\.com|hudle\.in|strideclub\.in|novarace\.in|indiarunning\.com|townscript\.com)[^\s\"'<>)\]]*", re.I)
+                      r"playo\.co|playmatches\.com|hudle\.in|strideclub\.in|novarace\.in|indiarunning\.com|"
+                      r"offlyn\.life|letsrun\.co\.in|bibevents\.com|ifinish\.in|myraceindia\.com|insider\.in|in\.bookmyshow\.com/sports|"
+                      r"rzp\.io|pages\.razorpay\.com|imjo\.in|instamojo\.com|zfrmz\.in|forms\.zohopublic\.in|backstage\.zoho\.in|"
+                      r"sportvot\.com|youthsportz|racemart|stravas?\.com/clubs|strava\.app\.link)[^\s\"'<>)\]]*", re.I)
 RX_WHEN = re.compile(rf"\b(\d{{1,2}}(st|nd|rd|th)?\s*({MONTHS})[a-z]*|({MONTHS})[a-z]*\s*\d{{1,2}}(st|nd|rd|th)?|\d{{1,2}}[/.-]\d{{1,2}}([/.-]\d{{2,4}})?|"
                      r"this (sat|sun|saturday|sunday|weekend|friday)|tomorrow|tonight|next (week|saturday|sunday))\b", re.I)
 RX_INTENT = re.compile(r"\b(register|registration|rsvp|sign ?up|tickets?|join us|link in bio|limited (seats|spots)|spots? left|"
@@ -482,6 +521,47 @@ RX_INTENT = re.compile(r"\b(register|registration|rsvp|sign ?up|tickets?|join us
 RX_PAST = re.compile(r"\b(recap|was (great|amazing|awesome)|thank(s| you) (for|to) (everyone|all) who|highlights from|last (week|month)'s|yesterday's)\b", re.I)
 RX_NOISE = re.compile(r"\b(hiring|job opening|we are hiring|for sale|rent|flat|pg\b|roommate)\b", re.I)
 
+
+# --- 7. keyword hunt (fitness) ---------------------------------------------
+# Small runs (a brand x a run club x a café, a store's Sunday 5K) are often announced only on Instagram with a
+# payment or form link. We combine what the event is, who hosts it, where, and when into plain web searches,
+# plus domain-restricted searches whose SNIPPETS show Instagram / X / Reddit posts (never fetch those sites).
+# Every lead must still be confirmed on its own registration or organiser page before it is listed.
+KW_WHAT = ["5K run", "10K run", "fun run", "community run", "social run", "run club", "night run", "trail run", "half marathon",
+           "santa run", "christmas run", "new year run", "resolution run", "republic day run", "run and rave", "run and brunch",
+           "coffee run", "cyclothon", "group ride", "HYROX simulation", "fitness challenge", "obstacle run", "walkathon",
+           "pickleball tournament", "padel tournament", "badminton tournament", "box cricket tournament", "aquathlon"]
+KW_HOST = ["Decathlon", "Nike Run Club", "adidas Runners", "PUMA", "ASICS", "Skechers", "Cult.fit", "Strava", "brewery", "cafe",
+           "Third Wave Coffee", "Blue Tokai", "Phoenix Marketcity", "Mall of Asia", "Nexus Mall", "Orion Mall"]
+KW_WHERE = ["Cubbon Park", "Lalbagh", "Sankey Tank", "Hebbal", "Ulsoor", "Whitefield", "HSR Layout", "Koramangala", "Indiranagar",
+            "JP Nagar", "Sarjapur", "Hennur", "Yelahanka", "Kanakapura Road", "Nandi Hills", "Electronic City"]
+KW_REG = ['"register"', '"registration link"', '"link in bio"', "rzp.io OR pages.razorpay.com", "forms.gle", "lu.ma OR luma.com",
+          "offlyn OR letsrun OR bibevents", "district.in OR bookmyshow"]
+KW_SOCIAL = {"instagram.com": "Instagram", "x.com": "X"}   # the search tool cannot reach reddit.com (its robots block it)
+
+RX_AREA = re.compile(r"\b(" + "|".join(re.escape(a) for a in KW_WHERE + ["MG Road", "Bellandur", "Marathahalli", "BTM", "Jayanagar",
+    "Malleshwaram", "Banashankari", "Rajajinagar", "Hesaraghatta", "Devanahalli", "Bannerghatta"]) + r")\b", re.I)
+
+def keyword_queries():
+    """(query, allowed_domains or None) pairs. Seasonal words follow the calendar."""
+    m0 = TODAY.strftime("%B"); m1 = date(TODAY.year + (TODAY.month == 12), TODAY.month % 12 + 1, 1).strftime("%B %Y")
+    when = f'("{m0}" OR "{m1}" OR "this Sunday" OR "this Saturday")'
+    seasonal = {12: ["Christmas", "New Year", "Santa"], 1: ["Republic Day", "Sankranti", "New Year"], 2: ["Valentine"],
+                3: ["Holi", "Women's Day"], 4: ["Ugadi", "summer"], 5: ["summer", "May Day"]}.get(TODAY.month, [])
+    out = []
+    for h in KW_HOST: out.append((f'{h} (5K OR run OR "run club" OR ride OR tournament) Bengaluru {when}', None))
+    for w in KW_WHAT: out.append((f'"{w}" (Bengaluru OR Bangalore) {when} register', None))
+    for a in KW_WHERE: out.append((f'(5K OR 10K OR "fun run" OR "run club" OR cyclothon) "{a}" Bengaluru {when}', None))
+    for r in KW_REG: out.append((f'(5K OR 10K OR run OR marathon OR tournament) Bengaluru {r} {m1.split()[1]}', None))
+    for sea in seasonal:
+        out.append((f'"{sea}" (run OR 5K OR ride OR walkathon OR tournament) Bengaluru {TODAY.year}', None))
+        for dom in KW_SOCIAL: out.append((f'{sea} run Bengaluru 5K register', [dom]))
+    for dom in KW_SOCIAL:
+        for t in ["5K run Bengaluru register", "run club Bengaluru Sunday run", "fun run Bangalore registration open",
+                  "cyclothon Bengaluru register", "HYROX Bengaluru simulation", "pickleball tournament Bengaluru register",
+                  "Decathlon run Bengaluru", "trail run Bengaluru register"]:
+            out.append((f"{t} {m1}", [dom]))
+    return out
 
 def social_queries(mode="all"):
     y, mon = TODAY.year, TODAY.strftime("%B")
@@ -502,7 +582,7 @@ def social_score(text):
         b = block.strip()
         if not b: continue
         n, why = 0, []
-        if RX_CITY.search(b): n += 2; why.append("city")
+        if RX_CITY.search(b) or RX_AREA.search(b): n += 2; why.append("city")
         if RX_WHEN.search(b): n += 2; why.append("date:" + RX_WHEN.search(b).group(0))
         if RX_INTENT.search(b): n += 1; why.append("intent")
         links = sorted(set(m.group(0).rstrip(".,") for m in REG_LINK.finditer(b)))
@@ -532,7 +612,12 @@ if __name__ == "__main__":
     elif cmd == "annual": cmd_annual()
     elif cmd == "organisers": cmd_organisers(args)
     elif cmd == "listing": cmd_listing(args)
+    elif cmd == "health": cmd_health()
     elif cmd == "dorks": print("\n".join(dorks(args)))
     elif cmd == "social": print("\n".join(social_queries(args[0] if args else "all")))
     elif cmd == "social-score": cmd_social_score(args)
+    elif cmd == "keywords":
+        qs = keyword_queries()
+        print(json.dumps([{"q": q, "domains": d} for q, d in qs], indent=0) if "--json" in args else
+              "\n".join(q + (f"   [domains: {','.join(d)}]" if d else "") for q, d in qs))
     else: sys.exit(__doc__)

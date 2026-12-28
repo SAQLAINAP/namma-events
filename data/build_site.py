@@ -17,8 +17,26 @@ BASE_TAG = """<script>(function(){if(/(\\.github\\.io|\\.localhost)$/.test(locat
 # send these to the right page as ?p=<path>, which then puts the clean address back
 REDIRECT = """<script>(function(){var m=location.pathname.match(/^(\\/[^/]+\\/)(.*)$/);if(!m)return;var r=m[2].replace(/\\/+$/,""),s=r.split("/")[0];
 if(/^(tech|fitness|live)$/.test(s)){document.documentElement.style.visibility="hidden";location.replace(m[1]+(s==="live"?"live.html":"")+"?p="+encodeURIComponent(r)+location.hash);}})();</script>"""
+# event pictures (data/images.py): the organiser's own share image, by event url; data/images-blocked.json removes any on request
+_IMG = json.load(open(os.path.join(ROOT, "data", "images.json"))) if os.path.exists(os.path.join(ROOT, "data", "images.json")) else {}
+_IMG_BLOCK = set(json.load(open(os.path.join(ROOT, "data", "images-blocked.json")))) if os.path.exists(os.path.join(ROOT, "data", "images-blocked.json")) else set()
+_IMG_USES = {}
+for _u, _v in _IMG.items():
+    if _v.get("img"): _IMG_USES.setdefault(_v["img"], set()).add(_u)
+def with_images(text, a, b):
+    """Put "img" on every event in the /*a*/[...]/*b*/ block of a page (and return the list)."""
+    m = re.search(r"/\*%s\*/(.*?)/\*%s\*/" % (a, b), text, re.S)
+    if not m: return text, None
+    evs = json.loads(m.group(1).replace("<\\/", "</"))
+    for e in evs:
+        e.pop("img", None); i = (_IMG.get(e.get("url") or "") or {}).get("img")
+        if i and e["url"] not in _IMG_BLOCK and len(_IMG_USES.get(i, ())) < 4: e["img"] = i   # 4+ events sharing one = a site default
+    blob = json.dumps(evs, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    return text[:m.start(1)] + blob + text[m.end(1):], evs
+
 src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
-events = json.loads(re.search(r"/\*EVENTS\*/(.*?)/\*END\*/", src, re.S).group(1).replace("<\\/", "</"))
+src, events = with_images(src, "EVENTS", "END")
+src, _fev = with_images(src, "FEVENTS", "FEND")
 n = len(events)
 
 # head-only pieces of the source move into <head>; everything after the stylesheet is the body
@@ -38,9 +56,10 @@ head = f"""<!doctype html>
 <title>Namma Tech Events</title>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{BASE}">
-<meta name="theme-color" content="#f5f5f2" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#111111" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17181b" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
@@ -74,16 +93,16 @@ if os.path.exists(_qr):
     os.makedirs(os.path.join(OUT, "vendor"), exist_ok=True)
     shutil.copy(_qr, os.path.join(OUT, "vendor", "qrcode.js"))
 
-for name in ["favicon.svg", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "og.png"]:
+for name in ["favicon.svg", "favicon-48.png", "apple-touch-icon.png", "icon-192.png", "icon-512.png", "icon-maskable-512.png", "og.png"]:
     shutil.copy(os.path.join(ASSETS, name), os.path.join(OUT, name))
-# background runner for the app's new-event check (APK 1.2+); capacitor.config.json points at runners/namma-check.js
+# background runner for the app's new-event check (APK 1.3+); capacitor.config.json points at runners/namma-check.js
 os.makedirs(os.path.join(OUT, "runners"), exist_ok=True)
 shutil.copy(os.path.join(ASSETS, "runners", "namma-check.js"), os.path.join(OUT, "runners", "namma-check.js"))
 
 json.dump({
     "name": "Namma Tech Events", "short_name": "Tech Events BLR",
     "description": desc, "start_url": "./", "scope": "./", "display": "standalone",
-    "background_color": "#111111", "theme_color": "#e04a2f",
+    "background_color": "#ffffff", "theme_color": "#ffffff",
     "icons": [
         {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
         {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"},
@@ -110,6 +129,7 @@ if fit:
 _live = os.path.join(ROOT, "live.html")
 if os.path.exists(_live):
     lsrc = open(_live, encoding="utf-8").read()
+    lsrc, _lev = with_images(lsrc, "LEVENTS", "LEND")
     lev = json.loads(re.search(r"/\*LEVENTS\*/(.*?)/\*LEND\*/", lsrc, re.S).group(1).replace("<\\/", "</"))
     lsr = json.loads(re.search(r"/\*LSOURCES\*/(.*?)/\*LENDSOURCES\*/", lsrc, re.S).group(1).replace("<\\/", "</"))
     lsrc = re.sub(r'<meta charset="utf-8">\s*', "", lsrc)
@@ -179,6 +199,12 @@ def write_ics(events, fname, calname):
 write_ics(events, "events.ics", "Bengaluru tech events")
 if fit: write_ics(fevents, "events-fitness.ics", "Bengaluru runs and races")
 
+# archives of past events (data/archive/*.json, written by the merge scripts), loaded by the "Past events" views
+for _m in ("tech", "fitness", "live"):
+    _p = os.path.join(ROOT, "data", "archive", f"{_m}.json")
+    if os.path.exists(_p):
+        json.dump({"updated": date.today().isoformat(), "events": json.load(open(_p, encoding="utf-8"))},
+                  open(os.path.join(OUT, f"archive-{_m}.json"), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
 open(os.path.join(OUT, "sitemap.xml"), "w").write(
     f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -186,17 +212,17 @@ open(os.path.join(OUT, "sitemap.xml"), "w").write(
 open(os.path.join(OUT, ".nojekyll"), "w").write("")
 open(os.path.join(OUT, "404.html"), "w", encoding="utf-8").write(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">{REDIRECT}<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Page not found · Namma Tech Events</title><link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
-<style>:root{{--bg:#f5f5f2;--ink:#171717;--ink-2:#5b5b58;--accent:#e04a2f}}
-@media (prefers-color-scheme:dark){{:root{{--bg:#111;--ink:#ececE8;--ink-2:#a9a9a4;--accent:#ff6b4f;color-scheme:dark}}}}
+<title>Page not found, Namma Tech Events</title><link rel="icon" href="{BASE}favicon.svg" type="image/svg+xml">
+<style>:root{{--bg:#fff;--ink:#000;--ink-2:#50545c;--accent:#000;--on:#fff}}
+@media (prefers-color-scheme:dark){{:root{{--bg:#17181b;--ink:#fff;--ink-2:#bcc0c8;--accent:#fff;--on:#17181b;color-scheme:dark}}}}
 body{{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,sans-serif;padding:24px}}
 main{{max-width:420px;text-align:center}} h1{{font-size:28px;margin:16px 0 6px}} p{{color:var(--ink-2);margin:0 0 20px}}
-a{{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;padding:10px 18px;border-radius:6px}}</style></head>
+a{{display:inline-block;background:var(--accent);color:var(--on);text-decoration:none;font-weight:600;padding:10px 18px;border-radius:10px}}</style></head>
 <body><main><img src="{BASE}favicon.svg" width="56" height="56" alt=""><h1>Page not found</h1><p>That link doesn't lead anywhere. The full event library is on the home page.</p><a href="{BASE}">Browse events</a></main></body></html>
 """)
 # small real pages for the three main paths: a 200 with a proper share preview, then on into the app
 for seg, title, sub in (("tech", "Namma Tech Events", desc),
-                        ("fitness", "Namma Miles · fitness events", "Runs, rides, treks and races in Bengaluru, with registration links."),
+                        ("fitness", "Namma Miles, fitness events", "Runs, rides, treks and races in Bengaluru, with registration links."),
                         ("live", "Namma Live · beta", "Big concerts, DJ nights and music festivals in Bengaluru, with seat prices and a hype meter.")):
     os.makedirs(os.path.join(OUT, seg), exist_ok=True)
     open(os.path.join(OUT, seg, "index.html"), "w", encoding="utf-8").write(f"""<!doctype html>

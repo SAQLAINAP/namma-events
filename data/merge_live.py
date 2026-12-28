@@ -17,6 +17,7 @@ LIVE = os.path.join(HERE, "live")
 HTML = os.path.join(os.path.dirname(HERE), "live.html")
 FROM = date.today().isoformat()
 UNTIL = (date.today() + timedelta(days=170)).isoformat()   # about five and a half months ahead
+ARCHIVE_FROM = (date.today() - timedelta(days=365)).isoformat()   # past shows kept for the archive
 
 TYPES = ["Concert", "DJ & EDM", "Music festival", "New Year's Eve", "Campus & public fest"]
 HOSTS = [("district.in", "District"), ("bookmyshow", "BookMyShow"), ("allevents", "AllEvents"), ("skillboxes", "Skillbox"),
@@ -123,6 +124,7 @@ VENUE_CAP = [("princess shrine", 3000), ("prestige centre", 1000), ("chowdiah", 
 CORR = {clean_url(k) or k: v for k, v in load(os.path.join(LIVE, "corrections.json"), {}).items() if isinstance(v, dict)}
 files = sorted(f for f in glob.glob(os.path.join(LIVE, "crawl", "**", "*.json"), recursive=True))
 out, seen = [], {}
+arch, aseen = [], {}
 for f in files:
     try: data = json.load(open(f, encoding="utf-8"))
     except Exception as ex: print("bad json", f, ex); continue
@@ -136,7 +138,8 @@ for f in files:
             if CORR[u].get("cancelled"): continue
             e.update({k: v for k, v in CORR[u].items() if k not in ("cancelled", "why")})
             e["url"] = clean_url(e["url"]) or u
-        if (e.get("endDate") or e["date"]) < FROM or e["date"] > UNTIL: continue
+        past = (e.get("endDate") or e["date"]) < FROM
+        if (past and e["date"] < ARCHIVE_FROM) or e["date"] > UNTIL: continue
         if e.get("type") not in TYPES: print("  unknown type, skipped:", e.get("type"), "·", e["title"]); continue
         e = {k: e.get(k) for k in KEYS}
         e["platform"] = plat(e["url"])
@@ -147,8 +150,9 @@ for f in files:
                        "where": [w for w in (r.get("where") or []) if isinstance(w, dict) and w.get("site")][:5]}
         if e["confidence"] not in ("high", "medium"): e["confidence"] = "medium"
         k1, k2 = e["url"].lower().rstrip("/") + "|" + e["date"], norm_title(e["title"]) + e["date"]
-        if k1 in seen or k2 in seen:
-            o = out[seen.get(k1, seen.get(k2))]
+        L, SEEN = (arch, aseen) if past else (out, seen)
+        if k1 in SEEN or k2 in SEEN:
+            o = L[SEEN.get(k1, SEEN.get(k2))]
             for k, v in e.items():
                 if not o.get(k) and v: o[k] = v
             R = {"none": 0, "some": 1, "high": 2}
@@ -159,8 +163,13 @@ for f in files:
             o["elsewhere"] += [x for x in e["elsewhere"] if x["city"] not in cities][:8 - len(o["elsewhere"])]
             o["artists"] += [a for a in e["artists"] if a not in o["artists"]][:8 - len(o["artists"])]
             continue
-        seen[k1] = seen[k2] = len(out); out.append(e)
-for e in out: price_info(e); hype(e)
+        SEEN[k1] = SEEN[k2] = len(L); L.append(e)
+for e in out + arch: price_info(e); hype(e)
+# archive: shows that ended in the last 365 days, newest first (live.html's "Past shows" loads it on demand)
+os.makedirs(os.path.join(HERE, "archive"), exist_ok=True)
+arch.sort(key=lambda e: (e.get("endDate") or e["date"], e["title"]), reverse=True)
+json.dump(arch, open(os.path.join(HERE, "archive", "live.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+print("archive", len(arch))
 out.sort(key=lambda e: (e["date"], e["title"]))
 print("total", len(out))
 print(Counter(e["type"] for e in out)); print(Counter(e["hype"]["label"] for e in out)); print(Counter(e["availability"] for e in out))

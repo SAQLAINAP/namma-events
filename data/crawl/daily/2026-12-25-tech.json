@@ -1,0 +1,216 @@
+[
+ {
+  "title": "AI Sec Day: Who's Hacking Your AI? Talk + Panel",
+  "date": "2026-12-26",
+  "endDate": null,
+  "time": "16:30-19:00",
+  "venue": null,
+  "area": null,
+  "organizer": "AI & Weekends (Priyanshu Ratnakar, Tushar Mehta)",
+  "platform": "AI & Weekends",
+  "url": "https://aisecday.aiandweekends.com/",
+  "domain": "Security",
+  "tags": [
+   "AI security",
+   "prompt injection",
+   "AI agents",
+   "panel"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "CISOs, CXOs, founders, engineers, researchers and anyone curious about AI security",
+  "description": "Talk by security researcher Dipanshu Parashar, then a panel and Q&A, on how AI products and agents get attacked and what small teams should fix first. The Bengaluru venue is sent to approved guests only.",
+  "confidence": "medium",
+  "seenOn": [
+   "Offlyn"
+  ]
+ },
+ {
+  "title": "The AI Security Dinner",
+  "date": "2026-12-26",
+  "endDate": null,
+  "time": "19:30-22:00",
+  "venue": null,
+  "area": null,
+  "organizer": "AI & Weekends (Priyanshu Ratnakar, Tushar Mehta)",
+  "platform": "Offlyn",
+  "url": "https://offlyn.life/e/8RFQahM",
+  "domain": "Security",
+  "tags": [
+   "AI security",
+   "dinner",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "CISOs, founders, engineers and researchers with AI products in use; 15 seats",
+  "description": "Small off-the-record dinner after the AI Sec Day talk, seating people who build AI products with people who break them. No slides or pitches; the Bengaluru venue is sent to approved guests only.",
+  "confidence": "medium",
+  "seenOn": [
+   "Offlyn"
+  ]
+ },
+ {
+  "title": "The Technology Landscape Roundtable: From the Practitioners and Founders",
+  "date": "2027-01-05",
+  "endDate": null,
+  "time": "16:00-18:00",
+  "venue": "BHIVE Platinum Concorde Whitefield Campus, Chinnapanahalli Main Rd, Doddanakundi Industrial Area 2, Whitefield, Bengaluru 560048",
+  "area": "Whitefield",
+  "organizer": "BHIVE Startup Labs",
+  "platform": "Luma",
+  "url": "https://luma.com/bhive-lrft",
+  "domain": "Startups",
+  "tags": [
+   "roundtable",
+   "AI",
+   "deeptech",
+   "quantum",
+   "founders"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Founders, tech leaders, engineers, product leaders and investors",
+  "description": "Discussion-style roundtable on where technology is heading, what works in practice when building products, and the effect of AI, deeptech and quantum.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Friends of Screate Labs: Thursday Walk (Bengaluru)",
+  "date": "2027-01-07",
+  "endDate": null,
+  "time": "18:00-19:30",
+  "venue": "Cubbon Park, Bengaluru 560001",
+  "area": "Cubbon Park",
+  "organizer": "Friends of Screate Labs (Hien Nguyen, Nisha Nagaraj, Laksh Jain)",
+  "platform": "Luma",
+  "url": "https://luma.com/r26m6tjg",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "builders",
+   "networking",
+   "walk"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Founders and builders; open to non-members",
+  "description": "A 5K walk-and-talk for founders and builders, held every other Thursday. Arrive at 6:00 pm for a 6:30 pm start; no pitching.",
+  "confidence": "high",
+  "seenOn": [
+   "Hidden Events"
+  ]
+ },
+ {
+  "title": "Teaching the Agent: Encoding Top-Rep Judgment into GTM AI",
+  "date": "2027-01-08",
+  "endDate": null,
+  "time": "16:00-18:00",
+  "venue": null,
+  "area": null,
+  "organizer": "Zime (Sanchit Garg)",
+  "platform": "Luma",
+  "url": "https://luma.com/e1b6784v",
+  "domain": "AI & ML",
+  "tags": [
+   "GTM",
+   "sales AI",
+   "RevOps",
+   "roundtable"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Chai and snacks"
+  ],
+  "audience": "CROs, sales heads, RevOps, enablement and GTM leaders",
+  "description": "Learning session and roundtable on capturing what top sales reps know and turning it into AI guidance that teams use in live deals. Doors open at 3:45 pm; the exact Bengaluru address is shown after registration.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Open Terminal Bengaluru: Pre-Hackathon Workshop | Quad AI x ELECCIO",
+  "date": "2027-01-16",
+  "endDate": null,
+  "time": "10:00-13:00",
+  "venue": "Quad AI School of Technology and Business, 27th Main Road, beside RBIH, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Quad AI, ELECCIO",
+  "platform": "Luma",
+  "url": "https://luma.com/g95x09fh",
+  "domain": "Dev & Web",
+  "tags": [
+   "hackathon prep",
+   "workshop",
+   "prototyping"
+  ],
+  "price": "Free",
+  "perks": [
+   "Goodies (diaries, sticker sheets)",
+   "Certificate for attendees who submit a prototype"
+  ],
+  "audience": "Students, early-career developers, professionals and researchers; beginners welcome",
+  "description": "Hands-on workshop to prepare for the Open Terminal Season 1 hackathon: what the judges look for, questions for the organisers, and a head start on the qualifying prototype.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru",
+   "HeapHeapHurray",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Startup Talks by CEDAT",
+  "date": "2027-01-21",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Enzyme HSR 17, 19th Cross Rd, Sector 2, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "CEDAT",
+  "platform": "Luma",
+  "url": "https://luma.com/w6gokf0w",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "talks",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Founders and anyone exploring a startup idea",
+  "description": "Founders share first-hand stories of starting up, including setbacks and lessons, followed by discussion and networking.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "HighTable 2027 BLAST Mixer",
+  "date": "2027-01-22",
+  "endDate": null,
+  "time": "19:00-23:00",
+  "venue": null,
+  "area": null,
+  "organizer": "HighTable VC",
+  "platform": "Luma",
+  "url": "https://luma.com/fhd46qhy",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "investors",
+   "enterprise",
+   "networking"
+  ],
+  "price": "Free (invite only, request to join)",
+  "perks": [],
+  "audience": "Founders, VCs and angels, CXOs, GCC and innovation heads",
+  "description": "Curated evening for 100+ founders, investors and enterprise leaders to make introductions and discuss partnerships. The exact Bengaluru address is shown after registration.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ }
+]

@@ -1,0 +1,388 @@
+[
+ {
+  "title": "Codex Community Meetup – Bengaluru",
+  "date": "2026-12-27",
+  "endDate": null,
+  "time": "13:00-18:00",
+  "venue": null,
+  "area": null,
+  "organizer": "Yashraj Nayak, Tushar Mehta (Codex Community Events)",
+  "platform": "Luma",
+  "url": "https://luma.com/123texdc",
+  "domain": "AI & ML",
+  "tags": [
+   "Codex",
+   "AI coding",
+   "demos",
+   "builders"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Snacks"
+  ],
+  "audience": "Builders with a side project; up to 100 guests",
+  "description": "Community-run afternoon to ship one small change to a side project with Codex, show demos and find someone to try your work. Not an official OpenAI event.",
+  "confidence": "medium",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Hidden Events",
+   "HeapHeapHurray",
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Founders Meet Up & Games Night - Namma Weekend Community",
+  "date": "2026-12-27",
+  "endDate": null,
+  "time": "18:00-20:00",
+  "venue": "Bagelstein Koramangala, Intermediate Ring Road, 4th Block, Koramangala, Bengaluru",
+  "area": "Koramangala",
+  "organizer": "Namma Weekend BLR Community",
+  "platform": "AroundU",
+  "url": "https://aroundu.in/plan/6b295c922b4ee5448336d3c7",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking",
+   "pitching"
+  ],
+  "price": "From ₹899",
+  "perks": [],
+  "audience": "Founders, entrepreneurs, investors; open to all",
+  "description": "Networking evening for founders and investors to swap ideas, pitch and look for co-founders or collaborators.",
+  "confidence": "high",
+  "seenOn": [
+   "AroundU"
+  ]
+ },
+ {
+  "title": "Last Commit 2026 · New Year's Eve at Hackyard House",
+  "date": "2026-12-31",
+  "endDate": "2027-01-01",
+  "time": "20:00-01:00",
+  "venue": "Hackyard House, BTM Layout, Bengaluru (address shared with approved guests)",
+  "area": "BTM Layout",
+  "organizer": "Hackyard (Shyamol Konwar, Prantik Pratim Medhi)",
+  "platform": "Luma",
+  "url": "https://luma.com/pzbw2836",
+  "domain": "Startups",
+  "tags": [
+   "builders",
+   "New Year's Eve",
+   "community"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Free drinks and snacks",
+   "Maggi at midnight",
+   "1 month of Rivtor Pro"
+  ],
+  "audience": "People who built something in 2026; 25 hand-picked guests",
+  "description": "New Year's Eve party for builders at a founder house, with builder games and a live deploy of one guest's project at midnight.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "The Founders Coffee Meetup",
+  "date": "2027-01-05",
+  "endDate": null,
+  "time": "19:30-21:00",
+  "venue": "The Kind Roastery and Brew Room, 18 B Main Rd, 2nd Phase, JP Nagar, Bengaluru 560078",
+  "area": "JP Nagar",
+  "organizer": "Anand Nahar",
+  "platform": "AllEvents",
+  "url": "https://allevents.in/bangalore/the-founders-coffee-meetup-tickets/80001132980523",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking",
+   "coffee"
+  ],
+  "price": "Free entry (approval required); pay for your own refreshments",
+  "perks": [],
+  "audience": "Founders, mentors, investors and enablers",
+  "description": "Informal evening for founders to meet and trade ideas over coffee.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "Bruno Product Hackathon - 2027",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "10:00-20:00",
+  "venue": "Bruno office, 1st Floor, 453/17/4B, KAS Officers Colony, Roopena Agrahara, Bengaluru 560068",
+  "area": "Roopena Agrahara",
+  "organizer": "Bruno (Ganesh Patil)",
+  "platform": "Luma",
+  "url": "https://luma.com/6wjswjqu",
+  "domain": "Dev & Web",
+  "tags": [
+   "hackathon",
+   "API tools",
+   "AI",
+   "prototyping"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "₹1,35,000 prize pool",
+   "AI development tools",
+   "Participation certificate",
+   "Lunch and refreshments"
+  ],
+  "audience": "Developers; selected applicants are invited",
+  "description": "One-day hackathon at Bruno's office to build AI-assisted prototypes for product problems around Bruno, with the top ten presenting to judges.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Techsnap",
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "Lenny's Newsletter Morning Meetup in Bangalore",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "10:30-12:30",
+  "venue": null,
+  "area": null,
+  "organizer": "Ranjit Nair, Shri Harsha (Lenny's Newsletter Meetups), Higgsfield",
+  "platform": "Luma",
+  "url": "https://luma.com/e49gp7li",
+  "domain": "Product & Design",
+  "tags": [
+   "product",
+   "growth",
+   "networking"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Free drinks"
+  ],
+  "audience": "Experienced tech and product leaders, established founders",
+  "description": "Member-hosted community meetup for in-depth conversation about product and growth.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "AI Agents Workshop: Run 10 AI agents as a team",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "10:30-13:30",
+  "venue": "Quad AI School of Technology and Business, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Sam (Karma), QUAD AI",
+  "platform": "Luma",
+  "url": "https://luma.com/tpf2glez",
+  "domain": "AI & ML",
+  "tags": [
+   "AI agents",
+   "workshop",
+   "AI coding"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Developers, founders and technical students; bring a laptop (the app used runs on Mac)",
+  "description": "Hands-on session on running many AI agents together, with a manager agent handing out work and agents checking each other.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru",
+   "HeapHeapHurray",
+   "Techsnap",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Director's Cut 02: Watch Us Break AI, Live.",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "11:00-14:00",
+  "venue": "ShopOS, 4th Floor, Urban Vault, 1781, 19th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Sloosh.ai",
+  "platform": "Luma",
+  "url": "https://luma.com/upeq1cj8",
+  "domain": "AI & ML",
+  "tags": [
+   "generative video",
+   "AI ads",
+   "creative tools",
+   "live demo"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Beers"
+  ],
+  "audience": "Filmmakers, editors, designers, marketers and brand leads",
+  "description": "The Sloosh.ai team attempts attendees' difficult AI shots live, running the same brief through several models to show where each one fails.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "Demo or Die Live at Hackyard House",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "19:00-22:00",
+  "venue": "Hackyard House, BTM Layout, Bengaluru (address shared with approved guests)",
+  "area": "BTM Layout",
+  "organizer": "Hackyard (Shyamol Konwar, Prantik Pratim Medhi)",
+  "platform": "Luma",
+  "url": "https://luma.com/qk9za6o0",
+  "domain": "Startups",
+  "tags": [
+   "demos",
+   "founders",
+   "builders"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Free drinks and snacks"
+  ],
+  "audience": "Founders and builders with a working product, plus people who want to watch",
+  "description": "Casual evening of 90-second live product demos with no slides, followed by time with the founders who live in the house.",
+  "confidence": "high",
+  "seenOn": [
+   "AllEvents",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Gemini Audio Sprint: Startup Edition",
+  "date": "2027-01-12",
+  "endDate": null,
+  "time": "11:00-15:30",
+  "venue": null,
+  "area": null,
+  "organizer": "Kyra Chugh, Sethu Sathyan, Rahul Jain, Nilay",
+  "platform": "Luma",
+  "url": "https://luma.com/91wg1n95",
+  "domain": "AI & ML",
+  "tags": [
+   "Gemini",
+   "voice AI",
+   "audio models",
+   "Google DeepMind"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Lunch"
+  ],
+  "audience": "Founders, CXOs and product managers working on voice-first products",
+  "description": "Live demos and Q&A on Google DeepMind's new Gemini audio models with Manish Gupta and Thor Schaeff. Venue is shared on approval.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "Sunday Builder's Walk (0 → 1 Edition)",
+  "date": "2027-01-17",
+  "endDate": null,
+  "time": "16:15-19:15",
+  "venue": "BTM Lake Entry Gate, 20th Cross Rd, EWS Colony, BTM 2nd Stage, Bengaluru",
+  "area": "BTM Layout",
+  "organizer": "Founders Cluster (Kishore N)",
+  "platform": "Luma",
+  "url": "https://luma.com/wyxdq423",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "walk",
+   "networking",
+   "side projects"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Founders, engineers, designers and anyone with a side project",
+  "description": "Paired walk around BTM Lake for people between an idea and a first version, with optional chai afterwards.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "Builder Community Meetup in Bangalore",
+  "date": "2027-01-21",
+  "endDate": null,
+  "time": "18:00-20:30",
+  "venue": null,
+  "area": null,
+  "organizer": "Rishi Gaurav Bhatnagar, Manu Barki, Ben Hudson",
+  "platform": "Luma",
+  "url": "https://luma.com/sybufdq1",
+  "domain": "AI & ML",
+  "tags": [
+   "AI agents",
+   "evals",
+   "builder talks"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Engineers, product people and AI builders with something in use; about 50 places",
+  "description": "Builders present what they have made and learned, from agents to evals. Venue and exact start time are still to be confirmed.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "Sustainable AI India Summit 2027",
+  "date": "2027-01-30",
+  "endDate": null,
+  "time": "09:30-17:00",
+  "venue": null,
+  "area": null,
+  "organizer": "Green Computing Foundation",
+  "platform": "AllEvents",
+  "url": "https://allevents.in/bangalore/sustainable-ai-india-summit-2027-tickets/80004335670126",
+  "domain": "AI & ML",
+  "tags": [
+   "sustainable AI",
+   "green computing",
+   "summit",
+   "hackathon showcase"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": null,
+  "description": "Summit on sustainable AI with expert sessions, a showcase of GreenMind hackathon projects and awards.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "Building a GTM Strategy in 2027",
+  "date": "2027-05-01",
+  "endDate": null,
+  "time": "17:30-19:30",
+  "venue": null,
+  "area": null,
+  "organizer": "Growth Signal (Prabhakaran, Wishva Shah)",
+  "platform": "Luma",
+  "url": "https://luma.com/grm11mo8",
+  "domain": "Startups",
+  "tags": [
+   "go-to-market",
+   "growth",
+   "founders"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Founders, entrepreneurs and business professionals",
+  "description": "Interactive session on taking a product to market, covering customer definition, positioning, pricing, channels and metrics.",
+  "confidence": "medium",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ }
+]

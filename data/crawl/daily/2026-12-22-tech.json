@@ -1,0 +1,178 @@
+[
+ {
+  "title": "Why Can't We Manufacture Chips at Home?",
+  "date": "2026-12-22",
+  "endDate": null,
+  "time": "15:30-17:00",
+  "venue": "Autonomize AI, HM Eleganza, 31 & 31/1, Museum Rd, near Church Street, Ashok Nagar, Bengaluru 560001",
+  "area": "Ashok Nagar",
+  "organizer": "Autonomize AI",
+  "platform": "Luma",
+  "url": "https://luma.com/os3j9dl0",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "semiconductors",
+   "chip fabrication",
+   "AI",
+   "physics",
+   "deep tech"
+  ],
+  "price": "Free (approval required; waitlist)",
+  "perks": [],
+  "audience": "Engineers, founders and anyone curious about hardware and semiconductor manufacturing",
+  "description": "Talk by Aishwarya Das, COO and co-founder of Dirac Labs, on how far affordable hardware and AI can go toward microscopic fabrication and why chip manufacturing is still out of reach for individuals.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru",
+   "HeapHeapHurray",
+   "Hidden Events",
+   "Bengaluru2Go",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "The Robotic Colloquium",
+  "date": "2026-12-24",
+  "endDate": null,
+  "time": "18:30-20:00",
+  "venue": "XP Robotics, Room no. 2, Ground Floor, NGR Layout, Roopena Agrahara, Bommanahalli, Bengaluru 560068",
+  "area": "Bommanahalli",
+  "organizer": "Armature AI Labs, XP Robotics, XP Skills, IEEE RAS",
+  "platform": "Luma",
+  "url": "https://luma.com/5msj9ijs",
+  "domain": "AI & ML",
+  "tags": [
+   "robotics",
+   "physical AI",
+   "embodied intelligence",
+   "paper reading",
+   "research"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Researchers, faculty, students, founders, robotics enthusiasts and industry professionals",
+  "description": "Weekly hybrid research exchange on robotics, physical AI and embodied intelligence where a presenter walks through one paper (this week: WRAP, wrench-aware multi-robot assembly planning) followed by open discussion.",
+  "confidence": "high",
+  "seenOn": [
+   "HeapHeapHurray",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Junction: Exhibit day",
+  "date": "2026-12-27",
+  "endDate": null,
+  "time": "13:00-19:00",
+  "venue": "Bangalore International Centre, 7, 4th Main Rd, Domlur 2nd Stage, Bengaluru 560071",
+  "area": "Domlur",
+  "organizer": "Junction (Arnav Bansal, Aryamman Bhatia, Apoorva Verma)",
+  "platform": "Luma",
+  "url": "https://luma.com/do7pxl1c",
+  "domain": "Hardware & IoT",
+  "tags": [
+   "semiconductors",
+   "deep tech",
+   "hardware",
+   "exhibition",
+   "students"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Engineers, deep-tech and hardware founders, and the generally curious",
+  "description": "Exhibition by 18 engineering students who spent December 2026 in Bangalore building parts of the semiconductor tech tree in the Junction program, supported by Crane.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru",
+   "HeapHeapHurray",
+   "Bengaluru2Go",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "Bangalore to the Bay",
+  "date": "2027-01-07",
+  "endDate": null,
+  "time": "18:00-21:00",
+  "venue": null,
+  "area": null,
+  "organizer": "Antler India",
+  "platform": "Luma",
+  "url": "https://luma.com/wlip9tgs",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "US market",
+   "GTM",
+   "venture capital",
+   "roundtable"
+  ],
+  "price": "Free",
+  "perks": [
+   "Dinner"
+  ],
+  "audience": "Founders building in India who want to win in the US market",
+  "description": "Roundtable dinner with Nitin Sharma (Antler India), Rohini Chakravarthy (NewBuild VC) and Rebhav Bharadwaj on finding PMF, landing US customers and building traction in the American market.",
+  "confidence": "medium",
+  "seenOn": [
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "Agentic Commerce Bengaluru: How the best consumer brands put AI to work",
+  "date": "2027-01-21",
+  "endDate": null,
+  "time": "12:00-16:30",
+  "venue": "Meta Platforms, Signature building, Embassy Golf Links Business Park, Challaghatta, Bengaluru 560071",
+  "area": "Domlur",
+  "organizer": "Dev Ramnane, Ashi, Rishab, Tanisha (Luma hosts); sessions by Sagepilot and Meta",
+  "platform": "Luma",
+  "url": "https://luma.com/yf4feo29",
+  "domain": "AI & ML",
+  "tags": [
+   "agentic AI",
+   "commerce",
+   "D2C",
+   "customer support automation",
+   "marketing"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Lunch",
+   "High tea"
+  ],
+  "audience": "Consumer brand founders and operators using AI for support, marketing and growth",
+  "description": "Half-day session on how AI-native consumer brands use AI agents to improve ROAS, revenue and CSAT, with keynotes from Sagepilot and Meta, a founder fireside chat and a live Sagepilot demo.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Bengaluru2Go",
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "React Meetup #111",
+  "date": "2027-01-30",
+  "endDate": null,
+  "time": "14:00-18:00",
+  "venue": "Rippling, Fourth floor, Trillium Building, Blocks 5I & 5J, Embassy Tech Village, Outer Ring Rd, Devarabisanahalli, Bellandur, Bengaluru",
+  "area": "Bellandur",
+  "organizer": "ReactJS Bangalore",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/reactjs-bangalore/events/317858357/",
+  "domain": "Dev & Web",
+  "tags": [
+   "React",
+   "JavaScript",
+   "frontend",
+   "community meetup"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "React and frontend developers",
+  "description": "The 111th ReactJS Bangalore community meetup hosted at Rippling; agenda to be announced, with a call for speakers open.",
+  "confidence": "high",
+  "seenOn": [
+   "TechMeetups"
+  ]
+ }
+]

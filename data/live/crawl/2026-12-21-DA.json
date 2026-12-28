@@ -1,0 +1,84 @@
+[
+ {
+  "title": "UN40 Music & Beyond – Season 2 ft. Sunidhi Chauhan & Anuv Jain",
+  "artists": ["Sunidhi Chauhan", "Anuv Jain"],
+  "date": "2027-02-13", "endDate": "2027-02-14", "time": null,
+  "venue": "NICE Grounds", "area": "BIEC, Tumakuru Road",
+  "type": "Music festival",
+  "genres": ["Bollywood", "Pop", "Indie"],
+  "languages": ["Hindi"],
+  "promoter": "Saregama Live (with FilterCopy)",
+  "url": "https://www.saregama.com/live/un40",
+  "tiers": [],
+  "priceFrom": null, "priceTo": null,
+  "priceNote": "Tickets are sold only on BookMyShow, which blocks scripts, so prices are not verified. The organiser page says the festival is 'coming back in 2027' but has no ticket link yet.",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {"level": "none", "where": []},
+  "elsewhere": [
+   {"city": "Mumbai", "date": "2027-01-23", "venue": "Mahalaxmi Race Course (Lollapalooza India 2027, Anuv Jain on the bill)", "url": "https://www.lollaindia.com/"}
+  ],
+  "description": "Saregama Live's two-day Valentine's-weekend festival, now in its second season, mixes music, comedy, gaming and food. Sunidhi Chauhan and Anuv Jain headline, and more acts are still to be announced.",
+  "confidence": "medium",
+  "checked": "2026-12-21",
+  "sourceUrls": [
+   "https://bollywoodhungama.com/news/features/sunidhi-chauhan-and-anuv-jain-to-headline-filtercopys-un40-music-beyond-in-bengaluru-this-valentines-weekend-2027",
+   "https://in.eventfaqs.com/2026/03/16/un40-music-festival-wraps-up-its-debut-edition-in-bengaluru-second-edition-announced-for-february-2027/",
+   "https://concerts.hypebot.com/cities/popular/bengaluru-india",
+   "https://www.saregama.com/live/un40"
+  ]
+ },
+ {
+  "title": "Gorillaz The Mountain Tour 2027",
+  "artists": ["Gorillaz", "Anoushka Shankar", "De La Soul", "Asha Puthli", "Kara Jackson", "Bootie Brown", "Jea Band Jaipur", "The Mountain Choir (Vijayaa Shanker)", "Niloy Ahsan", "Aparajita Chakraborty", "Pamela Jain"],
+  "date": "2027-01-23", "endDate": null, "time": "6:00 PM",
+  "venue": "Airtel Arena (District Arena @ Terraform)", "area": "Tharahunise, Yelahanka (near Embassy Riding School)",
+  "type": "Concert",
+  "genres": ["Rock", "Hip-hop & Rap", "Pop"],
+  "languages": ["English", "Multilingual"],
+  "promoter": "District Live (District by Zomato)",
+  "url": "https://www.district.in/events/gorillaz-the-mountain-tour-bengaluru-2027-buy-tickets",
+  "tiers": [
+   {"name": "Early Bird | General Access", "price": 4000, "status": "sold out"},
+   {"name": "Phase 1 | General Access", "price": 4500, "status": "sold out"},
+   {"name": "Phase 2 | General Access", "price": 5000, "status": "available"},
+   {"name": "Early Bird | Airtel Postpaid Advantage", "price": 8500, "status": "sold out"},
+   {"name": "Phase 1 | Airtel Postpaid Advantage", "price": 9500, "status": "available"},
+   {"name": "Phase 1 | Jameson Ginger Ale | Group of 4", "price": 18000, "status": "available"},
+   {"name": "Early Bird | Lounge", "price": 26500, "status": "available"}
+  ],
+  "priceFrom": 5000, "priceTo": 26500,
+  "priceNote": "The four on-sale tiers were read from the official District page on 2026-12-21. The three sold-out early tiers come from the 2026-12-16 crawl.",
+  "signals": {
+   "headliner": "international",
+   "capacity": 17000,
+   "soldOutTiers": 3,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {"level": "some", "where": [
+   {"site": "StubHub", "priceSeen": "$88+", "note": "Bengaluru 23 Jan listings, price from an aggregator search snippet"},
+   {"site": "Viagogo", "priceSeen": "$88+", "note": "Price from an aggregator search snippet"}
+  ]},
+  "elsewhere": [
+   {"city": "Mumbai", "date": "2027-01-27", "venue": "Jio World Garden, BKC", "url": "https://www.district.in/events/gorillaz-the-mountain-tour-mumbai-2027-buy-tickets"},
+   {"city": "Guwahati", "date": "2027-01-31", "venue": "Sarusajai Stadium", "url": "https://www.district.in/events/gorillaz-india-tour-guwahati-2027-buy-tickets"}
+  ],
+  "description": "Gorillaz play their first India show. A lineup update on 18 Dec 2026 added Anoushka Shankar, De La Soul, Asha Puthli, Kara Jackson, Bootie Brown and Indian collaborators from the album The Mountain.",
+  "confidence": "high",
+  "checked": "2026-12-21",
+  "sourceUrls": [
+   "https://www.district.in/events/gorillaz-the-mountain-tour-bengaluru-2027-buy-tickets",
+   "https://www.timeout.com/india/news/anoushka-shankar-asha-puthli-and-de-la-soul-join-the-gorillaz-india-tour-121826",
+   "https://www.mediainfoline.com/alliances/airtel-arena-a-first-of-its-kind-collaboration-between-district-and-airtel-to-elevate-indias-live-entertainment-experience",
+   "https://www.stubhub.com/gorillaz-bengaluru-tickets-1-23-2027/event/161396962/"
+  ]
+ }
+]

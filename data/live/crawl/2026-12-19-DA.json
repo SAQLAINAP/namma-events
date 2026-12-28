@@ -1,0 +1,365 @@
+[
+ {
+  "artists": [
+   "Gajendra Verma"
+  ],
+  "endDate": null,
+  "time": "6:00 PM",
+  "area": "Byatarayanapura, Bellary Road (Yelahanka)",
+  "genres": [
+   "Pop",
+   "Indie"
+  ],
+  "languages": [
+   "Hindi"
+  ],
+  "promoter": "JamParty Arena",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Prices not verified: BookMyShow blocks scripts and District blocked us (403) on this run",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "confidence": "medium",
+  "checked": "2026-12-19",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/gajendra-verma-mann-mera-tour-live-in-bengaluru/3900030922771918",
+   "https://bangalore.explocity.com/events-in-bangalore/gajendra-verma-mann-mera-tour-live-in-bengaluru/",
+   "https://www.district.in/events/gajendra-verma-mann-mera-tour-at-phoenix-festival-2026-dec19-2026-buy-tickets"
+  ],
+  "title": "Gajendra Verma – Mann Mera Tour (JamParty Arena at Phoenix Festival 2026)",
+  "date": "2026-12-19",
+  "venue": "Phoenix Mall of Asia",
+  "type": "Concert",
+  "url": "https://in.bookmyshow.com/events/gajendra-verma-mann-mera-tour-live-in-bengaluru/ET00523943",
+  "description": "Indie-pop singer Gajendra Verma's Mann Mera Tour, the debut show of JamParty Arena at Phoenix Mall of Asia's Phoenix Festival 2026."
+ },
+ {
+  "artists": [
+   "Francis Mercier"
+  ],
+  "endDate": null,
+  "time": "8:00 PM",
+  "area": "Shanti Nagar",
+  "genres": [
+   "House & Techno",
+   "EDM"
+  ],
+  "languages": [
+   "Instrumental"
+  ],
+  "promoter": "Cavore",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Prices not verified: District returned 403 on this run; press said general sale was on BookMyShow",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "confidence": "medium",
+  "checked": "2026-12-19",
+  "sourceUrls": [
+   "https://rollingstoneindia.com/gigscalendar/",
+   "https://www.newkerala.com/news/a/dj-francis-mercier-announces-five-city-india-tour-december-873.htm",
+   "https://www.district.in/events/francis-mercier-live-cavore-dec23-2026-buy-tickets"
+  ],
+  "title": "Francis Mercier Live | Cavore (Solèy India Tour)",
+  "date": "2026-12-23",
+  "venue": "Cavore",
+  "type": "DJ & EDM",
+  "url": "https://www.district.in/events/francis-mercier-live-cavore-dec23-2026-buy-tickets",
+  "description": "Grammy-nominated Haitian-American DJ Francis Mercier brings his Solèy party to Cavore as the first stop of a five-city India tour (8 PM–1 AM)."
+ },
+ {
+  "artists": [
+   "BLOND:ISH"
+  ],
+  "endDate": null,
+  "time": "8:00 PM",
+  "area": "Shanti Nagar",
+  "genres": [
+   "House & Techno"
+  ],
+  "languages": [
+   "Instrumental"
+  ],
+  "promoter": "Cavore",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Prices not verified: District returned 403 on this run (Discography cited a BookMyShow listing from ₹1,000). 21+",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "confidence": "medium",
+  "checked": "2026-12-19",
+  "sourceUrls": [
+   "https://discography.in/articles/concerts-in-bangalore-2026",
+   "https://www.district.in/events/blondish-live-cavore-dec25-2026-buy-tickets"
+  ],
+  "title": "BLOND:ISH Live | Cavore",
+  "date": "2026-12-25",
+  "venue": "Cavore",
+  "type": "DJ & EDM",
+  "url": "https://www.district.in/events/blondish-live-cavore-dec25-2026-buy-tickets",
+  "description": "Canadian house DJ BLOND:ISH opens a four-city India run with a Christmas-night set at Cavore (8 PM–1 AM, 21+)."
+ },
+ {
+  "artists": [
+   "Raghu Dixit"
+  ],
+  "endDate": null,
+  "time": "6:30 PM",
+  "area": "Off Mysore Road",
+  "genres": [
+   "Folk & Fusion",
+   "Indie"
+  ],
+  "languages": [
+   "Kannada",
+   "Multilingual"
+  ],
+  "promoter": "Big Banyan Vineyard (Ranch)",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Prices not verified: BookMyShow blocks scripts",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "confidence": "medium",
+  "checked": "2026-12-19",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/raghu-dixit-concert-in-christmas-market-at-ranch/3900031065179918"
+  ],
+  "title": "Raghu Dixit Live in Concert – Christmas Market at Ranch",
+  "date": "2026-12-27",
+  "venue": "Ranch, Big Banyan Vineyard & Resort",
+  "type": "Concert",
+  "url": "https://in.bookmyshow.com/activities/raghu-dixit-live-in-concert/et908p2c6h",
+  "description": "Raghu Dixit plays an open-air evening concert as part of the European-themed Christmas Market 2026 at Ranch, Big Banyan Vineyard."
+ },
+ {
+  "artists": [
+   "Yohani",
+   "Iykki Berry"
+  ],
+  "endDate": null,
+  "time": "7:00 PM",
+  "area": "Rajajinagar",
+  "genres": [
+   "Pop",
+   "Hip-hop & Rap"
+  ],
+  "languages": [
+   "Sinhala",
+   "Multilingual"
+  ],
+  "promoter": null,
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Not verified on the ticket page (District 403, BookMyShow blocks scripts). Listings report ₹1,179–₹3,540 (All Day Music) and ₹1,999 onwards (Explocity)",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "confidence": "medium",
+  "checked": "2026-12-19",
+  "sourceUrls": [
+   "https://www.alldaymusic.club/events/bengaluru",
+   "https://bangalore.explocity.com/events-in-bangalore/yohani-live-in-concert/",
+   "https://allevents.in/bangalore/yohani-live-in-concert/3900030596820920",
+   "https://in.bookmyshow.com/events/yohani-live-in-concert/ET00513018"
+  ],
+  "title": "Yohani Live in Concert – New Year 2027 Celebration",
+  "date": "2027-01-16",
+  "venue": "Orion Mall",
+  "type": "Concert",
+  "url": "https://www.district.in/events/yohani-live-in-concert-jan16-2027-buy-tickets",
+  "description": "Sri Lankan singer-rapper Yohani ('Manike Mage Hithe'), with Iykki Berry, headlines a New Year 2027 concert at Orion Mall."
+ },
+ {
+  "artists": [
+   "Arjun Janya"
+  ],
+  "endDate": null,
+  "time": "6:00 PM",
+  "area": "Rajajinagar",
+  "genres": [
+   "Film music"
+  ],
+  "languages": [
+   "Kannada"
+  ],
+  "promoter": null,
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Prices not verified: BookMyShow blocks scripts",
+  "signals": {
+   "headliner": "regional",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "confidence": "medium",
+  "checked": "2026-12-19",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/arjun-janya-live-in-concert/3900031198635941"
+  ],
+  "title": "Arjun Janya Live in Concert – Valentine's Day",
+  "date": "2027-02-14",
+  "venue": "Orion Mall",
+  "type": "Concert",
+  "url": "https://in.bookmyshow.com/events/arjun-janya-live-in-concerts/et963e2m6q",
+  "description": "Kannada film composer Arjun Janya performs his hits live in a Valentine's Day concert at Orion Mall."
+ },
+ {
+  "artists": [
+   "Dhvani Bhanushali"
+  ],
+  "endDate": null,
+  "time": "7:00 PM",
+  "area": "Byatarayanapura, Bellary Road (Yelahanka)",
+  "genres": [
+   "Pop",
+   "Bollywood"
+  ],
+  "languages": [
+   "Hindi"
+  ],
+  "promoter": null,
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Prices not verified: BookMyShow blocks scripts",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "confidence": "medium",
+  "checked": "2026-12-19",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/dhvani-bhanushali-live-in-bengaluru/3900030555036325",
+   "https://bangalore.explocity.com/events-in-bangalore/dhvani-bhanushali-live-in-bengaluru/"
+  ],
+  "title": "Dhvani Bhanushali Live in Bengaluru",
+  "date": "2027-02-27",
+  "venue": "Phoenix Mall of Asia",
+  "type": "Concert",
+  "url": "https://in.bookmyshow.com/events/dhvani-bhanushali-live-in-bengaluru/ET00511501",
+  "description": "Pop singer Dhvani Bhanushali plays her chart hits in a full-production live concert at Phoenix Mall of Asia."
+ },
+ {
+  "artists": [
+   "Gurdas Maan"
+  ],
+  "endDate": null,
+  "time": "7:00 PM",
+  "area": "Whitefield",
+  "genres": [
+   "Punjabi pop",
+   "Folk & Fusion"
+  ],
+  "languages": [
+   "Punjabi",
+   "Hindi"
+  ],
+  "promoter": null,
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Prices not verified: BookMyShow blocks scripts",
+  "signals": {
+   "headliner": "national",
+   "capacity": 3000,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "confidence": "medium",
+  "checked": "2026-12-19",
+  "sourceUrls": [
+   "https://allevents.in/bangalore/sajna-ve-sajna-gurdas-maan-tour-bengaluru/3900031073120337"
+  ],
+  "title": "Sajna Ve Sajna – Gurdas Maan Tour, Bengaluru",
+  "date": "2027-04-03",
+  "venue": "Phoenix Marketcity",
+  "type": "Concert",
+  "url": "https://in.bookmyshow.com/events/sajna-ve-sajna-gurdas-maan-tour-bengaluru/et892g5z27",
+  "description": "Punjabi legend Gurdas Maan's five-city Sajna Ve Sajna tour (Mumbai, Rohtak, Jaipur, Bengaluru, Delhi; 3,000 tickets per show)."
+ }
+]
