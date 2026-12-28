@@ -249,7 +249,7 @@ Lessons:
 Every event's `url` must be the organiser's event page or its registration page. Never use another event directory. Visitors who land on a listing just hit the same search again.
 
 - **Listing sites are for discovery only.** That means B2Bangalore, Techsnap, 10times, Bengaluru2Go, eventnews and similar sites. Allevents counts too, except for events it sells itself (`…-tickets/<id>` with its own checkout). `merge.py` and `merge_fitness.py` drop any entry still pointing at one and print `dropped listing link`.
-- **Finding the real page.** A scraped Allevents page's Tickets button goes through `allevents.in/go.php?…`, and that hop names the real target (Luma, BookMyShow, 10times…). Bengaluru2Go copies Allevents. Swap the link in with a `*_corrections.json` entry keyed by the old URL.
+- **Finding the real page.** Allevents' Tickets button goes through `allevents.in/go.php?…`, which its robots.txt disallows, so don't open it (checked 28 Dec 2026). Search for the organiser's or ticket site's own page instead. Bengaluru2Go copies Allevents. Swap the link in with a `*_corrections.json` entry keyed by the old URL.
 - **No direct page means no listing.** B2Bangalore's members-only "flagship" cards hide the name, venue and link (`"locked": true` in its page JSON). Its listing JSON gives `registration_url` for public events, so use that instead of the B2Bangalore page.
 - **Read listing times loosely.** B2Bangalore's times can be off by up to half an hour (Splunk 8:30 shown as 8:00, NI 9:00 as 8:30). Take the time from the organiser's page.
 
@@ -302,7 +302,7 @@ A runner's 2027 calendar named 14 Bengaluru-area races; we already had 10 of the
 - **Check each date on the organiser's own site before adding it.** Kalki Sports' upcoming page and dnmr.co.in had dates that search results said weren't announced. Bengaluru 10K Challenge and Jarakabande had none, so they became sources, not events.
 - **Races announce far ahead,** so the Fitness window is now a rolling 240 days (`UNTIL` in `merge_fitness.py`).
 - **Don't crawl racesindia.com:** its robots.txt turns AI crawlers away by name. Link to the organiser or registration page instead.
-- **zenmountain.in** takes registrations for trail races, but its event feed refuses scripts. Fine as a link, not as a source.
+- **zenmountain.in** takes registrations for trail races and swims. Scripts get an empty page, but the home page's "Races in Karnataka" block reads fine in the built-in browser, so it is now a source.
 
 ## Event pictures (19 Dec 2026)
 
@@ -316,3 +316,10 @@ by 4+ events are skipped; Instagram/Reddit never. Pages with no picture are aske
 To take one down on request, add the event url to `data/images-blocked.json` (a JSON list) and rebuild.
 
 **Last year's address with this year in it.** Swap the year in last year's vendor links (`engage.broadcom.com/2026-…` to `2027-…`). On 28 December 2026 this found an event no search returned.
+
+## Fitness and Live deep run (28 Dec 2026)
+
+- **District publishes an index of every event** at `cdn.district.in/sitemap/event-detail-pages.xml`. Most addresses carry the date and many carry the city, so compare it with known events and open only the new ones.
+- **Don't read open.spotify.com concert pages.** Its robots.txt turns Claude's crawlers away by name, like racesindia.com.
+- **happeningnext.com is a listing site:** use it for leads, never as the link.
+- **Townscript has shut down.** Drop any lead that only lives there.

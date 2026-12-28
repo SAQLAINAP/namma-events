@@ -169,11 +169,28 @@
   "why": "the Playmatches page now shows Sunday 24 January 2027 in both the header and the tournament details; was 27 Dec (checked 2026-12-23)"
  },
  "https://hudle.in/events/team-takeover-rivalhouse-at-ysl-soho-sky/541896": {
-  "date": "2027-02-14",
-  "why": "the Hudle page now shows Sunday 14 February 2027, 8:30 AM-5:00 PM, in both the date field and the description; was 3 Jan; venue unchanged (checked 2026-12-25)"
+  "date": "2027-02-21",
+  "why": "Hudle page now gives start date Sun 21 Feb 2027, 8:30 AM, and the description says \"21st February 2027 (Sunday)\"; we list 14 Feb."
  },
  "https://sistersinsweat.com/bengaluru/products/sis-friyo-run-bengaluru": {
   "date": "2027-01-10",
   "why": "the Sisters In Sweat page now shows Sunday 10 January 2027, 6:45-8:15 am at Friyo, Indiranagar; was 3 Jan; venue unchanged (checked 2026-12-28)"
+ },
+ "https://www.indiarunning.com/events/5_k_run_for_a_cause_r_day_edition_2027_34477": {
+  "venue": "Guanella Preethi Nivas, Geddalahalli, Hennur Main Road",
+  "why": "The District ticket page gives the venue as 'Guanella Preethi Nivas, Amani Byrathikhane', and the event description on happeningnext gives 'Guanella Preethi Nivas, Geddalahalli, Hennur Main Road'. The IndiaRunning page still says Banjara Residency. Date unchanged (26 Jan 2027)."
+ },
+ "https://www.endorfin.run/clubs/sistersinsweat-in/events/34702e8d-f6d9-4640-b447-6799ad702500": {
+  "url": "https://sistersinsweat.com/bengaluru/products/move-intentionally-into-2027-sis",
+  "title": "Sisters In Sweat – Move Intentionally Into 2027 (Walk & Intention Setting)",
+  "why": "the organiser's own booking page: Sun 3 Jan 2027, 8:00-9:30 am, Cubbon Park, a nature walk plus intention-setting workshop, ₹299 onwards; same date, time and place as the Endorfin card"
+ },
+ "https://www.novarace.in/events/salvation-run-2027/": {
+  "cancelled": true,
+  "why": "Not called off: its page says registration is for Christian denominations only, and we list events open to everyone (checked 2026-12-28)"
+ },
+ "https://happeningnext.com/event/namma-sankey-ota-eid3a0e7qhlx5": {
+  "cancelled": true,
+  "why": "Not called off: only a listing-site page exists, with no registration link of its own. Add it back when the organiser has a page (checked 2026-12-28)"
  }
 }

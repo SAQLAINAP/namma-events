@@ -55,7 +55,7 @@ CORR = {clean_url(k) or k: v for k, v in load(os.path.join(FIT, "corrections.jso
 files = sorted(f for f in glob.glob(os.path.join(FIT, "crawl", "**", "*.json"), recursive=True)
                if not f.endswith(("_sources.json", "_corrections.json")))
 # Links must go straight to the event or its registration page (see data/merge.py): listing sites are for discovery only.
-LISTING_HOSTS = ("b2bangalore.com", "techsnap.in", "10times.com", "eventnews.in", "gracker.ai", "meetgrow.in", "bengaluru2go.in", "heapheaphurray.com")
+LISTING_HOSTS = ("b2bangalore.com", "techsnap.in", "10times.com", "eventnews.in", "gracker.ai", "meetgrow.in", "bengaluru2go.in", "heapheaphurray.com", "happeningnext.com")
 def is_listing(u):
     s = urlsplit(u); h = s.netloc.lower().removeprefix("www.")
     if any(h == x or h.endswith("." + x) for x in LISTING_HOSTS): return True

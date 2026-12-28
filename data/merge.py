@@ -39,7 +39,7 @@ for cf in sorted(glob.glob(os.path.join(D, "v*", "*_corrections.json")))+sorted(
 # Links must go straight to the event or its registration page, never to another event directory.
 # Listing sites are for discovery only: a correction (data/corrections.json or a daily *_corrections.json)
 # can swap in the direct page; anything still pointing at a listing is dropped.
-LISTING_HOSTS = ("b2bangalore.com", "techsnap.in", "10times.com", "eventnews.in", "gracker.ai", "meetgrow.in", "bengaluru2go.in", "heapheaphurray.com")
+LISTING_HOSTS = ("b2bangalore.com", "techsnap.in", "10times.com", "eventnews.in", "gracker.ai", "meetgrow.in", "bengaluru2go.in", "heapheaphurray.com", "happeningnext.com")
 def is_listing(u):
     s = urlsplit(u); h = s.netloc.lower().removeprefix("www.")
     if any(h == x or h.endswith("." + x) for x in LISTING_HOSTS): return True

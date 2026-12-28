@@ -124,6 +124,11 @@
 "img": "https://aroundu.in/share/plan/6b2cd2912b4ee54483372da2/card.jpg",
 "why": "og:image"
 },
+"https://aroundu.in/plan/doddathoguru-one-75D5A": {
+"checked": "2026-12-28",
+"img": "https://aroundu.in/share/plan/6b2e40a32b4ee54483375d5a/card.jpg",
+"why": "og:image"
+},
 "https://autoaiexpo.com/": {
 "checked": "2026-12-19",
 "img": null,
@@ -158,6 +163,11 @@
 "checked": "2026-12-19",
 "img": "https://res.cloudinary.com/dkes8zeid/image/upload/c_fill,w_1200,h_630,f_auto,q_auto/v1795068131/bibevents/banner-slides/ejauiwtv6cwz0hy6ktoo.jpg",
 "why": "og:image"
+},
+"https://beathlit.in/intentionality-run-2027": {
+"checked": "2026-12-28",
+"img": null,
+"why": "share image is only a logo"
 },
 "https://bengaluru.globalstartups.club/cities/bengaluru/book/december-2026-12-26-bengaluru-startup-networking": {
 "checked": "2026-12-19",
@@ -359,6 +369,11 @@
 "img": null,
 "why": "no share image"
 },
+"https://eppoevent.com/events/rithu-2027/": {
+"checked": "2026-12-28",
+"img": null,
+"why": "no share image"
+},
 "https://event.foundryco.com/cio-100-leadership-live-in/": {
 "checked": "2026-12-19",
 "img": "https://event.foundryco.com/wp-content/uploads/sites/10/2025/11/CIO-100-Leadership.png",
@@ -459,6 +474,11 @@
 "img": "https://d3mt0x61rkkfy3.cloudfront.net/event/889cafd8-04ef-42d4-9049-d62365cf7081/original/1794304825-1000413518.jpg?v=b993ffa3358e2e0cfd4f4e13437e5507",
 "why": "og:image"
 },
+"https://hudle.in/events/bengaluru-padel-league/165679": {
+"checked": "2026-12-28",
+"img": "https://d3mt0x61rkkfy3.cloudfront.net/event/ee8582f2-b089-444c-a692-364ed4669a6e/original/1796214539-whatsapp-image-2026-12-02-at-10.35.15-am.jpeg?v=84f5909f907956eb7445692e9d86489c",
+"why": "og:image"
+},
 "https://hudle.in/events/rally-bengaluru-pickleball-padel/115196": {
 "checked": "2026-12-22",
 "img": "https://d3mt0x61rkkfy3.cloudfront.net/event/e0c430bc-f881-4013-a907-69810dea1d50/original/1796799006-rally_blr_listing_banner_07.png?v=d1411f1cc486d354cbd5ded4c274b62e",
@@ -509,15 +529,30 @@
 "img": null,
 "why": "page 403"
 },
+"https://in.bookmyshow.com/events/aarohana-2027-naada-sangama/et2dfvw3kw": {
+"checked": "2026-12-28",
+"img": null,
+"why": "page 403"
+},
 "https://in.bookmyshow.com/events/agam-band-three-forces-one-stage/et3qly3iit": {
 "checked": "2026-12-28",
 "img": "https://assets-in.bmscdn.com/discovery-catalog/events/et3qly3iit-ujrsqhprsr-landscape.jpg",
 "why": "og:image"
 },
+"https://in.bookmyshow.com/events/altaf-raja-live/etv4962ble": {
+"checked": "2026-12-28",
+"img": null,
+"why": "page 403"
+},
 "https://in.bookmyshow.com/events/arjun-janya-live-in-concerts/et963e2m6q": {
 "checked": "2026-12-19",
 "img": "https://assets-in.bmscdn.com/discovery-catalog/events/et963e2m6q-vbgjyywrxb-landscape.jpg",
 "why": "og:image"
+},
+"https://in.bookmyshow.com/events/artbat-india-tour/etk4c72037": {
+"checked": "2026-12-28",
+"img": null,
+"why": "page 403"
 },
 "https://in.bookmyshow.com/events/bollywood-night-live-with-arunita-kanjilal-nihal/ET00525619": {
 "checked": "2026-12-19",
@@ -554,6 +589,11 @@
 "img": "https://assets-in.bmscdn.com/discovery-catalog/events/etp2yee752-hvzfuvcdja-landscape.jpg",
 "why": "og:image"
 },
+"https://in.bookmyshow.com/events/jingle-land-music-festival-2027/etexyw86ra": {
+"checked": "2026-12-28",
+"img": null,
+"why": "page 403"
+},
 "https://in.bookmyshow.com/events/kaushiki-chakraborty-music-raag-rhythm-blr/et79n3v0ap": {
 "altTried": true,
 "checked": "2026-12-21",
@@ -565,6 +605,11 @@
 "checked": "2026-12-28",
 "img": "https://assets-in.bmscdn.com/discovery-catalog/events/et5x4p5tze-xfdstjwjre-landscape.jpg",
 "why": "og:image"
+},
+"https://in.bookmyshow.com/events/lakhwinder-wadali-india-tour-bengaluru/ET00514010": {
+"checked": "2026-12-28",
+"img": null,
+"why": "page 403"
 },
 "https://in.bookmyshow.com/events/sajna-ve-sajna-gurdas-maan-tour-bengaluru/et892g5z27": {
 "checked": "2026-12-28",
@@ -587,6 +632,16 @@
 "checked": "2026-12-28",
 "img": "https://assets-in.bmscdn.com/discovery-catalog/events/et6ny4hv4r-clvmpjhmhv-landscape.jpg",
 "why": "og:image"
+},
+"https://in.bookmyshow.com/events/thanjavur-sangeetha-tirtham/et84e5v985": {
+"checked": "2026-12-28",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et84e5v985-tdpvaawlwb-landscape.jpg",
+"why": "og:image"
+},
+"https://in.bookmyshow.com/events/un40-music-and-beyond/et13vv97d9": {
+"checked": "2026-12-28",
+"img": null,
+"why": "page 403"
 },
 "https://in.bookmyshow.com/events/unlimited-31/et4q03apd7": {
 "checked": "2026-12-28",
@@ -615,6 +670,11 @@
 },
 "https://in.bookmyshow.com/sports/cycling-club/etmbfs6o0h": {
 "checked": "2026-12-19",
+"img": null,
+"why": "page 403"
+},
+"https://in.bookmyshow.com/sports/liberty-run-2026/ET00506523": {
+"checked": "2026-12-28",
 "img": null,
 "why": "page 403"
 },
@@ -1750,8 +1810,18 @@
 "img": null,
 "why": "no share image"
 },
+"https://playo.co/experience-details/e-city-badminton-tournament-2027-bengaluru-2027-01-09": {
+"checked": "2026-12-28",
+"img": null,
+"why": "no share image"
+},
 "https://playo.co/experience-details/hustlers-premier-leagues-2026-bengaluru-19th-20th-december-2026": {
 "checked": "2026-12-19",
+"img": null,
+"why": "no share image"
+},
+"https://playo.co/experience-details/hustlers-premier-leagues-2027-bengaluru-9th-10th-january-2027": {
+"checked": "2026-12-28",
 "img": null,
 "why": "no share image"
 },
@@ -1805,6 +1875,11 @@
 "img": "https://cdn.puttingscene.com/base/image/tt7VWT3lTMaReL83YVw69w.jpg",
 "why": "og:image"
 },
+"https://raceiq.in/samathva": {
+"checked": "2026-12-28",
+"img": "https://storage.googleapis.com/raceiq-assets/events/248de0f8-f081-4442-a480-5ef5fa4ef936-v1.jpeg",
+"why": "og:image"
+},
 "https://raceiq.in/skinathon": {
 "checked": "2026-12-19",
 "img": "https://storage.googleapis.com/raceiq-assets/events/44a540c9-38c2-4c57-bfc6-8b6c960a1d76.jpeg",
@@ -1852,6 +1927,11 @@
 },
 "https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Run-Session": {
 "checked": "2026-12-25",
+"img": null,
+"why": "image 404"
+},
+"https://sistersinsweat.com/bengaluru/products/move-intentionally-into-2027-sis": {
+"checked": "2026-12-28",
 "img": null,
 "why": "image 404"
 },
@@ -1982,6 +2062,26 @@
 },
 "https://www.audaxindia.in/event-e-10788": {
 "checked": "2026-12-19",
+"img": null,
+"why": "no share image"
+},
+"https://www.audaxindia.in/event-e-10789": {
+"checked": "2026-12-28",
+"img": null,
+"why": "no share image"
+},
+"https://www.audaxindia.in/event-e-10790": {
+"checked": "2026-12-28",
+"img": null,
+"why": "no share image"
+},
+"https://www.audaxindia.in/event-e-10791": {
+"checked": "2026-12-28",
+"img": null,
+"why": "no share image"
+},
+"https://www.audaxindia.in/event-e-10792": {
+"checked": "2026-12-28",
 "img": null,
 "why": "no share image"
 },
@@ -2143,6 +2243,11 @@
 "https://www.district.in/events/nye-after-zero-2027-dec31-2026-buy-tickets": {
 "checked": "2026-12-19",
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M8EPJQWKQT7PKRKJDKQF7B5R.png",
+"why": "og:image"
+},
+"https://www.district.in/events/pong-ttribe-table-tennis-tournament-jan10-2027-buy-tickets": {
+"checked": "2026-12-28",
+"img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M9QBEY6EWGSK24ETY4NMA4AK.jpeg",
 "why": "og:image"
 },
 "https://www.district.in/events/robotics-ai-winter-camp-dec28-2026-buy-tickets": {
@@ -2350,9 +2455,19 @@
 "img": "https://race-registration-cdn.indiarunning.com/events/2026/09/19/cubbon-park-run-with-pacex-2026/banner1787648882032",
 "why": "og:image"
 },
+"https://www.indiarunning.com/events/francis_run_2nd_edition_11797": {
+"checked": "2026-12-28",
+"img": "https://race-registration-cdn.indiarunning.com/events/2027/01/31/10897/banner1798084391200",
+"why": "og:image"
+},
 "https://www.indiarunning.com/events/green_heartfulness_run_bengaluru__4th_editio_36558": {
 "checked": "2026-12-19",
 "img": "https://race-registration-cdn.indiarunning.com/events/2027/01/09/10765/banner1796481531248",
+"why": "og:image"
+},
+"https://www.indiarunning.com/events/pacexlibasrunandrave-27729": {
+"checked": "2026-12-28",
+"img": "https://race-registration-cdn.indiarunning.com/events/2026/09/20/pacex-x-sangeetha%2C-jayanagar-just-got-busy-2026/banner1789113015850",
 "why": "og:image"
 },
 "https://www.indiarunning.com/events/racefor7_2027_bengaluru_12th_edition_43497": {
@@ -2720,6 +2835,26 @@
 "img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/ea81649f-f728-4b2a-a634-c0611fa71a06.jpeg",
 "why": "og:image"
 },
+"https://www.playmatches.com/bengaluru/tournaments/battledore-masters-inter-club-team-event/3f5f7186-81db-440b-9e88-dad62d9483d5": {
+"checked": "2026-12-28",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/3f5f7186-81db-440b-9e88-dad62d9483d5.jpeg",
+"why": "og:image"
+},
+"https://www.playmatches.com/bengaluru/tournaments/biggest-cash-prize-of-the-week-mens-open-tournament/9d080f31-924f-43f6-a02c-620a140ac51c": {
+"checked": "2026-12-28",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/9d080f31-924f-43f6-a02c-620a140ac51c.jpeg?v=1798430699526",
+"why": "og:image"
+},
+"https://www.playmatches.com/bengaluru/tournaments/birdie-bashers-badminton-tournament-season-12/aaaa0dbf-ce54-4d2c-8d3e-5671ca45bedb": {
+"checked": "2026-12-28",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/aaaa0dbf-ce54-4d2c-8d3e-5671ca45bedb.jpeg",
+"why": "og:image"
+},
+"https://www.playmatches.com/bengaluru/tournaments/birdie-bashers-friday-stories/fb582616-18d9-4484-bb41-ce79c4b42db1": {
+"checked": "2026-12-28",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/fb582616-18d9-4484-bb41-ce79c4b42db1.jpeg",
+"why": "og:image"
+},
 "https://www.playmatches.com/bengaluru/tournaments/bk-championship-trophy/e351860d-51c9-4b53-a2a0-13fd191d54f9": {
 "checked": "2026-12-19",
 "img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/e351860d-51c9-4b53-a2a0-13fd191d54f9.jpeg?v=1797478595591",
@@ -2728,6 +2863,11 @@
 "https://www.playmatches.com/bengaluru/tournaments/cristmas-cup-2026/e110a9b5-49a8-489a-a622-90cdeb5715ce": {
 "checked": "2026-12-21",
 "img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/e110a9b5-49a8-489a-a622-90cdeb5715ce.jpeg?v=1797058184235",
+"why": "og:image"
+},
+"https://www.playmatches.com/bengaluru/tournaments/edith-badminton-tournament/d3099c05-584c-48d5-9845-bf8e2c1238fd": {
+"checked": "2026-12-28",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/d3099c05-584c-48d5-9845-bf8e2c1238fd.jpeg",
 "why": "og:image"
 },
 "https://www.playmatches.com/bengaluru/tournaments/feather-shuttlers-open-badminton-tournament/eef95355-16ca-481a-94ea-3ad9d6066a38": {
@@ -2763,6 +2903,11 @@
 "https://www.playmatches.com/bengaluru/tournaments/masters-wknd-badminton-in-association-with-playmatches-krida-station-presentations-not-for-profit-master-tournament/5dd7c8d3-024f-45c6-9a8f-1b8350d05432": {
 "checked": "2026-12-19",
 "img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/5dd7c8d3-024f-45c6-9a8f-1b8350d05432.jpeg",
+"why": "og:image"
+},
+"https://www.playmatches.com/bengaluru/tournaments/masters-wknd-badminton-in-association-with-playmatches-krida-station-presentations-not-for-profit-open-singles-tournament/de3d7b4c-5295-4e47-8a7d-0a6ecf920252": {
+"checked": "2026-12-28",
+"img": "https://s3.ap-south-1.amazonaws.com/pm-prod-tournaments/tournaments/de3d7b4c-5295-4e47-8a7d-0a6ecf920252.jpeg?v=1798289561914",
 "why": "og:image"
 },
 "https://www.playmatches.com/bengaluru/tournaments/maverick-s-badminton-tournament/a84fbfe1-4424-44c8-8b2b-69c1e1d4d341": {
@@ -2871,6 +3016,11 @@
 "why": "og:image:secure_url"
 },
 "https://www.zenmountain.in/event/bengaluru-mountain-festival": {
+"checked": "2026-12-28",
+"img": null,
+"why": "share image is only a logo"
+},
+"https://www.zenmountain.in/event/bmf-swimathon-gunjur": {
 "checked": "2026-12-28",
 "img": null,
 "why": "share image is only a logo"
