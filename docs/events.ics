@@ -817,20 +817,20 @@ URL:https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/ev
  ents/317669763/
 END:VEVENT
 BEGIN:VEVENT
-UID:bffbafb36f1c9fbb-2027-01-09@nammatechevents
+UID:9144af6cf043fda7-2027-01-09@nammatechevents
 DTSTAMP:20261228T000000Z
 DTSTART:20270109T050000Z
 DTEND:20270109T070000Z
-SUMMARY:MuleSoft Bangalore Meetup: 10 Years of Meetups
+SUMMARY:MuleSoft Bangalore Meetup: Connecting AI Agents to SAP
 LOCATION:91Springboard\, 21 ITPL Main Road\, Mahadevapura\, Bengaluru 56004
  8\, Whitefield\, Bengaluru
-DESCRIPTION:In-person MuleSoft Bangalore community meetup marking 10 years 
- of the group\, with two technical sessions\, a quiz and networking over fo
- od\; session topics are still 'to be updated'.\nRegister: https://meetups.
- mulesoft.com/events/details/mulesoft-bangalore-presents-10-years-of-meetup
- s-placeholderinteresting-topics-under-discussion/
+DESCRIPTION:In-person meetup marking 10 years of the group\, with a session
+  on connecting AI agents to SAP and other company APIs through MuleSoft's 
+ MCP Bridge.\nRegister: https://meetups.mulesoft.com/events/details/mulesof
+ t-bangalore-presents-10-years-of-meetups-ai-integration-with-mulesoft-conn
+ ecting-to-sap/
 URL:https://meetups.mulesoft.com/events/details/mulesoft-bangalore-presents
- -10-years-of-meetups-placeholderinteresting-topics-under-discussion/
+ -10-years-of-meetups-ai-integration-with-mulesoft-connecting-to-sap/
 END:VEVENT
 BEGIN:VEVENT
 UID:0b45eeaa27d3fa92-2027-01-09@nammatechevents
@@ -1139,6 +1139,22 @@ DESCRIPTION:Live demos and Q&A on Google DeepMind's new Gemini audio models
   with Manish Gupta and Thor Schaeff. Venue is shared on approval.\nRegiste
  r: https://luma.com/91wg1n95
 URL:https://luma.com/91wg1n95
+END:VEVENT
+BEGIN:VEVENT
+UID:e1a989d442462f62-2027-01-12@nammatechevents
+DTSTAMP:20261228T000000Z
+DTSTART:20270112T123000Z
+DTEND:20270112T143000Z
+SUMMARY:Maximizing Value of Agentic AI: Self-Funding\, Sovereign\, and Meas
+ urable (ETCIO x AWS roundtable)
+LOCATION:The Oberoi\, Bengaluru\, MG Road\, Bengaluru
+DESCRIPTION:Closed-door evening roundtable on running AI agents dependably 
+ at scale\, tying agent projects to measurable savings and keeping control 
+ of data. Register your interest on the page.\nRegister: https://cio.econom
+ ictimes.indiatimes.com/maximizing-value-of-agentic-ai-self-funding-soverei
+ gn-and-measurable
+URL:https://cio.economictimes.indiatimes.com/maximizing-value-of-agentic-ai
+ -self-funding-sovereign-and-measurable
 END:VEVENT
 BEGIN:VEVENT
 UID:8dfa91c593d53de3-2027-01-13@nammatechevents
@@ -1906,6 +1922,21 @@ DESCRIPTION:Two-day in-person startup event of innovation\, collaboration a
  s://www.eventbrite.at/e/startuplive-bangalore27-tickets-1996618758454
 URL:https://www.eventbrite.at/e/startuplive-bangalore27-tickets-19966187584
  54
+END:VEVENT
+BEGIN:VEVENT
+UID:70a72237a44f683b-2027-01-29@nammatechevents
+DTSTAMP:20261228T000000Z
+DTSTART:20270129T123000Z
+DTEND:20270129T143000Z
+SUMMARY:From AI Pilots to Enterprise Performance (ETCIO x Glean dinner roun
+ dtable)
+LOCATION:The Ritz-Carlton\, Bengaluru\, Residency Road\, Bengaluru
+DESCRIPTION:Dinner roundtable on moving company AI projects from trials to 
+ everyday use: grounding AI in business context\, setting practical guardra
+ ils and scaling. Register your interest on the page.\nRegister: https://ci
+ o.economictimes.indiatimes.com/from-ai-pilots-to-enterprise-performance
+URL:https://cio.economictimes.indiatimes.com/from-ai-pilots-to-enterprise-p
+ erformance
 END:VEVENT
 BEGIN:VEVENT
 UID:f39040b151390e8f-2027-01-30@nammatechevents

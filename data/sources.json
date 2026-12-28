@@ -213,15 +213,17 @@
    "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-23"
+   "lastFetched": "2026-12-23",
+   "note": "Bengaluru meets are posted on Luma: see Null Bangalore (Luma)"
   },
   {
    "name": "OWASP Bangalore",
-   "url": "https://owasp.org/www-chapter-bangalore/",
-   "cadence": "fortnightly",
+   "url": "https://luma.com/owaspbangalore",
+   "cadence": "weekly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-28",
+   "note": "OWASP left Meetup in Dec 2026; the chapter page points to this Luma calendar (28 Dec 2026). Monthly meet with null Bangalore."
   },
   {
    "name": "Snowflake User Groups",
@@ -245,7 +247,7 @@
    "cadence": "fortnightly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Atlassian Community",
@@ -253,7 +255,7 @@
    "cadence": "fortnightly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "MuleSoft Bangalore",
@@ -261,7 +263,7 @@
    "cadence": "fortnightly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "HSX by Headstart",
@@ -269,7 +271,7 @@
    "cadence": "fortnightly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "BlockchainedIndia",
@@ -277,7 +279,7 @@
    "cadence": "fortnightly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Web3 Meetups",
@@ -293,7 +295,7 @@
    "cadence": "fortnightly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "River",
@@ -301,7 +303,7 @@
    "cadence": "weekly",
    "group": "Listing sites",
    "slice": "communities",
-   "lastFetched": "2026-12-16"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "eventyay",
@@ -309,7 +311,7 @@
    "cadence": "fortnightly",
    "group": "Listing sites",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Developer Conferences",
@@ -898,7 +900,7 @@
    "cadence": "weekly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "GrowthX events",
@@ -938,7 +940,7 @@
    "cadence": "weekly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "CIONow / ObserveNow retreats",
@@ -955,7 +957,7 @@
    "cadence": "weekly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "Elets Technomedia events",
@@ -1011,7 +1013,7 @@
    "cadence": "fortnightly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "NSRCEL (IIM Bangalore) events",
@@ -1019,7 +1021,7 @@
    "cadence": "fortnightly",
    "group": "Communities",
    "slice": "communities",
-   "lastFetched": "2026-12-09"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "ETGCCWorld events (ET B2B)",
@@ -1027,7 +1029,7 @@
    "cadence": "weekly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "ET EnterpriseAI events (ET B2B)",
@@ -1035,7 +1037,7 @@
    "cadence": "weekly",
    "group": "Conference & industry",
    "slice": "conferences",
-   "lastFetched": "2026-12-18"
+   "lastFetched": "2026-12-28"
   },
   {
    "name": "ManageEngine events (JSON feed behind manageengine.com/in/events.html)",
@@ -1394,6 +1396,15 @@
    "group": "Communities",
    "slice": "communities",
    "lastFetched": "2026-12-23"
+  },
+  {
+   "name": "Null Bangalore (Luma)",
+   "url": "https://luma.com/nullblr",
+   "cadence": "weekly",
+   "group": "Communities",
+   "slice": "communities",
+   "lastFetched": "2026-12-28",
+   "note": "Monthly Saturday meet with OWASP Bangalore, every month from May to Nov 2026 (added 28 Dec 2026)"
   }
  ]
 }

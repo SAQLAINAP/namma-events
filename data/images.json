@@ -219,6 +219,16 @@
 "img": null,
 "why": "image 404"
 },
+"https://cio.economictimes.indiatimes.com/from-ai-pilots-to-enterprise-performance": {
+"checked": "2026-12-28",
+"img": "https://img.etb2bimg.com/files/data_file_17978299896281_93961.jpg",
+"why": "og:image"
+},
+"https://cio.economictimes.indiatimes.com/maximizing-value-of-agentic-ai-self-funding-sovereign-and-measurable": {
+"checked": "2026-12-28",
+"img": "https://img.etb2bimg.com/files/data_file_17975053636515_30331.jpg",
+"why": "og:image"
+},
 "https://cionow.in/retreat/bengaluru/": {
 "checked": "2026-12-28",
 "img": null,
@@ -1544,6 +1554,11 @@
 "checked": "2026-12-19",
 "img": "https://mahethon.in/assets/images/og-mahethon-2027.jpg",
 "why": "og:image"
+},
+"https://meetups.mulesoft.com/events/details/mulesoft-bangalore-presents-10-years-of-meetups-ai-integration-with-mulesoft-connecting-to-sap/": {
+"checked": "2026-12-28",
+"img": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,h_1080,q_100,w_1080/v1/gcs/platform-data-mulesoft/events/blob_n7Z6kwW",
+"why": "og:image:secure_url"
 },
 "https://meetups.mulesoft.com/events/details/mulesoft-bangalore-presents-10-years-of-meetups-placeholderinteresting-topics-under-discussion/": {
 "checked": "2026-12-19",
