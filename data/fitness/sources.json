@@ -826,6 +826,42 @@
    "slice": "clubs",
    "lastFetched": "2026-12-25",
    "note": "Easiest to read as /cal/fitness/cal.ics (also /cal/indiarunning, /cal/pedalintandem, /cal/adidas, /cal/sistersinsweat). Each entry's URL is the organiser or ticket page; for allevents.in links find the official page. Skip yoga, coaching and sports screenings; confirm date and price on the organiser's page."
+  },
+  {
+   "name": "Kalki Sports – upcoming events",
+   "url": "https://kalkisports.in/events/upcoming",
+   "cadence": "fortnightly",
+   "group": "Organisers",
+   "slice": "road",
+   "lastFetched": "2026-12-28",
+   "note": "Freedom Bengaluru Half Marathon (May). Also lists Delhi and Ahmedabad: keep Bengaluru only."
+  },
+  {
+   "name": "DivyaSree Nandi Monsoon Run",
+   "url": "https://dnmr.co.in/",
+   "cadence": "fortnightly",
+   "group": "Organisers",
+   "slice": "road",
+   "lastFetched": "2026-12-28",
+   "note": "Yearly, in August; add prices once registration opens."
+  },
+  {
+   "name": "Bengaluru 10K Challenge",
+   "url": "https://www.bengaluru10k.com/",
+   "cadence": "fortnightly",
+   "group": "Organisers",
+   "slice": "road",
+   "lastFetched": "2026-12-28",
+   "note": "NEB Sports, early July. Unofficial calendars say 4 Jul 2027; add it once this site shows the 2027 date."
+  },
+  {
+   "name": "Bhasin Sports – events",
+   "url": "https://bhasinsports.com/events/",
+   "cadence": "fortnightly",
+   "group": "Organisers",
+   "slice": "endurance",
+   "lastFetched": "2026-12-28",
+   "note": "Jarakabande Eco Ultra (Feb), Bengaluru Endurance Run (Aug), Hennur Bamboo Ultra (Sept), Hoysala Hustle (Nov). No 2027 dates as of 28 Dec 2026."
   }
  ]
 }

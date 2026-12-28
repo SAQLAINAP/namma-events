@@ -1355,17 +1355,17 @@ DESCRIPTION:Heart-health run in Devanahalli with a timed 10K and 5K and a n
 URL:https://www.indiarunning.com/events/asdnasd_40311
 END:VEVENT
 BEGIN:VEVENT
-UID:7a69c908a3c0634c-2027-01-31@nammatechevents
+UID:3722ff5430b02017-2027-01-31@nammatechevents
 DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
+DTSTART:20270131T011500Z
+DTEND:20270131T031500Z
 SUMMARY:Bengaluru Mountain Festival 2027 (Trail Run)
 LOCATION:Avathi (Avati) hills\, near Devanahalli\, Devanahalli\, Bengaluru
 DESCRIPTION:Annual trail-running festival at Avathi near Devanahalli with 5
  K\, 10K and 21K races\; RacesIndia lists 31 Jan 2027 while trailrunning.in
   lists 25 Jan 2027\, and no official page was found.\nRegister: https://ww
- w.racesindia.com/races/bengaluru-mountain-festival
-URL:https://www.racesindia.com/races/bengaluru-mountain-festival
+ w.zenmountain.in/event/bengaluru-mountain-festival
+URL:https://www.zenmountain.in/event/bengaluru-mountain-festival
 END:VEVENT
 BEGIN:VEVENT
 UID:924ce8d4b5999983-2027-01-31@nammatechevents
@@ -1814,5 +1814,30 @@ DESCRIPTION:Five-day HYROX fitness race at BIEC with Open\, Pro\, Doubles a
   its body text says 12–16 May 2027\, and tickets were not yet on sale.\n
  Register: https://hyrox.com/event/hyrox-bengaluru/
 URL:https://hyrox.com/event/hyrox-bengaluru/
+END:VEVENT
+BEGIN:VEVENT
+UID:080d76ca8d2bd50b-2027-05-23@nammatechevents
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:Freedom Bengaluru Half Marathon 2027
+LOCATION:NICE Road\, NICE Road\, Bengaluru
+DESCRIPTION:Half marathon\, 10K and 5K on NICE Road by Kalki Sports. The or
+ ganiser lists the date and venue\; registration is marked as coming soon.\
+ nRegister: https://kalkisports.in/eventdetails/event-5
+URL:https://kalkisports.in/eventdetails/event-5
+END:VEVENT
+BEGIN:VEVENT
+UID:117a1d937b3a5ce9-2027-08-08@nammatechevents
+DTSTAMP:20261228T000000Z
+DTSTART:20270808T010000Z
+DTEND:20270808T030000Z
+SUMMARY:DivyaSree Nandi Monsoon Run 2027 – 3rd Edition
+LOCATION:Whispers of the Wind by DivyaSree\, on the way to Nandi Hills\, Na
+ ndi Hills\, Bengaluru
+DESCRIPTION:Monsoon half marathon (530 m of climbing) and 10K (191 m) on th
+ e roads around Nandi Hills. Event buses run from several pickup points in 
+ Bengaluru.\nRegister: https://dnmr.co.in/
+URL:https://dnmr.co.in/
 END:VEVENT
 END:VCALENDAR

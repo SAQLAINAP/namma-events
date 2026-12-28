@@ -249,6 +249,11 @@
 "img": "https://devsemble.com/api/uploads/hackathons/hackathonBanners/1796325582466-1584x627-1.png",
 "why": "og:image"
 },
+"https://dnmr.co.in/": {
+"checked": "2026-12-28",
+"img": "https://dnmr.co.in/videos/poster.jpg",
+"why": "og:image"
+},
 "https://echai.ventures/events/bengaluru-startup-meetup-hsr-edition-dec-19-2026": {
 "checked": "2026-12-19",
 "img": "https://echai.ventures/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTQ2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--60e2a56ec671b642ce955620e80574473d869e6f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxNjAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--6b478a64ee1d1eed50be1bdd66ac4a33b42e886f/eChai%20at%20Urban%20Vault.jpg",
@@ -577,6 +582,11 @@
 },
 "https://josephiterun.in/": {
 "checked": "2026-12-19",
+"img": null,
+"why": "no share image"
+},
+"https://kalkisports.in/eventdetails/event-5": {
+"checked": "2026-12-28",
 "img": null,
 "why": "no share image"
 },
@@ -2654,5 +2664,10 @@
 "checked": "2026-12-21",
 "img": "https://esfqc9riepu.exactdn.com/wp-content/uploads/2026/08/GoPals_12_yrs_OG_image.jpg",
 "why": "og:image:secure_url"
+},
+"https://www.zenmountain.in/event/bengaluru-mountain-festival": {
+"checked": "2026-12-28",
+"img": null,
+"why": "share image is only a logo"
 }
 }

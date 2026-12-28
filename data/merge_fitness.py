@@ -15,7 +15,7 @@ from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode, unquote
 HERE = os.path.dirname(os.path.abspath(__file__))
 FIT = os.path.join(HERE, "fitness")
 HTML = os.path.join(os.path.dirname(HERE), "index.html")
-UNTIL = "2027-05-31"          # last start date kept
+UNTIL = date.fromordinal(date.today().toordinal() + 240).isoformat()   # last start date kept: about eight months, since races announce early
 FROM = date.today().isoformat()
 ARCHIVE_FROM = date.fromordinal(date.today().toordinal() - 365).isoformat()   # past events kept for the archive
 

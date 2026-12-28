@@ -296,6 +296,14 @@ Three Bengaluru events were sent in by hand:
 - If `hunt.py health` says URLError, look the domain up (`dig NS <domain>`) and try once more before dropping it: trailrunning.in failed once and answered a minute later.
 - ET Edge's home page holds the roundtable "The AI-Powered Enterprise", marked "not found" in the November recall check.
 
+## Fitness: checking a shared race list (28 Dec 2026)
+
+A runner's 2027 calendar named 14 Bengaluru-area races; we already had 10 of them.
+- **Check each date on the organiser's own site before adding it.** Kalki Sports' upcoming page and dnmr.co.in had dates that search results said weren't announced. Bengaluru 10K Challenge and Jarakabande had none, so they became sources, not events.
+- **Races announce far ahead,** so the Fitness window is now a rolling 240 days (`UNTIL` in `merge_fitness.py`).
+- **Don't crawl racesindia.com:** its robots.txt turns AI crawlers away by name. Link to the organiser or registration page instead.
+- **zenmountain.in** takes registrations for trail races, but its event feed refuses scripts. Fine as a link, not as a source.
+
 ## Event pictures (19 Dec 2026)
 
 `python3 -I data/images.py` (run before `build_site.py` in every refresh) looks up the share picture

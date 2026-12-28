@@ -1,0 +1,57 @@
+[
+ {
+  "title": "Freedom Bengaluru Half Marathon 2027",
+  "date": "2027-05-23",
+  "endDate": null,
+  "time": null,
+  "venue": "NICE Road",
+  "area": "NICE Road",
+  "organizer": "Kalki Sports",
+  "platform": "Official site",
+  "url": "https://kalkisports.in/eventdetails/event-5",
+  "domain": "Marathon & Half",
+  "tags": [
+   "21K",
+   "10K",
+   "5K",
+   "half marathon"
+  ],
+  "price": "Registration not open yet",
+  "perks": [],
+  "audience": null,
+  "description": "Half marathon, 10K and 5K on NICE Road by Kalki Sports. The organiser lists the date and venue; registration is marked as coming soon.",
+  "confidence": "high",
+  "seenOn": [
+   "Official site"
+  ]
+ },
+ {
+  "title": "DivyaSree Nandi Monsoon Run 2027 – 3rd Edition",
+  "date": "2027-08-08",
+  "endDate": null,
+  "time": "6:30 AM (21.1K); 7:00 AM (10K)",
+  "venue": "Whispers of the Wind by DivyaSree, on the way to Nandi Hills",
+  "area": "Nandi Hills",
+  "organizer": "DivyaSree Nandi Monsoon Run",
+  "platform": "Official site",
+  "url": "https://dnmr.co.in/",
+  "domain": "Marathon & Half",
+  "tags": [
+   "21K",
+   "10K",
+   "hill run",
+   "monsoon",
+   "chip-timed"
+  ],
+  "price": "Registration not open yet",
+  "perks": [
+   "Finisher medal and certificate"
+  ],
+  "audience": "Ages 18 and above",
+  "description": "Monsoon half marathon (530 m of climbing) and 10K (191 m) on the roads around Nandi Hills. Event buses run from several pickup points in Bengaluru.",
+  "confidence": "high",
+  "seenOn": [
+   "Official site"
+  ]
+ }
+]

@@ -87,8 +87,12 @@
   "why": "price from event page (checked 2026-12-09)"
  },
  "https://www.racesindia.com/races/bengaluru-mountain-festival": {
-  "price": "₹999 (5K) / ₹1,699 (10K) / ₹1,899 (21K)",
-  "why": "price from event page (checked 2026-12-09)"
+  "price": "₹999 onwards",
+  "why": "price from event page (checked 2026-12-09)",
+  "url": "https://www.zenmountain.in/event/bengaluru-mountain-festival",
+  "time": "6:45 AM (21K, 10K); 7:00 AM (5K)",
+  "organizer": "Mountain Festival Adventures",
+  "why_url": "direct registration page instead of a listing site; it gives 31 Jan 2027 and the flag-off times (checked 2026-12-28)"
  },
  "https://www.endorfin.run/running-events/chalo_bharat_walkathon_bengaluru_edition_2026_43370": {
   "cancelled": true,
