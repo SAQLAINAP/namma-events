@@ -1,5 +1,723 @@
 [
 {
+"title": "eChai's Startup Open House in Bengaluru",
+"date": "2026-12-27",
+"endDate": null,
+"time": "11:00-13:00",
+"venue": "Founder Startup House Koramangala, No.384, 1st A Main Rd, 7th Block, Koramangala, Bengaluru 560095",
+"area": "Koramangala",
+"organizer": "eChai Ventures",
+"platform": "Other",
+"url": "https://echai.ventures/events/echai-s-startup-open-house-in-bengaluru-dec-27-2026",
+"domain": "Startups",
+"tags": [
+"founders",
+"networking",
+"open house"
+],
+"price": "Free",
+"perks": [],
+"audience": "Founders and startup folks",
+"description": "Informal walk-in gathering for founders and startup people across the city to meet and share what they are building.",
+"confidence": "high",
+"seenOn": [
+"eChai Ventures"
+]
+},
+{
+"title": "Startup Conclave 2026 - Global Accelerator Vision Summit (GAVS)",
+"date": "2026-12-26",
+"endDate": "2026-12-27",
+"time": "10:00-19:00",
+"venue": "Bangalore Palace, Palace Cross Rd, Vasanth Nagar, Bengaluru 560006",
+"area": "Vasanth Nagar",
+"organizer": "Global Accelerator Vision Summit with CEDAT",
+"platform": "Luma",
+"url": "https://luma.com/qvw5kzkx",
+"domain": "Startups",
+"tags": [
+"startups",
+"founders",
+"investors",
+"conclave"
+],
+"price": "Free",
+"perks": [],
+"audience": "Startups, founders, investors and ecosystem enablers",
+"description": "Two-day GAVS Startup Conclave with panels, keynotes and speaker sessions from entrepreneurs and investors, open for startups to walk in and connect.",
+"confidence": "high",
+"seenOn": [
+"Techsnap"
+]
+},
+{
+"title": "Sandbox #12: Nights & Weekends",
+"date": "2026-12-27",
+"endDate": null,
+"time": "20:00-22:30",
+"venue": "Tapas Reading Cafe, 2nd Floor, 2628, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+"area": "HSR Layout",
+"organizer": "Aretaxia (RB Bharath)",
+"platform": "Luma",
+"url": "https://luma.com/4nay4zk2",
+"domain": "Startups",
+"tags": [
+"co-working",
+"side projects",
+"demos",
+"builders"
+],
+"price": "Free",
+"perks": [],
+"audience": "Anyone working on a project or wanting to see what others are building",
+"description": "Weekly co-working and demo session where people work on their own projects, show progress and swap feedback.",
+"confidence": "high",
+"seenOn": [
+"HeapHeapHurray",
+"Bengaluru2Go"
+]
+},
+{
+"title": "Junction: Exhibit day",
+"date": "2026-12-27",
+"endDate": null,
+"time": "13:00-19:00",
+"venue": "Bangalore International Centre, 7, 4th Main Rd, Domlur 2nd Stage, Bengaluru 560071",
+"area": "Domlur",
+"organizer": "Junction (Arnav Bansal, Aryamman Bhatia, Apoorva Verma)",
+"platform": "Luma",
+"url": "https://luma.com/do7pxl1c",
+"domain": "Hardware & IoT",
+"tags": [
+"semiconductors",
+"deep tech",
+"hardware",
+"exhibition",
+"students"
+],
+"price": "Free (approval required)",
+"perks": [],
+"audience": "Engineers, deep-tech and hardware founders, and the generally curious",
+"description": "Exhibition by 18 engineering students who spent December 2026 in Bangalore building parts of the semiconductor tech tree in the Junction program, supported by Crane.",
+"confidence": "high",
+"seenOn": [
+"Luma Bengaluru",
+"HeapHeapHurray",
+"Bengaluru2Go",
+"Techsnap"
+]
+},
+{
+"title": "Grok Bot #Bengaluru",
+"date": "2026-12-27",
+"endDate": null,
+"time": "17:00-20:30",
+"venue": "Bengaluru (address shared upon approval)",
+"area": null,
+"organizer": "Subham Surana & DEVs Dungeon (SpaceXSI Community)",
+"platform": "Luma",
+"url": "https://luma.com/fedvfkyn",
+"domain": "AI & ML",
+"tags": [
+"grok",
+"ai-bots",
+"demos",
+"community"
+],
+"price": "Free (in-person approval required)",
+"perks": [
+"Food"
+],
+"audience": "Builders and Grok Bot users",
+"description": "Community meetup with Grok Bot demos, a look at how SpaceXSI uses Grok Bot internally, and networking. The page's description labels the date as Saturday, though 27 Dec 2026 is a Sunday.",
+"confidence": "medium",
+"seenOn": [
+"Bengaluru2Go"
+]
+},
+{
+"title": "GAVS Hackathon",
+"date": "2026-12-27",
+"endDate": null,
+"time": "09:00-18:00",
+"venue": "Bengaluru (exact venue not listed)",
+"area": null,
+"organizer": null,
+"platform": "Other",
+"url": "https://hackculture.io/hackathons/tech4bharat-gavs-hackathon",
+"domain": "AI & ML",
+"tags": [
+"hackathon",
+"genai",
+"llm",
+"ai-agents"
+],
+"price": null,
+"perks": [],
+"audience": null,
+"description": "In-person hackathon on agents, LLMs and GenAI listed on HackCulture. Details taken from the aggregator listing because the HackCulture page needs JavaScript.",
+"confidence": "medium",
+"seenOn": [
+"HeapHeapHurray"
+]
+},
+{
+"title": "GAVS 2026 – Demo Day",
+"date": "2026-12-26",
+"endDate": "2026-12-27",
+"time": "15:00-17:00",
+"venue": "Bangalore Palace, Palace Cross Rd, Vasanth Nagar, Bengaluru 560006",
+"area": "Vasanth Nagar",
+"organizer": "GAVS (Global Accelerator Vision Summit)",
+"platform": "Luma",
+"url": "https://luma.com/h9mbh0x9",
+"domain": "Startups",
+"tags": [
+"demo-day",
+"pitch",
+"investors",
+"startups"
+],
+"price": "Free (approval required)",
+"perks": [],
+"audience": "Startups, founders, investors, CXOs and industry leaders",
+"description": "Demo Day of the Global Accelerator Vision Summit 2026 with 75+ startup showcases and the top 15 startups pitching live to an investor panel.",
+"confidence": "high",
+"seenOn": [
+"Bengaluru2Go",
+"AllEvents Bangalore"
+]
+},
+{
+"title": "Founders Meet Up & Games Night - Namma Weekend Community",
+"date": "2026-12-27",
+"endDate": null,
+"time": "18:00-20:00",
+"venue": "Bagelstein Koramangala, Intermediate Ring Road, 4th Block, Koramangala, Bengaluru",
+"area": "Koramangala",
+"organizer": "Namma Weekend BLR Community",
+"platform": "Other",
+"url": "https://aroundu.in/plan/6b295c922b4ee5448336d3c7",
+"domain": "Startups",
+"tags": [
+"founders",
+"networking",
+"pitching"
+],
+"price": "From ₹899",
+"perks": [],
+"audience": "Founders, entrepreneurs, investors; open to all",
+"description": "Networking evening for founders and investors to swap ideas, pitch and look for co-founders or collaborators.",
+"confidence": "high",
+"seenOn": [
+"AroundU"
+]
+},
+{
+"title": "Codex Community Meetup – Bengaluru",
+"date": "2026-12-27",
+"endDate": null,
+"time": "13:00-18:00",
+"venue": null,
+"area": null,
+"organizer": "Yashraj Nayak, Tushar Mehta (Codex Community Events)",
+"platform": "Luma",
+"url": "https://luma.com/123texdc",
+"domain": "AI & ML",
+"tags": [
+"Codex",
+"AI coding",
+"demos",
+"builders"
+],
+"price": "Free (approval required)",
+"perks": [
+"Snacks"
+],
+"audience": "Builders with a side project; up to 100 guests",
+"description": "Community-run afternoon to ship one small change to a side project with Codex, show demos and find someone to try your work. Not an official OpenAI event.",
+"confidence": "medium",
+"seenOn": [
+"Luma Bengaluru",
+"Hidden Events",
+"HeapHeapHurray",
+"Techsnap",
+"Bengaluru2Go"
+]
+},
+{
+"title": "eChai Startup Demo Day in Bengaluru : HSR Edition",
+"date": "2026-12-26",
+"endDate": null,
+"time": "18:00-20:00",
+"venue": "Urban Vault 477, 18th Cross Rd, Parangi Palaya, 1st Sector, HSR Layout, Bengaluru 560102",
+"area": "HSR Layout",
+"organizer": "eChai Ventures",
+"platform": "Other",
+"url": "https://echai.ventures/events/echai-startup-demo-day-in-bengaluru-hsr-edition-dec-26-2026",
+"domain": "Startups",
+"tags": [
+"demo-day",
+"founders",
+"startups"
+],
+"price": "Free",
+"perks": [],
+"audience": "Founders and startup enthusiasts",
+"description": "eChai demo day where founders show what they're building, HSR Layout edition.",
+"confidence": "high",
+"seenOn": [
+"eChai Ventures"
+]
+},
+{
+"title": "eChai Koramangala Startup Demo Day",
+"date": "2026-12-26",
+"endDate": null,
+"time": "18:00-20:00",
+"venue": "Founder Startup House Koramangala, No. 384, 1st A Main Rd, 7th Block, Koramangala, Bengaluru 560095",
+"area": "Koramangala",
+"organizer": "eChai Ventures",
+"platform": "Other",
+"url": "https://echai.ventures/events/echai-startup-demo-day-in-bengaluru-koramangala-edition-dec-26-2026",
+"domain": "Startups",
+"tags": [
+"demo day",
+"founders",
+"feedback",
+"networking"
+],
+"price": "Free",
+"perks": [],
+"audience": "Early-stage founders and people who want to see what they are building",
+"description": "A few founders walk the room through their live product or website and take questions and feedback. Runs in parallel with a separate HSR Layout edition.",
+"confidence": "high",
+"seenOn": [
+"eChai Ventures",
+"HeapHeapHurray",
+"Techsnap",
+"Jamao",
+"Bengaluru2Go"
+]
+},
+{
+"title": "Year-End Founders Mixer · Join With Founders",
+"date": "2026-12-26",
+"endDate": null,
+"time": "18:00-20:00",
+"venue": "Join With Founders Community, 1st floor, 873, 28th Main Rd, Corporation Colony, Jayanagara 9th Block, Jayanagar, Bengaluru 560041",
+"area": "Jayanagar",
+"organizer": "Join With Founders",
+"platform": "Luma",
+"url": "https://luma.com/j0x621e7",
+"domain": "Startups",
+"tags": [
+"founders",
+"networking",
+"year-end",
+"community"
+],
+"price": "Free",
+"perks": [],
+"audience": "Founders, business owners and freelancers",
+"description": "Year-end community mixer where attendees share their biggest win and lesson of 2026 and set one goal for 2027; bring a 60-second intro.",
+"confidence": "high",
+"seenOn": [
+"Bengaluru2Go"
+]
+},
+{
+"title": "WFC Entrepreneurs Meet | Bengaluru | 26 December",
+"date": "2026-12-26",
+"endDate": null,
+"time": "10:30-13:30",
+"venue": "2gethr @ORR, Tower B, Mantri Commercio, Outer Ring Road, Bellandur, Bengaluru",
+"area": "Bellandur",
+"organizer": "MOJO Capital",
+"platform": "Allevents",
+"url": "https://allevents.in/bangalore/wfc-entrepreneurs-meet-bengaluru-26-december-2026-tickets/80002886958688",
+"domain": "Startups",
+"tags": [
+"entrepreneurs",
+"networking"
+],
+"price": "₹499",
+"perks": [],
+"audience": "Entrepreneurs, founders and business owners",
+"description": "Entrepreneurs meet for introductions, idea exchange and business collaborations.",
+"confidence": "high",
+"seenOn": [
+"Bengaluru2Go"
+]
+},
+{
+"title": "The Curator: Design #2",
+"date": "2026-12-26",
+"endDate": null,
+"time": "12:00-15:00",
+"venue": "Tapas Reading Cafe, 2nd Floor, 2628, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+"area": "HSR Layout",
+"organizer": "Aretaxia",
+"platform": "Luma",
+"url": "https://luma.com/up3e10g7",
+"domain": "Product & Design",
+"tags": [
+"design-fundamentals",
+"ui-design",
+"ai-tools",
+"beginner"
+],
+"price": "Free (food or drink order at the cafe requested)",
+"perks": [],
+"audience": "Beginners in design",
+"description": "Beginner-friendly session on hierarchy, typography, layout and taste, and how to apply them with current design and AI tools.",
+"confidence": "high",
+"seenOn": [
+"Hidden Events"
+]
+},
+{
+"title": "The Builders' Day Out",
+"date": "2026-12-26",
+"endDate": null,
+"time": "08:00-10:30",
+"venue": "Cubbon Park Gate 1, Dr Ambedkar Rd, Sampangi Rama Nagara, Bengaluru 560001",
+"area": "Cubbon Park",
+"organizer": "AWS User Group Bangalore and JSLovers Bengaluru",
+"platform": "Luma",
+"url": "https://luma.com/6bm9qxrq",
+"domain": "Dev & Web",
+"tags": [
+"community",
+"aws",
+"javascript",
+"outdoor",
+"networking"
+],
+"price": "Free (approval required)",
+"perks": [],
+"audience": "Everyone: students, working professionals and tech enthusiasts; no technical experience needed",
+"description": "Outdoor year-end community meetup with no laptops or talks: icebreakers, 2027 vision boards, the AWS Builder Card Game and a letter to your future self.",
+"confidence": "high",
+"seenOn": [
+"Meetup Bangalore tech"
+]
+},
+{
+"title": "The AI Security Dinner",
+"date": "2026-12-26",
+"endDate": null,
+"time": "19:30-22:00",
+"venue": null,
+"area": null,
+"organizer": "AI & Weekends (Priyanshu Ratnakar, Tushar Mehta)",
+"platform": "Other",
+"url": "https://offlyn.life/e/8RFQahM",
+"domain": "Security",
+"tags": [
+"AI security",
+"dinner",
+"networking"
+],
+"price": "Free (approval required)",
+"perks": [],
+"audience": "CISOs, founders, engineers and researchers with AI products in use; 15 seats",
+"description": "Small off-the-record dinner after the AI Sec Day talk, seating people who build AI products with people who break them. No slides or pitches; the Bengaluru venue is sent to approved guests only.",
+"confidence": "medium",
+"seenOn": [
+"Offlyn"
+]
+},
+{
+"title": "Startup Square by StartupParty",
+"date": "2026-12-26",
+"endDate": null,
+"time": "15:00-18:00",
+"venue": "HSR Layout, Bengaluru (exact location shared with selected invitees)",
+"area": "HSR Layout",
+"organizer": "StartupParty",
+"platform": "Eventbrite",
+"url": "https://www.eventbrite.com/e/startup-square-by-startupparty-tickets-2005857470691",
+"domain": "Startups",
+"tags": [
+"networking",
+"founders",
+"co-founder",
+"invite-only"
+],
+"price": "Free",
+"perks": [],
+"audience": "Founders, budding entrepreneurs and startup enthusiasts (selected from applications)",
+"description": "Invite-only startup social built around games, for meeting collaborators and potential co-founders. Attendees are picked from their registration answers.",
+"confidence": "high",
+"seenOn": [
+"Eventbrite"
+]
+},
+{
+"title": "Shots by Taskies 4.0",
+"date": "2026-12-26",
+"endDate": null,
+"time": "18:30-20:30",
+"venue": "Brookefield, Bengaluru",
+"area": "Brookefield",
+"organizer": "Taskies",
+"platform": "Luma",
+"url": "https://luma.com/dmzwtvqc",
+"domain": "Dev & Web",
+"tags": [
+"live-coding",
+"ai-assistant",
+"developers",
+"social"
+],
+"price": "Free",
+"perks": [
+"Food",
+"Non-alcoholic drinks"
+],
+"audience": "Developers, builders and curious minds",
+"description": "Fourth edition of Taskies' live-coding meetup with coding challenges, friendly competition and hands-on experiments with Taskies, an AI desktop assistant.",
+"confidence": "medium",
+"seenOn": [
+"Bengaluru2Go"
+]
+},
+{
+"title": "NewSpace India Entrepreneurship Meet-Up",
+"date": "2026-12-26",
+"endDate": null,
+"time": "15:30-19:00",
+"venue": "Genex Space, Bengaluru",
+"area": null,
+"organizer": "NewSpace India with Spaceport SARABHAI and Genex Space",
+"platform": "Luma",
+"url": "https://luma.com/cq4jzs1y",
+"domain": "Hardware & IoT",
+"tags": [
+"spacetech",
+"startups",
+"entrepreneurship",
+"networking"
+],
+"price": "Free",
+"perks": [],
+"audience": "Aspiring entrepreneurs, startup founders and space-industry experts",
+"description": "Evening of expert insights, industry perspectives and networking on business opportunities and building startups in the Indian space sector.",
+"confidence": "high",
+"seenOn": [
+"Techsnap"
+]
+},
+{
+"title": "Life Skills with Gen AI by GenAIforYoungMinds",
+"date": "2026-12-26",
+"endDate": null,
+"time": "09:00-12:00",
+"venue": "QUBE CAFE, Jayanagar, Bengaluru",
+"area": "Jayanagar",
+"organizer": "GenAIforYoungMinds",
+"platform": "Other",
+"url": "https://www.district.in/events/1db23ed7-66df-46a8-8da3-7472ce1164e1-buy-tickets",
+"domain": "AI & ML",
+"tags": [
+"generative-ai",
+"workshop",
+"young-learners"
+],
+"price": "₹999",
+"perks": [],
+"audience": null,
+"description": "Ticketed morning generative-AI session by GenAIforYoungMinds at a Jayanagar cafe; details come from the aggregator listing because the ticket page could not be opened.",
+"confidence": "medium",
+"seenOn": [
+"Bengaluru2Go"
+]
+},
+{
+"title": "Global Startups Club | Startup Networking Bengaluru | 26 December",
+"date": "2026-12-26",
+"endDate": null,
+"time": "10:30-13:30",
+"venue": "2gethr @ORR, Tower B, Mantri Commercio, Outer Ring Road, Bellandur, Bengaluru",
+"area": "Bellandur",
+"organizer": "MOJO Capital",
+"platform": "Official site",
+"url": "https://bengaluru.globalstartups.club/cities/bengaluru/book/december-2026-12-26-bengaluru-startup-networking",
+"domain": "Startups",
+"tags": [
+"founders",
+"networking"
+],
+"price": "₹499",
+"perks": [],
+"audience": "Founders, entrepreneurs, business owners and professionals",
+"description": "In-person startup networking meetup where attendees introduce their businesses and exchange ideas with founders and professionals.",
+"confidence": "high",
+"seenOn": [
+"Bengaluru2Go"
+]
+},
+{
+"title": "Global Accelerator Vision Summit (GAVS 2026) - CXO Meet",
+"date": "2026-12-26",
+"endDate": null,
+"time": "17:00-22:00",
+"venue": "Bangalore Palace, Palace Cross Rd, Vasanth Nagar, Bengaluru 560006",
+"area": "Vasanth Nagar",
+"organizer": "GAVS (Global Accelerator Vision Summit)",
+"platform": "Luma",
+"url": "https://luma.com/m6ql20yb",
+"domain": "Enterprise",
+"tags": [
+"cxo",
+"leadership",
+"networking",
+"summit"
+],
+"price": "Free (approval required)",
+"perks": [],
+"audience": "CXO-only: senior executive leaders",
+"description": "CXO-only gathering of the Global Accelerator Vision Summit with conversations on emerging technologies, business transformation and partnerships.",
+"confidence": "high",
+"seenOn": [
+"Bengaluru2Go",
+"AllEvents Bangalore"
+]
+},
+{
+"title": "Founders & Investors Xplore by CEDAT (26 Dec)",
+"date": "2026-12-26",
+"endDate": null,
+"time": "3:00 PM - 6:00 PM IST",
+"venue": "Kaarya Shared Workspaces, 2nd Floor, 1st Phase, J P Nagar",
+"area": "J P Nagar",
+"organizer": "CEDAT (Startups & Entrepreneurs Network - SENEX)",
+"platform": "Meetup",
+"url": "https://www.meetup.com/startups-entrepreneurs-network-senex-by-cedat/events/317617325/",
+"domain": "Startups",
+"tags": [
+"founders",
+"investors",
+"pitching"
+],
+"price": "Free",
+"perks": [
+"Selected startups pitch live to investors"
+],
+"audience": "Founders, investors and ecosystem enablers",
+"description": "Talks by investors and founders plus a live pitching session for selected startups; pitch decks due 25 Dec.",
+"confidence": "high",
+"seenOn": [
+"meetup.com/find (Bangalore, all categories, date window)"
+]
+},
+{
+"title": "Evening with StartupFounders in HSR - Edition 03",
+"date": "2026-12-26",
+"endDate": null,
+"time": "18:00-19:00",
+"venue": "HSR Layout, Bengaluru (exact venue shared after registration approval)",
+"area": "HSR Layout",
+"organizer": "The Ecosystem Community",
+"platform": "Luma",
+"url": "https://luma.com/d4ee3sz2",
+"domain": "Startups",
+"tags": [
+"founders",
+"networking",
+"startups",
+"weekly"
+],
+"price": "Free (approval required)",
+"perks": [],
+"audience": "Startup founders (10-15 approved per edition)",
+"description": "Weekly one-hour sit-down where a small approved group of founders share their goals and problems and the help they are looking for.",
+"confidence": "medium",
+"seenOn": [
+"Bengaluru2Go"
+]
+},
+{
+"title": "AI Sec Day: Who's Hacking Your AI? Talk + Panel",
+"date": "2026-12-26",
+"endDate": null,
+"time": "16:30-19:00",
+"venue": null,
+"area": null,
+"organizer": "AI & Weekends (Priyanshu Ratnakar, Tushar Mehta)",
+"platform": "Other",
+"url": "https://aisecday.aiandweekends.com/",
+"domain": "Security",
+"tags": [
+"AI security",
+"prompt injection",
+"AI agents",
+"panel"
+],
+"price": "Free (approval required)",
+"perks": [],
+"audience": "CISOs, CXOs, founders, engineers, researchers and anyone curious about AI security",
+"description": "Talk by security researcher Dipanshu Parashar, then a panel and Q&A, on how AI products and agents get attacked and what small teams should fix first. The Bengaluru venue is sent to approved guests only.",
+"confidence": "medium",
+"seenOn": [
+"Offlyn"
+]
+},
+{
+"title": "AI House 1-Year Anniversary & Virtual AI House Launch Day",
+"date": "2026-12-26",
+"endDate": null,
+"time": "18:30-22:30",
+"venue": "AI House, HSR Layout, Bengaluru",
+"area": "HSR Layout",
+"organizer": "AI House, HiDevs",
+"platform": "Luma",
+"url": "https://luma.com/kq6e0ny6",
+"domain": "AI & ML",
+"tags": [
+"community",
+"AI builders",
+"networking",
+"launch"
+],
+"price": "Free (approval required)",
+"perks": [],
+"audience": "AI engineers, student builders, founders and open-source contributors",
+"description": "AI House marks its first year with an in-person mixer at its HSR Layout space, a tour of its new 3D virtual community and a look at 2027 plans. A virtual pass is also offered.",
+"confidence": "medium",
+"seenOn": [
+"AI House (Luma)"
+]
+},
+{
+"title": "AI Career Lab by TENCYS · Bengaluru",
+"date": "2026-12-26",
+"endDate": null,
+"time": "14:00-18:00",
+"venue": "Doddanakundi Industrial Area 2, Whitefield, Bengaluru (exact venue shared after registration approval)",
+"area": "Whitefield",
+"organizer": "TENCYS",
+"platform": "Luma",
+"url": "https://luma.com/08600dng",
+"domain": "AI & ML",
+"tags": [
+"agents",
+"careers",
+"hands-on",
+"workshop"
+],
+"price": "Free (approval required)",
+"perks": [],
+"audience": "Students, graduates and working professionals, 18 or older; needs a laptop and an active Claude Pro plan",
+"description": "Hands-on lab for 24 people: follow a real business process, find where AI helps, then build and demo an agent with TENCYS engineers.",
+"confidence": "medium",
+"seenOn": [
+"HeapHeapHurray",
+"Bengaluru2Go"
+]
+},
+{
 "title": "The Robotic Colloquium",
 "date": "2026-12-24",
 "endDate": null,
@@ -7119,7 +7837,7 @@
 "time": "15:00",
 "venue": "Bengaluru",
 "area": "HSR Layout",
-"organizer": null,
+"organizer": "Deepshikha Yadav",
 "platform": "Luma",
 "url": "https://luma.com/kx3rf7y6",
 "domain": "Product & Design",
@@ -7130,9 +7848,9 @@
 ],
 "price": "Free",
 "perks": [],
-"audience": null,
+"audience": "General / creative tech",
 "description": "Speculative/futures-thinking design workshop on music and AI.",
-"confidence": "medium",
+"confidence": "high",
 "seenOn": "bengaluru2go.in"
 },
 {

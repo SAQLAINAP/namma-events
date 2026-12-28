@@ -220,9 +220,9 @@
 "why": "image 404"
 },
 "https://cionow.in/retreat/bengaluru/": {
-"checked": "2026-12-23",
+"checked": "2026-12-28",
 "img": null,
-"why": "page 403"
+"why": "share image is only a logo"
 },
 "https://cubbon.run/": {
 "checked": "2026-12-19",
@@ -254,8 +254,18 @@
 "img": "https://echai.ventures/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTQ2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--60e2a56ec671b642ce955620e80574473d869e6f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxNjAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--6b478a64ee1d1eed50be1bdd66ac4a33b42e886f/eChai%20at%20Urban%20Vault.jpg",
 "why": "og:image"
 },
+"https://echai.ventures/events/bengaluru-startup-meetup-zero-to-founder-jan-02-2027": {
+"checked": "2026-12-28",
+"img": "https://echai.ventures/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTQ2OCwicHVyIjoiYmxvYl9pZCJ9fQ==--fd9560feaa8b7e80ba964319f3e939dd06169c89/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxNjAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--6b478a64ee1d1eed50be1bdd66ac4a33b42e886f/eChai%20Social.jpg",
+"why": "og:image"
+},
 "https://echai.ventures/events/echai-s-startup-open-house-in-bengaluru-dec-27-2026": {
 "checked": "2026-12-21",
+"img": "https://echai.ventures/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTQ2MiwicHVyIjoiYmxvYl9pZCJ9fQ==--e0dfd5ecee21cc9e64432c90d75f3e20eb1c6670/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxNjAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--6b478a64ee1d1eed50be1bdd66ac4a33b42e886f/eChai%20at%20House%20of%20Starts.jpg",
+"why": "og:image"
+},
+"https://echai.ventures/events/echai-s-startup-open-house-in-bengaluru-jan-03-2027": {
+"checked": "2026-12-28",
 "img": "https://echai.ventures/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTQ2MiwicHVyIjoiYmxvYl9pZCJ9fQ==--e0dfd5ecee21cc9e64432c90d75f3e20eb1c6670/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxNjAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--6b478a64ee1d1eed50be1bdd66ac4a33b42e886f/eChai%20at%20House%20of%20Starts.jpg",
 "why": "og:image"
 },
@@ -267,6 +277,11 @@
 "https://echai.ventures/events/echai-startup-demo-day-in-bengaluru-koramangala-edition-dec-26-2026": {
 "checked": "2026-12-23",
 "img": "https://echai.ventures/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTQ2OCwicHVyIjoiYmxvYl9pZCJ9fQ==--fd9560feaa8b7e80ba964319f3e939dd06169c89/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxNjAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--6b478a64ee1d1eed50be1bdd66ac4a33b42e886f/eChai%20Social.jpg",
+"why": "og:image"
+},
+"https://echai.ventures/events/how-founders-use-ai-jan-02-2027-4": {
+"checked": "2026-12-28",
+"img": "https://echai.ventures/rails/active_storage/representations/proxy/eyJfcmFpbHMiOnsiZGF0YSI6MTQ2NiwicHVyIjoiYmxvYl9pZCJ9fQ==--60e2a56ec671b642ce955620e80574473d869e6f/eyJfcmFpbHMiOnsiZGF0YSI6eyJmb3JtYXQiOiJqcGciLCJyZXNpemVfdG9fbGltaXQiOlsxNjAwLDgwMF19LCJwdXIiOiJ2YXJpYXRpb24ifX0=--6b478a64ee1d1eed50be1bdd66ac4a33b42e886f/eChai%20at%20Urban%20Vault.jpg",
 "why": "og:image"
 },
 "https://event.foundryco.com/cio-100-leadership-live-in/": {
@@ -400,9 +415,9 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/agam-band-three-forces-one-stage/et3qly3iit": {
-"checked": "2026-12-23",
-"img": null,
-"why": "page 403"
+"checked": "2026-12-28",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et3qly3iit-ujrsqhprsr-landscape.jpg",
+"why": "og:image"
 },
 "https://in.bookmyshow.com/events/arjun-janya-live-in-concerts/et963e2m6q": {
 "checked": "2026-12-19",
@@ -415,14 +430,14 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/deva-s-musical-tribute-gaana-habba/etin71nr27": {
-"checked": "2026-12-23",
+"checked": "2026-12-28",
 "img": null,
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/dharohar-ustad-shujaat-husain-khan-live-in-concert/eten53kn53": {
-"checked": "2026-12-23",
-"img": null,
-"why": "page 403"
+"checked": "2026-12-28",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/eten53kn53-sdtbjcqzsy-landscape.jpg",
+"why": "og:image"
 },
 "https://in.bookmyshow.com/events/dhvani-bhanushali-live-in-bengaluru/ET00511501": {
 "checked": "2026-12-19",
@@ -430,9 +445,9 @@
 "why": "og:image"
 },
 "https://in.bookmyshow.com/events/foo-fighters-india-tour-2027-bengaluru/ET00502948": {
-"checked": "2026-12-23",
-"img": null,
-"why": "page 403"
+"checked": "2026-12-28",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et00502948-aqgtsxdwvr-landscape.jpg",
+"why": "og:image"
 },
 "https://in.bookmyshow.com/events/gajendra-verma-mann-mera-tour-live-in-bengaluru/ET00523943": {
 "checked": "2026-12-19",
@@ -440,9 +455,9 @@
 "why": "og:image"
 },
 "https://in.bookmyshow.com/events/gotilo-india-tour-ft-aditya-gadhvi-bengaluru/etp2yee752": {
-"checked": "2026-12-23",
-"img": null,
-"why": "page 403"
+"checked": "2026-12-28",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/etp2yee752-hvzfuvcdja-landscape.jpg",
+"why": "og:image"
 },
 "https://in.bookmyshow.com/events/kaushiki-chakraborty-music-raag-rhythm-blr/et79n3v0ap": {
 "altTried": true,
@@ -452,12 +467,12 @@
 "why": "og:image of www.passly.in (same event; own page: page 403)"
 },
 "https://in.bookmyshow.com/events/khan-saab-roohdari-india-tour/et5x4p5tze": {
-"checked": "2026-12-23",
-"img": null,
-"why": "page 403"
+"checked": "2026-12-28",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et5x4p5tze-xfdstjwjre-landscape.jpg",
+"why": "og:image"
 },
 "https://in.bookmyshow.com/events/sajna-ve-sajna-gurdas-maan-tour-bengaluru/et892g5z27": {
-"checked": "2026-12-23",
+"checked": "2026-12-28",
 "img": null,
 "why": "page 403"
 },
@@ -474,14 +489,14 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/events/tcs-ruhaniyat-bengaluru/et6ny4hv4r": {
-"checked": "2026-12-23",
-"img": null,
-"why": "page 403"
+"checked": "2026-12-28",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et6ny4hv4r-clvmpjhmhv-landscape.jpg",
+"why": "og:image"
 },
 "https://in.bookmyshow.com/events/unlimited-31/et4q03apd7": {
-"checked": "2026-12-23",
-"img": null,
-"why": "page 403"
+"checked": "2026-12-28",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et4q03apd7-xnglhgtbuu-landscape.jpg",
+"why": "og:image"
 },
 "https://in.bookmyshow.com/events/vijay-antony-live-in-concert-bangalore/et73y88w6z": {
 "checked": "2026-12-19",
@@ -489,9 +504,9 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/sports/11-59-run/et0ha8q9t2": {
-"checked": "2026-12-23",
-"img": null,
-"why": "page 403"
+"checked": "2026-12-28",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et0ha8q9t2-efevnpxwvz-landscape.jpg",
+"why": "og:image"
 },
 "https://in.bookmyshow.com/sports/bangalore-5k-challenge-2026/ET00525588": {
 "checked": "2026-12-23",
@@ -499,9 +514,9 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/sports/burn-x-fit-marathon-2027/ET00525511": {
-"checked": "2026-12-23",
-"img": null,
-"why": "page 403"
+"checked": "2026-12-28",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et00525511-qxjbasdptd-landscape.jpg",
+"why": "og:image"
 },
 "https://in.bookmyshow.com/sports/cycling-club/etmbfs6o0h": {
 "checked": "2026-12-19",
@@ -509,9 +524,9 @@
 "why": "page 403"
 },
 "https://in.bookmyshow.com/sports/pride-run-2027/etno8xh8d5": {
-"checked": "2026-12-23",
+"checked": "2026-12-28",
 "img": null,
-"why": "page 403"
+"why": "no share image"
 },
 "https://indiaaifest.com/": {
 "checked": "2026-12-19",
@@ -685,6 +700,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/0z/5c7d7baf-7111-4316-8fbd-9d037c96fedb.png",
 "why": "og:image"
 },
+"https://luma.com/3mqdvqib": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2f/53d1f90f-dcb8-4f5a-9911-8668b38d4e5e.png",
+"why": "og:image"
+},
 "https://luma.com/3n342jgp": {
 "checked": "2026-12-23",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/90/97982de2-5395-402b-83a9-7eddecd65c70.png",
@@ -708,6 +728,11 @@
 "https://luma.com/5a5y0igr": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/pw/6674775c-1d13-413d-9313-fca97fe44d11.png",
+"why": "og:image"
+},
+"https://luma.com/5d3hd4k3": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/aa/03f3b70c-b2d7-470a-9b56-2997206fa06b.png",
 "why": "og:image"
 },
 "https://luma.com/5gpfz78w": {
@@ -770,9 +795,19 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/4r/a850b9cf-5aeb-49eb-a13c-d3db7c7f1edb.png",
 "why": "og:image"
 },
+"https://luma.com/9tuw99vp": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/7d/9d4154e7-6bcc-4bba-a541-238ed200fe20.png",
+"why": "og:image"
+},
 "https://luma.com/9yqqenri": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/b3/eab5aa67-49f8-480f-ad4d-65c183670f14.png",
+"why": "og:image"
+},
+"https://luma.com/FoFHandsOnLabBengaluru": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/3z/1c68acd0-857b-471d-a726-719ceea6e5b8.png",
 "why": "og:image"
 },
 "https://luma.com/HiringMela2026": {
@@ -808,6 +843,11 @@
 "https://luma.com/aiovercoffeejan2027": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/o4/b44f49db-7e1d-4e98-a7f7-71c2acab1dde.png",
+"why": "og:image"
+},
+"https://luma.com/angscv2x": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/8h/1cad8f47-feec-47db-b1b3-3f25a2bb4fd7.png",
 "why": "og:image"
 },
 "https://luma.com/avhxlwpu": {
@@ -863,6 +903,11 @@
 "https://luma.com/cy7a3u7z": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/e1/eb4b132d-9525-4817-a7cb-30e5a4876ac1.png",
+"why": "og:image"
+},
+"https://luma.com/d18zw9qv": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/dy/4f7838b6-e550-4202-bd3e-f466239c15b7.png",
 "why": "og:image"
 },
 "https://luma.com/d48b5i34": {
@@ -995,6 +1040,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hj/093aff1b-ae6e-43d9-b3fb-a674d1a978d9.png",
 "why": "og:image"
 },
+"https://luma.com/hlsvvr4s": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/u9/515de3c1-7e38-41d3-a604-c41513bd2ce3.png",
+"why": "og:image"
+},
 "https://luma.com/hs1ahssl": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wb/2c4fdb15-1117-4a9e-8d6c-a1b444754708.png",
@@ -1120,6 +1170,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/20/ce35cdae-7828-423e-b7fe-7a29225e40a3.png",
 "why": "og:image"
 },
+"https://luma.com/my1u7via": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/s9/da3623b8-b86e-4c41-8633-ea8096a9364b.png",
+"why": "og:image"
+},
 "https://luma.com/mysa6bo6": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/n5/4a805e00-41cb-4fd8-be95-14cae8365ffc.png",
@@ -1215,6 +1270,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ag/58c8cb4d-440e-4137-81d6-815b4643c1b4.png",
 "why": "og:image"
 },
+"https://luma.com/q4vlj14e": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/g9/649f92b4-1e05-4b44-ad4c-9305aecf4321.png",
+"why": "og:image"
+},
 "https://luma.com/qk9za6o0": {
 "checked": "2026-12-24",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/14/8b801b2c-2560-4096-85ca-44b3bf61b191.png",
@@ -1248,6 +1308,11 @@
 "https://luma.com/r48q4msm": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/43/89307824-0547-4527-95de-23f3251862e9.png",
+"why": "og:image"
+},
+"https://luma.com/r7ju1jge": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/2w/eaaaadf6-16c8-48e7-860f-59ef3b3b2e3e.png",
 "why": "og:image"
 },
 "https://luma.com/rjvg6uk4": {
@@ -1303,6 +1368,11 @@
 "https://luma.com/sybufdq1": {
 "checked": "2026-12-24",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/dv/0e442025-95d5-49d9-9c56-30ccab663964.png",
+"why": "og:image"
+},
+"https://luma.com/tfu3yl4j": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/wr/18f9e849-0bca-4f62-aa9f-0fa0c19cbcea.png",
 "why": "og:image"
 },
 "https://luma.com/tke0jatz": {
@@ -1423,6 +1493,11 @@
 "https://luma.com/yjxgtk2q": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/4b/facafa27-3188-45db-9c9f-7a2beca079e0.png",
+"why": "og:image"
+},
+"https://luma.com/yoc7b74t": {
+"checked": "2026-12-28",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ub/c3a9a2ce-7c65-42d1-95d5-2f29ebb1dcb0.png",
 "why": "og:image"
 },
 "https://luma.com/ywzs3j4p": {
@@ -1616,7 +1691,7 @@
 "why": "image 404"
 },
 "https://swe.org/calendar/we-local-bengaluru-india/": {
-"checked": "2026-12-23",
+"checked": "2026-12-28",
 "img": null,
 "why": "page 403"
 },
@@ -2036,7 +2111,7 @@
 "why": "og:image"
 },
 "https://www.imtex.in/": {
-"checked": "2026-12-23",
+"checked": "2026-12-28",
 "img": null,
 "why": "page 403"
 },
@@ -2511,7 +2586,7 @@
 "why": "og:image"
 },
 "https://www.racesindia.com/races/bengaluru-mountain-festival": {
-"checked": "2026-12-23",
+"checked": "2026-12-28",
 "img": null,
 "why": "page 403"
 },
