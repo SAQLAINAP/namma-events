@@ -1,0 +1,119 @@
+[
+ {
+  "title": "Aditya Rikhari: Meri Paro India Tour",
+  "artists": [
+   "Aditya Rikhari"
+  ],
+  "date": "2027-01-17",
+  "endDate": null,
+  "time": "6:00 PM",
+  "venue": "Phoenix Marketcity",
+  "area": "Whitefield",
+  "type": "Concert",
+  "genres": [
+   "Indie",
+   "Pop"
+  ],
+  "languages": [
+   "Hindi"
+  ],
+  "promoter": "Experience Entertainment",
+  "url": "https://hopzyx.com/event/aditya-rikhari-meri-paro-india-tour-bengaluru-2",
+  "tiers": [
+   {
+    "name": "P2 - General Access",
+    "price": 1919,
+    "status": "available"
+   },
+   {
+    "name": "P2 - Premium Access",
+    "price": 2879,
+    "status": "available"
+   },
+   {
+    "name": "Meri Paro Lounge Ticket",
+    "price": 4799,
+    "status": "available"
+   },
+   {
+    "name": "Gold Table (group table)",
+    "price": 48000,
+    "status": "available"
+   },
+   {
+    "name": "Platinum Table (group table)",
+    "price": 72000,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 1919,
+  "priceTo": 4799,
+  "priceNote": "Prices on HopzyX, 28 Dec 2026. Also sold on BookMyShow, where the price may differ.",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [
+   {
+    "city": "Guwahati",
+    "date": "2027-02-20",
+    "venue": "Sarusajai Stadium",
+    "url": "https://www.district.in/events/meri-paro-india-tour-aditya-rikhari-live-guwahati-2027-buy-tickets"
+   }
+  ],
+  "description": "The singer-songwriter behind Paaro, Sahiba and Samjho Na brings the Meri Paro India Tour to Bengaluru.",
+  "confidence": "high",
+  "checked": "2026-12-28",
+  "sourceUrls": [
+   "https://hopzyx.com/event/aditya-rikhari-meri-paro-india-tour-bengaluru-2",
+   "https://www.sc3ne.in/e/aditya-rikhari-s-meri-paro-india-tour-bengaluru",
+   "https://www.passly.in/events/adityarikhari-bengaluru"
+  ]
+ },
+ {
+  "title": "FOSS: Festival of Sound and Speed",
+  "artists": [],
+  "date": "2027-01-16",
+  "endDate": "2027-01-17",
+  "time": "4:00 PM",
+  "venue": "Airtel Arena (District Arena @ Terraform)",
+  "area": "Yelahanka",
+  "type": "Music festival",
+  "genres": [],
+  "languages": [],
+  "promoter": "Motorsport Inc",
+  "url": "https://www.district.in/events/festival-of-sound-and-speed-2026-buy-tickets",
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": "Tickets for the new January dates are not on sale yet.",
+  "signals": {
+   "headliner": "regional",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": false,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "description": "A two-day festival that mixes drifting and stunt shows with live music. It moved from November to 16 and 17 January, and the lineup for the new dates is not announced yet.",
+  "confidence": "medium",
+  "checked": "2026-12-28",
+  "sourceUrls": [
+   "https://www.district.in/events/festival-of-sound-and-speed-2026-buy-tickets",
+   "https://www.passly.in/events/foss-bengaluru"
+  ]
+ }
+]

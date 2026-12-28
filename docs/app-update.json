@@ -1,15 +1,15 @@
 {
  "web": {
-  "version": "730a0e523111",
+  "version": "81f5a3894bf9",
   "minBuild": 2,
   "files": [
    {
     "path": "index.html",
-    "sha256": "c3693af300ccd3a5e8babfaec0978368cc62348ce99bbbd09079163bf561b2df"
+    "sha256": "d7ba3e77286dc6c77f1040324f945cb4cae325a01644e9a10cd99bde1b005383"
    },
    {
     "path": "live.html",
-    "sha256": "a7d1f753fd44accf4b7d9c407845ab0efb6e277b3aa2703c2f720bc257cff8a5"
+    "sha256": "c1b06357606a0ced7f56d98e81745e83a7da6ab6cf4f8b57f348f0d928c4a582"
    },
    {
     "path": "vendor/qrcode.js",

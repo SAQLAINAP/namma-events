@@ -369,6 +369,11 @@
 "img": null,
 "why": "no share image"
 },
+"https://hopzyx.com/event/aditya-rikhari-meri-paro-india-tour-bengaluru-2": {
+"checked": "2026-12-28",
+"img": "https://hopzyx.com/event/aditya-rikhari-meri-paro-india-tour-bengaluru-2/og",
+"why": "og:image"
+},
 "https://hudle.in/events/bangalore-picklers-season-4/149671": {
 "checked": "2026-12-21",
 "img": "https://d3mt0x61rkkfy3.cloudfront.net/event/889cafd8-04ef-42d4-9049-d62365cf7081/original/1794304825-1000413518.jpg?v=b993ffa3358e2e0cfd4f4e13437e5507",
@@ -1878,6 +1883,11 @@
 "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets": {
 "checked": "2026-12-19",
 "img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M6G1DG13SDWWH1S2C3QA9T9R.jpeg",
+"why": "og:image"
+},
+"https://www.district.in/events/festival-of-sound-and-speed-2026-buy-tickets": {
+"checked": "2026-12-28",
+"img": "https://cdn.district.in/assets/events/publisher/event_cover_image_horizontal/01M3VJH6E8XQV45MCVA0QXBRAW.jpeg",
 "why": "og:image"
 },
 "https://www.district.in/events/francis-mercier-live-cavore-dec23-2026-buy-tickets": {

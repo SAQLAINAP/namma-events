@@ -1,5 +1,316 @@
 [
 {
+"title": "Raghu Dixit Live in Concert – Christmas Market at Ranch",
+"artists": [
+"Raghu Dixit"
+],
+"date": "2026-12-27",
+"endDate": null,
+"time": "6:30 PM",
+"venue": "Ranch, Big Banyan Vineyard & Resort",
+"area": "Off Mysore Road",
+"type": "Concert",
+"genres": [
+"Folk & Fusion",
+"Indie"
+],
+"languages": [
+"Kannada",
+"Multilingual"
+],
+"promoter": "Big Banyan Vineyard (Ranch)",
+"url": "https://in.bookmyshow.com/activities/raghu-dixit-live-in-concert/et908p2c6h",
+"platform": "BookMyShow",
+"tiers": [
+{
+"name": "Phase 2",
+"price": 1999,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Fan Pit Phase 2",
+"price": 2999,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Group of 5 General Pass",
+"price": 8999,
+"status": "unknown",
+"pkg": true
+},
+{
+"name": "Group of 5 Fanpit",
+"price": 13499,
+"status": "unknown",
+"pkg": true
+},
+{
+"name": "Group of 10 General",
+"price": 16999,
+"status": "unknown",
+"pkg": true
+},
+{
+"name": "Group of 10 Fanpit",
+"price": 25499,
+"status": "unknown",
+"pkg": true
+}
+],
+"priceFrom": 1999,
+"priceTo": 2999,
+"priceNote": "From the official BookMyShow page on 2026-12-23: ₹1,999 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+"signals": {
+"headliner": "national",
+"capacity": null,
+"soldOutTiers": 0,
+"fastFilling": false,
+"redditThreads": 0,
+"redditUrls": []
+},
+"resale": {
+"level": "none",
+"where": []
+},
+"elsewhere": [],
+"description": "Raghu Dixit plays an open-air evening concert as part of the European-themed Christmas Market 2026 at Ranch, Big Banyan Vineyard.",
+"confidence": "medium",
+"checked": "2026-12-19",
+"sourceUrls": [
+"https://allevents.in/bangalore/raghu-dixit-concert-in-christmas-market-at-ranch/3900031065179918"
+],
+"free": false,
+"tier": 3,
+"typical": 1999,
+"availability": "On sale",
+"hype": {
+"score": 25,
+"label": "Warm",
+"why": [
+[
+"National headliner",
+25
+]
+]
+}
+},
+{
+"title": "BLOND:ISH Live | Cavore",
+"artists": [
+"BLOND:ISH"
+],
+"date": "2026-12-25",
+"endDate": null,
+"time": "8:00 PM",
+"venue": "Cavore",
+"area": "Shanti Nagar",
+"type": "DJ & EDM",
+"genres": [
+"House & Techno"
+],
+"languages": [
+"Instrumental"
+],
+"promoter": "Cavore",
+"url": "https://www.district.in/events/blondish-live-cavore-dec25-2026-buy-tickets",
+"platform": "District",
+"tiers": [
+{
+"name": "Female Pass ",
+"price": 2000,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Phase 1 - COUPLES ",
+"price": 2500,
+"status": "sold out",
+"pkg": false
+},
+{
+"name": "Phase 2 - COUPLES ",
+"price": 3500,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Phase 1 – STAGS ",
+"price": 4000,
+"status": "sold out",
+"pkg": false
+},
+{
+"name": "Phase 2 – STAGS ",
+"price": 5000,
+"status": "available",
+"pkg": false
+},
+{
+"name": "VIP Pass",
+"price": 5000,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Backstage Access",
+"price": 10000,
+"status": "available",
+"pkg": false
+}
+],
+"priceFrom": 2000,
+"priceTo": 10000,
+"priceNote": "From the official District page on 2026-12-23: ₹2,000 for the cheapest seat on sale now.",
+"signals": {
+"headliner": "international",
+"capacity": null,
+"soldOutTiers": 0,
+"fastFilling": false,
+"redditThreads": 0,
+"redditUrls": []
+},
+"resale": {
+"level": "none",
+"where": []
+},
+"elsewhere": [],
+"description": "Canadian house DJ BLOND:ISH opens a four-city India run with a Christmas-night set at Cavore (8 PM–1 AM, 21+).",
+"confidence": "medium",
+"checked": "2026-12-19",
+"sourceUrls": [
+"https://discography.in/articles/concerts-in-bangalore-2026",
+"https://www.district.in/events/blondish-live-cavore-dec25-2026-buy-tickets"
+],
+"free": false,
+"tier": 3,
+"typical": 4000,
+"availability": "Selling fast",
+"hype": {
+"score": 44,
+"label": "Buzzing",
+"why": [
+[
+"International headliner",
+30
+],
+[
+"2 ticket tiers sold out",
+14
+]
+]
+}
+},
+{
+"title": "Francis Mercier Live | Cavore (Solèy India Tour)",
+"artists": [
+"Francis Mercier"
+],
+"date": "2026-12-23",
+"endDate": null,
+"time": "8:00 PM",
+"venue": "Cavore",
+"area": "Shanti Nagar",
+"type": "DJ & EDM",
+"genres": [
+"House & Techno",
+"EDM"
+],
+"languages": [
+"Instrumental"
+],
+"promoter": "Cavore",
+"url": "https://www.district.in/events/francis-mercier-live-cavore-dec23-2026-buy-tickets",
+"platform": "District",
+"tiers": [
+{
+"name": "Female Pass ",
+"price": 2000,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Couple | Phase 1",
+"price": 2500,
+"status": "sold out",
+"pkg": true
+},
+{
+"name": "Couple | Phase 2",
+"price": 3500,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Stag | Phase 1",
+"price": 4000,
+"status": "sold out",
+"pkg": false
+},
+{
+"name": "Stag | Phase 2",
+"price": 5000,
+"status": "available",
+"pkg": false
+},
+{
+"name": "VIP Pass",
+"price": 5000,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Backstage Access",
+"price": 10000,
+"status": "available",
+"pkg": false
+}
+],
+"priceFrom": 2000,
+"priceTo": 10000,
+"priceNote": "From the official District page on 2026-12-23: ₹2,000 for the cheapest seat on sale now.",
+"signals": {
+"headliner": "international",
+"capacity": null,
+"soldOutTiers": 0,
+"fastFilling": false,
+"redditThreads": 0,
+"redditUrls": []
+},
+"resale": {
+"level": "none",
+"where": []
+},
+"elsewhere": [],
+"description": "Grammy-nominated Haitian-American DJ Francis Mercier brings his Solèy party to Cavore as the first stop of a five-city India tour (8 PM–1 AM).",
+"confidence": "medium",
+"checked": "2026-12-19",
+"sourceUrls": [
+"https://rollingstoneindia.com/gigscalendar/",
+"https://www.newkerala.com/news/a/dj-francis-mercier-announces-five-city-india-tour-december-873.htm",
+"https://www.district.in/events/francis-mercier-live-cavore-dec23-2026-buy-tickets"
+],
+"free": false,
+"tier": 3,
+"typical": 5000,
+"availability": "Selling fast",
+"hype": {
+"score": 44,
+"label": "Buzzing",
+"why": [
+[
+"International headliner",
+30
+],
+[
+"2 ticket tiers sold out",
+14
+]
+]
+}
+},
+{
 "title": "Sunburn Arena ft. The Chainsmokers",
 "artists": [
 "The Chainsmokers"
