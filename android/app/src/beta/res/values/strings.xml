@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Namma Beta</string>
+    <string name="title_activity_main">Namma Beta</string>
+    <string name="package_name">io.github.saqlainap.nammatechevents.beta</string>
+    <string name="custom_url_scheme">io.github.saqlainap.nammatechevents.beta</string>
+    <string name="widget_desc">Your next events in Bengaluru, from the beta app</string>
+</resources>
