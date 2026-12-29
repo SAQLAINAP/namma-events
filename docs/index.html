@@ -599,6 +599,7 @@ details.custom .set-row{padding:10px 0}.swatches{gap:8px}.swatches .swatch{width
 .pf:has(>img.pic)>.tp{visibility:hidden}
 .tp{position:absolute;inset:0;width:100%;height:100%;display:block;font-family:var(--f-sans);font-weight:800;font-stretch:75%}
 .tp-o{font-weight:600;font-stretch:100%;letter-spacing:0}
+.tp-e{font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;font-weight:400;font-stretch:100%}
 .past .pf{opacity:.55}
 
 /* top bar */
@@ -992,13 +993,78 @@ function posterWords(e){
   }
   return DOM_WORD[e.domain]||["MEET","UP"];
 }
-/* each word is fitted edge to edge, then stretched upwards, the way wood type fills a bill */
-function wordArt(W,[bg,ink],foot){
-  const H=((foot?70:84)-(W.length-1)*5)/W.length; let y=8; if(!foot){ const u=W.reduce((s,w)=>{ const fs=Math.min(H/.68,86/(w.length*.44)); return s+fs*.68*Math.min(2.1,H/(fs*.68)); },(W.length-1)*5); y=(100-u)/2; }
-  const t=W.map(w=>{ const n=w.length, fs=Math.min(H/.68,86/(n*.44)), sy=Math.min(2.1,H/(fs*.68)), cap=fs*.68*sy; y+=cap; const s=`<text transform="translate(7 ${y.toFixed(2)}) scale(1 ${sy.toFixed(3)})" font-size="${fs.toFixed(2)}" textLength="86" lengthAdjust="spacingAndGlyphs">${esc(w)}</text>`; y+=5; return s; }).join("");
-  return `<svg class="tp" viewBox="0 0 100 100" aria-hidden="true" style="background:${bg};fill:${ink}">${t}${foot?`<text class="tp-o" x="7" y="93.5" font-size="6.6">${esc(foot.length>30?foot.slice(0,29).trim()+"…":foot)}</text>`:""}</svg>`;
+/* the name at the foot of a cover: broken over up to three lines by the real width of its letters, smaller if one word is still too long */
+const CW = c => /[',]/.test(c)?.21:/[ !.:;Iijl|’]/.test(c)?.25:/[()1f\-]/.test(c)?.37:/[Jrt\/?cs]/.test(c)?.44:/[27Lz3 5CEFSZaegkovxy+]/.test(c)?.53:/[0-9TYbdhnpqu–]/.test(c)?.58:/[ABDGKPRVXHNOQU&]/.test(c)?.65:/[mwMW@%—…]/.test(c)?.85:.95;
+const textW = (s,fs) => [...s].reduce((w,c)=>w+CW(c),0)*fs;
+function footLines(s){
+  const W=s.replace(/\s+/g," ").trim().split(" "); let fs=6.4;
+  const fit=()=>{ const L=[""]; for(const w of W){ const n=L[L.length-1]?L[L.length-1]+" "+w:w; if(textW(n,fs)<=86||!L[L.length-1]) L[L.length-1]=n; else L.push(w); } return L; };
+  let L=fit(); while((L.length>3||L.some(l=>textW(l,fs)>86))&&fs>5.2){ fs-=.3; L=fit(); }
+  if(L.length>3){ L=L.slice(0,3); L[2]+=" …"; }
+  L=L.map(l=>{ if(textW(l,fs)<=86) return l; let c=[...l]; while(c.length>4&&textW(c.join("")+"…",fs)>86) c.pop(); return c.join("").trim()+"…"; });
+  /* no lonely last word: move one down when the line above can spare it */
+  const n=L.length; if(n>1&&!/ /.test(L[n-1])&&L[n-1].length<8){ const p=L[n-2].split(" "); if(p.length>2){ const m=p.pop()+" "+L[n-1]; if(textW(m,fs)<=86){ L[n-2]=p.join(" "); L[n-1]=m; } } }
+  return {L,fs,top:93-(n-1)*fs*1.16-fs*.72};
 }
-function typePoster(e){ const W=posterWords(e), org=realOrg(e.organizer)||(placeText(e).length<=30?placeText(e):"Bengaluru"); return wordArt(W,INKS[hashOf(org+W.join(""))%INKS.length],org); }
+const footArt = f => f?`<g class="tp-o" font-size="${f.fs.toFixed(1)}">${f.L.map((l,i)=>`<text x="7" y="${(93-(f.L.length-1-i)*f.fs*1.16).toFixed(1)}">${esc(l)}</text>`).join("")}</g>`:"";
+const svgArt = ([bg,ink],inner) => `<svg class="tp" viewBox="0 0 100 100" aria-hidden="true" style="background:${bg};fill:${ink}">${inner}</svg>`;
+/* one word fitted from x, w wide and at most h tall, then stretched upwards, the way wood type fills a bill. Returns its height too */
+function typeLine(w,x,y,wd,h){ const fs=Math.min(h/.68,wd/([...w].length*.44)), sy=Math.min(2.1,h/(fs*.68)), cap=fs*.68*sy;
+  return [cap,`<text transform="translate(${x.toFixed(2)} ${(y+cap).toFixed(2)}) scale(1 ${sy.toFixed(3)})" font-size="${fs.toFixed(2)}" textLength="${wd.toFixed(2)}" lengthAdjust="spacingAndGlyphs">${esc(w)}</text>`]; }
+function wordArt(W,ink,foot){
+  const f=foot?footLines(foot):null, B=f?f.top-8:92, H=(B-8-(W.length-1)*5)/W.length; let y=8;
+  { const u=W.reduce((s,w)=>s+typeLine(w,7,0,86,H)[0],(W.length-1)*5); y=f?8+(B-8-u)/2:(100-u)/2; }
+  return svgArt(ink,W.map(w=>{ const [c,s]=typeLine(w,7,y,86,H); y+=c+5; return s; }).join("")+footArt(f));
+}
+/* a word that keeps coming back (cloud, hack, run) is shown in emoji instead, in a different set, order, arrangement and colour each time */
+const EMO = {
+  AI:"🤖 🧠 ✨ 💬 🔮 💡", CLOUD:"☁️ ⛅ 🌧️ 🌩️ ☔ 🌦️", DATA:"📊 📈 🧮 🔢 📉 🔍", CODE:"💻 ⌨️ 🐛 🧩 ⚙️ 🖥️", CYBER:"🔒 🛡️ 🔑 🕵️ 👾 🚨", WEB3:"💎 🌐 🔗 🧊 🦊 🚀",
+  DESIGN:"🎨 ✏️ 📐 🖌️ 💡 🧩", STARTUPS:"🚀 🦄 💡 🌱 📈 🤝", HARDWARE:"🔌 🔋 🤖 📡 🔧 💡", EXPO:"🎪 🎤 🤝 🏢 🎟️ 🌐",
+  HACKATHON:"💻 ⚡ 🍕 🏆 ☕ 🧠", SUMMIT:"🏔️ 🎤 🚩 ⛰️ 🎟️ 🔭", WORKSHOP:"🛠️ ✏️ 🧰 📓 💡 🔧", MEETUP:"👋 ☕ 💬 🤝 🍕 🎈",
+  RUN:"🏃 👟 💨 🏅 ⏱️ ⚡", TRAIL:"⛰️ 🌲 👟 🍃 ⛺ 🥾", RUNCLUB:"👟 🏃 ☕ 🎉 🤝 💨", HYROX:"🏋️ 💪 🔥 🏃 ⏱️ 🏅", RACE:"🔥 🚧 🏁 💪 🏃 🏅", TRI:"🏊 🚴 🏃 🌊 🏅 ⏱️",
+  RIDE:"🚴 🚲 ⛰️ ☀️ 💨 🏅", WALK:"🚶 🌳 👟 🍃 🌤️ ☕", SWIM:"🏊 🌊 💦 🐟 🏅 💧", LIFT:"🏋️ 💪 🔥 🏅 ⏱️ ⚡", PLAYOFFS:"🏆 🥇 🔥 🏅 ⚡ 🎯",
+  BADMINTON:"🏸 🏆 🏸 🔥 🏸 🥇", TENNIS:"🎾 🏆 🎾 ☀️ 🎾 🥇", TABLETENNIS:"🏓 🏆 🏓 ⚡ 🏓 🥇", PICKLEBALL:"🥒 🏓 🥒 🏆 🏓 ☀️", PADEL:"🎾 🏆 🎾 🔥 🎾 🌴", SQUASH:"🎾 ⚡ 🎾 🏆 🎾 🔥", FOOTBALL:"⚽ 🥅 ⚽ 🏆 ⚽ 🔥",
+  CRICKET:"🏏 🏆 🏏 ☀️ 🏏 🔥", VOLLEYBALL:"🏐 🏆 🏐 🔥 🏐 ☀️", THROWBALL:"🏐 🥇 🏐 🏆 🏐 ⚡", BASKETBALL:"🏀 🏆 🏀 🔥 🏀 ⚡", FRISBEE:"🥏 🌳 🥏 ☀️ 🥏 🏆", KABADDI:"🤼 🏆 💪 🔥 🤼 🥇" };
+const emoOf = W => { const k=W.join("").replace(/ /g,""); return (EMO[k]||(/^\d/.test(k)?EMO.RUN:EMO.MEETUP)).split(" "); };
+const em = (c,x,y,s,r=0) => `<text class="tp-e" text-anchor="middle" font-size="${s.toFixed(1)}" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r})" y="${(s*.35).toFixed(1)}">${c}</text>`;
+/* the word on one line: SUM + MIT is one word, RUN + CLUB is two */
+const oneLine = W => W.join(/^(RUN|TABLE)$/.test(W[0])&&W[1]?" ":"");
+/* the arrangements. W word lines, E six emoji (first one leads), B bottom of the free space, q a small number to vary with */
+const LAY = {
+  /* a letter O made of stacked emoji; words without an O get the emoji as a column beside them */
+  letter(W,E,B,q){ if(W.some(w=>w.length>6)) return LAY.shelf(W,E,B,q); const H=(B-8-(W.length-1)*5)/W.length, hOf=w=>Math.min(H,86/(w.length+(w.slice(1,-1).includes("O")?0:1))*3.1); let y=8+(B-8-(W.length-1)*5-W.reduce((s,w)=>s+hOf(w),0))/2, k=0; return W.map(w=>{ const n=w.length, i=w.slice(1,-1).includes("O")?w.lastIndexOf("O",n-2):-1, c=86/(n+(i<0?1:0)), at=i<0?(q%2?0:n):i, h=hOf(w), g=.05*c, out=[];
+      const L=i<0?(at?w:""):w.slice(0,i), R=i<0?(at?"":w):w.slice(i+1); let x=7;
+      if(L){ out.push(typeLine(L,x,y,c*L.length-g,h)[1]); x+=c*L.length; }
+      const m=Math.max(1,Math.min(3,Math.round(h/(c*1.05)))), s=Math.min(c*.86,h/m*.86,34); for(let j=0;j<m;j++) out.push(em(E[k++%6],x+c/2,y+h*(j+.5)/m,s));
+      x+=c; if(R) out.push(typeLine(R,x+g,y,c*R.length-g,h)[1]); y+=h+5; return out.join(""); }).join(""); },
+  hero(W,E,B,q){ const w=oneLine(W), h=(B-8)*.32, s=Math.min(42,(B-8)*.56), [c,t]=typeLine(w,7,B-h,86,h); return em(E[0],[50,30,70][q%3],8+(B-8-h)*.47,s,[0,-10,10][q%3])+(q%3?em(E[1],[0,74,26][q%3],8+(B-8-h)*.55,s*.5,[0,12,-12][q%3]):"")+t; },
+  steps(W,E,B,q){ const h=B-8, f=q%2; return [[.2,.76,20],[.47,.55,27],[.79,.27,34]].map(([x,y,s],i)=>em(E[i],7+86*(f?1-x:x),8+h*y,s*Math.min(1,h/70),(f?1:-1)*6)).join(""); },
+  grid(W,E,B,q){ const h=B-8, r=h>66?3:2, c=q%2?4:3, s=Math.min(86/c,h/r)*.7; let o=""; for(let j=0;j<r;j++) for(let i=0;i<c;i++) o+=em(E[(i+j*(c===3?2:3)+(q%3)*j)%6],7+86*(i+.5)/c,8+h*(j+.5)/r,s); return o; },
+  rain(W,E,B,q){ const h=B-8, s=Math.min(40,h*.55); let o=em(E[0],50,8+h*.3,s); for(let i=0;i<7;i++){ const up=i<4; o+=em(E[1+q%2],up?17+i*22:28+(i-4)*22,8+h*(up?.72:.92),11.5,q%2?0:8); } return o; },
+  bands(W,E,B,q){ const h=B-8, w=oneLine(W), wh=h*.42, a=(h-wh)/2, s=Math.min(16,a*.78), row=(y,o)=>[0,1,2,3].map(i=>em(E[(i+o)%6],7+86*(i+.5)/4,y,s)).join(""); const [c,t]=typeLine(w,7,0,86,wh), y=8+a+(wh-c)/2; return row(y-a*.52,0)+typeLine(w,7,y,86,wh)[1]+row(y+c+a*.52,q%2?2:3); },
+  pair(W,E,B,q){ const h=B-8, s=Math.min(44,h*.62), f=q%2; return em(E[1],f?32:68,8+h*.67,s*.86,f?-12:12)+em(E[0],f?65:35,8+h*.34,s,f?10:-10); },
+  orbit(W,E,B,q){ const h=B-8, R=h*.4, cy=8+h/2; let o=em(E[0],50,cy,Math.min(34,h*.44)); for(let i=0;i<5;i++){ const a=Math.PI*2*(i/5)-Math.PI/2*(q%2?1:-1); o+=em(E[1+i],50+Math.cos(a)*(q%2?37:39),cy+Math.sin(a)*R,12.5); } return o; },
+  shelf(W,E,B,q){ const h=B-8, w=oneLine(W), wh=h*.5, [c,t]=typeLine(w,7,8,86,wh); return t+[0,1,2].map(i=>em(E[i],7+86*(i+.5)/3,8+c+(h-c)*.56,Math.min(24,(h-c)*.7),[-6,0,6][i])).join(""); }
+};
+const LAYS=Object.keys(LAY), WORDY=["letter","hero","bands","shelf"];
+/* who gets which cover. Worked out once per list: an event keeps its own choice unless a cover near it on the page already looks like that */
+let coverPlan=null, coverFor=null;
+const coverId = e => (e.url||"")+e.title+e.date;
+function coverPick(e,W,near){ const word=W.join(""), h=hashOf(coverId(e)), L=/^\d/.test(word)?WORDY:LAYS, E=emoOf(W); let best=null;
+  for(let t=0;t<40;t++){ const v=(h+t*2654435761)>>>0, p={word,lay:L[v%L.length],lead:(v>>>8)%6,ink:(v>>>12)%INKS.length,q:(v>>>16)%6,flip:(v>>>20)&1};
+    const cost=near.reduce((s,n,i)=>s+(n.ink===p.ink&&i<3?3:0)+(n.word===word?(n.lay===p.lay?4:0)+(E[n.lead]===E[p.lead]&&i<4?1:0):0),0); if(!best||cost<best.cost) best={...p,cost}; if(!cost) break; }
+  return best; }
+function planCovers(){
+  coverFor=EVENTS; coverPlan=new Map(); const L=EVENTS.filter(e=>!picUrl(e)).map(e=>[e,posterWords(e)]).sort((a,b)=>a[0].date<b[0].date?-1:a[0].date>b[0].date?1:0), n={}, last=[];
+  for(const [,W] of L) n[W.join("")]=(n[W.join("")]||0)+1;
+  for(const [e,W] of L){ const p=coverPick(e,W,last); p.plain=n[W.join("")]<2; coverPlan.set(coverId(e),p); last.unshift(p); if(last.length>7) last.pop(); }
+}
+function typePoster(e){
+  if(coverFor!==EVENTS) planCovers();
+  const W=posterWords(e), org=realOrg(e.organizer)||placeText(e), p=coverPlan.get(coverId(e))||coverPick(e,W,[]), ink=INKS[p.ink]; if(p.plain) return wordArt(W,ink,org);
+  const E=emoOf(W), o=E.map((_,i)=>E[(p.lead+(p.flip?6-i:i))%6]), f=footLines(org);
+  return svgArt(ink,LAY[p.lay](W,o,f.top-8,p.q)+footArt(f));
+}
 const TILE_WORD = {"Startups":["FOUN","DERS"],"5K/10K & Fun runs":["10K"],"Marathon & Half":["42K"],"Run clubs & Group runs":["RUN","CLUB"],"Racquet & Team tournaments":["PLAY"],"Product & Design":["DE","SIGN"]};
 const cover = typePoster;
 const artKind = u => /lumacdn\.com\/.*event-social/.test(u)?"lu":/offlyn\.life/.test(u)?"of":"";
@@ -1562,7 +1628,7 @@ async function afterData(){ await checkNewEvents(); await scheduleDigests(); awa
    started up fine; one that fails is skipped and the app stays on the copy that worked.
    The APK itself (icon, name, native features): app-update.json names the newest release; an older APK shows a bar
    that downloads it. Installing a new APK goes back to the pages built into it (Capacitor resets on a new binary). */
-const WEB_VER = /*WEBVER*/"fdd74146c7ef"/*ENDWEBVER*/;
+const WEB_VER = /*WEBVER*/"e1f882bd5192"/*ENDWEBVER*/;
 const UPD_URL = "https://saqlainap.github.io/namma-events/app-update.json";
 const WEBVIEW = () => PLUG.WebView;
 function updBar(html,label,act){
