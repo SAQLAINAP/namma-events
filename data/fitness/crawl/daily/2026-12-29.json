@@ -1,0 +1,55 @@
+[
+ {
+  "title": "Easy Sunday Walk & Conversation at Sankey Tank",
+  "date": "2027-01-03",
+  "endDate": null,
+  "time": "07:00-08:30",
+  "venue": "Sankey Tank, Kodandarampura, Malleshwaram",
+  "area": "Malleshwaram",
+  "organizer": "Bangalore 40+ Social Circle",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/bangalore-40-social-circle/events/317985590/",
+  "domain": "Walks & Walkathons",
+  "tags": [
+   "walk",
+   "social",
+   "weekly",
+   "recurring"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "Open to all; group is aimed at 40+",
+  "description": "Relaxed social walk around Sankey Tank with no set pace or distance. Repeats every Sunday until 12 Mar 2027.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup – Bangalore running"
+  ]
+ },
+ {
+  "title": "Hello, 2027! – E-City (3K Run & Games)",
+  "date": "2027-01-01",
+  "endDate": null,
+  "time": "16:00",
+  "venue": "Dinklr Pickleball, Electronic City",
+  "area": "Electronic City",
+  "organizer": "Chal Yaaar Run Club",
+  "platform": "Endorfin",
+  "url": "https://www.endorfin.run/clubs/chalyaaar/events/b25bf08c-a5db-4624-b417-f0e2b75500cd",
+  "domain": "Run clubs & Group runs",
+  "tags": [
+   "run club",
+   "3k",
+   "new year",
+   "pickleball",
+   "social"
+  ],
+  "price": "Free to RSVP",
+  "perks": [],
+  "audience": null,
+  "description": "New Year's Day evening with the Chal Yaaar run club: a 3K run followed by pickleball, beach volleyball, a bonfire and jamming.",
+  "confidence": "high",
+  "seenOn": [
+   "Endorfin – Bengaluru run clubs"
+  ]
+ }
+]

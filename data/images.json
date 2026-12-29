@@ -409,6 +409,11 @@
 "img": "https://gafx.in/img/banner/gafx-banner.jpeg",
 "why": "og:image"
 },
+"https://gdg.community.dev/events/details/google-gdg-on-campus-nitte-meenakshi-institute-of-technology-bengaluru-india-presents-unleashing-ai-with-google-gemini-and-antigravity/": {
+"checked": "2026-12-29",
+"img": "https://res.cloudinary.com/startup-grind/image/upload/c_fill,dpr_2.0,f_auto,g_center,h_900,q_auto:good,w_1200/v1/gcs/platform-data-goog/contentbuilder/GDG_Bevy_SocialSharingThumbnail_KFxxrrs.png",
+"why": "og:image:secure_url"
+},
 "https://greenmarathon.in/cities/bengaluru.html": {
 "checked": "2026-12-19",
 "img": null,
@@ -1720,6 +1725,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/kd/0b06df35-3717-42e1-a0cc-83cbd1cd6174.png",
 "why": "og:image"
 },
+"https://luma.com/z8pjieah": {
+"checked": "2026-12-29",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/ta/b62d2337-4e8b-4176-8ec5-486571c543c2.png",
+"why": "og:image"
+},
 "https://luma.com/zojyqlj3": {
 "checked": "2026-12-21",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/5a/63af2f4f-c0fa-4b72-a100-346d9849099f.png",
@@ -2310,6 +2320,11 @@
 "img": null,
 "why": "image host's robots.txt says no"
 },
+"https://www.endorfin.run/clubs/chalyaaar/events/b25bf08c-a5db-4624-b417-f0e2b75500cd": {
+"checked": "2026-12-29",
+"img": "https://www.endorfin.run/clubs/chalyaaar/events/b25bf08c-a5db-4624-b417-f0e2b75500cd/opengraph-image?6f7644bb090512f3",
+"why": "og:image"
+},
 "https://www.endorfin.run/clubs/daudrunclub/events/1345fe3e-3de6-4634-b7e2-99d1059649bf": {
 "checked": "2026-12-19",
 "img": null,
@@ -2535,6 +2550,11 @@
 "img": null,
 "why": "image host's robots.txt says no"
 },
+"https://www.meetup.com/aws-sbg-at-east-point-college-of-eng-and-tech/events/318005005/": {
+"checked": "2026-12-29",
+"img": null,
+"why": "image host's robots.txt says no"
+},
 "https://www.meetup.com/aws-sbg-at-sri-sairam-college-of-engineering/events/317875251/": {
 "checked": "2026-12-23",
 "img": null,
@@ -2552,6 +2572,11 @@
 },
 "https://www.meetup.com/banashankari-cycling/events/317893063/": {
 "checked": "2026-12-24",
+"img": null,
+"why": "image host's robots.txt says no"
+},
+"https://www.meetup.com/bangalore-40-social-circle/events/317985590/": {
+"checked": "2026-12-29",
 "img": null,
 "why": "image host's robots.txt says no"
 },
@@ -2627,6 +2652,11 @@
 },
 "https://www.meetup.com/geekyants-events-meetup-group/events/317574640/": {
 "checked": "2026-12-19",
+"img": null,
+"why": "image host's robots.txt says no"
+},
+"https://www.meetup.com/global-startups-club-bangalore/events/318004718/": {
+"checked": "2026-12-29",
 "img": null,
 "why": "image host's robots.txt says no"
 },

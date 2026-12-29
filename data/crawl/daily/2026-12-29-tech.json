@@ -1,0 +1,104 @@
+[
+ {
+  "title": "Sandbox #13: Nights & Weekends",
+  "date": "2027-01-03",
+  "endDate": null,
+  "time": "19:00-22:00",
+  "venue": "Tapas Reading Cafe, 2nd Floor, 2628, 27th Main Rd, above Juice Junction, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Aretaxia (RB Bharath)",
+  "platform": "Luma",
+  "url": "https://luma.com/z8pjieah",
+  "domain": "Startups",
+  "tags": [
+   "co-working",
+   "side projects",
+   "demos",
+   "builders"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Anyone working on a project or wanting to see what others are building",
+  "description": "Weekly co-working and demo session where people work on their own projects, show progress and swap feedback.",
+  "confidence": "high",
+  "seenOn": [
+   "Hidden Events"
+  ]
+ },
+ {
+  "title": "Unleashing AI with Google Gemini and Antigravity",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "09:30-13:00",
+  "venue": "Nitte Meenakshi Institute of Technology, BSF Road, Bengaluru 560064",
+  "area": "Yelahanka",
+  "organizer": "GDG on Campus Nitte Meenakshi Institute of Technology",
+  "platform": "GDG Community",
+  "url": "https://gdg.community.dev/events/details/google-gdg-on-campus-nitte-meenakshi-institute-of-technology-bengaluru-india-presents-unleashing-ai-with-google-gemini-and-antigravity/",
+  "domain": "AI & ML",
+  "tags": [
+   "Gemini",
+   "Antigravity",
+   "context engineering",
+   "hands-on workshop"
+  ],
+  "price": "Free",
+  "perks": [],
+  "audience": "Developers, engineers, product managers, analysts and tech enthusiasts; no prior experience needed, bring a laptop",
+  "description": "Hands-on workshop on using Google Gemini and Antigravity together, connecting AI to existing tools and data, and context engineering, with guided live workflow building.",
+  "confidence": "high",
+  "seenOn": [
+   "Techsnap"
+  ]
+ },
+ {
+  "title": "Global Startups Club | Startup Networking Bengaluru | 9 January 2027",
+  "date": "2027-01-09",
+  "endDate": null,
+  "time": "10:30-13:30",
+  "venue": "2gethr @ORR, 1st and 2nd Floor, Tower B, Mantri Commercio, Outer Ring Road, near Sakra World Hospital, Bellandur, Bengaluru 560103",
+  "area": "Bellandur",
+  "organizer": "Global Startups Club Bangalore",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/global-startups-club-bangalore/events/318004718/",
+  "domain": "Startups",
+  "tags": [
+   "founders",
+   "networking",
+   "MSME"
+  ],
+  "price": "₹499",
+  "perks": [],
+  "audience": "Founders, entrepreneurs, MSME owners, business leaders and professionals",
+  "description": "Three-hour in-person networking gathering with Global Startups Club, MSME Business Networking and We Founders' Collab, where attendees introduce their businesses and take part in structured networking. Entry needs a paid booking through the link on the Meetup page.",
+  "confidence": "high",
+  "seenOn": []
+ },
+ {
+  "title": "Yard Hacks 2027: Build with AI in One Day",
+  "date": "2027-01-10",
+  "endDate": null,
+  "time": "09:30-17:00",
+  "venue": "HSR Layout, Bengaluru (exact venue not stated)",
+  "area": "HSR Layout",
+  "organizer": "AWS Student Builder Group, EPCET; hosted by The Build Yard",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/aws-sbg-at-east-point-college-of-eng-and-tech/events/318005005/",
+  "domain": "AI & ML",
+  "tags": [
+   "hackathon",
+   "students",
+   "AWS",
+   "AI tools"
+  ],
+  "price": "Free",
+  "perks": [
+   "Mentors on hand",
+   "Winning projects featured on The Build Yard"
+  ],
+  "audience": "Student builders, solo or in teams of up to 4; beginners welcome; 50 seats",
+  "description": "Free one-day student hackathon: pick a campus, study or money problem, build a working project with AI tools and demo it before 5 pm. Teams publish their project on AWS Builder Center.",
+  "confidence": "medium",
+  "seenOn": []
+ }
+]

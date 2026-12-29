@@ -1,5 +1,113 @@
 [
 {
+"title": "Life Skills with Gen AI by GenAIForYoungMinds (Malleswaram)",
+"date": "2026-12-28",
+"endDate": null,
+"time": "10:00-13:00",
+"venue": "KIDZEE - Malleswaram, 2, 12th Cross, 6th Main, Malleshwaram, Bengaluru 560003",
+"area": "Malleshwaram",
+"organizer": "GenAIForYoungMinds (Harsha P)",
+"platform": "Other",
+"url": "https://www.district.in/events/life-skills-with-gen-ai-by-genaiforyoungminds-dec28-2026-buy-tickets",
+"domain": "AI & ML",
+"tags": [
+"generative AI",
+"kids",
+"workshop"
+],
+"price": "₹999",
+"perks": [
+"Certificate",
+"Take-home goodies",
+"Snacks"
+],
+"audience": "Children aged 8-14",
+"description": "Three-hour camp where children use generative AI for art, games, planning and problem solving.",
+"confidence": "high",
+"seenOn": [
+"Bengaluru2Go"
+]
+},
+{
+"title": "Funda Meetup BLR",
+"date": "2026-12-28",
+"endDate": null,
+"time": "18:00-21:00",
+"venue": null,
+"area": "HSR Layout",
+"organizer": "Inkle, Anand Krishna, Kartik from Springworks, Ranvir Singh",
+"platform": "Luma",
+"url": "https://luma.com/avhxlwpu",
+"domain": "Startups",
+"tags": [
+"founders",
+"networking"
+],
+"price": "Free (approval required)",
+"perks": [
+"Dinner and drinks"
+],
+"audience": null,
+"description": "Small get-together for Funda.club and friends in HSR Layout; the address is shared after RSVP.",
+"confidence": "medium",
+"seenOn": [
+"Bengaluru2Go"
+]
+},
+{
+"title": "Founders Dinner: The Kora Chapter",
+"date": "2026-12-28",
+"endDate": null,
+"time": "19:00-21:00",
+"venue": "Zo House Bangalore (Koramangala)",
+"area": "Koramangala",
+"organizer": "BLRxZo (Harsha Johny)",
+"platform": "Luma",
+"url": "https://luma.com/q4vlj14e",
+"domain": "Startups",
+"tags": [
+"founders",
+"dinner",
+"networking"
+],
+"price": "₹1,299 (₹799 founder ticket); approval required",
+"perks": [],
+"audience": "Founders and people actively building; 15 spots",
+"description": "Small Zo House dinner for founders with food, drinks, music and an open mic instead of panels or pitches.",
+"confidence": "high",
+"seenOn": [
+"Jamao"
+]
+},
+{
+"title": "CloudCraft: Hands-On with AWS",
+"date": "2026-12-28",
+"endDate": null,
+"time": "11:25-13:25",
+"venue": "Computer Lab, Sri Sairam College of Engineering, Bengaluru",
+"area": null,
+"organizer": "AWS SBG at Sri Sairam College of Engineering",
+"platform": "Meetup",
+"url": "https://www.meetup.com/aws-sbg-at-sri-sairam-college-of-engineering/events/317875251/",
+"domain": "Cloud & DevOps",
+"tags": [
+"AWS",
+"EC2",
+"Lambda",
+"Docker",
+"ECS",
+"students"
+],
+"price": null,
+"perks": [],
+"audience": "Students and beginners; no advanced AWS experience needed",
+"description": "Student-run workshop introducing EC2, Lambda, containers, ECS and S3 through guided practice.",
+"confidence": "medium",
+"seenOn": [
+"Meetup Bangalore tech"
+]
+},
+{
 "title": "eChai's Startup Open House in Bengaluru",
 "date": "2026-12-27",
 "endDate": null,
