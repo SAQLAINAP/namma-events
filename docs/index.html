@@ -678,7 +678,7 @@ details.custom .set-row{padding:10px 0}.swatches{gap:8px}.swatches .swatch{width
 .coll.band .shelf{margin-inline:calc(var(--e)*-1)}
 .coll.band .arrows .rb{background:var(--bg)}
 .list.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
-.wall{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:18px 16px}
+.wall{display:grid;grid-template-columns:repeat(auto-fit,minmax(84px,1fr));gap:18px 16px}
 .wall button{all:unset;cursor:pointer;align-self:start;min-width:0;border-radius:12px}
 .wall b{display:block;font-size:15.5px;font-weight:550;line-height:1.25;margin-top:9px}
 .wall button:hover b{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:3px}
@@ -1066,6 +1066,10 @@ function typePoster(e){
   return svgArt(ink,LAY[p.lay](W,o,f.top-8,p.q)+footArt(f));
 }
 const TILE_WORD = {"Startups":["FOUN","DERS"],"5K/10K & Fun runs":["10K"],"Marathon & Half":["42K"],"Run clubs & Group runs":["RUN","CLUB"],"Racquet & Team tournaments":["PLAY"],"Product & Design":["DE","SIGN"]};
+/* the topic and sport tiles: same emoji art, in the arrangements that stay clear when small, each with its variant. The name sits under the tile */
+const TILE_EMO = {"Racquet & Team tournaments":"🏸 ⚽ 🏏 🎾 🏐 🏓"};
+const TILE_LAY = [["hero",1],["letter",0],["shelf",0],["pair",0],["bands",0],["grid",4],["hero",0],["steps",1],["rain",1],["shelf",1]];
+function tileArt(k,i){ const W=TILE_WORD[k]||DOM_WORD[k]||["MORE"], E=(TILE_EMO[k]||"").split(" ").filter(Boolean), [l,q]=TILE_LAY[i%TILE_LAY.length]; return svgArt(INKS[(i*3+1)%INKS.length],LAY[l](W,E.length?E:emoOf(DOM_WORD[k]||W),92,q)); }
 const cover = typePoster;
 const artKind = u => /lumacdn\.com\/.*event-social/.test(u)?"lu":/offlyn\.life/.test(u)?"of":"";
 const frame = (e,eager) => { const u=picUrl(e); return `<span class="pf ${u?artKind(u):""}">${cover(e)}${u?`<img class="pic" src="${esc(u)}" alt="" ${eager?"":'loading="lazy" '}decoding="async">`:""}</span>`; };
@@ -1628,7 +1632,7 @@ async function afterData(){ await checkNewEvents(); await scheduleDigests(); awa
    started up fine; one that fails is skipped and the app stays on the copy that worked.
    The APK itself (icon, name, native features): app-update.json names the newest release; an older APK shows a bar
    that downloads it. Installing a new APK goes back to the pages built into it (Capacitor resets on a new binary). */
-const WEB_VER = /*WEBVER*/"e1f882bd5192"/*ENDWEBVER*/;
+const WEB_VER = /*WEBVER*/"08914f748090"/*ENDWEBVER*/;
 const UPD_URL = "https://saqlainap.github.io/namma-events/app-update.json";
 const WEBVIEW = () => PLUG.WebView;
 function updBar(html,label,act){
@@ -2835,7 +2839,7 @@ function collHTML([id,t,f,look],list,seen){
 /* topics as a wall of small set-in-type posters */
 function topicWall(list){
   const T=DOMAINS.filter(d=>list.some(e=>e.domain===d.k)); if(T.length<4) return "";
-  return `<section class="coll">${collHead(MODE.id==="fitness"?"Pick your sport":"Pick a topic")}<div class="wall">${T.map((d,i)=>`<button data-tile="${esc(d.k)}"><span class="pf">${wordArt(TILE_WORD[d.k]||DOM_WORD[d.k]||["MORE"],INKS[(i*3+1)%INKS.length])}</span><b>${esc(d.k)}</b></button>`).join("")}</div></section>`;
+  return `<section class="coll">${collHead(MODE.id==="fitness"?"Pick your sport":"Pick a topic")}<div class="wall">${T.map((d,i)=>`<button data-tile="${esc(d.k)}"><span class="pf">${tileArt(d.k,i)}</span><b>${esc(d.k)}</b></button>`).join("")}</div></section>`;
 }
 /* arrows on a shelf: move by what is visible, and rest when there is nothing further that way */
 const tidyArrows = sh => { const h=sh.parentElement.querySelector(".arrows"); if(!h) return; const m=sh.scrollWidth-sh.clientWidth; h.hidden=m<8; h.children[0].disabled=sh.scrollLeft<4; h.children[1].disabled=sh.scrollLeft>m-4; };
