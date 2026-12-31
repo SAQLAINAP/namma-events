@@ -183,6 +183,20 @@ URL:https://echai.ventures/events/bengaluru-startup-meetup-zero-to-founder-
  jan-02-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:100020f584512e62-2027-01-02@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270102T130000Z
+DTEND:20270102T150000Z
+SUMMARY:2027 PM Kickoff: Closed-Door Roundtable (AI PM\, Trends & Career Be
+ ts)
+LOCATION:Indiranagar\, Bengaluru (exact venue shared once your spot is appr
+ oved)\, Indiranagar\, Bengaluru
+DESCRIPTION:Small closed-door roundtable where Bengaluru product managers t
+ rade notes on 2027 PM trends\, agentic AI adoption\, the job market and th
+ eir bets for the year.\nRegister: https://luma.com/ybpqklid
+URL:https://luma.com/ybpqklid
+END:VEVENT
+BEGIN:VEVENT
 UID:52c79c50f9266ee2-2027-01-03@nammatechevents
 DTSTAMP:20261231T000000Z
 DTSTART:20270103T070000Z
@@ -235,6 +249,19 @@ DESCRIPTION:Weekly co-working and demo session where people work on their o
  wn projects\, show progress and swap feedback.\nRegister: https://luma.com
  /z8pjieah
 URL:https://luma.com/z8pjieah
+END:VEVENT
+BEGIN:VEVENT
+UID:b3b23bb8fc6741a0-2027-01-03@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270103T143000Z
+DTEND:20270103T163000Z
+SUMMARY:Ship Night at Hackyard House: Ship It or Sell It Before Midnight
+LOCATION:Hackyard House\, BTM Layout\, Bengaluru (full address sent to appr
+ oved guests)\, BTM Layout\, Bengaluru
+DESCRIPTION:All-night build-and-sell session with two tracks (ship a featur
+ e or close a paying user)\, a live revenue wall and 90-second Demo or Die 
+ slots at midnight.\nRegister: https://luma.com/s396wnq7
+URL:https://luma.com/s396wnq7
 END:VEVENT
 BEGIN:VEVENT
 UID:97d5f27b95755a02-2027-01-04@nammatechevents
@@ -499,6 +526,21 @@ DESCRIPTION:A 5K walk-and-talk for founders and builders\, held every other
 URL:https://luma.com/r26m6tjg
 END:VEVENT
 BEGIN:VEVENT
+UID:5312b7f859137fe1-2027-01-07@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270107T130000Z
+DTEND:20270107T150000Z
+SUMMARY:The Robotic Colloquium
+LOCATION:XP Robotics\, Room no. 2\, Ground Floor\, K NO 189/1\, NGR Layout\
+ , Roopena Agrahara\, Bommanahalli\, Bengaluru 560068\, Bommanahalli\, Beng
+ aluru
+DESCRIPTION:Weekly hybrid paper-reading session on robotics and physical AI
+ \; this week Varun (rnch.ai) presents DeepFleet: Multi-Agent Foundation Mo
+ dels for Mobile Robots\, followed by open discussion.\nRegister: https://l
+ uma.com/uiox0kbr
+URL:https://luma.com/uiox0kbr
+END:VEVENT
+BEGIN:VEVENT
 UID:f23314a81dfefe9e-2027-01-08@nammatechevents
 DTSTAMP:20261231T000000Z
 DTSTART:20270108T123000Z
@@ -616,6 +658,33 @@ DESCRIPTION:30-minute campus studio session for working on websites\, AI ag
  ents or startup ideas with ChatGPT and Codex and help from fellow builders
  .\nRegister: https://luma.com/3mqdvqib
 URL:https://luma.com/3mqdvqib
+END:VEVENT
+BEGIN:VEVENT
+UID:55a2dc28b050852b-2027-01-08@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270108T113000Z
+DTEND:20270108T133000Z
+SUMMARY:Deep Tech Ideas in 2027
+LOCATION:Bengaluru (exact address shown after registration is approved)\, B
+ engaluru
+DESCRIPTION:Evening of short talks from three investors and three founders 
+ on AI-native acceleration\, enterprise AI\, hardware prototyping\, deep-te
+ ch GTM and pre-seed investing\, then a fireside chat and networking.\nRegi
+ ster: https://luma.com/1yqpv7sp
+URL:https://luma.com/1yqpv7sp
+END:VEVENT
+BEGIN:VEVENT
+UID:75d30b61d4e997c4-2027-01-08@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270108T123000Z
+DTEND:20270108T143000Z
+SUMMARY:AI\, SaaS & Deeptech Founders Meetup
+LOCATION:Enzyme HSR 22 (terrace)\, 06\, 14th Main Rd\, opp. Agara Lake\, HS
+ R Layout 5th Sector\, Bengaluru 560102\, HSR Layout\, Bengaluru
+DESCRIPTION:Informal founders' meetup with conversations on real-world AI a
+ pplications\, building and scaling SaaS\, deeptech commercialisation and f
+ undraising.\nRegister: https://luma.com/efhedfcv
+URL:https://luma.com/efhedfcv
 END:VEVENT
 BEGIN:VEVENT
 UID:a5c1f6e2c81111cf-2027-01-09@nammatechevents
@@ -986,6 +1055,44 @@ DESCRIPTION:Three-hour in-person networking gathering with Global Startups
 URL:https://www.meetup.com/global-startups-club-bangalore/events/318004718/
 END:VEVENT
 BEGIN:VEVENT
+UID:b3f0d8949a41b003-2027-01-09@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270109T083000Z
+DTEND:20270109T103000Z
+SUMMARY:Paytm ❤️ Ai Community Meetup - Bengaluru
+LOCATION:Paytm Office\, Primeco The Hub\, Sarjapur Main Rd\, Bellandur\, Be
+ ngaluru 560103\, Bellandur\, Bengaluru
+DESCRIPTION:Second Paytm AI Community Meetup with talks from Paytm team mem
+ bers on how they build with AI\, demos from Build for India winners and op
+ en networking.\nRegister: https://luma.com/f8xl2g3r
+URL:https://luma.com/f8xl2g3r
+END:VEVENT
+BEGIN:VEVENT
+UID:fffb6cb064ab4935-2027-01-09@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270109T083000Z
+DTEND:20270109T103000Z
+SUMMARY:DeepTech Builders of Bangalore: Aerospace & Defense
+LOCATION:Bengaluru (venue not published)\, Bengaluru
+DESCRIPTION:Casual no-agenda meetup for people building rockets\, aircraft\
+ , drones\, satellites\, propulsion and defence technology in Bengaluru.\nR
+ egister: https://luma.com/9qb27ei6
+URL:https://luma.com/9qb27ei6
+END:VEVENT
+BEGIN:VEVENT
+UID:c6deee0145ca5207-2027-01-09@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270109T123000Z
+DTEND:20270109T143000Z
+SUMMARY:AI Tools\, Tips & Tricks
+LOCATION:Enzyme HSR 17\, 19th Cross Rd\, opp. Sai Baba Temple\, Sector 2\, 
+ HSR Layout\, Bengaluru 560102\, HSR Layout\, Bengaluru
+DESCRIPTION:Informal collaborative session where attendees work on their ow
+ n projects and share the AI tools\, prompts\, workflows and automations th
+ at work for them.\nRegister: https://luma.com/ncwav4f7
+URL:https://luma.com/ncwav4f7
+END:VEVENT
+BEGIN:VEVENT
 UID:81def010004df0b4-2027-01-10@nammatechevents
 DTSTAMP:20261231T000000Z
 DTSTART:20270110T040000Z
@@ -1169,20 +1276,6 @@ DESCRIPTION:Final studio session before the collective's showcase\, for rev
  iewing projects\, fixing last technical issues and polishing demos.\nRegis
  ter: https://luma.com/yoc7b74t
 URL:https://luma.com/yoc7b74t
-END:VEVENT
-BEGIN:VEVENT
-UID:f4d3959942b66c58-2027-01-16@nammatechevents
-DTSTAMP:20261231T000000Z
-DTSTART:20270116T033000Z
-DTEND:20270116T053000Z
-SUMMARY:KSUG.AI India #13 meetup @ HPE
-LOCATION:Hewlett Packard Enterprise\, IWF Campus\, White Field\, IWF Campus
-  - Bengaluru Survey.No.192\, Whitefield\, Bengaluru
-DESCRIPTION:One-Click to register now => KSUG.AI/in-13 <= We're excited to 
- invite you to KSUG.AI India 10 meetup @ HPE. Latest promotions discovered 
- by our community!\nRegister: https://www.meetup.com/ksug-in/events/3163245
- 57/
-URL:https://www.meetup.com/ksug-in/events/316324557/
 END:VEVENT
 BEGIN:VEVENT
 UID:b0eee782e2c176f2-2027-01-16@nammatechevents
@@ -1380,6 +1473,20 @@ URL:https://allevents.in/bangalore/the-founders-x-investors-pitch-16th-janu
  ary-bangalore-fortis-origin-tickets/80003099361630
 END:VEVENT
 BEGIN:VEVENT
+UID:e44398b7f5594516-2027-01-16@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270116T073000Z
+DTEND:20270116T093000Z
+SUMMARY:Build Your Own AI Content Engine
+LOCATION:Bengaluru (exact address shown after registration is approved)\, B
+ engaluru
+DESCRIPTION:Hands-on workshop led by Lekhana Reddy on building a personalis
+ ed no-code AI content assistant\, taking one idea to a LinkedIn post and a
+  reel script\, with a live AI agents demo.\nRegister: https://luma.com/con
+ tent-engine
+URL:https://luma.com/content-engine
+END:VEVENT
+BEGIN:VEVENT
 UID:39a357b8d4e7c808-2027-01-17@nammatechevents
 DTSTAMP:20261231T000000Z
 DTSTART:20270117T104500Z
@@ -1391,6 +1498,21 @@ DESCRIPTION:Paired walk around BTM Lake for people between an idea and a fi
  rst version\, with optional chai afterwards.\nRegister: https://luma.com/w
  yxdq423
 URL:https://luma.com/wyxdq423
+END:VEVENT
+BEGIN:VEVENT
+UID:eb065ea73237bd79-2027-01-17@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270117T083000Z
+DTEND:20270117T103000Z
+SUMMARY:The Professional Codex AI Innovation Challenge (Top 10 Showcase)
+LOCATION:AI House - Bangalore\, 2nd floor\, 7-8\, 27th Main Rd\, above Tita
+ n World\, 1st Sector\, HSR Layout\, Bengaluru 560102\, HSR Layout\, Bengal
+ uru
+DESCRIPTION:Innovation challenge for working professionals to build AI agen
+ ts\, workflow automations or SaaS products with OpenAI Codex\, ending in a
+  Top 10 showcase at AI House on 17 January.\nRegister: https://luma.com/pr
+ ofessional-codex-ai-challenge
+URL:https://luma.com/professional-codex-ai-challenge
 END:VEVENT
 BEGIN:VEVENT
 UID:1c1fdfe65c8e54db-2027-01-18@nammatechevents
@@ -2217,6 +2339,18 @@ DESCRIPTION:Hands-on session led by CogniGuru co-founder Garvit Jain on usi
  s without code. The exact venue is not published.\nRegister: https://luma.
  com/d18zw9qv
 URL:https://luma.com/d18zw9qv
+END:VEVENT
+BEGIN:VEVENT
+UID:a49fafaf97b077bd-2027-01-31@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270131T083000Z
+DTEND:20270131T103000Z
+SUMMARY:100 Agentathons Partner Roundtable Bengaluru
+LOCATION:Bengaluru (exact venue shared with approved attendees)\, Bengaluru
+DESCRIPTION:Invite-only roundtable where Bengaluru community leaders learn 
+ how AI House's 100 Agentathons programme works and claim partner slots to 
+ host an agentathon.\nRegister: https://luma.com/ai-ybqs
+URL:https://luma.com/ai-ybqs
 END:VEVENT
 BEGIN:VEVENT
 UID:3762ce70ed17d327-2027-02-03@nammatechevents
@@ -3178,6 +3312,20 @@ DESCRIPTION:A curated pitch session where selected early- and growth-stage
  23542
 URL:https://allevents.in/bangalore/the-founders-x-investors-pitch-20th-marc
  h-bangalore-fortis-origin-tickets/80001275523542
+END:VEVENT
+BEGIN:VEVENT
+UID:f4d3959942b66c58-2027-03-27@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270327T033000Z
+DTEND:20270327T053000Z
+SUMMARY:KSUG.AI India #13 meetup @ HPE
+LOCATION:Hewlett Packard Enterprise\, IWF Campus\, White Field\, IWF Campus
+  - Bengaluru Survey.No.192\, Whitefield\, Bengaluru
+DESCRIPTION:One-Click to register now => KSUG.AI/in-13 <= We're excited to 
+ invite you to KSUG.AI India 10 meetup @ HPE. Latest promotions discovered 
+ by our community!\nRegister: https://www.meetup.com/ksug-in/events/3163245
+ 57/
+URL:https://www.meetup.com/ksug-in/events/316324557/
 END:VEVENT
 BEGIN:VEVENT
 UID:6b984db74e8df4c6-2027-04-01@nammatechevents

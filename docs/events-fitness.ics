@@ -467,6 +467,19 @@ URL:https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Run-Sessi
  on
 END:VEVENT
 BEGIN:VEVENT
+UID:ced1a0e803463b6a-2027-01-03@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270103T013000Z
+DTEND:20270103T033000Z
+SUMMARY:Slay Run Club: Buddy Run (Women-only)
+LOCATION:Cubbon Park (Bal Bhavan parking)\, Cubbon Park\, Bengaluru
+DESCRIPTION:Women-only buddy run or walk at Cubbon Park with 3 km and 6 km 
+ routes\, icebreakers\, warm-up and cooldown. Entry is by application\; Sla
+ y Run Club selects participants.\nRegister: https://www.strideclub.in/even
+ ts/slay-run-club-buddy-run-women-only
+URL:https://www.strideclub.in/events/slay-run-club-buddy-run-women-only
+END:VEVENT
+BEGIN:VEVENT
 UID:c95aaadc3468320a-2027-01-03@nammatechevents
 DTSTAMP:20261231T000000Z
 DTSTART:20270103T020000Z
