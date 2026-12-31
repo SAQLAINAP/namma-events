@@ -1055,6 +1055,19 @@ DESCRIPTION:Three-hour in-person networking gathering with Global Startups
 URL:https://www.meetup.com/global-startups-club-bangalore/events/318004718/
 END:VEVENT
 BEGIN:VEVENT
+UID:ec12e425ebd53319-2027-01-09@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270109T103000Z
+DTEND:20270109T123000Z
+SUMMARY:Bangalore Neuro Club
+LOCATION:Bengaluru (exact venue shared on registration)\, Bengaluru\, Benga
+ luru
+DESCRIPTION:Relaxed Saturday meetup to talk through ideas and open question
+ s in neuroscience. Sign-ups currently go to a waitlist\, and the host will
+  confirm the final time by 4 January.\nRegister: https://luma.com/rknilaug
+URL:https://luma.com/rknilaug
+END:VEVENT
+BEGIN:VEVENT
 UID:b3f0d8949a41b003-2027-01-09@nammatechevents
 DTSTAMP:20261231T000000Z
 DTSTART:20270109T083000Z

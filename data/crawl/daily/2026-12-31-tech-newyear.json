@@ -1,0 +1,28 @@
+[
+  {
+    "title": "Bangalore Neuro Club",
+    "date": "2027-01-09",
+    "endDate": null,
+    "time": "16:00-17:30",
+    "venue": "Bengaluru (exact venue shared on registration)",
+    "area": "Bengaluru",
+    "organizer": "Aditi",
+    "platform": "Luma",
+    "url": "https://luma.com/rknilaug",
+    "domain": "AI & ML",
+    "tags": [
+      "neuroscience",
+      "ML",
+      "community",
+      "meetup"
+    ],
+    "price": null,
+    "perks": [],
+    "audience": "Anyone curious about neuroscience, physics, biology or ML",
+    "description": "Relaxed Saturday meetup to talk through ideas and open questions in neuroscience. Sign-ups currently go to a waitlist, and the host will confirm the final time by 4 January.",
+    "confidence": "medium",
+    "seenOn": [
+      "Luma"
+    ]
+  }
+]

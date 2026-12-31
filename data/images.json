@@ -678,6 +678,11 @@
 "img": null,
 "why": "page 403"
 },
+"https://in.bookmyshow.com/sports/fit-men-fit-women/et94e06l42": {
+"checked": "2026-12-31",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et94e06l42-mhwpaarvgb-landscape.jpg",
+"why": "og:image"
+},
 "https://in.bookmyshow.com/sports/liberty-run-2026/ET00506523": {
 "checked": "2026-12-28",
 "img": null,
@@ -687,6 +692,16 @@
 "checked": "2026-12-28",
 "img": null,
 "why": "no share image"
+},
+"https://in.bookmyshow.com/sports/race-for-7/et094tsxwj": {
+"checked": "2026-12-31",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et094tsxwj-nexnwxyzxr-landscape.jpg",
+"why": "og:image"
+},
+"https://in.bookmyshow.com/sports/small-world-running-club/ET00398996": {
+"checked": "2026-12-31",
+"img": "https://assets-in.bmscdn.com/discovery-catalog/events/et00398996-dlefyhansg-landscape.jpg",
+"why": "og:image"
 },
 "https://indiaaifest.com/": {
 "checked": "2026-12-19",
@@ -1570,6 +1585,11 @@
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/s0/c0a2a6d4-b84f-4f20-8884-1110d0ce30a9.png",
 "why": "og:image"
 },
+"https://luma.com/rknilaug": {
+"checked": "2026-12-31",
+"img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/hl/884627d2-5344-4e1f-af22-5f65bd763450.png",
+"why": "og:image"
+},
 "https://luma.com/ryzlr7c5": {
 "checked": "2026-12-19",
 "img": "https://images.lumacdn.com/cdn-cgi/image/format=auto,fit=cover,dpr=1,anim=false,background=white,quality=75,width=800,height=420/event-social/58/b2227c63-4151-4a02-bb9c-3dfb491bf1e9.png",
@@ -1854,6 +1874,11 @@
 "checked": "2026-12-25",
 "img": "https://offlyn.life/e/8RFQahM/card/0182351c5f87",
 "why": "og:image"
+},
+"https://pacexrunclub.com/community/run-club": {
+"checked": "2026-12-31",
+"img": null,
+"why": "share image is text/html"
 },
 "https://pgconf.in/": {
 "checked": "2026-12-19",

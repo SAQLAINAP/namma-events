@@ -215,6 +215,20 @@ DESCRIPTION:Runners Bengaluru's free weekend community run from the R.M.V C
 URL:https://bengalururunners.in/clubs/runners-bengaluru
 END:VEVENT
 BEGIN:VEVENT
+UID:2c233d8911a9b9ce-2027-01-02@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270102T013000Z
+DTEND:20270102T033000Z
+SUMMARY:Small World Run Club – Koramangala Saturday Run
+LOCATION:Brik Oven\, 80 Feet Road\, 4th Block\, Koramangala\; second start 
+ at BBMP Park\, Koramangala\, Koramangala\, Bengaluru
+DESCRIPTION:One-hour social group run in Koramangala for runners of every p
+ ace\, with a choice of two starting points. More dates are on sale through
+  31 January.\nRegister: https://in.bookmyshow.com/sports/small-world-runni
+ ng-club/ET00398996
+URL:https://in.bookmyshow.com/sports/small-world-running-club/ET00398996
+END:VEVENT
+BEGIN:VEVENT
 UID:625d9f9d69503158-2027-01-02@nammatechevents
 DTSTAMP:20261231T000000Z
 DTSTART:20270102T003000Z
@@ -1035,6 +1049,19 @@ DESCRIPTION:Free\, inclusive community run by Bengaluru Sports Foundation's
   Odona Banni initiative for beginners and regulars.\nRegister: https://ben
  galururunners.in/clubs/odona-banni
 URL:https://bengalururunners.in/clubs/odona-banni
+END:VEVENT
+BEGIN:VEVENT
+UID:ce5184aef0da2169-2027-01-10@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270110T110000Z
+DTEND:20270110T130000Z
+SUMMARY:PaceX x 6262 Fitness – Mini HYROX Simulation
+LOCATION:HSR Layout (exact venue shared on registration)\, HSR Layout\, Ben
+ galuru
+DESCRIPTION:Race-style mini HYROX simulation with structured stations\, ope
+ n to first-timers and hybrid athletes. Registration closes 9 January.\nReg
+ ister: https://pacexrunclub.com/community/run-club
+URL:https://pacexrunclub.com/community/run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:e42016d07e661953-2027-01-10@nammatechevents
@@ -1859,6 +1886,19 @@ DESCRIPTION:Swimming competition on 28 Feb 2027 within the 14-sport Indian
 URL:https://indiancorporateolympics.com/
 END:VEVENT
 BEGIN:VEVENT
+UID:303accfbc4eccd7b-2027-02-28@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270228T003000Z
+DTEND:20270228T023000Z
+SUMMARY:Race for 7 – Run for Rare Diseases 2027 (12th Edition)
+LOCATION:St. Joseph's Indian High School\, Vittal Mallya Road (opp. UB City
+ )\, Central Bengaluru\, Bengaluru
+DESCRIPTION:12th edition of ORDI's 7 km run\, which raises funds and awaren
+ ess for people and families living with rare diseases.\nRegister: https://
+ in.bookmyshow.com/sports/race-for-7/et094tsxwj
+URL:https://in.bookmyshow.com/sports/race-for-7/et094tsxwj
+END:VEVENT
+BEGIN:VEVENT
 UID:c4cd49c5db823791-2027-02-28@nammatechevents
 DTSTAMP:20261231T000000Z
 DTSTART:20270228T004500Z
@@ -2000,6 +2040,19 @@ DESCRIPTION:ACP-sanctioned 1000 km brevet (BRM) run by Bangalore Randonneur
  s\; route and start point not yet published on the AIR event page.\nRegist
  er: https://www.audaxindia.in/event-e-10787
 URL:https://www.audaxindia.in/event-e-10787
+END:VEVENT
+BEGIN:VEVENT
+UID:dbead072a5d9a1a8-2027-04-04@nammatechevents
+DTSTAMP:20261231T000000Z
+DTSTART:20270403T233000Z
+DTEND:20270404T013000Z
+SUMMARY:Fit Men & Fit Women – Fittest of Bangalore 2027
+LOCATION:St. Joseph's School Ground (opp. UB City)\, Central Bengaluru\, Be
+ ngaluru
+DESCRIPTION:3K\, 5K and 10K runs with separate timed 5K and 10K races\, age
+ -group trophies\, Zumba and fitness challenges.\nRegister: https://in.book
+ myshow.com/sports/fit-men-fit-women/et94e06l42
+URL:https://in.bookmyshow.com/sports/fit-men-fit-women/et94e06l42
 END:VEVENT
 BEGIN:VEVENT
 UID:7550b260376bdb07-2027-04-25@nammatechevents
