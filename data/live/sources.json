@@ -9,7 +9,7 @@
    "url": "https://allevents.in/bangalore/concerts",
    "cadence": "weekly",
    "group": "discovery",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Main lead list; ld+json Events with venue. Also /music, /edm, /festivals, /parties (NYE).",
    "slice": "discovery"
   },
@@ -18,7 +18,7 @@
    "url": "https://allevents.in/bangalore/edm",
    "cadence": "weekly",
    "group": "discovery",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "DJ nights; mostly pubs and clubs, keep only big venues.",
    "slice": "discovery"
   },
@@ -36,7 +36,7 @@
    "url": "https://www.district.in/events/music-in-bengaluru-book-tickets",
    "cadence": "weekly",
    "group": "tickets",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Official tickets (ex-Paytm Insider). City music list now works; event pages embed prices in ld+json.",
    "slice": "tickets"
   },
@@ -45,7 +45,7 @@
    "url": "https://in.bookmyshow.com/explore/music-shows-bengaluru",
    "cadence": "weekly",
    "group": "tickets",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Returns 403 to scripts; read prices from search-engine snippets only.",
    "slice": "tickets"
   },
@@ -81,7 +81,7 @@
    "url": "https://www.viagogo.com/",
    "cadence": "weekly",
    "group": "resale",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Viagogo, Ticombo, StubHub and 'selling tickets' posts, from search results only; never opened or bought.",
    "slice": "signals"
   },
@@ -91,7 +91,7 @@
    "cadence": "weekly",
    "group": "discovery",
    "slice": "discovery",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Event pages give price and the BookMyShow link; also lists each venue's upcoming shows."
   },
   {
@@ -100,7 +100,7 @@
    "cadence": "weekly",
    "group": "discovery",
    "slice": "discovery",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Venue, prices and SkillBox ticket links in page data."
   },
   {
@@ -109,7 +109,7 @@
    "cadence": "weekly",
    "group": "tickets",
    "slice": "tickets",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Event and tour pages carry ld+json with date, venue and every tour city (Arijit, PCRC)."
   },
   {
@@ -127,7 +127,7 @@
    "cadence": "weekly",
    "group": "signals",
    "slice": "signals",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Fan resale asks for big Bengaluru shows; demand signal only."
   },
   {
@@ -277,28 +277,28 @@
    "url": "https://highape.com/bangalore",
    "cadence": "weekly",
    "slice": "discovery",
-   "lastFetched": "2026-12-28"
+   "lastFetched": "2026-12-31"
   },
   {
    "name": "AllEvents music, Bangalore",
    "url": "https://allevents.in/bangalore/music",
    "cadence": "weekly",
    "slice": "discovery",
-   "lastFetched": "2026-12-28"
+   "lastFetched": "2026-12-31"
   },
   {
    "name": "AllEvents festivals, Bangalore",
    "url": "https://allevents.in/bangalore/festivals",
    "cadence": "weekly",
    "slice": "discovery",
-   "lastFetched": "2026-12-28"
+   "lastFetched": "2026-12-31"
   },
   {
    "name": "AllEvents New Year, Bangalore",
    "url": "https://allevents.in/bangalore/new-year",
    "cadence": "weekly",
    "slice": "discovery",
-   "lastFetched": "2026-12-28"
+   "lastFetched": "2026-12-31"
   },
   {
    "name": "District event pages (sitemap)",
@@ -306,7 +306,7 @@
    "cadence": "weekly",
    "group": "tickets",
    "slice": "tickets",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Every District event page; filter for Bengaluru, then read each page's ld+json Event (dates, venue, prices)."
   },
   {
@@ -324,24 +324,24 @@
    "cadence": "weekly",
    "group": "signals",
    "slice": "signals",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Tour-date listings: leads only, never the event link. Good for touring acts announced before tickets open."
   },
   {
    "name": "Loudest.in tour news",
-   "url": "https://www.loudest.in/",
+   "url": "https://loudest.in/events.html",
    "cadence": "weekly",
    "group": "signals",
    "slice": "signals",
-   "lastFetched": "2026-12-21",
-   "note": "Indie music news; follow its India tour tags for Bengaluru dates. Leads only. Did not answer a plain fetch on 21 Dec; skip it if it still times out."
+   "lastFetched": "2026-12-31",
+   "note": "Indie music news; follow its India tour tags for Bengaluru dates. Leads only. Did not answer a plain fetch on 21 Dec; skip it if it still times out. www host times out; the bare domain's events section answers (30 Dec 2026)."
   },
   {
    "name": "Prestige Centre for Performing Arts",
    "url": "https://pcpa.co.in/whats-on",
    "cadence": "weekly",
    "group": "discovery",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "The venue's own calendar with booking links; needs the browser",
    "slice": "discovery"
   },
@@ -350,7 +350,7 @@
    "url": "https://happeningsaroundme.in/events/bengaluru",
    "cadence": "weekly",
    "group": "discovery",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Leads only; carries BookMyShow and District links",
    "slice": "discovery"
   },
@@ -359,7 +359,7 @@
    "url": "https://www.mepass.in/city/bengaluru/event/category/concerts",
    "cadence": "weekly",
    "group": "discovery",
-   "lastFetched": "2026-12-28",
+   "lastFetched": "2026-12-31",
    "note": "Leads only; BookMyShow links are in the page data",
    "slice": "discovery"
   },

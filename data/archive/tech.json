@@ -1,5 +1,113 @@
 [
 {
+"title": "Crack with Us- MIND YOUR BUSINESS",
+"date": "2026-12-30",
+"endDate": null,
+"time": "11:30-17:00",
+"venue": "Bengaluru (venue not listed)",
+"area": null,
+"organizer": "MIND YOUR BUSINESS",
+"platform": "Luma",
+"url": "https://luma.com/ct15a5eg",
+"domain": "AI & ML",
+"tags": [
+"hackathon",
+"claude",
+"cognition",
+"stripe",
+"ai-products"
+],
+"price": "Free",
+"perks": [
+"Prizes"
+],
+"audience": "Developers and product builders",
+"description": "Final showcase of a month-long online build contest, where selected teams present AI products with Stripe payments to a jury.",
+"confidence": "medium",
+"seenOn": [
+"HeapHeapHurray",
+"AllEvents",
+"Bengaluru2Go"
+]
+},
+{
+"title": "Ship Night at Hackyard House: Ship It or Sell It Before Midnight",
+"date": "2027-01-03",
+"endDate": "2026-12-29",
+"time": "20:00-02:00",
+"venue": "Hackyard House, BTM Layout, Bengaluru (full address shared with approved guests)",
+"area": "BTM Layout",
+"organizer": "Hackyard",
+"platform": "Luma",
+"url": "https://luma.com/s396wnq7",
+"domain": "Startups",
+"tags": [
+"founders",
+"build-night",
+"demo",
+"sales"
+],
+"price": "Free (approval required)",
+"perks": [],
+"audience": "Bengaluru founders with a live product and real users or revenue",
+"description": "Late-night session where founders either release a feature or close a paying user, then demo in 90 seconds. Winners are offered a place in the Hackyard House residency.",
+"confidence": "medium",
+"seenOn": [
+"Luma (Hackyard calendar)"
+]
+},
+{
+"title": "FETCH AND FIX",
+"date": "2026-12-29",
+"endDate": null,
+"time": "10:00-12:00",
+"venue": "EEE Lab, Don Bosco Institute of Technology, Kumbalgodu, Mysore Road, Bengaluru 560074",
+"area": "Kumbalgodu",
+"organizer": "AWS SBG at Don Bosco Institute of Technology",
+"platform": "Meetup",
+"url": "https://www.meetup.com/aws-sbg-at-don-bosco-institute-of-technology/events/317800530/",
+"domain": "Data",
+"tags": [
+"aws",
+"quiz",
+"data-analysis",
+"ev-battery",
+"students",
+"competition"
+],
+"price": null,
+"perks": [],
+"audience": "Current EEE students of Don Bosco Institute of Technology only",
+"description": "Three-round student contest: a technical quiz, analysis of a vehicle dataset (voltage, temperature, state of charge, impedance) and a final solution-design pitch, opening with an intro to AWS Builder Center.",
+"confidence": "high",
+"seenOn": [
+"Meetup Bangalore tech"
+]
+},
+{
+"title": "CODERED'26",
+"date": "2026-12-29",
+"endDate": null,
+"time": null,
+"venue": "BMS Institute of Technology and Management, Yelahanka",
+"area": "Yelahanka",
+"organizer": "BMS Institute of Technology and Management",
+"platform": "Unstop",
+"url": "https://unstop.com/hackathons/codered26-bms-insitute-of-technology-and-management-1810268",
+"domain": "Dev & Web",
+"tags": [
+"hackathon",
+"student",
+"BMSITM"
+],
+"price": null,
+"perks": [],
+"audience": "Students",
+"description": "Student hackathon at BMSITM, Yelahanka. Date from Jamao listing; Unstop page could not be verified.",
+"confidence": "medium",
+"seenOn": "jamao"
+},
+{
 "title": "Life Skills with Gen AI by GenAIForYoungMinds (Malleswaram)",
 "date": "2026-12-28",
 "endDate": null,
