@@ -1,5 +1,113 @@
 [
 {
+"title": "Run Club – Cubbon Park 5K Loop (New Year's Day)",
+"date": "2027-01-01",
+"endDate": null,
+"time": "07:00",
+"venue": "Cubbon Park Gate 1, Dr Ambedkar Road (beside Attara Kacheri)",
+"area": "Cubbon Park",
+"organizer": "Mohammad Anas Khan",
+"platform": "District",
+"url": "https://www.district.in/events/run-club-dec11-2026-buy-tickets",
+"domain": "Run clubs & Group runs",
+"tags": [
+"recurring",
+"social run",
+"5K",
+"Cubbon Park"
+],
+"price": "₹139 onwards",
+"perks": [],
+"audience": "All paces; ages 5 and above need a ticket",
+"description": "Ticketed group run of one full ~5 km loop of Cubbon Park's inside roads in pace groups, meeting 6:50 AM at Gate 1; runs every Friday, Saturday and Sunday.",
+"confidence": "medium",
+"seenOn": [
+"district.in (web search)"
+]
+},
+{
+"title": "ONE LAST 5K RUN – E-City (Chal Yaaar Run Club)",
+"date": "2026-12-31",
+"endDate": "2027-01-01",
+"time": "9:30 PM",
+"venue": "Starbucks parking lot, Electronic City Phase I, Doddathoguru",
+"area": "Electronic City",
+"organizer": "Chal Yaaar Run Club",
+"platform": "Official site",
+"url": "https://aroundu.in/plan/doddathoguru-one-75D5A",
+"domain": "Run clubs & Group runs",
+"tags": [
+"5K",
+"night run",
+"New Year's Eve",
+"neon"
+],
+"price": null,
+"perks": [
+"Hydration"
+],
+"audience": "Regular runners and first-timers",
+"description": "A neon-themed 5 km New Year's Eve night run through Electronic City with the Chal Yaaar Run Club.",
+"confidence": "high",
+"seenOn": [
+"AroundU"
+]
+},
+{
+"title": "Hello, 2027! – E-City (3K Run & Games)",
+"date": "2027-01-01",
+"endDate": null,
+"time": "16:00",
+"venue": "Dinklr Pickleball, Electronic City",
+"area": "Electronic City",
+"organizer": "Chal Yaaar Run Club",
+"platform": "Official site",
+"url": "https://www.endorfin.run/clubs/chalyaaar/events/b25bf08c-a5db-4624-b417-f0e2b75500cd",
+"domain": "Run clubs & Group runs",
+"tags": [
+"run club",
+"3k",
+"new year",
+"pickleball",
+"social"
+],
+"price": "Free to RSVP",
+"perks": [],
+"audience": null,
+"description": "New Year's Day evening with the Chal Yaaar run club: a 3K run followed by pickleball, beach volleyball, a bonfire and jamming.",
+"confidence": "high",
+"seenOn": [
+"Endorfin – Bengaluru run clubs"
+]
+},
+{
+"title": "11:59 Run – New Year's Eve Midnight Run",
+"date": "2026-12-31",
+"endDate": "2027-01-01",
+"time": "11:59 PM – 12:59 AM",
+"venue": "Choose a start point: Cubbon Park, Sankey Tank, Lalbagh Main Gate or Church Street Social",
+"area": "Central Bengaluru",
+"organizer": null,
+"platform": "BookMyShow",
+"url": "https://in.bookmyshow.com/sports/11-59-run/et0ha8q9t2",
+"domain": "5K/10K & Fun runs",
+"tags": [
+"night run",
+"new year",
+"fun run"
+],
+"price": "₹499",
+"perks": [
+"Neon wristband"
+],
+"audience": "Runners and walkers; not a race",
+"description": "A non-competitive night run that starts in the old year and ends with a group countdown at an illuminated finish line, with music checkpoints on the way.",
+"confidence": "high",
+"seenOn": [
+"Allevents – Bangalore running"
+]
+},
+{
 "title": "Let's Play Pickleball and Make New Friends",
 "date": "2026-12-30",
 "endDate": null,

@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:724412bcf76480b2-2026-12-12@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20261212T043000Z
 DTEND:20261212T063000Z
 SUMMARY:The Fifty Championship - Bengaluru's Ultimate Turf Battle
@@ -24,63 +24,8 @@ URL:https://playo.co/experience-details/the-fifty-championship-bengalurus-u
  ltimate-turf-battle-bengaluru-12th-december-2026-6th-february-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:6c3f39fa8f33b45a-2026-12-31@nammatechevents
-DTSTAMP:20270101T000000Z
-DTSTART:20261231T182900Z
-DTEND:20261231T202900Z
-SUMMARY:11:59 Run – New Year's Eve Midnight Run
-LOCATION:Choose a start point: Cubbon Park\, Sankey Tank\, Lalbagh Main Gat
- e or Church Street Social\, Central Bengaluru\, Bengaluru
-DESCRIPTION:A non-competitive night run that starts in the old year and end
- s with a group countdown at an illuminated finish line\, with music checkp
- oints on the way.\nRegister: https://in.bookmyshow.com/sports/11-59-run/et
- 0ha8q9t2
-URL:https://in.bookmyshow.com/sports/11-59-run/et0ha8q9t2
-END:VEVENT
-BEGIN:VEVENT
-UID:48a3a479c2c46993-2026-12-31@nammatechevents
-DTSTAMP:20270101T000000Z
-DTSTART:20261231T160000Z
-DTEND:20261231T180000Z
-SUMMARY:ONE LAST 5K RUN – E-City (Chal Yaaar Run Club)
-LOCATION:Starbucks parking lot\, Electronic City Phase I\, Doddathoguru\, E
- lectronic City\, Bengaluru
-DESCRIPTION:A neon-themed 5 km New Year's Eve night run through Electronic 
- City with the Chal Yaaar Run Club.\nRegister: https://aroundu.in/plan/dodd
- athoguru-one-75D5A
-URL:https://aroundu.in/plan/doddathoguru-one-75D5A
-END:VEVENT
-BEGIN:VEVENT
-UID:5fac1e2a8b90f490-2027-01-01@nammatechevents
-DTSTAMP:20270101T000000Z
-DTSTART:20270101T103000Z
-DTEND:20270101T123000Z
-SUMMARY:Hello\, 2027! – E-City (3K Run & Games)
-LOCATION:Dinklr Pickleball\, Electronic City\, Electronic City\, Bengaluru
-DESCRIPTION:New Year's Day evening with the Chal Yaaar run club: a 3K run f
- ollowed by pickleball\, beach volleyball\, a bonfire and jamming.\nRegiste
- r: https://www.endorfin.run/clubs/chalyaaar/events/b25bf08c-a5db-4624-b417
- -f0e2b75500cd
-URL:https://www.endorfin.run/clubs/chalyaaar/events/b25bf08c-a5db-4624-b417
- -f0e2b75500cd
-END:VEVENT
-BEGIN:VEVENT
-UID:a05922b1fc9a5c1e-2027-01-01@nammatechevents
-DTSTAMP:20270101T000000Z
-DTSTART:20270101T013000Z
-DTEND:20270101T033000Z
-SUMMARY:Run Club – Cubbon Park 5K Loop (New Year's Day)
-LOCATION:Cubbon Park Gate 1\, Dr Ambedkar Road (beside Attara Kacheri)\, Cu
- bbon Park\, Bengaluru
-DESCRIPTION:Ticketed group run of one full ~5 km loop of Cubbon Park's insi
- de roads in pace groups\, meeting 6:50 AM at Gate 1\; runs every Friday\, 
- Saturday and Sunday.\nRegister: https://www.district.in/events/run-club-de
- c11-2026-buy-tickets
-URL:https://www.district.in/events/run-club-dec11-2026-buy-tickets
-END:VEVENT
-BEGIN:VEVENT
 UID:f1e0e987d494cf21-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T010000Z
 DTEND:20270102T030000Z
 SUMMARY:Cult Bellandur & Sarjapur Run Club – Saturday Run
@@ -92,7 +37,7 @@ URL:https://bengalururunners.in/clubs/cult-bellandur-sarjapur-run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:77651024293b2011-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T003000Z
 DTEND:20270102T023000Z
 SUMMARY:Cult Champion's Run Club (KTPO chapter) – Saturday Run
@@ -104,7 +49,7 @@ URL:https://bengalururunners.in/clubs/cult-champion-s-run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:683ecf96ed6e3bc9-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T013000Z
 DTEND:20270102T033000Z
 SUMMARY:Founders Running Club :: Bangalore – Saturday Easy Run
@@ -118,7 +63,7 @@ URL:https://www.meetup.com/founders-running-club-bangalore/events/317353085
 END:VEVENT
 BEGIN:VEVENT
 UID:993a17b33f936c00-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T010000Z
 DTEND:20270102T030000Z
 SUMMARY:HSR Run & Sports Club – Saturday Run
@@ -131,7 +76,7 @@ URL:https://www.endorfin.run/clubs/hsrrunsportsclub
 END:VEVENT
 BEGIN:VEVENT
 UID:f792d762fcfe7a5f-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T013000Z
 DTEND:20270102T033000Z
 SUMMARY:Jakkur Lake Runners – Saturday Run
@@ -143,7 +88,7 @@ URL:https://bengalururunners.in/clubs/jakkur-lake-runners
 END:VEVENT
 BEGIN:VEVENT
 UID:692b80c3ab9b5d1e-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T003000Z
 DTEND:20270102T023000Z
 SUMMARY:Jayamahal Runners Club – Saturday Run
@@ -154,7 +99,7 @@ URL:https://bengalururunners.in/clubs/jayamahal-runners-club
 END:VEVENT
 BEGIN:VEVENT
 UID:a8dce3b22c949473-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T010000Z
 DTEND:20270102T030000Z
 SUMMARY:Marathon Runners Club (MRC) – Saturday Run
@@ -166,7 +111,7 @@ URL:https://bengalururunners.in/clubs/marathon-runners-club
 END:VEVENT
 BEGIN:VEVENT
 UID:f471d64d0dfc7dfb-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T010000Z
 DTEND:20270102T030000Z
 SUMMARY:Odona Banni – Saturday Run
@@ -178,7 +123,7 @@ URL:https://bengalururunners.in/clubs/odona-banni
 END:VEVENT
 BEGIN:VEVENT
 UID:0c16dfa3b5baafe9-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T000000Z
 DTEND:20270102T020000Z
 SUMMARY:Road To Trail Club – Saturday Coached Run
@@ -190,7 +135,7 @@ URL:https://mytribe.in/roadtotrailclub
 END:VEVENT
 BEGIN:VEVENT
 UID:661dfb37cae055b4-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T013000Z
 DTEND:20270102T033000Z
 SUMMARY:Run Club – Cubbon Park 5K Loop
@@ -204,7 +149,7 @@ URL:https://www.district.in/events/run-club-dec11-2026-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:210cfbf38983bd10-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T000000Z
 DTEND:20270102T020000Z
 SUMMARY:Runners Bengaluru – Saturday Run
@@ -216,7 +161,7 @@ URL:https://bengalururunners.in/clubs/runners-bengaluru
 END:VEVENT
 BEGIN:VEVENT
 UID:2c233d8911a9b9ce-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T013000Z
 DTEND:20270102T033000Z
 SUMMARY:Small World Run Club – Koramangala Saturday Run
@@ -230,7 +175,7 @@ URL:https://in.bookmyshow.com/sports/small-world-running-club/ET00398996
 END:VEVENT
 BEGIN:VEVENT
 UID:625d9f9d69503158-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T003000Z
 DTEND:20270102T023000Z
 SUMMARY:Zone97 Runners – Saturday Run
@@ -242,7 +187,7 @@ URL:https://bengalururunners.in/clubs/zone97-runners
 END:VEVENT
 BEGIN:VEVENT
 UID:327cfd29b62c264d-2027-01-02@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270102T013000Z
 DTEND:20270102T033000Z
 SUMMARY:m1le Run Club – Mile Performance Session 01
@@ -256,7 +201,7 @@ URL:https://www.endorfin.run/clubs/mile-runclub/events/e0893681-9277-43b1-8
 END:VEVENT
 BEGIN:VEVENT
 UID:ae0ad694e7209dc2-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T020000Z
 DTEND:20270103T040000Z
 SUMMARY:9one Run Club – SPRING-LOADED (Running Drills & Run)
@@ -270,7 +215,7 @@ URL:https://www.endorfin.run/clubs/9onerunclub/events/0c203278-e114-4d11-87
 END:VEVENT
 BEGIN:VEVENT
 UID:b11a896369f3afd3-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T020000Z
 DTEND:20270103T040000Z
 SUMMARY:Bengaluru Frontrunners – Sunday Run
@@ -282,7 +227,7 @@ URL:https://www.endorfin.run/clubs/bengalurufrontrunners
 END:VEVENT
 BEGIN:VEVENT
 UID:b8bcb00a6c863447-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:Bengaluru Runners Long Run with Pacers
@@ -294,7 +239,7 @@ URL:https://bengalururunners.com/events
 END:VEVENT
 BEGIN:VEVENT
 UID:ca59a73d9a394f32-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T023000Z
 DTEND:20270103T043000Z
 SUMMARY:Cubbon Run – Free Sunday 5K
@@ -306,7 +251,7 @@ URL:https://cubbon.run/
 END:VEVENT
 BEGIN:VEVENT
 UID:8fc341ec70082c25-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T003000Z
 DTEND:20270103T023000Z
 SUMMARY:Cult Champion's Run Club (KTPO chapter) – Sunday Run
@@ -318,7 +263,7 @@ URL:https://bengalururunners.in/clubs/cult-champion-s-run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:5b46b2133a545186-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T011500Z
 DTEND:20270103T031500Z
 SUMMARY:Detox Run – New Year (Chal Yaaar Run Club x Yoga Bar)
@@ -332,7 +277,7 @@ URL:https://aroundu.in/plan/doddathoguru-detox-40D6C
 END:VEVENT
 BEGIN:VEVENT
 UID:53a0f9735513eacb-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T013000Z
 DTEND:20270103T033000Z
 SUMMARY:Easy Sunday Walk & Conversation at Sankey Tank
@@ -345,7 +290,7 @@ URL:https://www.meetup.com/bangalore-40-social-circle/events/317985590/
 END:VEVENT
 BEGIN:VEVENT
 UID:1d212d26d4fefdbb-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T040000Z
 DTEND:20270103T060000Z
 SUMMARY:Edith Badminton Tournament
@@ -360,7 +305,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/edith-badminton-tourn
 END:VEVENT
 BEGIN:VEVENT
 UID:f336beeca89ee791-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T003000Z
 DTEND:20270103T023000Z
 SUMMARY:Hybrid Miles Club – Sunday Run
@@ -372,7 +317,7 @@ URL:https://bengalururunners.in/clubs/hybrid-miles-club
 END:VEVENT
 BEGIN:VEVENT
 UID:8f182f0bfdbbf86f-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:JP Nagar Run Club – Sunday Run
@@ -384,7 +329,7 @@ URL:https://www.jprc.in/
 END:VEVENT
 BEGIN:VEVENT
 UID:0dd2e19923437ab3-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T013000Z
 DTEND:20270103T033000Z
 SUMMARY:Jakkur Lake Runners – Sunday Run
@@ -396,7 +341,7 @@ URL:https://bengalururunners.in/clubs/jakkur-lake-runners
 END:VEVENT
 BEGIN:VEVENT
 UID:d4ac76a69d1afff2-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T003000Z
 DTEND:20270103T023000Z
 SUMMARY:Jayamahal Runners Club – Sunday Run
@@ -407,7 +352,7 @@ URL:https://bengalururunners.in/clubs/jayamahal-runners-club
 END:VEVENT
 BEGIN:VEVENT
 UID:194936fdb174a84a-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T003000Z
 DTEND:20270103T023000Z
 SUMMARY:LIFTR Run Club (HSR Layout) – Sunday Run
@@ -420,7 +365,7 @@ URL:https://bengalururunners.in/clubs/liftr-run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:52dc07beb2713b60-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T010000Z
 DTEND:20270103T030000Z
 SUMMARY:MAHETHON 2027 Promo Run
@@ -432,7 +377,7 @@ URL:https://www.eventzalley.com/event-details/mahethon-2027-promo-run
 END:VEVENT
 BEGIN:VEVENT
 UID:af10284d91f85a27-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T010000Z
 DTEND:20270103T030000Z
 SUMMARY:Marathon Runners Club (MRC) – Sunday Run
@@ -444,7 +389,7 @@ URL:https://bengalururunners.in/clubs/marathon-runners-club
 END:VEVENT
 BEGIN:VEVENT
 UID:48f8bc9eb2a61530-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T000000Z
 DTEND:20270103T020000Z
 SUMMARY:Namma Bengaluru Runners Club – Sunday Run
@@ -457,7 +402,7 @@ URL:https://bengalururunners.in/clubs/namma-bengaluru-runners-club
 END:VEVENT
 BEGIN:VEVENT
 UID:8027615daf4ddf86-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T010000Z
 DTEND:20270103T030000Z
 SUMMARY:Odona Banni – Sunday Run
@@ -469,7 +414,7 @@ URL:https://bengalururunners.in/clubs/odona-banni
 END:VEVENT
 BEGIN:VEVENT
 UID:661dfb37cae055b4-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T013000Z
 DTEND:20270103T033000Z
 SUMMARY:Run Club – Cubbon Park 5K Loop
@@ -483,7 +428,7 @@ URL:https://www.district.in/events/run-club-dec11-2026-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:474904f65dabb3e3-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T000000Z
 DTEND:20270103T020000Z
 SUMMARY:Runners Bengaluru – Sunday Run
@@ -495,7 +440,7 @@ URL:https://bengalururunners.in/clubs/runners-bengaluru
 END:VEVENT
 BEGIN:VEVENT
 UID:17faa0bc289896bd-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T023000Z
 DTEND:20270103T043000Z
 SUMMARY:Sisters In Sweat – Move Intentionally Into 2027 (Walk & Intention
@@ -509,7 +454,7 @@ URL:https://sistersinsweat.com/bengaluru/products/move-intentionally-into-2
 END:VEVENT
 BEGIN:VEVENT
 UID:271a05d5debf66db-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T011500Z
 DTEND:20270103T031500Z
 SUMMARY:Sisters In Sweat – Run with the Sisters (Women-only)
@@ -524,7 +469,7 @@ URL:https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Run-Sessi
 END:VEVENT
 BEGIN:VEVENT
 UID:ced1a0e803463b6a-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T013000Z
 DTEND:20270103T033000Z
 SUMMARY:Slay Run Club: Buddy Run (Women-only)
@@ -537,7 +482,7 @@ URL:https://www.strideclub.in/events/slay-run-club-buddy-run-women-only
 END:VEVENT
 BEGIN:VEVENT
 UID:c95aaadc3468320a-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T020000Z
 DTEND:20270103T040000Z
 SUMMARY:Somberi Run Club – Sunday Run
@@ -549,7 +494,7 @@ URL:https://bengalururunners.in/clubs/somberi-run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:cd9eacefa1605455-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T003000Z
 DTEND:20270103T023000Z
 SUMMARY:Stride Run Club – New Year's Resolution Run (5K / 27K)
@@ -563,7 +508,7 @@ URL:https://www.strideclub.in/events/new-year-resolution-run
 END:VEVENT
 BEGIN:VEVENT
 UID:e0e6b063872a18d3-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T003000Z
 DTEND:20270103T023000Z
 SUMMARY:Zone97 Runners – Sunday Run
@@ -575,7 +520,7 @@ URL:https://bengalururunners.in/clubs/zone97-runners
 END:VEVENT
 BEGIN:VEVENT
 UID:72c47a5b23ced0d6-2027-01-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270103T001500Z
 DTEND:20270103T021500Z
 SUMMARY:theavgrunclub – 21K & Breakie (New Year Kickoff Run)
@@ -587,7 +532,7 @@ URL:https://aroundu.in/plan/blr-21k-breakie-3FD69
 END:VEVENT
 BEGIN:VEVENT
 UID:b29fcdc1fc5f7b18-2027-01-07@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270107T123000Z
 DTEND:20270107T143000Z
 SUMMARY:Friends of Screate Labs Bengaluru – Thursday Walk
@@ -599,7 +544,7 @@ URL:https://luma.com/r26m6tjg
 END:VEVENT
 BEGIN:VEVENT
 UID:3cb2e9da24c7024d-2027-01-08@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270108T130000Z
 DTEND:20270108T150000Z
 SUMMARY:Birdie Bashers – Friday Stories Badminton Tournament
@@ -614,7 +559,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/birdie-bashers-friday
 END:VEVENT
 BEGIN:VEVENT
 UID:661dfb37cae055b4-2027-01-08@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270108T013000Z
 DTEND:20270108T033000Z
 SUMMARY:Run Club – Cubbon Park 5K Loop
@@ -628,7 +573,7 @@ URL:https://www.district.in/events/run-club-dec11-2026-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:b6b36de42444875a-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:ADRI Speed Summit\, Bengaluru
@@ -642,7 +587,7 @@ URL:https://adrigames.in/events
 END:VEVENT
 BEGIN:VEVENT
 UID:865eafd04a9fe264-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T103000Z
 DTEND:20270109T123000Z
 SUMMARY:Aspirepro Foundation Parent & Kid Badminton Tournament (2nd Edition
@@ -660,7 +605,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/aspirepro-foundation-
 END:VEVENT
 BEGIN:VEVENT
 UID:0b6000460666923e-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T023000Z
 DTEND:20270109T043000Z
 SUMMARY:Bangalore Picklers Season 4
@@ -673,7 +618,7 @@ URL:https://hudle.in/events/bangalore-picklers-season-4/149671
 END:VEVENT
 BEGIN:VEVENT
 UID:c4cccd933efd80ad-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T003000Z
 DTEND:20270109T023000Z
 SUMMARY:Bangalore Randonneurs 200 BRM (9 Jan 2027)
@@ -685,7 +630,7 @@ URL:https://www.audaxindia.in/event-e-10782
 END:VEVENT
 BEGIN:VEVENT
 UID:f1e0e987d494cf21-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T010000Z
 DTEND:20270109T030000Z
 SUMMARY:Cult Bellandur & Sarjapur Run Club – Saturday Run
@@ -697,7 +642,7 @@ URL:https://bengalururunners.in/clubs/cult-bellandur-sarjapur-run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:77651024293b2011-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T003000Z
 DTEND:20270109T023000Z
 SUMMARY:Cult Champion's Run Club (KTPO chapter) – Saturday Run
@@ -709,7 +654,7 @@ URL:https://bengalururunners.in/clubs/cult-champion-s-run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:62fcfc691e821b61-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
 SUMMARY:E-City Badminton Tournament 2027
@@ -724,7 +669,7 @@ URL:https://playo.co/experience-details/e-city-badminton-tournament-2027-be
 END:VEVENT
 BEGIN:VEVENT
 UID:b131852e012333b3-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
 SUMMARY:Elite 4S Junior Open Badminton Tournament
@@ -739,7 +684,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/junior-open-badminton
 END:VEVENT
 BEGIN:VEVENT
 UID:98331a0b790ee0fd-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Green Heartfulness Run Bengaluru – 4th Edition
@@ -753,7 +698,7 @@ URL:https://www.indiarunning.com/events/green_heartfulness_run_bengaluru__4
 END:VEVENT
 BEGIN:VEVENT
 UID:720057b064a63baa-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T033000Z
 DTEND:20270109T053000Z
 SUMMARY:HOP FEST Bengaluru – Family Fitness Carnival & GRIT Kids Obstacle
@@ -768,7 +713,7 @@ URL:https://www.district.in/events/hop-fest--bengaluru-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:c462e09c6b71202c-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T043000Z
 DTEND:20270109T063000Z
 SUMMARY:Hustlers Premier Leagues 2027 – Badminton\, Football & Volleyball
@@ -783,7 +728,7 @@ URL:https://playo.co/experience-details/hustlers-premier-leagues-2027-benga
 END:VEVENT
 BEGIN:VEVENT
 UID:f792d762fcfe7a5f-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T013000Z
 DTEND:20270109T033000Z
 SUMMARY:Jakkur Lake Runners – Saturday Run
@@ -795,7 +740,7 @@ URL:https://bengalururunners.in/clubs/jakkur-lake-runners
 END:VEVENT
 BEGIN:VEVENT
 UID:692b80c3ab9b5d1e-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T003000Z
 DTEND:20270109T023000Z
 SUMMARY:Jayamahal Runners Club – Saturday Run
@@ -806,7 +751,7 @@ URL:https://bengalururunners.in/clubs/jayamahal-runners-club
 END:VEVENT
 BEGIN:VEVENT
 UID:a8dce3b22c949473-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T010000Z
 DTEND:20270109T030000Z
 SUMMARY:Marathon Runners Club (MRC) – Saturday Run
@@ -818,7 +763,7 @@ URL:https://bengalururunners.in/clubs/marathon-runners-club
 END:VEVENT
 BEGIN:VEVENT
 UID:5e72cc9d8aa44971-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270111
 SUMMARY:Masters Wknd Badminton – Not-for-Profit Masters Tournament
@@ -836,7 +781,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/masters-wknd-badminto
 END:VEVENT
 BEGIN:VEVENT
 UID:f471d64d0dfc7dfb-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T010000Z
 DTEND:20270109T030000Z
 SUMMARY:Odona Banni – Saturday Run
@@ -848,7 +793,7 @@ URL:https://bengalururunners.in/clubs/odona-banni
 END:VEVENT
 BEGIN:VEVENT
 UID:34774c78a5f5e257-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T030000Z
 DTEND:20270109T050000Z
 SUMMARY:Open Singles Tournament – Masters Wknd Badminton
@@ -866,7 +811,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/masters-wknd-badminto
 END:VEVENT
 BEGIN:VEVENT
 UID:661dfb37cae055b4-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T013000Z
 DTEND:20270109T033000Z
 SUMMARY:Run Club – Cubbon Park 5K Loop
@@ -880,7 +825,7 @@ URL:https://www.district.in/events/run-club-dec11-2026-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:210cfbf38983bd10-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T000000Z
 DTEND:20270109T020000Z
 SUMMARY:Runners Bengaluru – Saturday Run
@@ -892,7 +837,7 @@ URL:https://bengalururunners.in/clubs/runners-bengaluru
 END:VEVENT
 BEGIN:VEVENT
 UID:625d9f9d69503158-2027-01-09@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T003000Z
 DTEND:20270109T023000Z
 SUMMARY:Zone97 Runners – Saturday Run
@@ -904,7 +849,7 @@ URL:https://bengalururunners.in/clubs/zone97-runners
 END:VEVENT
 BEGIN:VEVENT
 UID:24f87b13c1374e6c-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T023000Z
 DTEND:20270110T043000Z
 SUMMARY:4° x Viraja – Run and Breakfast
@@ -916,7 +861,7 @@ URL:https://puttingscene.com/events/RCCT5V
 END:VEVENT
 BEGIN:VEVENT
 UID:b80d07aaee5af2b8-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:BK Championship Trophy 2027
@@ -932,7 +877,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/bk-championship-troph
 END:VEVENT
 BEGIN:VEVENT
 UID:49191a1a795419ec-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
 SUMMARY:BeAthlit Lake Run – January Edition 2027
@@ -946,7 +891,7 @@ URL:https://beathlit.bibevents.com/beathlitlakerun-jan-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:30c6604d24a16323-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270109T233000Z
 DTEND:20270110T013000Z
 SUMMARY:Bengaluru Corporate Wellness Run 2027
@@ -959,7 +904,7 @@ URL:https://www.indiarunning.com/events/bengaluru_corporate_wellness_run_20
 END:VEVENT
 BEGIN:VEVENT
 UID:b11a896369f3afd3-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T020000Z
 DTEND:20270110T040000Z
 SUMMARY:Bengaluru Frontrunners – Sunday Run
@@ -971,7 +916,7 @@ URL:https://www.endorfin.run/clubs/bengalurufrontrunners
 END:VEVENT
 BEGIN:VEVENT
 UID:68e383637382a6ef-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T000000Z
 DTEND:20270110T020000Z
 SUMMARY:Bengaluru Run for Empowerment by KAR IES 2027
@@ -984,7 +929,7 @@ URL:https://www.indiarunning.com/events/bengaluru_run_by_kar_ies_34754
 END:VEVENT
 BEGIN:VEVENT
 UID:b2ee3c58093f360f-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
 SUMMARY:Burn X Fit Marathon 2027
@@ -997,7 +942,7 @@ URL:https://in.bookmyshow.com/sports/burn-x-fit-marathon-2027/ET00525511
 END:VEVENT
 BEGIN:VEVENT
 UID:8fc341ec70082c25-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
 SUMMARY:Cult Champion's Run Club (KTPO chapter) – Sunday Run
@@ -1009,7 +954,7 @@ URL:https://bengalururunners.in/clubs/cult-champion-s-run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:cba5360788a21034-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:E-City Run 2027
@@ -1023,7 +968,7 @@ URL:https://www.novarace.in/events/e-city-run-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:f336beeca89ee791-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
 SUMMARY:Hybrid Miles Club – Sunday Run
@@ -1035,7 +980,7 @@ URL:https://bengalururunners.in/clubs/hybrid-miles-club
 END:VEVENT
 BEGIN:VEVENT
 UID:8f182f0bfdbbf86f-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:JP Nagar Run Club – Sunday Run
@@ -1047,7 +992,7 @@ URL:https://www.jprc.in/
 END:VEVENT
 BEGIN:VEVENT
 UID:0dd2e19923437ab3-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T013000Z
 DTEND:20270110T033000Z
 SUMMARY:Jakkur Lake Runners – Sunday Run
@@ -1059,7 +1004,7 @@ URL:https://bengalururunners.in/clubs/jakkur-lake-runners
 END:VEVENT
 BEGIN:VEVENT
 UID:d4ac76a69d1afff2-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
 SUMMARY:Jayamahal Runners Club – Sunday Run
@@ -1070,7 +1015,7 @@ URL:https://bengalururunners.in/clubs/jayamahal-runners-club
 END:VEVENT
 BEGIN:VEVENT
 UID:194936fdb174a84a-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
 SUMMARY:LIFTR Run Club (HSR Layout) – Sunday Run
@@ -1083,7 +1028,7 @@ URL:https://bengalururunners.in/clubs/liftr-run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:af10284d91f85a27-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T010000Z
 DTEND:20270110T030000Z
 SUMMARY:Marathon Runners Club (MRC) – Sunday Run
@@ -1095,7 +1040,7 @@ URL:https://bengalururunners.in/clubs/marathon-runners-club
 END:VEVENT
 BEGIN:VEVENT
 UID:48f8bc9eb2a61530-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T000000Z
 DTEND:20270110T020000Z
 SUMMARY:Namma Bengaluru Runners Club – Sunday Run
@@ -1108,7 +1053,7 @@ URL:https://bengalururunners.in/clubs/namma-bengaluru-runners-club
 END:VEVENT
 BEGIN:VEVENT
 UID:8027615daf4ddf86-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T010000Z
 DTEND:20270110T030000Z
 SUMMARY:Odona Banni – Sunday Run
@@ -1120,7 +1065,7 @@ URL:https://bengalururunners.in/clubs/odona-banni
 END:VEVENT
 BEGIN:VEVENT
 UID:ce5184aef0da2169-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T110000Z
 DTEND:20270110T130000Z
 SUMMARY:PaceX x 6262 Fitness – Mini HYROX Simulation
@@ -1133,7 +1078,7 @@ URL:https://pacexrunclub.com/community/run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:e42016d07e661953-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T013000Z
 DTEND:20270110T033000Z
 SUMMARY:PaceX x Libas – Run and Rave
@@ -1146,7 +1091,7 @@ URL:https://www.indiarunning.com/events/pacexlibasrunandrave-27729
 END:VEVENT
 BEGIN:VEVENT
 UID:aecebf1796f9579e-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T004500Z
 DTEND:20270110T024500Z
 SUMMARY:Pedal In Tandem – Hennur Countryside Ride
@@ -1160,7 +1105,7 @@ URL:https://www.pedalintandem.com/experiences/cycle-rides-blr/hennur-countr
 END:VEVENT
 BEGIN:VEVENT
 UID:0da4c8d5ad3dc7fb-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T043000Z
 DTEND:20270110T063000Z
 SUMMARY:Pong TTribe Table Tennis Tournament
@@ -1175,7 +1120,7 @@ URL:https://www.district.in/events/pong-ttribe-table-tennis-tournament-jan1
 END:VEVENT
 BEGIN:VEVENT
 UID:96295770891ec0c0-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T050000Z
 DTEND:20270110T070000Z
 SUMMARY:Pong Tribe Table Tennis Tournament
@@ -1190,7 +1135,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/pong-ttribe-table-ten
 END:VEVENT
 BEGIN:VEVENT
 UID:f92f82d181373a5b-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T013000Z
 DTEND:20270110T033000Z
 SUMMARY:Rally X Badminton Championship
@@ -1205,7 +1150,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/rally-x-badminton-cha
 END:VEVENT
 BEGIN:VEVENT
 UID:661dfb37cae055b4-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T013000Z
 DTEND:20270110T033000Z
 SUMMARY:Run Club – Cubbon Park 5K Loop
@@ -1219,7 +1164,7 @@ URL:https://www.district.in/events/run-club-dec11-2026-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:474904f65dabb3e3-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T000000Z
 DTEND:20270110T020000Z
 SUMMARY:Runners Bengaluru – Sunday Run
@@ -1231,7 +1176,7 @@ URL:https://bengalururunners.in/clubs/runners-bengaluru
 END:VEVENT
 BEGIN:VEVENT
 UID:c673bec6c92b906b-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T011500Z
 DTEND:20270110T031500Z
 SUMMARY:SIS x Friyo Run (Women-only)
@@ -1244,7 +1189,7 @@ URL:https://sistersinsweat.com/bengaluru/products/sis-friyo-run-bengaluru
 END:VEVENT
 BEGIN:VEVENT
 UID:271a05d5debf66db-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T011500Z
 DTEND:20270110T031500Z
 SUMMARY:Sisters In Sweat – Run with the Sisters (Women-only)
@@ -1259,7 +1204,7 @@ URL:https://sistersinsweat.com/bengaluru/products/Women-Bangalore-Run-Sessi
 END:VEVENT
 BEGIN:VEVENT
 UID:c95aaadc3468320a-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T020000Z
 DTEND:20270110T040000Z
 SUMMARY:Somberi Run Club – Sunday Run
@@ -1271,7 +1216,7 @@ URL:https://bengalururunners.in/clubs/somberi-run-club
 END:VEVENT
 BEGIN:VEVENT
 UID:0a13f4cc7f52d490-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
 SUMMARY:Walk2HEAL 2027 – Walkathon (5th Edition)
@@ -1284,7 +1229,7 @@ URL:https://www.wegopals.com/gopals-walk2heal-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:77b7d25441aaa0b7-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
 SUMMARY:Yuva Sankalpa – One Walk One Nation One Future (5K Walkathon)
@@ -1298,7 +1243,7 @@ URL:https://playo.co/experience-details/yuva-sankalpa-one-walk-one-nation-o
 END:VEVENT
 BEGIN:VEVENT
 UID:e0e6b063872a18d3-2027-01-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270110T003000Z
 DTEND:20270110T023000Z
 SUMMARY:Zone97 Runners – Sunday Run
@@ -1310,7 +1255,7 @@ URL:https://bengalururunners.in/clubs/zone97-runners
 END:VEVENT
 BEGIN:VEVENT
 UID:3bda27154ccaf822-2027-01-16@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270116T113000Z
 DTEND:20270116T133000Z
 SUMMARY:Rackets & Shuttles – 1st Edition: Smash After Dark
@@ -1324,7 +1269,7 @@ URL:https://playo.co/experience-details/rackets-shuttles-1st-edition:-smash
 END:VEVENT
 BEGIN:VEVENT
 UID:ae6b2abc60a0dd24-2027-01-17@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Biggest Cash Prize of the Week – Men's Open Badminton Tournament
@@ -1339,22 +1284,23 @@ URL:https://www.playmatches.com/bengaluru/tournaments/biggest-cash-prize-of
 END:VEVENT
 BEGIN:VEVENT
 UID:411a3036daad0786-2027-01-17@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270116T230000Z
 DTEND:20270117T010000Z
 SUMMARY:Empire Heritage Walk | Run 2027
 LOCATION:Cubbon Park (next to Sree Kanteerava Stadium)\, Cubbon Park\, Beng
  aluru
-DESCRIPTION:Hotel Empire's 60th-anniversary run in Cubbon Park with timed 2
- 1K\, 10K and 5K plus a 3K fun run and kids' category\, capped at 1\,000 pa
- rticipants.\nRegister: https://www.district.in/events/empire-heritage-walk
- -run-pedal-2027-jan16-2027-buy-tickets
+DESCRIPTION:Hotel Empire's 60th-anniversary walk and run next to Sree Kante
+ erava Stadium\, with timed 21K\, 10K and 5K plus a 3K fun run and kids' ca
+ tegory. Launch prices are for the first 1\,000 entries.\nRegister: https:/
+ /www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy
+ -tickets
 URL:https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan1
  6-2027-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:a0bb619063cbed70-2027-01-17@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270117T003000Z
 DTEND:20270117T023000Z
 SUMMARY:Josephite Run 2027 – 4th Edition
@@ -1367,7 +1313,7 @@ URL:https://josephiterun.in/
 END:VEVENT
 BEGIN:VEVENT
 UID:23d09354b8bd3ce5-2027-01-17@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270117T013000Z
 DTEND:20270117T033000Z
 SUMMARY:The Wellness Carnival – Bangalore (Endurance Race & Fitness Day)
@@ -1381,7 +1327,7 @@ URL:https://www.district.in/events/the-wellness-carnival-bangalore-jan17-20
 END:VEVENT
 BEGIN:VEVENT
 UID:5796f257567d43d8-2027-01-21@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270121T013000Z
 DTEND:20270121T033000Z
 SUMMARY:Mercedes-Benz Indian Padel Tour – City Open Bengaluru 3.0
@@ -1395,7 +1341,7 @@ URL:https://www.district.in/events/mercedesbenz-indian-padel-tour-city-open
 END:VEVENT
 BEGIN:VEVENT
 UID:c8fab030ed488547-2027-01-22@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270122T003000Z
 DTEND:20270122T023000Z
 SUMMARY:BGB 1200 – Bangalore Randonneurs 1200 BRM
@@ -1407,7 +1353,7 @@ URL:https://www.audaxindia.in/event-e-10783
 END:VEVENT
 BEGIN:VEVENT
 UID:29657ba0aaa57ebd-2027-01-23@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270123T013000Z
 DTEND:20270123T033000Z
 SUMMARY:Endurance Community Meetup: Goals\, Races & Collaboration
@@ -1420,7 +1366,7 @@ URL:https://luma.com/endurance-meetup01
 END:VEVENT
 BEGIN:VEVENT
 UID:df1a0e678678f107-2027-01-23@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270123T023000Z
 DTEND:20270123T043000Z
 SUMMARY:Pathless Walk – Bangalore Edition
@@ -1434,7 +1380,7 @@ URL:https://luma.com/angscv2x
 END:VEVENT
 BEGIN:VEVENT
 UID:9132f40c37df146d-2027-01-24@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:6S Championship – Junior Badminton Tournament
@@ -1449,7 +1395,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/6s-championship/31f25
 END:VEVENT
 BEGIN:VEVENT
 UID:7988c2325f598c21-2027-01-24@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270124T030000Z
 DTEND:20270124T050000Z
 SUMMARY:Aptha Badminton Academy Senior's Badminton Tournament
@@ -1465,7 +1411,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/aptha-badminton-acade
 END:VEVENT
 BEGIN:VEVENT
 UID:e0af27934f99c698-2027-01-24@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270124T043000Z
 DTEND:20270124T063000Z
 SUMMARY:Birdie Bashers Badminton Tournament – Season 12
@@ -1480,7 +1426,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/birdie-bashers-badmin
 END:VEVENT
 BEGIN:VEVENT
 UID:9dbfbb2cb2f6124a-2027-01-24@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Liberty Run 2027 – Republic Day Community Run
@@ -1493,7 +1439,7 @@ URL:https://in.bookmyshow.com/sports/liberty-run-2026/ET00506523
 END:VEVENT
 BEGIN:VEVENT
 UID:8e932767f8220a90-2027-01-24@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:MAHETHON 2027
@@ -1506,7 +1452,7 @@ URL:https://mahethon.in/
 END:VEVENT
 BEGIN:VEVENT
 UID:aa4aaa1b2eace5a3-2027-01-24@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Oduva Bengaluru Run Fest 2027
@@ -1518,7 +1464,7 @@ URL:https://letsrun.co.in/
 END:VEVENT
 BEGIN:VEVENT
 UID:0d44fd3ec54897f4-2027-01-24@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270124T023000Z
 DTEND:20270124T043000Z
 SUMMARY:Republic Day Corporate Football Tournament 2027 – Season 2
@@ -1532,7 +1478,7 @@ URL:https://playo.co/experience-details/republic-day-corporate-football-tou
 END:VEVENT
 BEGIN:VEVENT
 UID:bc2d8ec3511a7a46-2027-01-24@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:Zydus Pinkathon Bengaluru 2027 – 9th Edition
@@ -1546,7 +1492,7 @@ URL:https://pinkathon.eventsignuphub.com/bengaluru-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:a5fe020c62a7d769-2027-01-26@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270126T000000Z
 DTEND:20270126T020000Z
 SUMMARY:5K 'Run for a Cause' – Republic Day Edition 2027
@@ -1560,7 +1506,7 @@ URL:https://www.indiarunning.com/events/5_k_run_for_a_cause_r_day_edition_2
 END:VEVENT
 BEGIN:VEVENT
 UID:a54969eb57649e0d-2027-01-26@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270125T233000Z
 DTEND:20270126T013000Z
 SUMMARY:BTM Layout Marathon 2027 – Run For a Brighter Tomorrow
@@ -1573,7 +1519,7 @@ URL:https://btmlayoutmarathon.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:c851ffea92c09f8c-2027-01-26@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270125T233000Z
 DTEND:20270126T013000Z
 SUMMARY:Pride Run 2027 – Republic Day Community Run
@@ -1586,7 +1532,7 @@ URL:https://in.bookmyshow.com/sports/pride-run-2027/etno8xh8d5
 END:VEVENT
 BEGIN:VEVENT
 UID:111ef582be9e7b5d-2027-01-26@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270126T023000Z
 DTEND:20270126T043000Z
 SUMMARY:Rally Bengaluru – Pickleball & Padel (Republic Day)
@@ -1601,7 +1547,7 @@ URL:https://hudle.in/events/rally-bengaluru-pickleball-padel/115196
 END:VEVENT
 BEGIN:VEVENT
 UID:4f8a841f1852bd7f-2027-01-26@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270125T233000Z
 DTEND:20270126T013000Z
 SUMMARY:Run For Hope 2027 – Cancer Awareness Run
@@ -1614,7 +1560,7 @@ URL:https://bibevents.com/events/run-for-hope-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:6450fc40efdb9571-2027-01-31@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270131T003000Z
 DTEND:20270131T023000Z
 SUMMARY:AGI 10K Run 2027 – 3rd Edition
@@ -1625,7 +1571,7 @@ URL:https://www.indiarunning.com/events/asdnasd_40311
 END:VEVENT
 BEGIN:VEVENT
 UID:3722ff5430b02017-2027-01-31@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270131T011500Z
 DTEND:20270131T031500Z
 SUMMARY:Bengaluru Mountain Festival 2027 (Trail Run)
@@ -1638,7 +1584,7 @@ URL:https://www.zenmountain.in/event/bengaluru-mountain-festival
 END:VEVENT
 BEGIN:VEVENT
 UID:48cd3ead5e8ebf86-2027-01-31@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270131T000000Z
 DTEND:20270131T020000Z
 SUMMARY:Francis Run 2027 – 2nd Edition
@@ -1651,7 +1597,7 @@ URL:https://www.indiarunning.com/events/francis_run_2nd_edition_11797
 END:VEVENT
 BEGIN:VEVENT
 UID:924ce8d4b5999983-2027-01-31@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270131T033000Z
 DTEND:20270131T053000Z
 SUMMARY:Junior Champions Badminton Tournament 2027
@@ -1666,7 +1612,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/junior-champions-badm
 END:VEVENT
 BEGIN:VEVENT
 UID:9b7b77908eae36eb-2027-01-31@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270131T003000Z
 DTEND:20270131T023000Z
 SUMMARY:Revolution Run 2027 – Run for a Greener Bengaluru
@@ -1679,7 +1625,7 @@ URL:https://revolutionruns.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:4980c47a24e1cfd4-2027-01-31@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270130T233000Z
 DTEND:20270131T013000Z
 SUMMARY:SBI Green Marathon S7 – Bengaluru
@@ -1691,7 +1637,7 @@ URL:https://greenmarathon.in/cities/bengaluru.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ec51f099701bdea9-2027-01-31@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270131T123000Z
 DTEND:20270131T143000Z
 SUMMARY:SMAK Cricket Premier League – Edition 1 (Box Cricket)
@@ -1705,7 +1651,7 @@ URL:https://playo.co/experience-details/smak-cricket-premier-league-edition
 END:VEVENT
 BEGIN:VEVENT
 UID:c1fe348f6d386e92-2027-01-31@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270131T000000Z
 DTEND:20270131T020000Z
 SUMMARY:Skinathon 2027 – 2nd Edition
@@ -1717,7 +1663,7 @@ URL:https://raceiq.in/skinathon
 END:VEVENT
 BEGIN:VEVENT
 UID:efa0a3216575e5ad-2027-01-31@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270131T023000Z
 DTEND:20270131T043000Z
 SUMMARY:Terry Fox Run 2027
@@ -1731,7 +1677,7 @@ URL:https://www.indiarunning.com/events/terry_fox_run_2027_35188
 END:VEVENT
 BEGIN:VEVENT
 UID:ea614ef94ace6fa5-2027-01-31@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270130T233000Z
 DTEND:20270131T013000Z
 SUMMARY:The Unity Ultra Run 2027
@@ -1743,7 +1689,7 @@ URL:https://www.novarace.in/events/the-unity-ultra-run
 END:VEVENT
 BEGIN:VEVENT
 UID:37e2387f50561bea-2027-01-31@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270131T003000Z
 DTEND:20270131T023000Z
 SUMMARY:Tumakuru Half Marathon 2027 – 3rd Edition
@@ -1756,7 +1702,7 @@ URL:https://bibevents.com/events/tumakuruhalfmarathon
 END:VEVENT
 BEGIN:VEVENT
 UID:87f921fd01ce7e0a-2027-02-06@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:Bangalore Randonneurs 300 BRM (6 Feb 2027)
@@ -1768,7 +1714,7 @@ URL:https://www.audaxindia.in/event-e-10784
 END:VEVENT
 BEGIN:VEVENT
 UID:53a7b47d31c9bf5d-2027-02-07@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270207T023000Z
 DTEND:20270207T043000Z
 SUMMARY:Battledore Masters Inter Club Team Event
@@ -1783,7 +1729,7 @@ URL:https://www.playmatches.com/bengaluru/tournaments/battledore-masters-in
 END:VEVENT
 BEGIN:VEVENT
 UID:99be406259c95276-2027-02-07@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270207
 DTEND;VALUE=DATE:20270208
 SUMMARY:HCL Cyclothon – Bengaluru Edition 2027
@@ -1797,7 +1743,7 @@ URL:https://hclcyclothon.com/bengaluru-race-info/
 END:VEVENT
 BEGIN:VEVENT
 UID:2fe3c195eaac1cb0-2027-02-07@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270207T000000Z
 DTEND:20270207T020000Z
 SUMMARY:Samathva Run 2027
@@ -1809,7 +1755,7 @@ URL:https://raceiq.in/samathva
 END:VEVENT
 BEGIN:VEVENT
 UID:29c582a58465d05d-2027-02-07@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270207T003000Z
 DTEND:20270207T023000Z
 SUMMARY:Tuffman Bengaluru Half Marathon 2027
@@ -1822,7 +1768,7 @@ URL:https://tuffmanindia.com/races/bengaluru-half-marathon.html
 END:VEVENT
 BEGIN:VEVENT
 UID:f6a4e97f2ddab395-2027-02-13@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:Bangalore Randonneurs Flèche (13 Feb 2027)
@@ -1834,7 +1780,7 @@ URL:https://www.audaxindia.in/event-e-10835
 END:VEVENT
 BEGIN:VEVENT
 UID:1cec9ebc0fa44143-2027-02-14@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270214T010000Z
 DTEND:20270214T030000Z
 SUMMARY:Bagmane Run 2.0 (2027)
@@ -1846,7 +1792,7 @@ URL:https://www.indiarunning.com/events/bagmane_run_20_22923
 END:VEVENT
 BEGIN:VEVENT
 UID:4670b615b7ab17bd-2027-02-14@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:MyPragati Founders Run 2027
@@ -1859,7 +1805,7 @@ URL:https://www.novarace.in/events/mypragati-founders-run-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:17b1e5b20d5f5dd5-2027-02-14@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270214T003000Z
 DTEND:20270214T023000Z
 SUMMARY:The Glampies Lake Run – February 2027 Edition (BeAthlit)
@@ -1873,7 +1819,7 @@ URL:https://beathlit.bibevents.com/beathlit-lake-run-feb-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:de44fef52f326c93-2027-02-21@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270220T230000Z
 DTEND:20270221T010000Z
 SUMMARY:Namma Hejje Bengaluru Half Marathon 2027 – First Edition
@@ -1889,7 +1835,7 @@ URL:https://www.district.in/events/namma-hejje-bengaluru-half-marathon-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:ef0144d1e6e6f3e9-2027-02-21@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270221T030000Z
 DTEND:20270221T050000Z
 SUMMARY:Team Takeover | RivalHouse Padel Tournament at YSL Soho & Sky
@@ -1903,7 +1849,7 @@ URL:https://hudle.in/events/team-takeover-rivalhouse-at-ysl-soho-sky/541896
 END:VEVENT
 BEGIN:VEVENT
 UID:61e6c59848563295-2027-02-26@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:Bangalore Randonneurs 600 BRM (26 Feb 2027)
@@ -1915,7 +1861,7 @@ URL:https://www.audaxindia.in/event-e-10785
 END:VEVENT
 BEGIN:VEVENT
 UID:921b9c14f7da111b-2027-02-27@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270301
 SUMMARY:Indian Corporate Olympics 2027 - Men's Football
@@ -1929,7 +1875,7 @@ URL:https://indiancorporateolympics.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:2b6e9bebef063d68-2027-02-28@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270228T003000Z
 DTEND:20270228T023000Z
 SUMMARY:BMF Swimathon 2027 – Open Water Lake Swim
@@ -1941,7 +1887,7 @@ URL:https://www.zenmountain.in/event/bmf-swimathon-gunjur
 END:VEVENT
 BEGIN:VEVENT
 UID:a6dccbbaf61a7a4d-2027-02-28@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Indian Corporate Olympics 2027 – Swimming
@@ -1955,7 +1901,7 @@ URL:https://indiancorporateolympics.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:303accfbc4eccd7b-2027-02-28@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270228T003000Z
 DTEND:20270228T023000Z
 SUMMARY:Race for 7 – Run for Rare Diseases 2027 (12th Edition)
@@ -1968,7 +1914,7 @@ URL:https://in.bookmyshow.com/sports/race-for-7/et094tsxwj
 END:VEVENT
 BEGIN:VEVENT
 UID:c4cd49c5db823791-2027-02-28@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270228T004500Z
 DTEND:20270228T024500Z
 SUMMARY:Racefor7 2027 Bengaluru – 12th Edition
@@ -1983,7 +1929,7 @@ URL:https://www.indiarunning.com/events/racefor7_2027_bengaluru_12th_editio
 END:VEVENT
 BEGIN:VEVENT
 UID:3a96dae1720a915c-2027-03-06@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270306T003000Z
 DTEND:20270306T023000Z
 SUMMARY:She Stride – Season 1 Women's Day Run 2027
@@ -1997,7 +1943,7 @@ URL:https://allevents.in/bangalore/she-stride-season-1-womens-day-run-ticke
 END:VEVENT
 BEGIN:VEVENT
 UID:0ff741672aec978d-2027-03-07@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270307T003000Z
 DTEND:20270307T023000Z
 SUMMARY:Women's Day Run 2027
@@ -2011,7 +1957,7 @@ URL:https://www.indiarunning.com/events/womens_day_run_57318
 END:VEVENT
 BEGIN:VEVENT
 UID:80986932dd5975ef-2027-03-13@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Bangalore Randonneurs 400 BRM (13 Mar 2027)
@@ -2023,7 +1969,7 @@ URL:https://www.audaxindia.in/event-e-10786
 END:VEVENT
 BEGIN:VEVENT
 UID:7b4895be0986a2a2-2027-03-13@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270313T113000Z
 DTEND:20270313T133000Z
 SUMMARY:Bengaluru Padel League 2027
@@ -2035,7 +1981,7 @@ URL:https://hudle.in/events/bengaluru-padel-league/165679
 END:VEVENT
 BEGIN:VEVENT
 UID:64cfa99d94df1214-2027-03-14@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270314T000000Z
 DTEND:20270314T020000Z
 SUMMARY:Chalo Bharat Walkathon – Bengaluru Edition 2027
@@ -2049,7 +1995,7 @@ URL:https://www.indiarunning.com/events/chalo_bharat_walkathon_bengaluru_ed
 END:VEVENT
 BEGIN:VEVENT
 UID:a2724336641f81e6-2027-03-14@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:Namma Power Run 2027 – 5th Edition
@@ -2061,7 +2007,7 @@ URL:https://nammapowerrun.com/
 END:VEVENT
 BEGIN:VEVENT
 UID:94b592758610aee3-2027-03-14@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270314T013000Z
 DTEND:20270314T033000Z
 SUMMARY:Rugged Rush Bengaluru
@@ -2074,7 +2020,7 @@ URL:https://www.district.in/events/rugged-rush-bengaluru-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:36db0078d5ea8f48-2027-03-21@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270321T004500Z
 DTEND:20270321T024500Z
 SUMMARY:Cubbon Classic 10K 2027 – Edition 2
@@ -2086,7 +2032,7 @@ URL:https://cubbonclassic10k.com
 END:VEVENT
 BEGIN:VEVENT
 UID:2b2d817967e02f2d-2027-03-21@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270321T003000Z
 DTEND:20270321T023000Z
 SUMMARY:The Feed India Run 2027
@@ -2099,7 +2045,7 @@ URL:https://www.district.in/events/syed-nadeem-mar6-2027-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
 UID:868e15dddb397d54-2027-04-03@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:Bangalore Randonneurs 1000 BRM (3 Apr 2027)
@@ -2111,7 +2057,7 @@ URL:https://www.audaxindia.in/event-e-10787
 END:VEVENT
 BEGIN:VEVENT
 UID:dbead072a5d9a1a8-2027-04-04@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270403T233000Z
 DTEND:20270404T013000Z
 SUMMARY:Fit Men & Fit Women – Fittest of Bangalore 2027
@@ -2124,7 +2070,7 @@ URL:https://in.bookmyshow.com/sports/fit-men-fit-women/et94e06l42
 END:VEVENT
 BEGIN:VEVENT
 UID:7550b260376bdb07-2027-04-25@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:TCS World 10K Bengaluru 2027
@@ -2137,7 +2083,7 @@ URL:https://tcsworld10k.procam.in/
 END:VEVENT
 BEGIN:VEVENT
 UID:386f461ee3ba8d2f-2027-05-08@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Bangalore Randonneurs 200 BRM (8 May 2027)
@@ -2149,7 +2095,7 @@ URL:https://www.audaxindia.in/event-e-10788
 END:VEVENT
 BEGIN:VEVENT
 UID:ad7df84e5f1a21cd-2027-05-19@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270519
 DTEND;VALUE=DATE:20270524
 SUMMARY:HYROX Bengaluru 2027
@@ -2163,7 +2109,7 @@ URL:https://hyrox.com/event/hyrox-bengaluru/
 END:VEVENT
 BEGIN:VEVENT
 UID:080d76ca8d2bd50b-2027-05-23@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:Freedom Bengaluru Half Marathon 2027
@@ -2175,7 +2121,7 @@ URL:https://kalkisports.in/eventdetails/event-5
 END:VEVENT
 BEGIN:VEVENT
 UID:acc097d279ae39ba-2027-05-30@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270530T001500Z
 DTEND:20270530T021500Z
 SUMMARY:Bengaluru Half Marathon 2027 – Season 3 (Kalki Sports)
@@ -2189,7 +2135,7 @@ URL:https://konfhub.com/bengaluru-half-marathon
 END:VEVENT
 BEGIN:VEVENT
 UID:e7d380dc83bb2e2e-2027-06-13@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:Bangalore Randonneurs 200 BRM (13 Jun 2027)
@@ -2201,7 +2147,7 @@ URL:https://www.audaxindia.in/event-e-10789
 END:VEVENT
 BEGIN:VEVENT
 UID:213e635e07df99ef-2027-06-26@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
 SUMMARY:Bangalore Randonneurs 300 BRM (26 Jun 2027)
@@ -2213,7 +2159,7 @@ URL:https://www.audaxindia.in/event-e-10790
 END:VEVENT
 BEGIN:VEVENT
 UID:4d70267cfd9a283b-2027-06-27@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270626T223000Z
 DTEND:20270627T003000Z
 SUMMARY:The Glampies Intentionality Run 2027
@@ -2226,7 +2172,7 @@ URL:https://beathlit.in/intentionality-run-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:9daf09861166f495-2027-07-10@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270710
 DTEND;VALUE=DATE:20270711
 SUMMARY:Bangalore Randonneurs 400 BRM (10 Jul 2027)
@@ -2238,7 +2184,7 @@ URL:https://www.audaxindia.in/event-e-10791
 END:VEVENT
 BEGIN:VEVENT
 UID:c81bf7de3e5eedbf-2027-07-23@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART;VALUE=DATE:20270723
 DTEND;VALUE=DATE:20270724
 SUMMARY:Bangalore Randonneurs 600 BRM (23 Jul 2027)
@@ -2250,7 +2196,7 @@ URL:https://www.audaxindia.in/event-e-10792
 END:VEVENT
 BEGIN:VEVENT
 UID:117a1d937b3a5ce9-2027-08-08@nammatechevents
-DTSTAMP:20270101T000000Z
+DTSTAMP:20270102T000000Z
 DTSTART:20270808T010000Z
 DTEND:20270808T030000Z
 SUMMARY:DivyaSree Nandi Monsoon Run 2027 – 3rd Edition

@@ -192,5 +192,9 @@
  "https://happeningnext.com/event/namma-sankey-ota-eid3a0e7qhlx5": {
   "cancelled": true,
   "why": "Not called off: only a listing-site page exists, with no registration link of its own. Add it back when the organiser has a page (checked 2026-12-28)"
+ },
+ "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets": {
+  "description": "Hotel Empire's 60th-anniversary walk and run next to Sree Kanteerava Stadium, with timed 21K, 10K and 5K plus a 3K fun run and kids' category. Launch prices are for the first 1,000 entries.",
+  "why": "our text said the run was capped at 1,000 participants; the booking page expects 5,000+ and limits only the launch prices to the first 1,000 (checked 2027-01-02)"
  }
 }
