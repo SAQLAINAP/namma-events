@@ -925,6 +925,15 @@
    "slice": "road",
    "lastFetched": "2026-12-31",
    "note": "Named in District's robots.txt. About 5,700 addresses; the date and often the city are in the address. Compare with known events, then open the new ones. Useful for Live too"
+  },
+  {
+   "name": "Karmana – Bengaluru civic activities",
+   "url": "https://karmana.in/activities",
+   "cadence": "weekly",
+   "group": "Organisers",
+   "slice": "clubs",
+   "lastFetched": "2027-01-02",
+   "note": "Plog runs and cleanup drives (The Indian Ploggers Army). Take only runs, walks and plogs, not workshops. Needs a browser; on the company network it opens in Zscaler's isolated viewer, so read it from screenshots and scroll with PageDown. Never submit its forms"
   }
  ]
 }
