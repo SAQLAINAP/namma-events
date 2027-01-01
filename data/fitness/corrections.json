@@ -196,5 +196,27 @@
  "https://www.district.in/events/empire-heritage-walk-run-pedal-2027-jan16-2027-buy-tickets": {
   "description": "Hotel Empire's 60th-anniversary walk and run next to Sree Kanteerava Stadium, with timed 21K, 10K and 5K plus a 3K fun run and kids' category. Launch prices are for the first 1,000 entries.",
   "why": "our text said the run was capped at 1,000 participants; the booking page expects 5,000+ and limits only the launch prices to the first 1,000 (checked 2027-01-02)"
+ },
+ "https://mahethon.in/": {
+  "time": "6:00 AM (21.1K); 6:30 AM (10K); 7:30 AM (5K); 8:00 AM (3K)",
+  "price": "₹199 (3K) / ₹599 (5K) / ₹899 (10K) / ₹1,199 (21.1K)",
+  "description": "Second edition of MAHE Bengaluru's run with a half marathon, 10K (incl. a free Forces Run), 5K and 3K, open to everyone. Registration closes on 15 January.",
+  "why": "we said registration closed on 31 Dec 2026; the registration page now says 15 January 2027 and lists all fees and flag-off times (checked 2027-01-02)"
+ },
+ "https://raceiq.in/skinathon": {
+  "venue": "Chandraguptha Maurya Ground (Shalini Ground), 5th Block, Jayanagar",
+  "why": "same ground, better known as Shalini Ground (checked 2027-01-02)"
+ },
+ "https://www.district.in/events/syed-nadeem-mar6-2027-buy-tickets": {
+  "price": "₹699 onwards",
+  "why": "booking page now shows ₹699 onwards, was ₹299 (checked 2027-01-02)"
+ },
+ "https://in.bookmyshow.com/sports/race-for-7/et094tsxwj": {
+  "cancelled": true,
+  "why": "Not called off: same run as the IndiaRunning entry, which lists every distance and fee (checked 2027-01-02)"
+ },
+ "https://www.playmatches.com/bengaluru/tournaments/pong-ttribe-table-tennis-tournament/590fad18-ea4c-4e22-b740-8c3ecfa0dd6f": {
+  "cancelled": true,
+  "why": "Not called off: same tournament as the District entry (checked 2027-01-02)"
  }
 }

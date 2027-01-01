@@ -1119,21 +1119,6 @@ URL:https://www.district.in/events/pong-ttribe-table-tennis-tournament-jan1
  0-2027-buy-tickets
 END:VEVENT
 BEGIN:VEVENT
-UID:96295770891ec0c0-2027-01-10@nammatechevents
-DTSTAMP:20270102T000000Z
-DTSTART:20270110T050000Z
-DTEND:20270110T070000Z
-SUMMARY:Pong Tribe Table Tennis Tournament
-LOCATION:Pong Tribe Table Tennis Academy\, opposite Ashmita Enterprises\, n
- ear KSRP Campus\, Hosa Road\, Choodasandra\, Bengaluru
-DESCRIPTION:League-then-knockout table tennis with trophies for the top two
-  in each category. Registration closes at 12 PM on 9 January.\nRegister: h
- ttps://www.playmatches.com/bengaluru/tournaments/pong-ttribe-table-tennis-
- tournament/590fad18-ea4c-4e22-b740-8c3ecfa0dd6f
-URL:https://www.playmatches.com/bengaluru/tournaments/pong-ttribe-table-ten
- nis-tournament/590fad18-ea4c-4e22-b740-8c3ecfa0dd6f
-END:VEVENT
-BEGIN:VEVENT
 UID:f92f82d181373a5b-2027-01-10@nammatechevents
 DTSTAMP:20270102T000000Z
 DTSTART:20270110T013000Z
@@ -1440,14 +1425,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8e932767f8220a90-2027-01-24@nammatechevents
 DTSTAMP:20270102T000000Z
-DTSTART;VALUE=DATE:20270124
-DTEND;VALUE=DATE:20270125
+DTSTART:20270124T003000Z
+DTEND:20270124T023000Z
 SUMMARY:MAHETHON 2027
 LOCATION:MAHE Bengaluru Campus\, Govindapura\, Yelahanka\, Yelahanka\, Beng
  aluru
 DESCRIPTION:Second edition of MAHE Bengaluru's run with a half marathon\, 1
- 0K (incl. Forces Run)\, 5K and 3K\; registration closes 31 Dec 2026.\nRegi
- ster: https://mahethon.in/
+ 0K (incl. a free Forces Run)\, 5K and 3K\, open to everyone. Registration 
+ closes on 15 January.\nRegister: https://mahethon.in/
 URL:https://mahethon.in/
 END:VEVENT
 BEGIN:VEVENT
@@ -1655,7 +1640,8 @@ DTSTAMP:20270102T000000Z
 DTSTART:20270131T000000Z
 DTEND:20270131T020000Z
 SUMMARY:Skinathon 2027 – 2nd Edition
-LOCATION:Chandraguptha Maurya Ground\, Jayanagar\, Jayanagar\, Bengaluru
+LOCATION:Chandraguptha Maurya Ground (Shalini Ground)\, 5th Block\, Jayanag
+ ar\, Jayanagar\, Bengaluru
 DESCRIPTION:Timed 5K and 10K road race (reporting 5:30 AM) by dermatologist
  s' bodies to raise awareness of skin health\, with age-category awards and
   on-route photos.\nRegister: https://raceiq.in/skinathon
@@ -1898,19 +1884,6 @@ DESCRIPTION:Swimming competition on 28 Feb 2027 within the 14-sport Indian
  d a ₹66\,000 prize\; entry and fees are confirmed after a company expres
  sion of interest.\nRegister: https://indiancorporateolympics.com/
 URL:https://indiancorporateolympics.com/
-END:VEVENT
-BEGIN:VEVENT
-UID:303accfbc4eccd7b-2027-02-28@nammatechevents
-DTSTAMP:20270102T000000Z
-DTSTART:20270228T003000Z
-DTEND:20270228T023000Z
-SUMMARY:Race for 7 – Run for Rare Diseases 2027 (12th Edition)
-LOCATION:St. Joseph's Indian High School\, Vittal Mallya Road (opp. UB City
- )\, Central Bengaluru\, Bengaluru
-DESCRIPTION:12th edition of ORDI's 7 km run\, which raises funds and awaren
- ess for people and families living with rare diseases.\nRegister: https://
- in.bookmyshow.com/sports/race-for-7/et094tsxwj
-URL:https://in.bookmyshow.com/sports/race-for-7/et094tsxwj
 END:VEVENT
 BEGIN:VEVENT
 UID:c4cd49c5db823791-2027-02-28@nammatechevents
