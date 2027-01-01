@@ -1,0 +1,170 @@
+[
+ {
+  "title": "IndieWebClub Meetup!",
+  "date": "2027-01-02",
+  "endDate": null,
+  "time": "14:00-17:00",
+  "venue": "Underline Center, 3rd Floor, above Blue Tokai, 24, 3rd A Cross, 1st Main Rd, Defence Colony, Domlur, Bengaluru 560071",
+  "area": "Domlur",
+  "organizer": "Underline Center",
+  "platform": "District",
+  "url": "https://www.district.in/events/indiewebclub-meetup-buy-tickets",
+  "domain": "Dev & Web",
+  "tags": [
+   "indieweb",
+   "personal websites",
+   "blogging",
+   "community"
+  ],
+  "price": "₹249",
+  "perks": [],
+  "audience": "Anyone who wants to own their website and online identity; no tech background needed (18+)",
+  "description": "Weekly Saturday IndieWebClub gathering with friendly support for writing, blogging and building or improving your own website instead of relying on social media silos.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Bow & Bot: Violin and AI meetup",
+  "date": "2027-01-03",
+  "endDate": null,
+  "time": "09:30-11:00",
+  "venue": "Tall Trees, 308, Nunegundlapalli, Ambedkar Veedhi, Sampangi Rama Nagar, Bengaluru 560001",
+  "area": "Sampangi Rama Nagar",
+  "organizer": "Bangalore AI agents and Carnatic Violin Enthusiasts",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/bangalore-aiagents-and-carnaticviolin-enthusiasts/events/318005270/",
+  "domain": "AI & ML",
+  "tags": [
+   "AI agents",
+   "music",
+   "casual meetup"
+  ],
+  "price": null,
+  "perks": [],
+  "audience": "People building AI agents and violin players or listeners",
+  "description": "Relaxed morning meetup mixing live Carnatic violin and a jam session with conversation about AI agents and what attendees are building; no laptops needed.",
+  "confidence": "high",
+  "seenOn": [
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Game Jam 2027 January Edition (Bengaluru)",
+  "date": "2027-01-08",
+  "endDate": null,
+  "time": "18:00-22:00",
+  "venue": "Sherlock.sh India HQ, 4th Floor, 2628, 27th Main Rd, 1st Sector, HSR Layout, Bengaluru 560102",
+  "area": "HSR Layout",
+  "organizer": "Sherlock.sh, Zelox Entertainment and Zeon",
+  "platform": "Luma",
+  "url": "https://luma.com/85xxqbjq",
+  "domain": "Dev & Web",
+  "tags": [
+   "game jam",
+   "game development",
+   "AI tools",
+   "hackathon"
+  ],
+  "price": "Free (approval required)",
+  "perks": [
+   "Prizes up to ₹10,000",
+   "Goodies, food and drinks",
+   "Chance to land an internship with the hosts"
+  ],
+  "audience": "Developers, designers, artists, writers and students; first timers welcome",
+  "description": "Evening game jam where participants pick an idea and build a playable game on the spot at Sherlock HQ, with or without AI tools; bring your own laptop and software.",
+  "confidence": "high",
+  "seenOn": [
+   "Luma Bengaluru",
+   "Bengaluru2Go"
+  ]
+ },
+ {
+  "title": "Gemini Audio Hack",
+  "date": "2027-01-10",
+  "endDate": null,
+  "time": "09:00-19:00",
+  "venue": "Bengaluru (venue not listed on the event page)",
+  "area": null,
+  "organizer": "Nilay (with the Google Gemini team)",
+  "platform": "Luma",
+  "url": "https://luma.com/txxxdli9",
+  "domain": "AI & ML",
+  "tags": [
+   "Gemini",
+   "voice AI",
+   "audio models",
+   "hackathon"
+  ],
+  "price": "Free (approval required)",
+  "perks": [],
+  "audience": "Builders in teams of up to four; all attendees must apply and be approved",
+  "description": "Fully in-person hackathon with the Google Gemini team on building AI applications for India with the latest Gemini audio models: voice agents, live speech translation, transcription and custom voices.",
+  "confidence": "medium",
+  "seenOn": [
+   "AllEvents"
+  ]
+ },
+ {
+  "title": "Microsoft Ignite //localhost: Bengaluru",
+  "date": "2027-01-23",
+  "endDate": null,
+  "time": "09:30-15:30",
+  "venue": "Prestige Ferns Galaxy, 6, 18, Bellandur Gate Rd, Bellandur, Bengaluru 560103",
+  "area": "Bellandur",
+  "organizer": "TechNexus Community (Microsoft Ignite //localhost)",
+  "platform": "Meetup",
+  "url": "https://www.meetup.com/ms-ignite-localhost/events/318008789/",
+  "domain": "Cloud & DevOps",
+  "tags": [
+   "Microsoft Ignite",
+   "Azure",
+   "AI",
+   "hands-on labs",
+   "community"
+  ],
+  "price": "Free (registration required)",
+  "perks": [],
+  "audience": "Developers, IT professionals, architects, and data and AI practitioners",
+  "description": "Free in-person community edition of Microsoft Ignite with key announcements, technical sessions and hands-on labs on Microsoft technologies, hosted by TechNexus Community.",
+  "confidence": "high",
+  "seenOn": [
+   "Meetup"
+  ]
+ },
+ {
+  "title": "ASTRAVA v2",
+  "date": "2027-03-24",
+  "endDate": "2027-03-25",
+  "time": "09:00",
+  "venue": "Dr. Ambedkar Institute of Technology, Outer Ring Road, near Gnana Bharathi, Nagarbhavi, Bengaluru 560056",
+  "area": "Nagarbhavi",
+  "organizer": "School of Computer Science and Engineering, Dr. Ambedkar Institute of Technology",
+  "platform": "Unstop",
+  "url": "https://unstop.com/hackathons/astrava-v2-dr-ambedkar-institute-of-technology-dr-ait-bangalore-1880576",
+  "domain": "AI & ML",
+  "tags": [
+   "hackathon",
+   "students",
+   "AI",
+   "24-hour"
+  ],
+  "price": "Finale fee for shortlisted teams (amount not stated)",
+  "perks": [
+   "Winner ₹35,000",
+   "1st runner-up ₹25,000",
+   "2nd runner-up ₹15,000",
+   "5 special awards (₹25,000)"
+  ],
+  "audience": "BE/B.Tech, ME/M.Tech, BCA/MCA and B.Sc/M.Sc students in teams of 2-4; register by 20 Feb 2027 (also mandatory on astrava2.tech)",
+  "description": "24-hour national-level student hackathon on AI and emerging technologies; teams submit ideas online and shortlisted teams build at the offline grand finale at Dr. AIT.",
+  "confidence": "high",
+  "seenOn": [
+   "Unstop",
+   "Bengaluru2Go",
+   "HeapHeapHurray"
+  ]
+ }
+]

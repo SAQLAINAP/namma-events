@@ -1,5 +1,56 @@
 [
 {
+"title": "SHERLOCKED",
+"date": "2026-12-31",
+"endDate": null,
+"time": "10:00-15:00",
+"venue": "A-001, Don Bosco Institute of Technology (DBIT), Bengaluru",
+"area": null,
+"organizer": "AWS SBG at Don Bosco Institute of Technology",
+"platform": "Meetup",
+"url": "https://www.meetup.com/aws-sbg-at-don-bosco-institute-of-technology/events/317916007/",
+"domain": "Cloud & DevOps",
+"tags": [
+"AWS",
+"cybersecurity",
+"quiz",
+"students"
+],
+"price": "₹90 per team",
+"perks": [],
+"audience": "5th-semester DBIT students only, in teams of three",
+"description": "Mystery-themed technical contest with a quiz, a digital investigation round and a solution pitch built around AWS services.",
+"confidence": "high",
+"seenOn": [
+"Meetup Bangalore tech"
+]
+},
+{
+"title": "Coffee & Clarity (AWS Student Builder Group, DSCE)",
+"date": "2026-12-31",
+"endDate": null,
+"time": "15:00-17:00",
+"venue": "Building 10, Dayananda Sagar College of Engineering, Bengaluru",
+"area": null,
+"organizer": "AWS SBG at Dayananda Sagar College of Engineering",
+"platform": "Meetup",
+"url": "https://www.meetup.com/aws-sbg-at-dayananda-sagar-college-of-engineering/events/317847755/",
+"domain": "Cloud & DevOps",
+"tags": [
+"aws",
+"student-community",
+"networking"
+],
+"price": null,
+"perks": [],
+"audience": "Student builders",
+"description": "Casual meetup of the college's AWS student builder group to swap ideas and find people to work with.",
+"confidence": "high",
+"seenOn": [
+"Meetup"
+]
+},
+{
 "title": "Crack with Us- MIND YOUR BUSINESS",
 "date": "2026-12-30",
 "endDate": null,
