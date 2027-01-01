@@ -1,0 +1,92 @@
+[
+ {
+  "endDate": null,
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": null,
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "confidence": "high",
+  "checked": "2027-01-01",
+  "title": "¥ØU$UK€ ¥UK1MAT$U (Yousuke Yukimatsu) – Live in Bengaluru",
+  "artists": [
+   "Yousuke Yukimatsu"
+  ],
+  "date": "2027-01-22",
+  "time": "7:00 PM",
+  "venue": "Skydance Arena",
+  "area": "Koramangala",
+  "type": "DJ & EDM",
+  "genres": [
+   "House & Techno",
+   "EDM"
+  ],
+  "languages": [
+   "Instrumental"
+  ],
+  "promoter": null,
+  "url": "https://in.bookmyshow.com/events/yousuke-yukimatsu-live-in-bengaluru/et652iz986",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": true,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "description": "Japanese DJ known for fast, genre-hopping sets across techno, breakbeat and experimental electronics plays India for the first time.",
+  "sourceUrls": [
+   "https://in.bookmyshow.com/events/yousuke-yukimatsu-live-in-bengaluru/et652iz986"
+  ]
+ },
+ {
+  "endDate": null,
+  "tiers": [],
+  "priceFrom": null,
+  "priceTo": null,
+  "priceNote": null,
+  "resale": {
+   "level": "none",
+   "where": []
+  },
+  "elsewhere": [],
+  "confidence": "high",
+  "checked": "2027-01-01",
+  "title": "HopOut Festival: Love Beyond Boundaries ft. Agam & Capricio",
+  "artists": [
+   "Agam",
+   "Capricio"
+  ],
+  "date": "2027-02-14",
+  "time": "12:00 PM – 10:00 PM",
+  "venue": "International Tech Park Bangalore (ITPB)",
+  "area": "Whitefield",
+  "type": "Music festival",
+  "genres": [
+   "Rock",
+   "Folk & Fusion",
+   "Indie"
+  ],
+  "languages": [
+   "Multilingual"
+  ],
+  "promoter": "HopOut",
+  "url": "https://in.bookmyshow.com/events/hopout-festival-love-beyond-boundaries/etbqo8f467",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": true,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "description": "Valentine's Day festival with live sets by Agam and Capricio, a coffee rave, flea market, food and workshops.",
+  "sourceUrls": [
+   "https://in.bookmyshow.com/events/hopout-festival-love-beyond-boundaries/etbqo8f467"
+  ]
+ }
+]

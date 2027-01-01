@@ -1,5 +1,573 @@
 [
 {
+"title": "New Year Unlimited 31 ft. Chandan Shetty",
+"artists": [],
+"date": "2026-12-31",
+"endDate": null,
+"time": "7:00 PM",
+"venue": "Nandi Link Grounds",
+"area": null,
+"type": "New Year's Eve",
+"genres": [],
+"languages": [],
+"promoter": null,
+"url": "https://in.bookmyshow.com/events/unlimited-31/et4q03apd7",
+"platform": "BookMyShow",
+"tiers": [
+{
+"name": "CHILD SILVER 6TO14 YEARS",
+"price": 799,
+"status": "available",
+"pkg": false
+},
+{
+"name": "CHLD 6 TO 14 YEARS VIP",
+"price": 1199,
+"status": "available",
+"pkg": false
+},
+{
+"name": "ONLY ENTRY .",
+"price": 1250,
+"status": "available",
+"pkg": false
+},
+{
+"name": "GIRLS  ENTRY SILVER",
+"price": 2499,
+"status": "available",
+"pkg": false
+},
+{
+"name": "EARLY BIRD SILVER",
+"price": 3249,
+"status": "available",
+"pkg": false
+},
+{
+"name": "SILVER INDIVIDUAL",
+"price": 3499,
+"status": "available",
+"pkg": false
+},
+{
+"name": "GIRLS ENTRY VIP",
+"price": 3499,
+"status": "available",
+"pkg": false
+},
+{
+"name": "EARLY BIRD VIP",
+"price": 4499,
+"status": "available",
+"pkg": false
+},
+{
+"name": "VIP INDIVIDUAL PASS",
+"price": 4749,
+"status": "available",
+"pkg": false
+},
+{
+"name": "SILVER COUPLE",
+"price": 5299,
+"status": "unknown",
+"pkg": true
+},
+{
+"name": "VIP COUPLES",
+"price": 7749,
+"status": "available",
+"pkg": false
+},
+{
+"name": "GROUP OF 5 SILVER",
+"price": 15999,
+"status": "unknown",
+"pkg": true
+},
+{
+"name": "GROUP OF 5 VIP,",
+"price": 21999,
+"status": "unknown",
+"pkg": true
+},
+{
+"name": "GROUP OF 10 (SILVER)",
+"price": 31999,
+"status": "unknown",
+"pkg": true
+},
+{
+"name": "GROUP OF 10VIP",
+"price": 43999,
+"status": "unknown",
+"pkg": true
+}
+],
+"priceFrom": 799,
+"priceTo": 7749,
+"priceNote": "From the official BookMyShow page on 2026-12-31: ₹799 for the cheapest seat on sale now. Phase status (sold out / on sale / next phase) is worked out from that price.",
+"signals": {
+"headliner": "regional",
+"fastFilling": false
+},
+"resale": {
+"level": "none",
+"where": []
+},
+"elsewhere": [],
+"description": null,
+"confidence": "medium",
+"checked": "2026-12-14",
+"sourceUrls": [
+"https://in.bookmyshow.com/events/unlimited-31/et4q03apd7",
+"https://allevents.in/bangalore/new-year-unlimited-31/3900031131565722"
+],
+"free": false,
+"tier": 2,
+"typical": 3374,
+"availability": "On sale",
+"hype": {
+"score": 12,
+"label": "Warm",
+"why": [
+[
+"Regional headliner",
+12
+]
+]
+}
+},
+{
+"title": "NYE After Zero 2027 - The Wonder Wheel Experience",
+"artists": [],
+"date": "2026-12-31",
+"endDate": null,
+"time": null,
+"venue": null,
+"area": null,
+"type": "New Year's Eve",
+"genres": [],
+"languages": [],
+"promoter": null,
+"url": "https://www.district.in/events/nye-after-zero-2027-dec31-2026-buy-tickets",
+"platform": "District",
+"tiers": [
+{
+"name": "Early Bird - Kids",
+"price": 299,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Early Bird - Female",
+"price": 599,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Early Bird Pink Stand",
+"price": 699,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Early Bird - Male",
+"price": 799,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Early Bird - Couple",
+"price": 1199,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Early Bird - Group of 5",
+"price": 3499,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Early Bird - Group of 10",
+"price": 6899,
+"status": "available",
+"pkg": true
+},
+{
+"name": "VIP 6 pax Silver",
+"price": 60000,
+"status": "sold out",
+"pkg": true
+},
+{
+"name": "VIP 6 pax Gold",
+"price": 70000,
+"status": "sold out",
+"pkg": true
+},
+{
+"name": "VIP 8 pax Silver",
+"price": 70000,
+"status": "sold out",
+"pkg": true
+},
+{
+"name": "VIP 6 pax Diamond",
+"price": 80000,
+"status": "sold out",
+"pkg": true
+},
+{
+"name": "VIP 8 pax Gold",
+"price": 80000,
+"status": "sold out",
+"pkg": true
+},
+{
+"name": "VIP 12 pax Silver",
+"price": 80000,
+"status": "sold out",
+"pkg": true
+},
+{
+"name": "VIP 8 pax Diamond",
+"price": 90000,
+"status": "sold out",
+"pkg": true
+},
+{
+"name": "VIP 12 pax Gold",
+"price": 90000,
+"status": "sold out",
+"pkg": true
+},
+{
+"name": "VIP 12 pax Diamond",
+"price": 100000,
+"status": "sold out",
+"pkg": true
+}
+],
+"priceFrom": 299,
+"priceTo": 799,
+"priceNote": "From the official District page on 2026-12-31: ₹299 for the cheapest seat on sale now.",
+"signals": {
+"capacity": 15000,
+"fastFilling": false
+},
+"resale": {
+"level": "none",
+"where": []
+},
+"elsewhere": [],
+"description": null,
+"confidence": "medium",
+"checked": "2026-12-14",
+"sourceUrls": [],
+"free": false,
+"tier": 1,
+"typical": 649,
+"availability": "Selling fast",
+"hype": {
+"score": 43,
+"label": "Buzzing",
+"why": [
+[
+"Local headliner",
+8
+],
+[
+"Crowd of about 15,000",
+15
+],
+[
+"9 ticket tiers sold out",
+20
+]
+]
+}
+},
+{
+"title": "NOVALAND 2027 - Web of Wonder (Bangalore's Biggest New Year Party)",
+"artists": [],
+"date": "2026-12-31",
+"endDate": null,
+"time": null,
+"venue": null,
+"area": null,
+"type": "New Year's Eve",
+"genres": [],
+"languages": [],
+"promoter": null,
+"url": "https://www.district.in/events/novaland-2027-bangalores-biggest-new-year-party-dec31-2026-buy-tickets",
+"platform": "District",
+"tiers": [
+{
+"name": "Early Bird Kids (5-12 yrs)",
+"price": 799,
+"status": "available",
+"pkg": false
+},
+{
+"name": "GA Early Bird - Single",
+"price": 999,
+"status": "available",
+"pkg": false
+},
+{
+"name": "PHASE 1 GA SINGLE",
+"price": 1199,
+"status": "available",
+"pkg": false
+},
+{
+"name": "PHASE 2 GA SINGLE",
+"price": 1299,
+"status": "available",
+"pkg": false
+},
+{
+"name": "GA Early Bird - Couple",
+"price": 1499,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Fanpit Early Bird - Single",
+"price": 1999,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Fanpit Early Bird - Couple",
+"price": 2999,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Group of 5 General Pass",
+"price": 4499,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Group of 10 General Pass",
+"price": 8499,
+"status": "available",
+"pkg": true
+},
+{
+"name": "PHASE 1 GROUP OF 5 FANPIT",
+"price": 8999,
+"status": "available",
+"pkg": true
+},
+{
+"name": "PHASE 1 GROUP OF 10 FANPIT",
+"price": 17999,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Gold VIP Table - 6 pax",
+"price": 75000,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Diamond VIP Table - 8 pax",
+"price": 100000,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Platinum VIP Table - 10 pax",
+"price": 149000,
+"status": "available",
+"pkg": true
+}
+],
+"priceFrom": 799,
+"priceTo": 1999,
+"priceNote": "From the official District page on 2026-12-31: ₹799 for the cheapest seat on sale now.",
+"signals": {
+"capacity": 10000,
+"fastFilling": false
+},
+"resale": {
+"level": "none",
+"where": []
+},
+"elsewhere": [],
+"description": null,
+"confidence": "medium",
+"checked": "2026-12-14",
+"sourceUrls": [],
+"free": false,
+"tier": 2,
+"typical": 1199,
+"availability": "On sale",
+"hype": {
+"score": 18,
+"label": "Warm",
+"why": [
+[
+"Local headliner",
+8
+],
+[
+"Crowd of about 10,000",
+10
+]
+]
+}
+},
+{
+"title": "Eclipse 2027 ft. Aga Boryn - Biggest Open Air New Year Party",
+"artists": [],
+"date": "2026-12-31",
+"endDate": null,
+"time": null,
+"venue": null,
+"area": null,
+"type": "New Year's Eve",
+"genres": [],
+"languages": [],
+"promoter": null,
+"url": "https://www.district.in/events/eclipse-2027-dec31-2026-buy-tickets",
+"platform": "District",
+"tiers": [
+{
+"name": "EB Female",
+"price": 799,
+"status": "available",
+"pkg": false
+},
+{
+"name": "EB Male",
+"price": 999,
+"status": "available",
+"pkg": false
+},
+{
+"name": "EB Couple",
+"price": 1499,
+"status": "available",
+"pkg": true
+},
+{
+"name": "EB VIP Female | Standing",
+"price": 1499,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Early Bird – Couple",
+"price": 1499,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Early Bird – VIP Female",
+"price": 1499,
+"status": "available",
+"pkg": false
+},
+{
+"name": "EB VIP Male | Standing",
+"price": 1999,
+"status": "available",
+"pkg": false
+},
+{
+"name": "EB VIP Couple | Standing",
+"price": 2999,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Ticket for 2 | VIP Standing Table",
+"price": 7999,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Entry | VVIP Seating",
+"price": 10000,
+"status": "available",
+"pkg": false
+},
+{
+"name": "Ticket for 4 | VIP Standing Table",
+"price": 14999,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Couple | VVIP Seating",
+"price": 20000,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Ticket for 8 | VIP Standing Table",
+"price": 27999,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Ticket for 5 | VVIP Seating",
+"price": 50000,
+"status": "available",
+"pkg": true
+},
+{
+"name": "Ticket for 10 | VVIP Seating",
+"price": 80000,
+"status": "available",
+"pkg": true
+}
+],
+"priceFrom": 799,
+"priceTo": 10000,
+"priceNote": "From the official District page on 2026-12-31: ₹799 for the cheapest seat on sale now.",
+"signals": {
+"headliner": "international",
+"capacity": 25000,
+"fastFilling": false
+},
+"resale": {
+"level": "none",
+"where": []
+},
+"elsewhere": [],
+"description": null,
+"confidence": "medium",
+"checked": "2026-12-14",
+"sourceUrls": [],
+"free": false,
+"tier": 2,
+"typical": 1499,
+"availability": "On sale",
+"hype": {
+"score": 45,
+"label": "Buzzing",
+"why": [
+[
+"International headliner",
+30
+],
+[
+"Crowd of about 25,000",
+15
+]
+]
+}
+},
+{
 "title": "Raghu Dixit Live in Concert – Christmas Market at Ranch",
 "artists": [
 "Raghu Dixit"

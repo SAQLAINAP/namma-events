@@ -604,6 +604,11 @@
 "img": "https://assets-in.bmscdn.com/discovery-catalog/events/etp2yee752-hvzfuvcdja-landscape.jpg",
 "why": "og:image"
 },
+"https://in.bookmyshow.com/events/hopout-festival-love-beyond-boundaries/etbqo8f467": {
+"checked": "2027-01-01",
+"img": null,
+"why": "page 403"
+},
 "https://in.bookmyshow.com/events/jingle-land-music-festival-2027/etexyw86ra": {
 "checked": "2027-01-01",
 "img": null,
@@ -665,6 +670,11 @@
 },
 "https://in.bookmyshow.com/events/vijay-antony-live-in-concert-bangalore/et73y88w6z": {
 "checked": "2026-12-19",
+"img": null,
+"why": "page 403"
+},
+"https://in.bookmyshow.com/events/yousuke-yukimatsu-live-in-bengaluru/et652iz986": {
+"checked": "2027-01-01",
 "img": null,
 "why": "page 403"
 },

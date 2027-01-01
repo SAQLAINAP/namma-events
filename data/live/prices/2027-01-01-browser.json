@@ -1,0 +1,72 @@
+[
+ {
+  "url": "https://in.bookmyshow.com/events/yousuke-yukimatsu-live-in-bengaluru/et652iz986",
+  "onwards": 3000,
+  "flag": "Filling Fast",
+  "allsold": false,
+  "ld": [
+   {
+    "name": "YOUSUKE YUKIMATSU - Live in Bengaluru",
+    "start": "2027-01-22T19:00:00+05:30",
+    "venue": "Skydance Arena: Bengaluru",
+    "tiers": [
+     [
+      "VIP Phase 2",
+      3000
+     ],
+     [
+      "VIP Phase 1",
+      2500
+     ],
+     [
+      "Fanpit Phase 1",
+      4500
+     ],
+     [
+      "Early Bird VIP",
+      2000
+     ],
+     [
+      "Early Bird Fanpit",
+      4000
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "url": "https://in.bookmyshow.com/events/hopout-festival-love-beyond-boundaries/etbqo8f467",
+  "onwards": 499,
+  "flag": "Filling Fast",
+  "allsold": false,
+  "ld": [
+   {
+    "name": "HopOut Festival : Love Beyond Boundaries",
+    "start": "2027-02-14T11:30:00+05:30",
+    "venue": "International Tech Park: Bangalore",
+    "tiers": [
+     [
+      "PH 1 VIP SEATING ADMIT 1",
+      1999
+     ],
+     [
+      "EARLY BIRD PER PERSON",
+      499
+     ],
+     [
+      "PHASE 1 FAN PIT ADMIT 1",
+      1499
+     ],
+     [
+      "EARLY BIRD VIP SEATING",
+      1499
+     ],
+     [
+      "EARLY BIRD FANPIT",
+      999
+     ]
+    ]
+   }
+  ]
+ }
+]

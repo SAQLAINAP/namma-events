@@ -2563,5 +2563,85 @@
    "redditUrls": []
   },
   "pricesChecked": "2026-12-31"
+ },
+ "https://in.bookmyshow.com/events/yousuke-yukimatsu-live-in-bengaluru/et652iz986": {
+  "tiers": [
+   {
+    "name": "Early Bird VIP",
+    "price": 2000,
+    "status": "sold out"
+   },
+   {
+    "name": "VIP Phase 1",
+    "price": 2500,
+    "status": "sold out"
+   },
+   {
+    "name": "VIP Phase 2",
+    "price": 3000,
+    "status": "available"
+   },
+   {
+    "name": "Early Bird Fanpit",
+    "price": 4000,
+    "status": "available"
+   },
+   {
+    "name": "Fanpit Phase 1",
+    "price": 4500,
+    "status": "not on sale"
+   }
+  ],
+  "priceFrom": 3000,
+  "priceNote": "From the official BookMyShow page on 2027-01-01: ₹3,000 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "international",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": true,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "pricesChecked": "2027-01-01"
+ },
+ "https://in.bookmyshow.com/events/hopout-festival-love-beyond-boundaries/etbqo8f467": {
+  "tiers": [
+   {
+    "name": "EARLY BIRD PER PERSON",
+    "price": 499,
+    "status": "available"
+   },
+   {
+    "name": "EARLY BIRD FANPIT",
+    "price": 999,
+    "status": "available"
+   },
+   {
+    "name": "PHASE 1 FAN PIT ADMIT 1",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "EARLY BIRD VIP SEATING",
+    "price": 1499,
+    "status": "available"
+   },
+   {
+    "name": "PH 1 VIP SEATING ADMIT 1",
+    "price": 1999,
+    "status": "available"
+   }
+  ],
+  "priceFrom": 499,
+  "priceNote": "From the official BookMyShow page on 2027-01-01: ₹499 for the cheapest seat on sale now (marked Filling Fast). Phase status (sold out / on sale / next phase) is worked out from that price.",
+  "signals": {
+   "headliner": "national",
+   "capacity": null,
+   "soldOutTiers": 0,
+   "fastFilling": true,
+   "redditThreads": 0,
+   "redditUrls": []
+  },
+  "pricesChecked": "2027-01-01"
  }
 }
